@@ -1,0 +1,25 @@
+{100}{}{Você vê Klint, um companheiro tribal.}
+{101}{}{Você vê Klint.}
+{102}{}{Você vê um jovem de músculos avantajados e um ar muito confiante.}
+{103}{}{Bom dia pra você,}
+{104}{}{. Cê não completou a prova do Ancião e não pode passar.}
+{105}{}{Uh...}
+{106}{}{Eu preciso voltar pra vila.}
+{107}{}{Eu tenho umas perguntas pra você.}
+{108}{}{Certo, vou fazer o teste.}
+{109}{}{(suspiro)}
+{110}{}{. Você vai templo. Você faz teste. Você não volta aqui até fazer teste. Obedece Ancião. Vai!}
+{111}{}{Mim vai.}
+{112}{}{Me perdoe,}
+{113}{}{, mas eu não posso deixar você passar. Se cê quer voltar pra vila, só pode fazendo a prova que foi posta diante de você.}
+{114}{}{Entendi. Acho que vou indo então.}
+{115}{}{Posso te fazer umas perguntas então?}
+{116}{}{Eu podia te dar uma surra e simplesmente saí daqui.}
+{117}{}{Me perdoe, mas eu não tenho respostas pras suas perguntas. Faça a prova posta diante de você pelo Ancião e prove que é digno de liderar nosso povo.}
+{118}{}{Muito bem.}
+{119}{}{Duas pessoas trabalhando juntas conseguem mover o obelisco que bloqueia o caminho. Sozinho, cê ia falhar. Eu não tenho intenção de te ajudar até que passe na prova do Ancião.}
+{120}{}{Uh-huh. Entendi a ideia.}
+{121}{}{Saudações, Escolhido! É bom vê-lo. Como posso servi-lo?}
+{122}{}{Eu só vim dizer oi. Só isso.}
+{123}{}{Só queria dar um oi. Logo vou partir na minha jornada.}
+{124}{}{Que os espíritos dos nossos ancestrais te protejam, Escolhido. Desejo-lhe boa sorte na jornada.}

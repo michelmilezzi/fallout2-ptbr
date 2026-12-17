@@ -1,0 +1,30 @@
+{100}{}{Você vê um Cidadão do Vault.}
+{101}{}{Você vê um Cidadão de macacão azul brilhante se aliviando.}
+{102}{}{Eu até bateria palmas agora, mas as mãos tão ocupadas.}
+{103}{}{Uh, parabéns por derrotar o Enclave. Pegou todo mundo no banheiro também?}
+{104}{}{Prefiro ouvir sobre suas aventuras quando eu não tiver fazendo pipi, obrigado.}
+{105}{}{Sai! Sai, xixi maldito! Sai!}
+{106}{}{Sabia que não devia ter tomado tanto álcool sintético.}
+{107}{}{Sinto que já tô aqui dentro há uma eternidade.}
+{108}{}{Ahhhhhhhh.}
+{109}{}{Me sinto exposto. Como se alguém tivesse me olhando de cima.}
+{110}{}{Nada como uma boa mijada satisfatória.}
+{111}{}{Não me distrai... droga! Minha perna da calça!}
+{112}{}{Não fala. Isso faz ele voltar pra dentro.}
+{113}{}{Olha, "Escolhido", eu tô tentando me concentrar aqui, tá?}
+{114}{}{Queria que esse lugar tivesse uma cabine.}
+{115}{}{Gente que fala no banheiro tem muito o que aprender sobre etiqueta de evacuação.}
+{116}{}{Acho que cê me confundiu com alguém que NÃO TÁ FAZENDO XIXI!}
+{117}{}{Isso é uma daquelas entrevistas de banheiro do Kevin and Bean?}
+{118}{}{Pra quem que o Número Dois trabalha?!?!}
+{119}{}{Eu sabia que banheiro comunitário não era boa ideia.}
+{120}{}{Agora não, queridinho. Caso não tenha notado, eu tô mijando.}
+{121}{}{Foi mal, benzinho. Banheiro não é comigo.}
+{122}{}{Isso aqui não é área de descanso, amigão. Anda, vaza, tá?}
+{123}{}{Acho que cê me confundiu com alguém que quer conhecer homens tipo você em banheiro.}
+{124}{}{Não, eu não vou te ensinar como usar o vaso sanitário.}
+{125}{}{Um mutante! Guardas! Guardas!}
+{126}{}{Um ghoul! Guardas! Guardas!}
+{127}{}{Ei! Para de empurrar! Espera sua vez!}
+{128}{}{Tem outro vaso ali! Usa aquele!}
+{129}{}{Me empurra de novo e eu mijo em cê. Entendeu? Não, falo sério!}

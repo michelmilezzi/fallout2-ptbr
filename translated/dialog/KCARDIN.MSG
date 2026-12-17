@@ -1,0 +1,164 @@
+{100}{}{Você vê uma mulher robusta e mais velha, com um sorriso cansado.}
+{101}{}{Você vê Ardin Buckner, a proprietária da casa Buckner.}
+{102}{}{Você vê uma mulher em seus cinquenta anos, em ótima forma e cheia de vida.}
+{110}{}{Você achou meu Smiley -- muito obrigada! Já tava quase desistindo dele, achando que tava morto. Tô tão brava com ele! Agora que ele voltou, acho que não vamos mais precisar do Sulik.}
+{111}{}{Gecko mordeu Smiley. Smiley dodói.}
+{112}{}{Foi um prazer ajudar. Fico feliz que você vá liberar o Sulik.}
+{113}{}{Acho que ele ainda deve preferir você aos geckos. Me conta outra coisa, então.}
+{114}{}{Bom, não seja muito dura com ele. Ele não tava exatamente se divertindo, sabe. Adeus.}
+{120}{}{Soube que você machucou meu garoto, o Torr. Não sei exatamente o que aconteceu, mas não quero você perto daqui. Agora cai fora.}
+{130}{}{Olá. Meu nome é Ardin Buckner e essa é a casa Buckner.}
+{131}{}{Argl. Gosma.}
+{132}{}{Casinha bonita, bonita.}
+{140}{}{Você me lembra meu garoto Torr. Aposto que vocês dois se dariam bem. Por que não vai lá falar com ele? Adeus.}
+{150}{}{Olá. Meu nome é Ardin Buckner e esse é o meu lugar. Diz uma coisa, você não viu um caçador chamado Smiley fora da cidade, viu? (Meio pra si mesma) Ele já tá fora há tempo demais. Nunca devia ter deixado ele ir naquela busca idiota dele.}
+{151}{}{Smiley? Não, não vi nenhum caçador com esse nome. Me conta sobre ele.}
+{152}{}{Preciso de outra coisa agora.}
+{153}{}{Olá, Ardin. Acho que vou seguir meu caminho agora. Adeus.}
+{160}{}{Você devia falar com a minha filha, a Maida, sobre isso. Eu não ando ficando muito por dentro do que acontece por aí. Já é trabalho o bastante cuidar do meu próprio negócio.}
+{161}{}{Ah, tá, vou fazer isso. Mas agora eu preciso de uma informação sobre outra coisa.}
+{162}{}{Bom, então vou falar com ela sobre isso. Adeus.}
+{170}{}{É bom não tá planejando nenhuma encrenca aqui. O que cê quer?}
+{171}{}{Como posso te ajudar, amigo?}
+{172}{}{Me fala sobre o Smiley, o caçador.}
+{173}{}{Eu tava pensando se você é a pessoa certa pra falar sobre notícias e eventos locais.}
+{174}{}{Preciso de um quarto, por favor.}
+{175}{}{Precisamos de um quarto, por favor.}
+{176}{}{Quero comprar uma coisa.}
+{177}{}{Acho que não preciso de nada agora. Tchau.}
+{180}{}{Bem, eu e o Smiley távamos ficando bem sérios um com o outro. Achei que tinha finalmente convencido ele a se acomodar aqui e me ajudar a tocar esse lugar. Mas ele disse que precisava ir numa última missão.}
+{181}{}{Uma missão?}
+{190}{}{Eu só cuido dos quartos aqui. Se cê quer comprar ou trocar alguma coisa, fala com minha filha, Maida.}
+{191}{}{Ah, entendi. Então me fala outra coisa.}
+{192}{}{Valeu. Tchau.}
+{200}{}{Tamo bem cheios agora. Desculpa.}
+{201}{}{Bom, deixa eu ver aqui. Devemos ter um quarto disponível. Vai custar $25.}
+{202}{}{Vou ficar com ele. Aqui estão os $25. Valeu.}
+{203}{}{Acho que não quero isso agora. Deixa eu te perguntar outra coisa.}
+{204}{}{Acho que não preciso mais do quarto. Tchau.}
+{210}{}{Receio que você não tem dinheiro suficiente pra isso.}
+{211}{}{Ops. Acho que tô meio duro agora. Deixa eu te perguntar outra coisa.}
+{212}{}{Sinto muito. Melhor eu ir fazer mais um pouco. Adeus.}
+{220}{}{Obrigada. Fico tão feliz que tenha ajudado a achar meu garoto. Pensei que nunca mais veríamos aquele tolo de novo.}
+{221}{}{Torr amigo.}
+{222}{}{Fiquei feliz em ajudar.}
+{223}{}{Não foi mencionada uma recompensa?}
+{230}{}{Bem, obrigada. Acho que cê precisa de alguém com mais miolo pra te ajudar a se cuidar - um companheiro de viagem. Vou falar com a Maida pra liberar o Sulik.}
+{231}{}{Bem, eu simplesmente não sei como agradecer.}
+{232}{}{Torr amigo}
+{233}{}{Não precisa agradecer. Precisavam de ajuda e eu tava lá.}
+{234}{}{Bem, dinheiro é sempre uma boa forma de dizer obrigado.}
+{235}{}{Se pudesse considerar a dívida do Sulik paga, isso já seria recompensa suficiente.}
+{236}{}{. Sulik amigo?}
+{240}{}{Vou falar com a Maida e ela vai resolver as coisas com o Sulik. Mas talvez cê queira falar com ela também.}
+{241}{}{Maida libera Sulik. Maida}
+{242}{}{Obrigada. Tenho certeza que o Sulik vai ficar agradecido por cê perdoar a dívida dele. Vou falar com a Maida agora mesmo. Adeus.}
+{243}{}{Fico feliz que cê não precise mais do Sulik. Tem uma coisa que eu quero te pedir.}
+{244}{}{amigo.}
+{250}{}{Não tenho muito, mas aqui tá $100. Queria que fosse mais, mas com todo o Brahmin que perdemos é o máximo que podemos dar. Sinto muito.}
+{251}{}{Obrigado, Sra. Buckner. Adeus.}
+{252}{}{Talvez eu devesse escolher outra recompensa.}
+{260}{}{Bem, com certeza deve ter algo que eu possa fazer pra te mostrar o quanto sou grata. Hmm, vou perdoar a dívida do Sulik. Ele tá livre pra ir. Acho que nem todo tribal é problemático.}
+{261}{}{Isso me parece bom. Adeus.}
+{262}{}{Hmm, talvez eu devesse escolher outra recompensa.}
+{270}{}{Eu simplesmente não sei o que pensar. Meu garoto, o Torr, tá desaparecido. Eu queria muito que alguém me ajudasse a achá-lo. Ele nunca ficou fora de casa por tanto tempo antes.}
+{271}{}{Torr?}
+{272}{}{O que aconteceu?}
+{273}{}{Isso é bom, senhora, mas eu preciso de algo da sua parte.}
+{274}{}{Bem, vejo que tá ocupada. Eu volto depois. Adeus.}
+{280}{}{Ele fugiu ontem à noite. Fiquei brava com ele depois que perdemos aqueles últimos brahmins. A gente não pode perder mais nenhum, mas tudo que ele falava era que os homens-inseto tavam levando eles. Esse garoto tolo.}
+{281}{}{Torr foi?}
+{282}{}{Acho que os Dunton têm algo a ver com os brahmins desaparecidos. Cê não devia ser tão dura com o Torr por isso. Pra onde acha que ele foi?}
+{283}{}{Pra onde acha que ele foi?}
+{290}{}{Bem, ele não parava de dizer que ia atrás dos homens-inseto no lugar onde eles vivem. Sabe, tem um desfiladeiro logo a leste do campo onde a gente pasta os brahmins. Ultimamente, uns ruídos estranhos vêm de lá.}
+{291}{}{Ruídos?}
+{300}{}{Obrigada por prometer procurar meu garoto. Espero muito que cê consiga achá-lo. Tô tão preocupada com ele. Corre, por favor.}
+{301}{}{Ok.}
+{310}{}{Já achou meu garoto? Não sei quanto tempo ele vai durar lá fora sozinho. Por favor, ache ele pra mim.}
+{311}{}{Torr?}
+{312}{}{Eu ainda não desisti, mas preciso de uma coisa primeiro.}
+{313}{}{Só quis ver se ele já tinha voltado. Vou continuar procurando. Adeus.}
+{320}{}{Torr tinha certeza que era de lá que vinham os homens-inseto que, segundo ele, estavam levando nosso brahmin. Falou algo sobre provar seu valor pra gente. Eu só queria que alguém trouxesse meu menino de volta pra mim.}
+{321}{}{Cânion do Torr.}
+{322}{}{Não ir Torr.}
+{323}{}{Parece que esse cânion seria um bom lugar pra começar a procurar. Vou atrás do seu menino, Sra. Buckner.}
+{324}{}{Adoraria ajudar -- se eu não tivesse tão ocupado. Tenho certeza que o Torr vai ficar bem sozinho. Adeus.}
+{325}{}{ir Torr.}
+{330}{}{Bem, ele chamou de missão. Me disse que achava que sabia de onde vinham todos os lagartos dourados, e queria descobrir com certeza. Achava que talvez fosse algum tipo de fonte mágica, ou quem sabe uma caverna escondida ou um vault de algum tipo.}
+{331}{}{Hmmm.}
+{340}{}{Bem, eu não sei direito tudo que ele falou, mas ele parecia bem animado pra ir. Mas eu não devia ter deixado ele ir. Já faz duas semanas a mais do que ele disse que levaria pra voltar, e eu tô preocupada.}
+{341}{}{Eu adoraria ajudar. Posso procurar por ele pra senhora.}
+{342}{}{Sinto muito por isso. Deixa eu perguntar outra coisa.}
+{343}{}{Que pena, Sra. Buckner. Talvez ele só tenha fugido da senhora. Acho até que sei por quê. Adeus.}
+{350}{}{Ah, obrigada. Deixa eu marcar no seu mapa onde ele falou que ia procurar. Espero muito que consiga encontrá-lo. Ele não é grande coisa, mas eu ainda amo ele e sinto mais falta dele do que imaginava ser possível. Por favor, encontre ele pra mim.}
+{351}{}{Vou fazer o que puder. Mas deixa eu perguntar uma coisa primeiro.}
+{352}{}{Vou fazer o meu melhor, Sra. Buckner. Adeus}
+{353}{}{Sabe, acho que não posso ajudar agora. Adeus.}
+{360}{}{Já achou meu Smiley?}
+{361}{}{Desculpe, Sra. Buckner. Ainda tô procurando por ele. Mas deixa eu perguntar outra coisa antes.}
+{362}{}{Não, mas tô prestes a ir procurar por ele. Adeus.}
+{370}{}{Acho que algo horrível deve ter acontecido com meu pobre menino, o Torr. Eu tava contando com você (soluço) pra encontrá-lo antes que fosse tarde demais. Aquele pobre garoto simplório. Nem acredito que contei com você.}
+{371}{}{Eu queria que você tivesse ajudado a procurar meu garoto, o Torr. Ele tinha uma alma tão gentil e agora deve estar morto. Vou sentir tanto a falta dele.}
+{372}{}{Desculpa, Sra. Buckner. Eu tentei o meu melhor pra achá-lo pra senhora. Uh, tinha uma coisa que eu queria, na verdade.}
+{373}{}{Talvez eu possa ajudar a recuperar o que sobrou do corpo dele pra senhora. Adeus.}
+{374}{}{Torr? Torr quem? (você dá de ombros) Adeus.}
+{375}{}{Sinto muito -- eu queria ajudar, mas não consegui. Uh, eu odeio mencionar isso numa hora dessas, mas tem uma coisa que eu quero.}
+{376}{}{Acho que devia voltar outra hora. Adeus.}
+{380}{}{Bem, de alguma forma isso não me surpreende muito. Ai, meu Deus, eu gritei com meu garotinho sem nem ser culpa dele. (soluça) Eu vou pegar aqueles Dunton. Dessa vez eles foram longe demais.}
+{381}{}{Sinto muito por isso. Onde a senhora acha que o Torr foi?}
+{390}{}{Ok.}
+{400}{}{Já achou meu Smiley?}
+{401}{}{Quem? Ah, uh, não. Não sei pra onde ele foi. Uh, deixa eu te perguntar outra coisa.}
+{402}{}{Ele tá morto. Foi comido por geckos.}
+{403}{}{Eu, uh, eu vi ele. Disse que ia fugir com outra mulher. Uau! Olha a hora. Preciso correr.}
+{404}{}{Uh, eu, uh, nós, ou seja... Uh, não. Ainda tô procurando ele. Tenho certeza que ele vai aparecer qualquer dia desses. Uh, adeus.}
+{410}{}{Comido por geckos? Eu simplesmente não acredito em você. Geckos nunca pegariam meu Smiley, ele é armadilheiro bom demais pra isso. Você deve estar enganado.}
+{411}{}{É, você provavelmente tá certa. Desculpa pelo susto. Deixa eu te perguntar uma coisa.}
+{412}{}{Não, eu vi ele, ou o que restou dele, pelo menos. Não foi uma cena bonita. Bem, até mais. Adeus.}
+{413}{}{Acho que você me pegou nessa. Rá, rá, eu só tava tirando uma da sua, ah, cara. É, isso mesmo. Bem, adeus.}
+{420}{}{Eu sabia que eles estavam tramando das deles! Meu pobre Torrzinho. Vou cuidar desses dois brutamontes agora mesmo. Eles não vão fazer isso de novo. Obrigada.}
+{421}{}{Feliz em ajudar, senhora. Deixa eu te perguntar uma coisa.}
+{422}{}{Esses Dunton me enojam. Que bom que cê vai cuidar deles. Adeus.}
+{500}{}{Acho que os irmãos Dunton tão roubando seu gado brahmin. Só achei que devia saber, senhora.}
+{510}{}{Cê não viu um caçador chamado Smiley perto da cidade, viu? (meio pra si mesma) Ele já tá fora há tempo demais. Nunca devia ter deixado ele ir naquela missão idiota dele.}
+{520}{}{Cê tem me ajudado tanto com as coisas por aqui. Obrigada.}
+{530}{}{Só tava me perguntando o que mais tá acontecendo por aqui.}
+{600}{}{Cê é maravilhoso.}
+{610}{}{Cê é maravilhoso. Trouxe meu filho Torr e meu Smiley de volta pra mim. Não sei nem como agradecer.}
+{620}{}{Cê encontrou meu filho Torr. Muito obrigada.}
+{630}{}{Foi cê que encontrou meu Smiley. Obrigada, muito obrigada mesmo.}
+{640}{}{Fico feliz de ter podido ajudar. Seria uma pena perder duas pessoas tão importantes pra você assim.}
+{650}{}{O Torr só precisa de uma ajudinha de vez em quando. Fico feliz de ter estado lá por ele.}
+{660}{}{O Smiley teve sorte dessa vez. Diz pra ele ter mais cuidado.}
+{670}{}{Feliz em ajudar, Sra. Buckner. Deixa eu te perguntar uma coisa.}
+{680}{}{Gurrrrg blup?}
+{690}{}{Não é nada, senhora. Adeus.}
+{700}{}{O Torr morreu.}
+{710}{}{O Smiley morreu.}
+{720}{}{Eu, uh, eu não sei onde eles estão. Posso te fazer uma pergunta?}
+{730}{}{Os dois tão mortos, bem mortos.}
+{740}{}{O Torr foi embora? Como assim?}
+{750}{}{Não sei onde ele está. Deixa eu te perguntar uma coisa, talvez eles voltem enquanto a gente conversa.}
+{760}{}{Ainda tô procurando por eles. Melhor eu voltar a isso. Adeus.}
+{770}{}{Ainda tô procurando por ele. Melhor eu voltar a isso. Adeus.}
+{780}{}{Eu, uh, não sei onde ele está. Hmm... Vixe, olha a hora. Preciso ir.}
+{790}{}{Escuta, deixa eu te perguntar uma coisa.}
+{800}{}{Bem, tenho um monte de trabalho pra fazer. Adeus.}
+{810}{}{Urrrrrgh.}
+{900}{}{Já achou meu filho, Torr? Tô tão preocupada com ele.}
+{910}{}{Já achou meu Smiley?}
+{920}{}{Já achou meu filho Torr, ou meu amigo, o caçador Smiley?}
+{930}{}{Meu pobre Torr fugiu.}
+{940}{}{Não acredito em você.}
+{942}{}{Ah, é verdade sim. Provavelmente os dois já viraram comida de verme - bom, os pedacinhos que ainda não virou merda de lagarto, quer dizer. Bom, é a vida. Até mais.}
+{943}{}{Uh, acho que essa foi uma *piada* de mau gosto, desculpa.}
+{950}{}{Não quero falar com você.}
+{951}{}{Sai daqui.}
+{952}{}{Maldito tribal. Só traz problema.}
+{953}{}{Sai daqui, seu selvagem.}
+{954}{}{Não tolero a sua espécie aqui.}
+{955}{}{Não vai conseguir nada de mim, tribal.}
+{956}{}{Já causou dano demais por aqui.}
+{957}{}{Só me deixa em paz.}
+{958}{}{Encrenqueiro tribal, cai fora do meu lugar.}
+{959}{}{Já enchi o saco de você. Cai fora.}

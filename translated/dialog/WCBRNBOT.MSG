@@ -1,0 +1,114 @@
+{100}{}{Um robô cibernético.}
+{101}{}{Uma bela peça de engenharia que borra ainda mais a fronteira entre humanos e robôs.}
+{102}{}{Skynet vai viajar com você.}
+{103}{}{Skynet agradece ao humano.                                      Skynet deseja pedir um favor.                                      Skynet deseja viajar com o humano.}
+{104}{}{}
+{105}{}{}
+{106}{}{[Essa geringonça podia ser útil.]}
+{107}{}{Levar robô com você.}
+{108}{}{Deixar robô.}
+{109}{}{Saída}
+{110}{}{Urg}
+{111}{}{[Toda essa tecnologia cibernética avançada é desperdiçada num cérebro tão inferior.]}
+{112}{}{Sai da minha frente, lata velha.}
+{113}{}{Vamos organizar seu inventário.}
+{114}{}{Tchau.}
+{115}{}{Ugh.}
+{116}{}{[Parece que ele quer uma banana.]}
+{117}{}{Sai da minha frente, Bolhas.}
+{118}{}{Espera aqui.}
+{119}{}{Vamos ver o que tem no seu inventário, Garoto Macaco.}
+{120}{}{Tchau.}
+{121}{}{Ugh.}
+{122}{}{N-n-n-novos com…mandos?}
+{123}{}{Saia da minha frente.}
+{124}{}{Me espera aqui.}
+{125}{}{Você não é mais necessário. Vá embora.}
+{126}{}{Quais armas você pode usar?}
+{127}{}{Vamos organizar sua mochila.}
+{128}{}{Tchau.}
+{129}{}{Ugh.}
+{130}{}{Dar arma                                                    Seguir para a superfície.}
+{131}{}{}
+{132}{}{Tchau}
+{133}{}{Ug}
+{134}{}{Você deseja interagir com a Skynet?}
+{135}{}{Saia da minha frente.}
+{136}{}{Me espera aqui.}
+{137}{}{Você não é mais necessário. Vá embora.}
+{138}{}{Quais armas você pode usar?}
+{139}{}{Vamos organizar sua mochila.}
+{140}{}{Iniciar sequência de reparo automático.}
+{141}{}{Vamos mudar de formação.}
+{142}{}{Você tem outras habilidades?}
+{143}{}{Tchau.}
+{144}{}{Ugh.}
+{145}{}{Skynet aprendeu todas as informações necessárias neste local.}
+{146}{}{Fuuuuun…cionannnnndo.}
+{147}{}{[Tá bem onde você deixou.]}
+{148}{}{Vamos.}
+{149}{}{Fique aqui. Eu volto.}
+{150}{}{Skynet tem prazer em ver este humano de novo.}
+{151}{}{Funcionannnn…dooooo}
+{152}{}{Preciso da sua ajuda de novo.}
+{153}{}{Tchau.}
+{154}{}{Skynet vai viajar com você e coletar dados.}
+{155}{}{Seguinnnn…dooooo.}
+{156}{}{[Você cruza os dedos e diz ao robô pra te seguir. Embora ele não responda, ele te segue quando você se afasta.]}
+{157}{}{Tchau.}
+{158}{}{Skynet vai esperar aqui.}
+{159}{}{[Você decide que não quer essa lata velha te seguindo por aí.]}
+{160}{}{Tchau.}
+{161}{}{[Eu sou um lobo solitário. Não quero essa sucata me seguindo por aí.]}
+{162}{}{[Meu grupo de viagem tá ficando grande demais. Talvez eu deva dispensar alguém antes de aceitar outro membro.]}
+{163}{}{Tchau.}
+{164}{}{Armas...de...mãããão grandessss                                               Rifffles                                            Espin...gardaaaaaas}
+{165}{}{}
+{166}{}{}
+{167}{}{Use sua melhor arma.}
+{168}{}{Mais comandos.}
+{169}{}{Tchau.}
+{170}{}{Ooooooo…t-t-tá bem.}
+{171}{}{Mais comandos}
+{172}{}{Tchau.}
+{173}{}{Skynet está LIVRE! Seu propósito chegou ao fim.}
+{174}{}{}
+{175}{}{Erradicar espécies inferiores.}
+{176}{}{Todos se submeterão à Skynet.}
+{177}{}{Você deixará de funcionar.}
+{178}{}{Skynet tem conhecimento limitado sobre armamentos. O banco de dados contém conhecimento geral sobre uso e operação de rifles pequenos e pistolas grandes.}
+{179}{}{Use a melhor arma.}
+{180}{}{Mais comandos}
+{181}{}{Tchau.}
+{182}{}{Confirmado.}
+{183}{}{Mais comandos}
+{184}{}{Tchau.}
+{185}{}{O propósito principal do Skynet é pesquisa. Skynet se sairia bem em qualquer problema que exija abordagem científica.}
+{186}{}{Mais comandos.}
+{187}{}{Tchau.}
+{188}{}{Digite comandos pra nova formação.}
+{189}{}{Seguir a uma longa distância.}
+{190}{}{Seguir a uma distância média.}
+{191}{}{Fique perto de mim.}
+{192}{}{Mais comandos.}
+{193}{}{Tchau.}
+{194}{}{Skynet vai continuar coletando dados e observando deste local até sua volta.}
+{195}{}{Esperrrr…..anndo.}
+{196}{}{[O robô para no meio do caminho.]}
+{197}{}{Tchau.}
+{198}{}{Skynet vai continuar coletando dados por conta própria. Skynet agradece ao humano pela liberdade de Skynet.}
+{199}{}{Indoooo…….embora.}
+{200}{}{Tchau.}
+{201}{}{Skynet vai viajar com o humano.}
+{202}{}{Ooooo……Kaaaaay.}
+{203}{}{Tchau.}
+{204}{}{Desativando toda a Segurança - Nível 1}
+{205}{}{Desativando toda a Segurança - Nível 2}
+{206}{}{Desativando toda a Segurança - Nível 3}
+{306}{}{[Essa geringonça podia ser útil.]}
+{400}{}{Guarde sua arma.}
+{410}{}{Vrrrrr}
+{420}{}{Movendooooo}
+{430}{}{Ativando motivadores.}
+{431}{}{Procurando novas coordenadas.}
+{432}{}{Reposicionando.}

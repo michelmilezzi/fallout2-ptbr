@@ -1,0 +1,248 @@
+#
+#   Messages from perk.c
+#
+#
+#   PERK NAMES
+#
+{101}{}{Percepção}
+{102}{}{Ataques Bônus Corpo a Corpo}
+{103}{}{Dano Bônus Corpo a Corpo}
+{104}{}{Movimento Bônus}
+{105}{}{Dano Bônus à Distância}
+{106}{}{Taxa de Tiro Bônus}
+{107}{}{Sequência Antecipada}
+{108}{}{Cura Mais Rápida}
+{109}{}{Mais Críticos}
+{110}{}{Visão Noturna}
+{111}{}{Presença}
+{112}{}{Resistência à Radiação}
+{113}{}{Robustez}
+{114}{}{Costas Fortes}
+{115}{}{Atirador de Elite}
+{116}{}{Corrida Silenciosa}
+{117}{}{Sobrevivencialista}
+{118}{}{Mestre do Comércio}
+{119}{}{Instruído}
+{120}{}{Curandeiro}
+{121}{}{Caça-Tesouros}
+{122}{}{Críticos Melhores}
+{123}{}{Empatia}
+{124}{}{Matador}
+{125}{}{Atirador de Elite}
+{126}{}{Morte Silenciosa}
+{127}{}{Menino de Ação}
+{128}{}{Bloqueio Mental}
+{129}{}{Doador de Vida}
+{130}{}{Esquivador}
+{131}{}{Comedor de Cobra}
+{132}{}{Sr. Conserta-Tudo}
+{133}{}{Médico}
+{134}{}{Mestre Ladrão}
+{135}{}{Orador}
+{136}{}{Alavanca!}
+{137}{}{ERRO -- UNIMPED}  # was -- Friendly Foe
+{138}{}{Punguista}
+{139}{}{Fantasma}
+{140}{}{Culto da Personalidade}
+{141}{}{Catador}
+{142}{}{Explorador}
+{143}{}{Filho das Flores}
+{144}{}{Desbravador}
+{145}{}{Amigo dos Animais}
+{146}{}{Batedor}
+{147}{}{Estranho Misterioso}
+{148}{}{Ranger}
+{149}{}{Bolsos Rápidos}
+{150}{}{Bom de Lábia}
+{151}{}{Aprendiz Veloz}
+{152}{}{Marcar!}
+{153}{}{Mutar!}
+{154}{}{Dependência de Nuka-Cola}
+{155}{}{Dependência de Buffout}
+{156}{}{Dependência de Mentats}
+{157}{}{Dependência de Psycho}
+{158}{}{Dependência de Radaway}
+{159}{}{Arma de Longo Alcance}
+{160}{}{Arma Precisa}
+{161}{}{Penetração de Arma}
+{162}{}{Repulsão de Arma}
+{163}{}{Power Armor}
+{164}{}{Armadura de Combate}
+{165}{}{Alcance de Mira}
+{166}{}{Recarga Rápida}
+{167}{}{Mira Noturna}
+{168}{}{Arma Chama-Rapaz}
+{169}{}{Armadura Avançada I}
+{170}{}{Armadura Avançada II}
+{171}{}{Dependência de Jet}
+{172}{}{Dependência Trágica}
+{173}{}{Armadura Carisma}
+{174}{}{Esfolamento de Gecko}
+{175}{}{Armadura de Impacto Dérmico}
+{176}{}{Melhoria de Assalto Dérmico}
+{177}{}{Implantes de Armadura Fênix}
+{178}{}{Melhoria de Assalto Fênix}
+{179}{}{Vacinas da Cidade do Vault}
+{180}{}{Onda de Adrenalina}
+{181}{}{Natureza Cautelosa}
+{182}{}{Compreensão}
+{183}{}{Especialista em Demolição}
+{184}{}{Apostador}
+{185}{}{Ganhar Força}
+{186}{}{Ganhar Percepção}
+{187}{}{Ganhar Resistência}
+{188}{}{Ganhar Carisma}
+{189}{}{Ganhar Inteligência}
+{190}{}{Ganhar Agilidade}
+{191}{}{Ganhar Sorte}
+{192}{}{Inofensivo}
+{193}{}{Aqui e Agora}
+{194}{}{Esquiva Corpo a Corpo}
+{195}{}{Mestre do Kama Sutra}
+{196}{}{Farol de Karma}
+{197}{}{Passo Leve}
+{198}{}{Anatomia Viva}
+{199}{}{Personalidade Magnética}
+{200}{}{Negociador}
+{201}{}{Rato de Depósito}
+{202}{}{Piromaníaco}
+{203}{}{Recuperação Rápida}
+{204}{}{Vendedor}
+{205}{}{Muralha}
+{206}{}{Ladrão}
+{207}{}{Manejo de Armas}
+{208}{}{Treinamento da Cidade do Vault}
+{209}{}{Álcool Aumentou pontos de vida}
+{210}{}{Álcool Aumentou pontos de vida II}
+{211}{}{Álcool Diminuiu pontos de vida}
+{212}{}{Álcool Diminuiu pontos de vida II}
+{213}{}{Autodoc Aumentou pontos de vida}
+{214}{}{Autodoc Aumentou pontos de vida II}
+{215}{}{Autodoc Diminuiu pontos de vida}
+{216}{}{Autodoc Diminuiu pontos de vida II}
+{217}{}{Expedidor Especialista de Excremento}
+{218}{}{Nocaute Aprimorado por Arma}
+{219}{}{Azarado}
+
+#
+#   PERK DESCRIPTIONS
+#
+{1101}{}{Com Percepção Aguçada, você recebe informações detalhadas sobre qualquer criatura que examinar. Você vê os pontos de vida exatos e dados sobre qualquer arma que ela esteja usando.}
+{1102}{}{Você aprendeu as artes secretas do Oriente, ou só ficou batendo mais rápido. De qualquer forma, seus ataques corpo a corpo custam 1 PA menos pra executar.}
+{1103}{}{A experiência em combate desarmado te deu uma vantagem quando o assunto é dano. Você causa +2 pontos de dano com ataques corpo a corpo e de perto pra cada nível deste Perk.}
+{1104}{}{Pra cada nível de Movimento Bônus, você ganha 2 PAs grátis por turno que só podem ser usados pra se mover. Em outras palavras, você pode se mover 2 hexágonos grátis por turno pra cada nível deste Perk.}
+{1105}{}{Seu treino em armas de fogo e outras armas de longo alcance te tornou mais letal em combate à distância. Pra cada nível deste Perk, você causa +2 pontos de dano com armas de longo alcance.}
+{1106}{}{Este Perk permite que você aperte o gatilho um pouco mais rápido e ainda continue tão preciso quanto antes. Cada ataque com arma de longo alcance custa 1 PA menos pra executar.}
+{1107}{}{Você tem mais chance de agir antes dos seus oponentes em combate, já que sua Sequência é +2 pra cada nível deste Perk.}
+{1108}{}{Com cada nível deste Perk, você ganha um bônus de +2 na sua Taxa de Cura. Isso é além da sua taxa de cura normal, então você se recupera mais rápido.}
+{1109}{}{Você tem mais chance de causar acertos críticos em combate se tiver este Perk. Cada nível de Mais Críticos te dá uma chance adicional de +5% de causar um acerto crítico.}
+{1110}{}{Com o Perk Visão Noturna, você vê melhor no escuro. Isso reduz o nível geral de escuridão em 20%.}
+{1111}{}{Você chama atenção só de entrar numa sala. A reação inicial de outra pessoa melhora em 10% pra cada nível deste Perk.}
+{1112}{}{Você consegue evitar melhor a radiação e os efeitos ruins que ela causa. Cada nível deste Perk melhora sua Resistência à Radiação em 15%.}
+{1113}{}{Quando você é resistente, sofre menos dano. Cada nível deste Perk adiciona +10% à sua resistência geral a dano.}
+{1114}{}{Também conhecido como Mula. Você pode carregar 50 libras adicionais de equipamento pra cada nível deste Perk.}
+{1115}{}{Você tem talento pra acertar coisas a longas distâncias. Pra cada nível deste Perk, você ganha um bônus de +2 em Percepção pra fins de cálculo de modificadores de alcance. Ficou mais fácil do que nunca matar à longa distância!}
+{1116}{}{Com este Perk, agora você tem a habilidade de se mover rápido e ainda continuar quieto. Você pode furtar-se e correr ao mesmo tempo. Sem este Perk, você pararia automaticamente de se furtar se corresse.}
+{1117}{}{Você é um mestre do ar livre. Este Perk concede a habilidade de sobreviver em ambientes hostis. Você ganha um bônus de +25% em Vida Selvagem.}
+{1118}{}{Você dominou um aspecto da negociação - comprar bens muito mais baratos que o normal. Com este Perk, você ganha 25% de desconto ao comprar itens de uma loja ou outro comerciante.}
+{1119}{}{Cada nível de Educado adiciona +2 pontos de perícia quando você ganha um novo nível de experiência. Este Perk funciona melhor quando adquirido no início da sua aventura.}
+{1120}{}{A cura de corpos fica mais fácil pra você com este Perk. Cada nível deste Perk cura de 4 a 10 pontos de vida adicionais ao usar as perícias Primeiros Socorros ou Médico.}
+{1121}{}{Você tem o talento de achar dinheiro. Você encontra dinheiro adicional em encontros aleatórios no deserto.}
+{1122}{}{Os acertos críticos que você causa em combate são mais devastadores. Você ganha um bônus de 20% na tabela de crítico, quase garantindo mais dano. Isso não afeta a chance de causar um crítico.}
+{1123}{}{Você estudou outros seres humanos, ganhando conhecimento interno sobre a reação emocional deles a você. Você verá o nível de reação da pessoa com quem está falando durante uma conversa profunda.}
+{1124}{}{O Matador anda pela Terra! No combate corpo a corpo, todos os seus acertos são elevados a críticos, causando destruição e caos.}
+{1125}{}{Você dominou as armas de fogo como fonte de dor. Com este Perk, qualquer acerto bem-sucedido em combate com arma à distância será elevado a crítico se você também passar num teste de Sorte.}
+{1126}{}{Ao usar Furtividade, se você acertar as costas de uma criatura, causará dano duplo com um ataque corpo a corpo. Morte Silenciosa é esse tipo de Perk.}
+{1127}{}{Cada nível de Action Boy (ou Action Girl, se preferir) te dá um PA adicional pra gastar em cada turno de combate. Você pode usar esses PAs genéricos em qualquer tarefa.}
+{1128}{}{Bloqueio Mental é a habilidade de ignorar qualquer interferência mental externa. Você deve ter aprendido esse talento com algum guru de passagem, ou numa noitada bem tarde no bar.}
+{1129}{}{Com cada nível deste Perk, você ganha 4 Pontos de Vida adicionais toda vez que sobe de nível. Isso é além dos pontos de vida que você já ganha por nível baseado na sua resistência.}
+{1130}{}{Você é menos suscetível a ser atingido em combate com este Perk. Você ganha +5 na sua Classe de Armadura, além do bônus de CA de qualquer armadura equipada.}
+{1131}{}{Hum! Gosto de frango. Para cada nível deste Perk, você ganha +25% de Resistência a Veneno.}
+{1132}{}{Este Perk te dá um bônus único de +10% nas perícias de Reparo e Ciência. Uma virada de noite estudando nunca fez mal a ninguém, especialmente a você.}
+{1133}{}{O Perk Médico te dá um bônus único de +10% nas perícias de Primeiros Socorros e Medicina. Perícias de cura são sempre bem-vindas.}
+{1134}{}{Um Ladrão Mestre é perito em roubar e arrombar fechaduras. Você ganha +15 em Roubo e Arrombamento. Roube dos ricos e dê pra você mesmo.}
+{1135}{}{Ser um Orador significa que você tem um bônus único de +20% em Lábia. Da boca dos inocentes e tal.}
+{1136}{}{Cada nível do Perk Alerta! te dá +2 adicional em Força (até 10), apenas para determinar o alcance com armas de arremesso. Este Perk não excede o alcance máximo da arma.}
+{1137}{}{ERRO.SEM IMPEDIMENTO!}
+{1138}{}{Você é muito mais habilidoso em roubar que o vigarista comum. Você rouba com os melhores, porque com este Perk, você ignora modificadores de tamanho e posição ao roubar de uma pessoa.}
+{1139}{}{Quando o sol se põe ou você está numa área mal iluminada, você se move como um fantasma com este Perk. Sua perícia de Furtividade é aumentada em +20% em condições de escuridão.}
+{1140}{}{Sua reputação é sempre positiva para as pessoas. Sem este Perk, uma reputação muito negativa teria um efeito ruim sobre gente de bom coração. Isso também funciona ao contrário: gente má vai tratar até o Sr. Bonzinho como um dos seus.}
+{1141}{}{Você encontra mais munição que o sobrevivente pós-holocausto comum. Este Perk dobra a quantidade de munição encontrada em encontros aleatórios.}
+{1142}{}{A marca do Explorador é buscar locais novos e interessantes. Com esse Perk, você tem mais chances de encontrar lugares e pessoas especiais.}
+{1143}{}{Com esse Perk, você tem menos chance de ficar dependente de químicos (50% menos, na verdade), e sofre metade do tempo de abstinência de uma pessoa normal.}
+{1144}{}{O Pathfinder acha melhor a rota mais curta. Com esse Perk, seu tempo de viagem no Mapa Mundi é reduzido em 25% por nível.}
+{1145}{}{Animais não vão atacar um amigo, a menos que o animal seja ameaçado ou atacado primeiro. O que exatamente conta como animal nesse mundo é discutível.}
+{1146}{}{Você melhorou sua capacidade de ver locais distantes, aumentando o tamanho das explorações no Mapa Mundi em um quadrado em cada direção. Você também tem mais chance de encontrar eventos especiais.}
+{1147}{}{Com esse Perk, você chamou a atenção de um Estranho Misterioso, que vai aparecer pra te ajudar de vez em quando. Se seu aliado se perder no combate, não espere que ele (ou ela) seja substituído.}
+{1148}{}{Você ganha +15% na sua perícia Outdoorsman. Você tem mais chance de evitar encontros aleatórios quando quiser, e tende a achar aqueles encontros "especiais" mais que a maioria.}
+{1149}{}{Você aprendeu a organizar melhor seu equipamento. Acessar seu inventário em combate custa só 2 Pontos de Ação em vez de 4.}
+{1150}{}{Você aprendeu a aumentar suas opções de diálogo sem entender do que tá falando. Cada nível desse Perk aumenta sua Inteligência em um ponto, até 10, só pra fins de diálogo.}
+{1151}{}{Você é mesmo um Aprendiz Rápido com esse Perk, já que cada nível te dá um bônus adicional de +5% sempre que você ganha pontos de experiência. É melhor pegar esse logo no início.}
+{1152}{}{Suas perícias melhoraram ao ponto de você poder escolher uma Perícia Marcada adicional. Perícias marcadas aumentam duas vezes mais rápido.}
+{1153}{}{A radiação do ermo te transformou! Um dos seus Traços sofreu mutação e virou outra coisa...}
+{1154}{}{Você tá com desejo de mais uma Nuka-Cola.}
+{1155}{}{Você tá tremendo.}
+{1156}{}{Você se sente zonzo.}
+{1157}{}{Você se sente com a cabeça leve.}
+{1158}{}{Você se sente enjoado.}
+{1159}{}{Arma de Longo Alcance}
+{1160}{}{Arma Precisa}
+{1161}{}{Penetração de Arma}
+{1162}{}{Repulsão de Arma}
+{1163}{}{Power Armor}
+{1164}{}{Armadura de Combate}
+{1165}{}{Alcance de Mira}
+{1166}{}{Recarga Rápida}
+{1167}{}{Mira Noturna}
+{1168}{}{Arma Chama-Rapaz}
+{1169}{}{Armadura Avançada I}
+{1170}{}{Armadura Avançada II}
+{1171}{}{Tudo tá andando tão devagar... cê precisa de mais Jet, AGORA MESMO!}
+{1172}{}{Você sente um desejo ardente de abrir mais uma caixa de cartas Trágicas.}
+{1173}{}{Armadura Carisma}
+{1174}{}{Você tem o conhecimento pra esfolar geckos direitinho e pegar o couro deles.}
+{1175}{}{Você tem proteção inerente contra ataques físicos.}     # Dermal Impact Armor
+{1176}{}{Você tem proteção extra inerente contra ataques físicos.}  # Dermal Impact Assault Enhancement
+{1177}{}{Você tem proteção inerente contra ataques de energia.}     # Phoenix Armor Implants
+{1178}{}{Você tem proteção extra inerente contra ataques de energia.}  # Phoenix Assault Enhancement
+{1179}{}{Você ganhou +10% de resistência a veneno e radiação.}  # Vault City Inoculations
+{1180}{}{Com esse Perk, você ganha +1 de Força quando fica abaixo de 1/2 dos seus pontos de vida máximos.}  # Adrenaline Rush
+{1181}{}{Você fica mais alerta em ambientes externos e inimigos têm menos chance de te pegar de surpresa. Com esse Perk, você ganha +3 de percepção em encontros aleatórios na hora de determinar posicionamento.}  # Cautious Nature
+{1182}{}{Você presta muito mais atenção aos detalhes ao ler. Você ganha 50% mais pontos de habilidade ao ler livros.}  # Comprehension
+{1183}{}{Você é um expert na fina arte de manusear explosivos. Eles sempre detonam quando devem, além de causar dano extra.}  # Demolition Expert
+{1184}{}{Você joga com os melhores. Você ganha +20% na sua perícia de Jogo.}  # Gambler
+{1185}{}{Com esse Perk você ganha +1 em Força.}     # Gain Strength
+{1186}{}{Com esse Perk você ganha +1 em Percepção.}   # Gain Perception
+{1187}{}{Com esse Perk você ganha +1 em Resistência.}    # Gain Endurance
+{1188}{}{Com esse Perk você ganha +1 em Carisma.}     # Gain Charisma
+{1189}{}{Com esse Perk você ganha +1 em Inteligência.} # Gain Intelligence
+{1190}{}{Com esse Perk você ganha +1 em Agilidade.}      # Gain Agility
+{1191}{}{Com esse Perk você ganha +1 em Sorte.}         # Gain Luck
+{1192}{}{Sua cara de inocente facilita um pouco roubar dos outros. Você ganha +20% na sua perícia de Roubo.}  # Harmless
+{1193}{}{Com esse Perk você ganha imediatamente um nível de experiência.}  # Here and Now
+{1194}{}{Se os dois slots de item estiverem vazios, cada ponto de ação não usado te dá +2 em vez de +1 na sua classe de armadura no fim do seu turno, mais 1/12 da sua perícia desarmada.}  # HtH Evade
+{1195}{}{Quando o assunto é dar prazer sexual, foi você quem escreveu o manual.}  # Kama Sutra Master
+{1196}{}{Seu Karma brilha duas vezes mais forte. Bom ou mau, seu Karma é dobrado para qualquer tipo de reação ou modificador.}  # Karma Beacon
+{1197}{}{Você é ágil, sortudo e sempre cuidadoso. Esse perk reduz à metade suas chances de acionar uma armadilha.}  # Light Step
+{1198}{}{Você entende melhor as criaturas vivas, suas forças e fraquezas. Você ganha um bônus único de +10% em Médico, e causa +5 de dano por ataque contra criaturas vivas.}  # Living Anatomy
+{1199}{}{Você ganha 1 slot extra no seu limite de companheiros, mas não esqueça que mais de 5 sempre é multidão.}  # Magnetic Personality
+{1200}{}{Você é um negociador muito habilidoso. Não só barganha com os melhores, como também consegue falar pra entrar ou sair de quase qualquer situação. Com esse Perk você ganha +10% em Barganha e em Discurso.}  # Negotiator
+{1201}{}{Você é eficiente em organizar seu inventário no geral. Isso facilita muito carregar aquele pouquinho extra que você sempre precisou.}  # Pack Rat
+{1202}{}{Você causa dano extra com armas de fogo, e os inimigos sempre parecem morrer da forma mais dolorosa e flamejante possível.}  # Pyromaniac
+{1203}{}{Você se recupera rápido de quedas por nocaute.}  # Quick Recovery
+{1204}{}{Você é um vendedor de mão cheia. Com essa Vantagem, ganha +20% na perícia de Barganha.}  # Salesman
+{1205}{}{Fica bem menos provável que cê seja derrubado em combate.}  # Stonewall
+{1206}{}{Sangue de ladrão corre nas suas veias. Com a Vantagem Ladrão, você ganha um bônus único de +10% em Furtividade, Arrombamento, Roubo e Armadilhas. Um ladrão completo é um ladrão vivo.}  # Thief
+{1207}{}{Você consegue manejar armas bem maiores que o normalmente permitido. Ganha +3 de Força pra fins de testes de Força ao tentar usar armamento pesado.}  # Weapon Handling
+{1208}{}{Você recebeu o treinamento médico da Cidade do Vault.}  # Vault City Training
+{1209}{}{Seus pontos de vida foram levemente aumentados pela bebedeira repetida.}  # Alcohol Enhanced hit points
+{1210}{}{Seus pontos de vida foram aumentados um pouco mais pela bebedeira repetida.}  # Alcohol Enhanced hit points II
+{1211}{}{Seus pontos de vida foram levemente reduzidos pela bebedeira repetida.}  # Alcohol Lowered hit points
+{1212}{}{Seus pontos de vida foram levemente reduzidos pela bebedeira repetida.}  # Alcohol Lowered hit points II
+{1209}{}{Seus pontos de vida foram levemente aumentados pelo uso repetido do autodoc.}  # Autodoc Enhanced hit points
+{1210}{}{Seus pontos de vida foram aumentados um pouco mais pelo uso repetido do autodoc.}  # Autodoc Enhanced hit points II
+{1211}{}{Seus pontos de vida foram levemente reduzidos pelo uso repetido do autodoc.}  # Autodoc Lowered hit points
+{1212}{}{Seus pontos de vida foram levemente reduzidos pelo uso repetido do autodoc.}  # Autodoc Lowered hit points II
+{1217}{}{Cê consegue enrolar até os melhores mentirosos por aí.}
+{1218}{}{Nocaute Aprimorado por Arma}
+{1219}{}{A parte boa é que todo mundo ao seu redor sofre mais falhas críticas em combate. A parte ruim é que você também!}

@@ -1,0 +1,210 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê a Sra. Wright.}
+{150}{}{Você vê uma mulher rechonchuda de rosto triste. Ela parece deprimida e suspira sozinha.}
+{151}{}{Você vê a Sra. Wright. Ela parece deprimida e suspira sozinha.}
+{175}{}{Você vê uma mulher rechonchuda de bochechas rosadas. Ela parece estar de bom humor e cantarola sozinha.}
+{176}{}{Você vê a Sra. Wright. Ela parece estar de bom humor e cantarola sozinha.}
+{200}{}{*Suspiro*}
+{201}{}{Como ele pôde fazer isso comigo?}
+{205}{}{Mais um belo dia em Reno!}
+{206}{}{::Assobiando enquanto trabalha…::}
+{207}{}{Ah, trabalhar! Que prazer fazer uma tarefa e fazê-la bem!}
+{208}{}{::Hmmmm-hmmm-hmmm-hm-hm-hmmmm::}
+{209}{}{Mais uma bela noite em Reno!}
+{210}{}{(A mulher se assusta.) Ai, meu Deus! Cê me deu um susto! (Aperta os olhos pra te ver.) Sim, sim?}
+{211}{}{(A Sra. Wright se assusta.) Ai, meu Deus! Cê me deu um susto! (Aperta os olhos pra te ver.) Bem, olá de novo!}
+{212}{}{Quem, quem?}
+{213}{}{Olá, olá!}
+{214}{}{Cê não é a mãe...Mãe? Mãeee...?! Mãe! Eu vou procurar a Mãe}
+{215}{}{Quem é você?}
+{216}{}{Notei que a senhora tava cantarolando sozinha e pensei em parar pra conversar um instante. Que tempo lindo estamos tendo, não é mesmo?}
+{217}{}{Desculpe. Pensei que fosse outra pessoa.}
+{220}{}{(Parece confusa, então te encara de cima a baixo.)}
+{222}{}{(Ela remexe as vestes por um instante, tira alguns itens e os coloca em suas mãos.) Toma, querido(a). Fica com isso.}
+{223}{}{Valeuzão}
+{224}{}{Ir embora}
+{230}{}{(Ai, seu coitado! Sol demais…)}
+{231}{}{Ai, seu coitado… você não tem uma casa?}
+{232}{}{(Remexe as vestes por um instante.) Quem me dera ter comida ou água pra te dar…}
+{240}{}{Ora, sim, sou eu mesma. (Sorri.) Sou a Senhora Ethyl Wright, chefe da União da Temperança aqui em New Reno. E quem seria você?}
+{241}{}{Sou um viajante procurando um Garden of Eden Creation Kit. Já ouviu falar de algum?}
+{242}{}{Sou um viajante procurando um lugar chamado Vault 13. Já viu por aqui?}
+{243}{}{União da Temperança?}
+{244}{}{Senhora Wright? Seu marido é o chefe da Família Wright?}
+{245}{}{A senhora é mãe do Richard, né? Soube que ele faleceu recentemente.}
+{246}{}{Desculpe, mas preciso ir andando.}
+{250}{}{Eu? Ora, sou a Senhora Ethyl Wright, chefe da União da Temperança aqui em New Reno. (Te estuda.) E quem seria você?}
+{251}{}{Eu sou}
+{1251}{}{. Eu tinha umas perguntas sobre New Reno…}
+{252}{}{Sou um viajante com umas perguntas sobre New Reno…}
+{254}{}{Adoraria ficar e conversar, mas preciso ir andando.}
+{260}{}{Ai, meu Deus! Você é uma TRIBAL, não é? Seu sotaque te entregou! (Ela levanta a voz e começa a falar devagar.) POIS BEM -- QUE EU SEJA A PRIMEIRA A TE DAR BOAS-VINDAS À NOSSA CIDADE!}
+{261}{}{Quié que cê tá falano? Eu simples tribal. Não intendê vosmicê.}
+{262}{}{Mulher, eu não sou surdo nem estúpido. Eu consigo entender você MUITO bem sem que precise levantar a voz.}
+{263}{}{Uh, obrigado. Eu tinha umas perguntas sobre New Reno…}
+{264}{}{EU TENHO QUE IR AGORA.}
+{270}{}{EU DISSE, DEIXA *EU*… (Aponta pra si mesma.) …TE DAR BOAS-VINDAS… (Aponta pra você.) ...À... (Faz gesto pra cidade em volta dela.) …CIDADE DAS LUZES!}
+{272}{}{Talvez cê pense que essa armadura de alta tecnologia que eu visto se prendeu em mim magicamente. Olha, corta esse papo de 'tribal', sim?}
+{273}{}{Olha, cê acha que essa arma que eu carrego é algum totem místico que eu guardo só pra mostrar? Corta esse papo de 'tribal', sim?}
+{274}{}{É MELHOR EU IR AGORA ANTES QUE EU PERCA A PACIÊNCIA.}
+{280}{}{Oh! Desculpa! (Parece assustada.) Perdão, perdão! É que eu pensei… bem… deixa isso pra lá, vamo esquecer tudo isso. O que eu posso fazer por você?}
+{281}{}{Eu tinha umas perguntas sobre New Reno…}
+{282}{}{Deixa pra lá. Eu tenho que ir.}
+{290}{}{(Aperta os olhos, franze a testa.) Desculpa, o Jardim de… quê? Não, desculpa, eu nunca ouvi falar de tal coisa.}
+{291}{}{Eu tinha outras perguntas…}
+{292}{}{Deixa pra lá então, é melhor eu ir.}
+{300}{}{Vault 13? (Parece confusa.) Minha nossa, não, eu não… bem, não, espera. Isso não é verdade. TEM a Cidade do Vault a nordeste. É isso que você tá procurando?}
+{301}{}{Não, lugar errado. Mas talvez cê possa me ajudar com outras perguntas…}
+{302}{}{Pode ser. Cê pode me ajudar com outras perguntas…?}
+{303}{}{Pode ser mesmo. Adeus... e obrigado pela informação.}
+{310}{}{Ah, sim! (Agita o dedo pra você.) New Reno é uma cidade linda, mas tem PECADO aqui - muito do qual pode ser rastreado até os males do álcool… ou como vocês tribais chamam… (Pausa dramática.) …ÁGUA DE FOGO!}
+{311}{}{Uh, nós "primitivos" também chamamos de álcool.}
+{312}{}{Sim, mas e essa tal de União da Temperança?}
+{313}{}{Preciso ir. Acho que tô ouvindo minha tribo me chamando.}
+{315}{}{(Continua divagando.)}
+{316}{}{A União da Temperança foi criada pra ajudar as pessoas a se afastarem do veneno da bebida e se voltarem pra ocupações mais dignas de trabalho duro.}
+{317}{}{Ah. Bom, e que tal --}
+{318}{}{Tipo o quê --}
+{320}{}{(Parece chocado.) Com certeza cê tá enganado. Até um tribal primitivo como você não pode falar sério sobre iss--}
+{321}{}{Nada como um pouco de amor comunitário, umas apostas e fechar o dia com uns jarros de leite de égua fermentado. É isso que faz ser um TRIBAL algo tão bom!}
+{322}{}{Nada como um pouco de amor comunitário, umas apostas e fechar o dia com uns jarros de leite de égua fermentado. É isso que faz ser uma TRIBAL algo tão bom!}
+{323}{}{Vou deixar isso pra sua imaginação. Pela reação de antes, acho melhor assim.}
+{324}{}{Pelas bolas dos espíritos do céu, sim! Eu mesmo curto me entregar aos TRÊS desses pecados.}
+{325}{}{Por Richard Millhouse Nixon e a mãe dele! Não sei que práticas vocês, povo tribal, seguem nos seus covis de perdição, mas em New Reno as coisas tão mudando! Nós somos um povo CIVILIZADO!}
+{326}{}{Na minha aldeia a gente não tem nenhum desses males que cê mencionou. Talvez a gente pudesse ensinar umas coisas pra vocês, povo "civilizado".}
+{327}{}{Quem faz parte da sua organização?}
+{328}{}{O que a sua organização faz?}
+{329}{}{Entendi. Valeu por compartilhar suas ideias. Até mais.}
+{330}{}{(Pensa.) Bom, o bondoso Padre Tully, pra começar.}
+{331}{}{(Pensa.) Bom, o bondoso Padre Tully era um dos nossos membros. Antes de morrer.}
+{332}{}{Uh, o Padre Tully é o pior consumidor de 'água de fogo' que eu já vi. Quase fiquei bêbado só com o vapor.}
+{333}{}{Padre Tully?}
+{335}{}{Na verdade, já passei tempo demais conversando. É melhor eu ir indo.}
+{340}{}{Agora, escuta aqui. (Franze a testa.) Eu não vou tolerar esse tipo de calúnia. O bom Padre teve suas lutas com o álcool, mas através da ajuda da União, ele lutou pela sua alma e triunfou!}
+{341}{}{Eu sei muito bem que o bom Padre CORRE, não anda, até a fonte de bebida mais próxima que consegue ver… se é que já não bebeu até ficar cego.}
+{342}{}{Não é calúnia. É só que o grande líder espiritual de New Reno tá tão saudável quanto… bem, a própria cidade.}
+{343}{}{Tá bom. Sem discussão aqui. Então o que a União faz?}
+{344}{}{Bem, essa é uma boa notícia. É melhor eu ir indo.}
+{345}{}{Ah sim, ele é um líder espiritual de New Reno. Ele dirige a única Capela de New Reno. Você PRECISA falar com ele. Ele é bem inspirador!}
+{346}{}{Tá, talvez eu vá. Então o que a União da Temperança faz?}
+{347}{}{Talvez eu vá procurar por ele agora mesmo.}
+{350}{}{Hmpf! Que grosseria descarada! Se me ver de novo, é melhor você simplesmente passar em silêncio.}
+{351}{}{É esse o plano.}
+{352}{}{Muito bem.}
+{355}{}{Ora, sim, sim, é ele sim. (Estreita os olhos pra você de novo.) Desculpe, você conhece meu marido?}
+{356}{}{Sim, eu o conheço. A família Wright controla a distribuição de álcool em New Reno.}
+{357}{}{Não pessoalmente, mas sei que os Wright controlam a distribuição de álcool em New Reno.}
+{358}{}{Não.}
+{359}{}{Não muito. Olha, eu preciso ir indo.}
+{360}{}{Ah. (Pisca.) Então, o que posso fazer por você?}
+{361}{}{Então, quais são essas perguntas que você tem?}
+{362}{}{(Dá um pulo.) Ai, meu Deus! Você me deu um susto desses! (Estreita os olhos.) Bem, olá de novo!}
+{363}{}{O que você tava dizendo sobre a União da Temperança antes?}
+{364}{}{Tô procurando um Garden of Eden Creation Kit.}
+{365}{}{Tô procurando um lugar chamado Vault 13.}
+{366}{}{Seu marido é o chefe da Família Wright, correto?}
+{368}{}{Nada, na verdade. Preciso ir.}
+{369}{}{Desculpa, não tenho tempo pra falar agora. Adeus.}
+{375}{}{(Franze a testa.) Agora, que tolice é essa que você tá falando? "Distribuição de álcool em New Reno?" Eu sei que meu marido tem uma queda pela bebida, mas ele TÁ se livrando desse vício…}
+{376}{}{Junto com quebrar as pernas de qualquer um que se meta no caminho do seu pequeno império do álcool.}
+{377}{}{Ethyl, caso você não tenha NOTADO, seu marido é o líder de uma família criminosa que vende álcool pra toda New Reno. Tomar um trago de vez em quando é talvez o menor dos crimes dele.}
+{378}{}{Ah, eu tava pensando em outro Sr. Wright. Deixa pra lá. Adeus.}
+{380}{}{Ora... minha nossa! Que audácia! (Respira profundamente.)}
+{381}{}{Isso é uma acusação MUITO séria, jovem.}
+{382}{}{Isso é uma acusação MUITO séria, jovenzinha.}
+{383}{}{Eu entendo isso, mas --}
+{384}{}{Olha, senhora, talvez você dev --}
+{385}{}{Não, VOCÊ que olhe! Não é segredo que - no PASSADO - meu marido tinha um alambique particular na cidade. Mesmo assim, ele jurou que era só pro uso dele, e A MEU PEDIDO, ele o desmontou!}
+{386}{}{Ah, é mesmo? Bem, talvez você --}
+{387}{}{Bem, olha, ele --}
+{390}{}{(Franze a testa, põe as mãos na cintura.) Vou investigar isso, pode ter certeza! E se eu descobrir que você tá errado, é melhor você deixar essa cidade! Me encontre na igreja de manhã, e conversaremos de novo.}
+{392}{}{Tudo bem. Vou lá. Até então.}
+{395}{}{(O sorriso morre.) Sim, meu filho Richard... ele... sim, ele nos deixou cedo demais. Eu... hmmm. Sim. (Olha para as próprias mãos.) Eu...}
+{396}{}{Ouvi dizer que foi overdose de Jet... é verdade?}
+{397}{}{Olha, deixa. Esquece que eu falei nisso. Eu tinha mais umas perguntas...}
+{398}{}{Deixa. Melhor eu ir.}
+{400}{}{(A mandíbula trava.) Aquele veneno sujo! Eu pensei que tinha ensinado ele a ficar longe daquilo, e então...}
+{401}{}{Você pode me dizer onde ele pode ter conseguido o Jet?}
+{405}{}{Eu não sei! (As mãos se fecham em punhos.) Eles vendem esse veneno em cada esquina aqui em New Reno! EM TODO LUGAR que você vai, tão vendendo essa coisa...!}
+{406}{}{Você conhece algum traficante específico?}
+{407}{}{Olha, esquece que eu falei nisso. Eu tinha mais umas perguntas...}
+{410}{}{Não pelo nome. Eles já sabem que é melhor correr quando me veem chegando... mas se juntam como moscas na Virgin Street, na entrada da cidade, e fora dos casinos.}
+{411}{}{Entendo. Eu tinha mais umas perguntas...}
+{1415}{}{(Se assusta.) Ai, meu Deus! (Olha pra você de cara fechada, depois faz bico de reprovação.) Bom, francamente!}
+{415}{}{Mantenha distância, demônio da luxúria! Você que fornica em filme pra corrupção das massas!}
+{416}{}{Bom, francamente! Você tem cara de pau de voltar aqui! Você que fornica em filme pra corrupção das massas!}
+{417}{}{Hã? Eu que forco em fime pra rupção de quê?}
+{418}{}{Aaah! Palavras grandonas! Palavras grandonas! Preciso fugir!}
+{419}{}{Sou eu mesmo. Interessada num trabalho? Eu gosto de mulheres grandonas como você. (Levanta as sobrancelhas com malícia.) Afrouxa essa liga um pouquinho e a gente resolve os negócios.}
+{420}{}{Olha, eu era jovem, precisava de dinheiro...}
+{421}{}{Vejo que temos muito o que conversar. Adeus.}
+{425}{}{Fora! Fora daqui agora mesmo!}
+{426}{}{Eu ir! Eu ir!}
+{427}{}{Tá bom, tá bom! Já vou saindo!}
+{428}{}{Vixe Maria. Afrouxa esses cordões antes que cortem sua circulação.}
+{1430}{}{(Pula.) Ai, meu Deus!}
+{430}{}{(Aperta os olhos pra te encarar, e o olhar dela desce até sua marca de escravista. O tom vira gelo.)}
+{1431}{}{(Pula.) Ai, meu Deus! (Aperta os olhos pra te encarar, e o olhar vira gelo.)}
+{431}{}{Sim?}
+{432}{}{Você de novo. Não temos NADA pra conversar.}
+{433}{}{Eu…uh…eu…eu queria…uh…eu tava procurando…uh…droga! Eu odeio ser burro! Odeio!}
+{434}{}{Eu…uh…oooh, coisa brilhante!}
+{435}{}{Eu tinha algumas perguntas…}
+{436}{}{Já vi que conversar não vai resolver nada aqui. Adeus.}
+{440}{}{Entendi. Bem, temo que não posso te ajudar. Bom dia.}
+{441}{}{Entendi. Bem, temo que não posso te ajudar. Boa noite.}
+{442}{}{::Dá de ombros e vai embora.::}
+{443}{}{Tudo bem então. Bom dia.}
+{444}{}{Tudo bem então. Boa noite.}
+{450}{}{(Você vê a Sra. Wright. Ela parece destruída.)}
+{451}{}{Uh...Ethyl, você tá bem?}
+{452}{}{Então…o que você encontrou?}
+{453}{}{Ah-ha! Eu tava certa ou eu tava certa?}
+{454}{}{Sinto muito. Eu volto já.}
+{460}{}{Tudo verdade... tudo que cê disse era verdade. (Suspira.) O alambique não foi desmontado. De jeito nenhum! (Franze a testa.) Eu confiei naquele homem, mas o álcool fez ele MENTIR pra mim! *Mentir pra própria esposa!*}
+{461}{}{::Deixe ela desabafar.::}
+{462}{}{Ah, sim, Ethyl... mais uma prova do mal que é o álcool. Ele pode fazer as pessoas fazerem coisas terríveis. ESPECIALMENTE quando os gêmeos demônios do dinheiro e do poder tão envolvidos.}
+{463}{}{Talvez cê precise de um tempo sozinha... eu volto mais tarde.}
+{470}{}{(Fervendo de raiva.) Eu vou FAZER ele cumprir a promessa que fez, mesmo que eu tenha que destruir esse alambique com minhas próprias mãos. Aí eu e Orville vamos ter uma conversinha! Vamos ver o que essa doninha vai dizer então!}
+{471}{}{Não se preocupe, Sra. Wright. Eu já cuidei disso.}
+{472}{}{Onde tá o alambique? Eu posso destruir ele pra senhora.}
+{473}{}{Não, deixa que eu cuido disso. É embaixo da estação de trem, né? Eu resolvo.}
+{474}{}{Boa ideia. Talvez cê devesse ir destruir o alambique.}
+{475}{}{Eu volto mais tarde, então.}
+{1480}{}{Cê vai destruir? Eu... bem, tá certo... (Ficando animada.)}
+{480}{}{...tá no porão da estação de trem, atrás da nossa casa!}
+{481}{}{Derruba tudo! Destrói! Não deixa NADA!}
+{482}{}{Tá bem...}
+{490}{}{Eu vou, com os diabos! (Arregaça as mangas. Pra sua surpresa, ela tem braços de levantadora de peso.) Obrigada por abrir meus olhos, estranho. Eu vou colocar meu marido de volta nos trilhos, mesmo que isso o MATE.}
+{491}{}{Bom, divirta-se atacando o castelo.}
+{500}{}{(Você vê Ethyl. Ao se aproximar, ela olha pra cima com esperança.) É...?}
+{501}{}{Eu esmaguei tudo até o chão. Não sobrou nada. TUDO resolvido.}
+{502}{}{Ainda não. Onde é que era essa destilaria mesmo?}
+{503}{}{Não, ainda não destruí a destilaria. Volto quando terminar.}
+{510}{}{É no porão da estação de trem perto da nossa casa! Derrube tudo! Destrua! Não deixe NADA de pé!}
+{512}{}{Volto quando terminar.}
+{515}{}{(Uma lágrima escorre pelo olho dela.) Obrigada, estranho. Você deu um golpe no mal que assola Reno. Não sei nem como agradecer…}
+{516}{}{Não precisa agradecer. Se cuide, Sra. Wright.}
+{517}{}{Tô meio sem grana...}
+{520}{}{Então podemos remediar isso. Me siga.}
+{521}{}{(Seguir ela.)}
+{522}{}{Na verdade, não precisa agradecer. Se cuide, Sra. Wright.}
+{525}{}{Aqui está. Tudo nesse armário é seu. Um pouco de dinheiro pra ajudar nas suas viagens… e uma ferramenta útil que eu achei bem prática pra bater juízo em cabeça-dura. Obrigada por tudo que fez.}
+{526}{}{Obrigado A VOCÊ, Sra. Wright.}
+{530}{}{Obrigada pela ajuda,}
+{1530}{}{. Vou garantir que a Família Wright ande na linha de agora em diante.}
+{535}{}{Reno não pode viver só de jogo, álcool e prostituição e esperar sobreviver! Ah, não! Não enquanto Ethyl Wright estiver no comando, não vai ser assim! Não, senhor!}
+{536}{}{Mas as pessoas GOSTAM de jogar, beber e putear. Eu, pelo menos, gosto.}
+{539}{}{Desculpe, mas acabei de lembrar que tenho um compromisso urgente em outro lugar.}
+{540}{}{(Se enfeza.) Talvez seja costume nas suas tribos difamar os outros em público, mas aqui em Reno é preciso ter muita cara de pau pra vir falar mal do meu marido na minha frente!}
+{541}{}{Olha, tudo que eu tô dizendo é...}
+{542}{}{A verdade dói. Percebo que você vai sofrer bastante. Adeus.}
+{543}{}{Tudo bem. Adeus.}
+{545}{}{Além disso, ele decidiu me ajudar, e a qualquer outro infeliz dependente do álcool, a largar o vício. Que vergonha! Até SUGERIR que meu marido estava vendendo álcool pra outros é...}
+{546}{}{Totalmente verdade. Sra. Wright, seu marido está vendendo álcool aqui em New Reno e incentivando a bebedeira. Isso tá deixando a cidade um lugar pior pra se viver. Me ajude, e podemos acabar com esse negócio sujo de vez.}
+{547}{}{Se não crê em mim, vá até a estação de trem de Reno. Vai ver o que eu quero dizer.}
+{548}{}{Vejo que não temos mais nada a dizer um ao outro, a menos que eu consiga provar isso a você.}
+{550}{}{Mas agora, eu não quero que você machuque nenhum dos meus filhos, sem sacar arma! Eles não são crianças más, só foram... enganadas. Vou ter que ver o que posso fazer pra mudar isso...}
+{551}{}{Certo, não se preocupe... não vai ter baixas.}
+{552}{}{Eu volto quando terminar. Tenho outras coisas pra resolver antes.}
+{553}{}{Uh, não posso prometer isso... talvez cê devesse procurar outra pessoa pra cuidar do problema.}

@@ -1,0 +1,51 @@
+{100}{}{Você vê alguém que pode ser um caçador de peles.}
+{101}{}{Você vê alguém relaxando.}
+{102}{}{Você vê um morador da cidade.}
+{103}{}{Você vê um trabalhador relaxando.}
+{104}{}{Você vê uma pessoa curtindo uma bebida.}
+{150}{}{Cê tá na taverna errada, não tá?}
+{151}{}{Não precisamos de baderneiros aqui.}
+{152}{}{Tribais sempre trazem problema.}
+{153}{}{Contanto que não beba demais essa água de fogo...}
+{154}{}{(murmúrio, murmúrio)...sai da cidade, seu desgraçado...}
+{155}{}{Mais um da gangue do Dunton.}
+{156}{}{Tá olhando o quê?}
+{157}{}{Só continua andando.}
+{158}{}{Paga uma rodada de bebidas pra nós, forasteiro.}
+{159}{}{Espero que cê aguente a bebida.}
+{160}{}{Cê não parece um canibal.}
+{161}{}{Não tem espaço pra gente como você aqui.}
+{162}{}{Muitos estranhos ultimamente.}
+{163}{}{Bom, pelo menos seus dentes não são afiados em ponta.}
+{164}{}{Lá se vai a vizinhança.}
+{165}{}{Cê não devia ter um osso furando o nariz?}
+{166}{}{(olha pra você e balança a cabeça)}
+{167}{}{(faz um gesto sutilmente grosseiro)}
+{168}{}{Você deve ser o responsável por essas mutilações de brahmin.}
+{169}{}{Alguns dos nossos caçadores sumiram e provavelmente é culpa sua.}
+{170}{}{Tem homens-inseto rondando a cidade.}
+{171}{}{Tem um espírito num cânion a leste da cidade.}
+{172}{}{Não deixa o espírito andante te pegar!}
+{173}{}{É bom você não roubar nosso brahmin.}
+{174}{}{A gente tá de olho em você.}
+{201}{}{Que bom ver alguém novo na cidade.}
+{202}{}{Acho que tribais não são tão ruins assim.}
+{203}{}{Paga uma rodada de bebida pra gente!}
+{204}{}{Diz oi pro Sorridente ali, e pro Jim Manco do lado dele.}
+{205}{}{Cê podia ser o gêmeo do Sulik.}
+{206}{}{Já deu um oi pro Sulik?}
+{207}{}{As armadilhas tão rendendo bem ultimamente.}
+{208}{}{O tempo tá querendo virar, acho eu.}
+{209}{}{Arranjei uma boa linha de armadilhas ao sul daqui.}
+{210}{}{Se você for esperto, vai ficar longe dos Dunton.}
+{211}{}{Se tá ansioso, tenta a Casa de Banhos.}
+{212}{}{Vai pro oeste, pra Trapper Town, se quiser um lugar pra dormir depois.}
+{213}{}{Bem-vindo, amigo.}
+{214}{}{Espero que goste da nossa cidade.}
+{215}{}{Klamath é o lugar certo.}
+{216}{}{Que bom ter você aqui.}
+{217}{}{(levanta a caneca pra você)}
+{218}{}{(pisca pra você)}
+{219}{}{Não fica andando por aí de noite.}
+{220}{}{Tem homens-inseto nas colinas.}
+{221}{}{Um dos nossos melhores caçadores desapareceu.}

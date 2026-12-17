@@ -1,0 +1,20 @@
+{100}{}{Você vê um homem baixo e alegre.}
+{101}{}{Você vê Happy Harry, o dono da loja.}
+{102}{}{Bem, olá... o que eu posso fazer por você?}
+{103}{}{Tô procurando fazer uma troca. Posso ver o que cê tem em estoque?}
+{104}{}{Ainda tá vendendo aquele arado aí fora?}
+{105}{}{Comprar}
+{106}{}{Nada por hoje, obrigado.}
+{107}{}{Desculpa. Não posso te ajudar, vizinho.}
+{108}{}{Ora, sim, eu sou. Vou deixar ir por... digamos, oitocentos.}
+{109}{}{Te dou seiscentos por ele.}
+{110}{}{Negócio fechado. Eu levo.}
+{111}{}{Eh, oitocentos? Eu volto... com o dinheiro.}
+{112}{}{Deixa quieto. Os Smith que passem fome.}
+{113}{}{É seu. [Guarda o dinheiro no bolso.] Vai levar você mesmo, ou precisa que eu entregue em algum lugar?}
+{114}{}{Entrega na casa dos Smith.}
+{115}{}{Desculpa, amigo. Vai te custar oitocentos.}
+{119}{}{Cê precisa do dinheiro pra me pagar, amigo.}
+{120}{}{Eu volto com o dinheiro.}
+{121}{}{Sem problema. Vou mandar entregar agora mesmo.}
+{122}{}{Pensou que ia só se servir, foi? Ladrão desgraçado... guardas! Guardas!}

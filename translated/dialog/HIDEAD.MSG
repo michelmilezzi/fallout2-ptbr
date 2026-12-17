@@ -1,0 +1,5 @@
+{100}{}{Você vê um corpo morto. Parece ter sido mordido por animais.}
+{101}{}{Numa inspeção mais atenta, parece que essa pessoa levou tiros antes de ser mordida por animais.}
+{102}{}{Você vê o corpo de uma jovem mulher de Broken Hills.}
+{103}{}{Parece haver um pedaço de papel qualquer preso no forro das roupas dela.}
+{104}{}{Numa inspeção mais atenta, parece que essa pessoa levou tiros antes de ser mordida por animais.}

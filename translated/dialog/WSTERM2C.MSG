@@ -1,0 +1,22 @@
+{100}{}{Um Terminal de Computador.}
+{101}{}{Um computador meio antiquado. Velocidade de CPU de apenas 500hz.}
+{102}{}{Você não consegue ler o que tá na tela.}
+{103}{}{Estação de Reparo Automatizada Processando Pedidos de Reparo da Skynet Despachando Unidades de Reparo}
+{104}{}{}
+{105}{}{}
+{106}{}{Tentar desativar a estação de reparo.}
+{107}{}{Desconectar o computador.}
+{108}{}{Apertar o botão vermelho grandão marcado com as letras OFF.}
+{109}{}{Saída}
+{110}{}{[Você não consegue descobrir como desligar o programa.]}
+{111}{}{Saída}
+{112}{}{[Digitar a palavra "OFF" parece resolver. O sistema de reparo automatizado tá desligado.]}
+{113}{}{Saída}
+{114}{}{[Por pura sorte você nota um fio elétrico saindo do computador até uma tomada na parede. A tela do computador apaga conforme você arranca o plugue.]}
+{115}{}{Saída}
+{116}{}{[Você aperta com coragem o botão vermelho marcado "OFF". Como suspeitava, o terminal do computador apaga.]}
+{117}{}{Saída}
+{118}{}{[Quando você começa a digitar, as teclas começam a saltar do teclado e cair no chão. Lá se vai o uso desse terminal.]}
+{119}{}{Saída}
+{120}{}{Você já desligou o sistema automático de reparos.}
+{121}{}{Não consigo acessar o terminal. Alguém quebrou o teclado.}

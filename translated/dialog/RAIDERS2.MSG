@@ -1,0 +1,4 @@
+{100}{}{Você entrou numa caverna escura na encosta de uma montanha.}
+{101}{}{Você tá numa série de cavernas escuras como a noite. Na escuridão, dá pra ouvir o clique de escorpiões.}
+{102}{}{Essas cavernas parecem servir de quartel pra uma gangue de saqueadores.}
+{103}{}{Você encontrou o covil dos saqueadores.}

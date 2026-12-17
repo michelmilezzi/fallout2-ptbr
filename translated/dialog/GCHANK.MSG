@@ -1,0 +1,47 @@
+{100}{}{Você vê um ghoul brilhante com uma expressão preocupada no rosto.}
+{101}{}{Você vê Hank, o ghoul brilhante, um trabalhador daqui da usina de energia.}
+{102}{}{Você vê um ghoul brilhante monitorando alguns medidores da usina de energia.}
+{110}{}{Olá, sou o Hank. Eu cuido do interior do núcleo do reator. Não que tenha muita coisa pra fazer lá.}
+{111}{}{Olá, que bom você me visitar de novo. É bem quentinho e agradável aqui perto do núcleo. A maioria dos lisinhos não gosta disso.}
+{112}{}{Oi, Hank. Preciso entrar no Núcleo.}
+{113}{}{Hank, tenho um relatório de refrigerante do Harold que você precisa ver. Toma aqui.}
+{114}{}{Oi, Hank. Só tô fazendo o tour. Tchau.}
+{120}{}{Heh, heh. Eu não recomendaria isso, lisinho. Cê ia virar torresminho. Eu até gosto do calor, mas pra você não é bom não. Tem bastante calor e radiação lá dentro. Foi por isso que os lisinhos que construíram esse lugar puseram um robô de manutenção.}
+{121}{}{Robô de manutenção?}
+{122}{}{Ah, obrigado. Tchau.}
+{130}{}{Deixa eu dar uma olhada nisso. Segundo esse relatório, nosso nível de refrigerante tá muito alto. Eu pensaria que desligar o refrigerante causaria um colapso imediato, mas parece que não. Melhor eu ir desligar o refrigerante agora mesmo.}
+{131}{}{Esse relatório disse que nosso nível de refrigerante tá muito alto. Eu devia desligar o refrigerante agora, não acha?}
+{132}{}{Boa ideia, Hank. Melhor eu ir indo. Tchau.}
+{133}{}{Pensando bem, talvez seja melhor esperar um pouco. Deixa eu checar com o Harold antes de você desligar o refrigerante. Tchau.}
+{140}{}{É, os lisinhos que construíram esse lugar também não queriam virar torresminho, então instalaram um robô. Ele foi projetado pra fazer tarefas de manutenção por controle remoto, de um terminal numa sala a oeste.}
+{141}{}{Perfeito. Isso vai me servir.}
+{142}{}{Vou dar uma olhada nisso. Tchau.}
+{150}{}{Boa peça essa que cê trouxe. Bem o que a gente precisava.}
+{151}{}{Que bom que gostou. Quer instalar?}
+{152}{}{Obrigado, eu também gosto bastante disso. Adeus.}
+{160}{}{Eu gostaria de te ajudar, mas não saberia como instalar uma coisa dessas. Aqui eu só fico de olho nos medidores. Tenta o Festus. Ele é o gênio residente de peças -— só pergunta pra ele.}
+{161}{}{Onde tá o Festus?}
+{162}{}{Tem alguma outra forma?}
+{163}{}{Certo. Adeus.}
+{170}{}{Já falou com o Festus sobre instalar aquela peça?}
+{171}{}{Onde ele tá?}
+{172}{}{Tem alguma outra forma?}
+{173}{}{Ainda não. Acho que vou fazer isso agora. Adeus.}
+{180}{}{O Festus tá lá pra fora, por onde você entrou. Ele fica na sala de controle. Impossível não notar... é o carinha fedorento e choroso que se arrasta por aí carregando aquele ego enorme. Ele deve conseguir te ajudar.}
+{181}{}{Obrigado. Adeus.}
+{190}{}{Bom, se você conseguisse controlar o robô de manutenção, talvez ele pudesse instalar isso. Ou então, cê podia simplesmente entrar lá e instalar você mesmo.}
+{191}{}{Robô de manutenção?}
+{192}{}{Instalar eu mesmo?}
+{200}{}{Bem, ele não tem funcionado muito bem ultimamente. Ficava superaquecendo direto. A gente não precisa usar ele mesmo, então nem se deu ao trabalho de arrumar a blindagem térmica dele. Se você conseguir descobrir os códigos de controle e não deixar ele rodando por muito tempo, talvez consiga fazer ele fazer o que você quer.}
+{201}{}{Obrigado. Adeus.}
+{210}{}{Obrigado por arrumar o reator.}
+{211}{}{Tá mais fresco aqui dentro esses dias?}
+{212}{}{Obrigado por nos ajudar.}
+{220}{}{Nunca ouvi ela zumbir desse jeito.}
+{221}{}{Ronronando como um gatinho.}
+{222}{}{Funciona melhor que nunca.}
+{230}{}{Só fica fora do caminho e não toca em nada.}
+{231}{}{Como cê entrou aqui?}
+{232}{}{Por que cê não dá uma voltinha por aquelas portas? Poço brilhante, bonitinho-bonitinho. Rá, rá, rá.}
+{300}{}{Cê enganou o Hank e fez ele começar um meltdown.}
+{900}{}{Não vê que eu tô ocupado?}

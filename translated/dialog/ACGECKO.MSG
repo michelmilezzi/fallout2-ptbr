@@ -1,0 +1,2 @@
+{100}{}{O gecko rosna pra você.}
+{101}{}{O gecko rosna pra}

@@ -1,0 +1,59 @@
+{100}{}{Você vê um homem vestido com armadura. Ele te observa com ar especulativo.}
+{101}{}{Você vê Stanwell, o mestre de caravana da rota Redding-NCR.}
+{102}{}{Você vê um homem alto e musculoso, vestindo armadura. O equipamento dele parece usado, mas bem cuidado.}
+{103}{}{A NCR não tem paciência com desistentes. Cai fora daqui.}
+{104}{}{Você sabe o que eu penso da sua espécie. Só sai da minha frente.}
+{105}{}{Hee-yah! Vamos embora.}
+{106}{}{Certo, vamos lá.}
+{107}{}{Sou Stanwell. Eu comando a caravana entre Redding e a New California Republic. Brahmin por ouro. Podíamos usar mais um guarda, e já vamos partir agora mesmo.}
+{108}{}{Me chamam de Stanwell. Eu comando a caravana entre Redding e a New California Republic. Brahmin por ouro. Sempre dá pra usar mais uma ou duas mãos. A gente sai da cidade no dia 11 de cada mês. Se quiser se juntar, garanta que tá aqui nessa data.}
+{109}{}{Mais alguma coisa?}
+{110}{}{Moo-moos?}
+{111}{}{Cê precisa de um guarda, né?}
+{112}{}{O que essa caravana transporta?}
+{113}{}{Por que vocês vão esperar até o dia 11?}
+{114}{}{Acho que não é pra mim. Adeus.}
+{115}{}{Droga. Odeio quando isso acontece.}
+{116}{}{Mesmo trampo. Dia diferente.}
+{117}{}{Nada nunca é fácil.}
+{118}{}{Cadê um Ranger quando a gente precisa?}
+{119}{}{Toda maldita viagem, ultimamente.}
+{120}{}{Você é a pior desculpa de guarda que eu já vi. Não conseguiria manter sua palavra nem se sua vida dependesse disso.}
+{121}{}{Cai fora daqui. Você devia saber que isso não se faz.}
+{122}{}{Achou mesmo que eu ia recompensar um ladrão? Tem sorte que eu não te linchei na estrada. Não vou te pagar nada. Agora cai fora.}
+{123}{}{Ladrão? Essa acusação me ofende, seu ingrato de uma figa. Vou embora. Adeus.}
+{124}{}{Um dia desses, você vai se arrepender de ter me desafiado. Adeus.}
+{125}{}{A gente se ferrou tanto lá fora que não tenho dinheiro suficiente pra te pagar. Claro, se cê tivesse feito seu trabalho melhor, as coisas seriam diferentes.}
+{126}{}{Seu avarento de merda! Vai pagar caro por me trapacear. Adeus.}
+{127}{}{Bem, às vezes cê tem mais sorte que em outras. Essa foi uma das vezes sem sorte. Adeus.}
+{128}{}{A gente não perdeu tudo o que tinha... mas perdemos mais do que posso pagar. Se cê tivesse feito seu trabalho direito, tava ganhando mais que esses $500.}
+{129}{}{Bem, algo é melhor que nada, eu acho. Adeus.}
+{130}{}{Seu miserável de uma figa! Ninguém podia ter feito um trabalho melhor. Vai se arrepender de me trapacear. Adeus.}
+{131}{}{Isso não foi nada mal. Aqui tá seu $2000. Volte se precisar de mais trabalho algum dia.}
+{132}{}{Acho que não quero mais passar tanto tempo olhando pra bunda de um brahmin. Adeus.}
+{133}{}{Isso não foi nada mal. Até mais. Adeus.}
+{134}{}{Essa foi uma boa viagem. Talvez não tivesse dado certo se cê não tivesse vindo. Aqui tá seu $2000, mais um bônus de $500 pelo ótimo trabalho. De novo, obrigado.}
+{135}{}{Bom encontrar alguém que reconhece qualidade quando vê uma. Até mais, talvez. Adeus.}
+{136}{}{Sempre bom ganhar uma grana extra. Obrigado, e adeus.}
+{137}{}{Não posso sair até termos um carregamento completo de minério. Vai estar tudo pronto pra sair no dia 11. De preferência de manhãzinha. Volte aqui se quiser um trabalho.}
+{138}{}{Precisamos trazer o brahmin dos assentamentos ao redor antes de partir. Vamos estar prontos pra sair de manhã no dia 11. Volte então se quiser um trabalho.}
+{139}{}{O que cê disse que costuma transportar?}
+{140}{}{Deixa eu te perguntar mais uma coisa.}
+{141}{}{Obrigado, vou fazer isso. Adeus}
+{142}{}{A gente geralmente procura guardas de caravana, mas, como eu disse, só vamos estar prontos pra partir no dia 11 do mês. Se ainda quiser um emprego com a gente, volta então.}
+{143}{}{Quando é o dia 11?}
+{144}{}{O que essa caravana transporta?}
+{145}{}{Certo, obrigado. Adeus.}
+{146}{}{Foi mal, parceiro, já temos retardados demais trabalhando nessa caravana.}
+{147}{}{Ah, tá bom.}
+{148}{}{A gente troca o melhor brahmin da NCR por minério de ouro em Redding. Simples e direto - é assim que eu gosto das coisas.}
+{149}{}{Entendi. Cê disse que tá procurando guardas?}
+{150}{}{Deixa eu te perguntar mais uma coisa.}
+{151}{}{Ah, tá bom. Adeus.}
+{152}{}{Cê chegou na hora certa. A gente tá pronto pra partir agora mesmo. O trabalho paga $2000, mas só vou te pagar por esse serviço já que só preciso de mais um guarda. Pronto pra se juntar a nós?}
+{153}{}{Cê chegou na hora certa. A gente tá pronto pra partir agora mesmo. O trabalho paga $2000. Pronto pra se juntar a nós?}
+{154}{}{Parece ótimo. Tô pronto. Vamos lá.}
+{155}{}{Consigo pensar em jeitos melhores de gastar meu tempo do que comendo poeira de brahmin o dia todo. Adeus.}
+{156}{}{Bom, cê teve comida de graça e uma viagem segura até aqui. Agora sai daqui, seu idiota.}
+{157}{}{Gerg? Tchau tchau.}
+{158}{}{Grrrr! Eu quero sangue!}

@@ -1,0 +1,50 @@
+{100}{}{Você vê seu primo mais jovem, Nagor. Você não vê o cachorro dele, Smoke, em lugar nenhum.}
+{101}{}{Você conhece Nagor desde que ele era criança, e sempre o ajudou quando podia.}
+{102}{}{Primo, que bom que te achei! Preciso da sua ajuda.}
+{302}{}{Primo, que bom que te achei! Preciso da sua ajuda.}
+{103}{}{Desculpa, mas não tenho tempo pra isso.}
+{104}{}{Com o que você precisa de ajuda?}
+{105}{}{Então eu mesmo vou sair pelo ermo!}
+{106}{}{Espera aí... com o que você precisava de ajuda?}
+{107}{}{Faz isso.}
+{108}{}{O Smoke fugiu pro terreno de caça e não voltou, e agora a Morlis não me deixa ir procurar ele. Ela diz que é muito perigoso e que é só um cachorro, mas eu ia mesmo assim. Só que agora você tá aqui e podia fazer isso, e eu não me meteria em problema.}
+{109}{}{Claro. Mas onde fica o terreno de caça?}
+{110}{}{Claro. Vou achar ele agora mesmo.}
+{111}{}{Esquece, não tenho tempo pra isso.}
+{112}{}{O que foi, levou uma pedrada na cabeça? Fica do outro lado da tenda do Hakunin, ao norte da vila.}
+{113}{}{Já volto com ele.}
+{114}{}{Já achou o Smoke?}
+{115}{}{Não, ainda não. Onde você disse que era o terreno de caça?}
+{116}{}{Não, ainda não.}
+{117}{}{Já achou o Smoke?}
+{118}{}{Não, ainda não. Mas eu volto logo.}
+{119}{}{Sinto muito, mas ele tá morto.}
+{120}{}{Cê só tá falando isso porque não quer procurar! Não ligo pro que a Morlis diz, eu vou encontrá-lo.}
+{121}{}{Nagor, e se acontecer alguma coisa com você? A Morlis ficaria sozinha e isso ia deixar ela muito triste. Você não quer deixar ela triste, quer?}
+{122}{}{Faz isso.}
+{123}{}{Bem... não, não quero fazer isso. Tá bom, eu não vou, mas não é justo!}
+{124}{}{O Smoke vai ficar bem. Tchau.}
+{125}{}{Cê encontrou o Smoke! Valeu! Smoke, seu cachorro danado!}
+{126}{}{De nada. Tchau.}
+{127}{}{Valeu de novo. Espero que cê tenha uma viagem bem divertida!}
+{128}{}{Sinto falta do Smoke. Por que cê não conseguiu salvar ele? Cê é o Escolhido.}
+{129}{}{Tô ocupado, seu bobo. Vai brincar em outro lugar.}
+{130}{}{Eu vou.}
+{131}{}{Vou atrás do Smoke.}
+{200}{}{Olá, primo... digo, Escolhido. Espero que cê tenha achado o GECK. Ouvi muita conversa sobre tempos difíceis por vir.}
+{201}{}{Olá, primo... digo, Escolhido. Espero que cê tenha achado o GECK. Ouvi muita conversa sobre tempos difíceis por vir.}
+{202}{}{Eu ainda procura, Nagor.}
+{203}{}{Ainda tô procurando, sobrinho.}
+{204}{}{Bem-vindo de volta, primo. As coisas tão ficando um pouco apertadas por aqui. Cê achou os sagrados Treze e o GECK?}
+{205}{}{Bem-vindo de volta, primo. As coisas tão ficando um pouco apertadas por aqui. Cê achou os sagrados Treze e o GECK?}
+{206}{}{Eu não acha. Desculpa.}
+{207}{}{Sinto muito, Nagor. Ainda tô procurando.}
+{208}{}{Olá de novo, primo. Acho que já notou que as coisas tão desmoronando por aqui. Por favor, ache o GECK. Precisamos desesperadamente!}
+{209}{}{Olá de novo, primo. Acho que já notou que as coisas tão desmoronando por aqui. Por favor, ache o GECK. Precisamos desesperadamente!}
+{210}{}{Oi, primo.}
+{211}{}{Oi, primo.}
+{212}{}{Você não soar como sempre.}
+{213}{}{Você não parece o mesmo de sempre.}
+{214}{}{Sinto muito, primo. As coisas tão piorando cada vez mais desde a última vez que você foi embora. As pessoas tão doentes, os brahmins tão morrendo e... eu... meu cachorro Smoke morreu - a Morlis cozinhou ele. Sinto tanta falta dele. Desculpa, mas eu não consigo mais conversar...}
+{215}{}{Sinto muito, primo. As coisas tão piorando cada vez mais desde a última vez que você foi embora. As pessoas tão doentes, os brahmins tão morrendo e... eu... meu cachorro Smoke morreu. Sinto tanta falta dele. Desculpa, mas eu não consigo mais conversar...}
+{300}{}{Você vê Nagor.}

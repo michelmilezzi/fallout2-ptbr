@@ -1,0 +1,11 @@
+{100}{}{Você vê um guarda.}
+{101}{}{Você vê um dos guardas que tão te ajudando nessa caravana.}
+{200}{}{Você vê um condutor de caravana.}
+{201}{}{Você vê um dos condutores que tão te ajudando nessa caravana.}
+{300}{}{Espero que a gente não tenha muito mais encontro pelo caminho.}
+{301}{}{Vai ser bom receber aquele pagamento no fim da viagem.}
+{302}{}{Espero que o bar esteja aberto quando eu chegar lá.}
+{303}{}{Vai ser bom comer uma comida de verdade pra variar.}
+{304}{}{Sempre quis viajar. Acho que isso é o mais perto que vou chegar disso.}
+{305}{}{Meus pés tão me matando. Queria que essas brahmin idiotas andassem logo.}
+{306}{}{Ouvi dizer que não falta muito pro fim dessa viagem.}

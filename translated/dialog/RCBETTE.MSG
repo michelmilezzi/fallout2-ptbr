@@ -1,0 +1,81 @@
+{100}{}{Você vê uma mineradora robusta.}
+{101}{}{Você vê Bette Blasfema, uma mineradora da Mina Morningstar.}
+{102}{}{Você vê uma mulher bem-musculosa transbordando confiança.}
+{103}{}{Caminetto, seus mineiros do Kokoweef são tudo aparência e nada de ação.}
+{104}{}{Eu te mostro onde ir, Bette Blasfema.}
+{105}{}{Cê não me mostraria onde ir nem com um mapa na mão.}
+{106}{}{Só não quero chegar perto demais de você.}
+{107}{}{Não se ache tanto, seu pirralho.}
+{108}{}{Cê teria sorte se pegasse um pirralho em vez daquela perfuratriz que cê costuma usar.}
+{109}{}{Bom, pelo menos minha broca dura mais que trinta segundos.}
+{110}{}{Não é à toa que o maquinário da Morningstar tá sempre quebrando.}
+{111}{}{Vou te mostrar quebrado, com meus punhos!}
+{112}{}{Seus punhos? Seu hálito já é ruim o bastante.}
+{113}{}{Não sei como cê consegue sentir isso por cima do seu próprio fedor de 3 semanas.}
+{114}{}{Fedor? Inferno, só de olhar pra você já me dói.}
+{115}{}{Cê não sabe nada sobre dor, mas eu vou te ensinar uma coisa.}
+{116}{}{Você vai me ensinar?}
+{117}{}{Isso mesmo. Já que sua mãe não ensinou.}
+{118}{}{Tá falando da minha mãe agora? Que original.}
+{119}{}{Vou fazer um trabalho melhor criando uma cara nova pra você. Essa aí velha não tem muito o que ver mesmo.}
+{120}{}{Você e que exército?}
+{121}{}{Só eu mesmo. É só o que vai precisar. Mas aposto que nós, Morningstars, damos conta de vocês, Kokoweefs fracotes, qualquer hora.}
+{122}{}{Acho que não. Kokoweef manda aqui. Vou ter que te ensinar isso.}
+{123}{}{Vai ser difícil você fazer isso quando eu te deixar inconsciente.}
+{124}{}{Acha que vai ter sorte, é?}
+{125}{}{Não preciso de sorte pra te achatar.}
+{126}{}{Vai me achatar com sua gordura? Ai ai, agora sim tô com medo.}
+{127}{}{Ou parte pra briga ou cala a boca, seu pirralho.}
+{128}{}{Vem buscar, sua bruxa.}
+{129}{}{Agora quem tá esperando ter sorte?}
+{130}{}{É isso, vou acabar com você por essa.}
+{131}{}{Quem diabos é esse aí nos olhando?}
+{132}{}{Alguém novo. Ei, isso é um assunto privado! Vamos pegar ele!}
+{133}{}{Por uma vez concordo com você. Pega ele!}
+{134}{}{Quem vai minerar o ouro agora, hã, seu babaca?}
+{135}{}{Eu bem que podia tirar umas férias, caralho.}
+{136}{}{Vou ter que aturar essa cela de merda com esse imbecil?}
+{137}{}{Caminetto, seus dias tão contados, seu merda.}
+{138}{}{Pode se despedir dessa por causa disso.}
+{139}{}{Me tira daqui, caralho!}
+{140}{}{Ei, seu merda, me solta daqui!}
+{141}{}{Ei, Xerife; eu chupo você se me soltar.}
+{142}{}{Da próxima vez eu acerto suas contas, seu filho da puta.}
+{143}{}{Que diabos você tá olhando?}
+{144}{}{O que você quer, imbecil?}
+{145}{}{Não vou deixar vocês lutarem entre si.}
+{146}{}{Só tava me perguntando o que tá acontecendo aqui.}
+{147}{}{Tem um monte de merda nesse bar e eu e meus mineradores da Morningstar vamos jogar tudo pra fora, na rua. O maior verme deles até tem nome - Caminetto.}
+{148}{}{Por quê? O que começou isso?}
+{149}{}{Entendo. Bom, não posso deixar vocês fazerem isso. Parem com isso agora.}
+{150}{}{Só olha pra essas coisas patéticas e broxas. Quem não ia querer esmagar eles até virarem geleia?}
+{151}{}{Isso não é motivo suficiente. Não posso deixar vocês lutarem.}
+{152}{}{Bem, isso parece ser um problema mesmo. Não te culpo. Boa sorte.}
+{153}{}{O que diabos você vai fazer sobre isso, seu merda de bosta?}
+{154}{}{Eu mato o primeiro que der um golpe.}
+{155}{}{Vou só pedir com jeitinho. Depois vou carregar minhas armas e esperar um pouco de prática de tiro.}
+{156}{}{O Xerife me pediu pra ajudar ele enquanto tá de perna quebrada. Tenho que manter minha palavra com ele.}
+{157}{}{Sério? Esse Marion é meio gato. Tá, por ele eu dou um adiamento pra essas bundas-moles do Kokoweef levarem sua surra.}
+{158}{}{Obrigado. Eu esperava que cê visse as coisas assim. Até mais.}
+{159}{}{Não se ache um vaqueiro do asfalto tão gostosão não. Acho que não gosto muito da sua atitude de merda.}
+{160}{}{Cê não precisa gostar disso. Ou vai andando comigo até a Cadeia, ou eu arrasto seu corpo até lá. A escolha é sua.}
+{161}{}{Ah, desculpa. Não quis ser mal-educado. Já vou saindo. Tchau.}
+{162}{}{Ah é? Sabe o que eu vou fazer? Eu vou se cê prender aquele merda do Caminetto também.}
+{163}{}{Cê não tá em posição de fazer acordos.}
+{164}{}{Não é uma ideia ruim. Um pouco de grade entre vocês dois deve esfriar as coisas. Vamos, vocês dois.}
+{165}{}{Cê tá sofrendo de inversão craniorretal? Se tentar alguma coisa, todo mundo aqui te encara só de aquecimento. Depois vai ter sangue. Acha que o Xerife vai gostar do trabalho que cê tá fazendo?}
+{166}{}{Não, acho que não.}
+{167}{}{Pra mim tanto faz. Não vai ser *meu* sangue que vai derramar.}
+{168}{}{Bom, talvez eu precise de uma porra de um descanso. Tô trabalhando pra caralho ultimamente. (pra os outros) Se manda, gangue. Volto ao trabalho amanhã.}
+{169}{}{Boa escolha.}
+{170}{}{Não se preocupa; vou levar o Caminetto também pra te fazer companhia. Não é, Caminetto?}
+{171}{}{Cê não entende mesmo, né? Se tentar se meter com a gente, eu e aquele pau-mole do Caminetto vamos te esculachar.}
+{172}{}{Então vou ter que prender cê e o Caminetto também.}
+{173}{}{Então vou ter que matar cê e o Caminetto também.}
+{174}{}{Hmm, acho que precisam de mim em outra parte da cidade. Agora mesmo. Tchau.}
+{175}{}{Acho que cê é mais esperto do que parece. Mas deve ser mesmo; cê tá em pé. Agora corre pra casa da mamãe e diz que não teve coragem pra nada.}
+{176}{}{Chega. Já cansei da sua boca. Última chance: vai quietinho ou eu te despedaço.}
+{177}{}{Talvez eu faça isso. Não quero machucar ninguém. Tchau.}
+{178}{}{Já entendi como é que é, seu merdinha. Ok, pode me levar, e o Caminetto também. (pro Caminetto) Não é, meu babaquinha?}
+{179}{}{Assim é que se fala.}
+{180}{}{Não. Agora é tarde demais. Vou ter que abrir uma lata de porrada pra vocês dois.}

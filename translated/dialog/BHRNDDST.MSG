@@ -1,0 +1,142 @@
+# Brok Encounter Table
+{100}{}{Você encontra facínoras e lobos.}
+{101}{}{Você encontra facínoras.}
+{102}{}{Você encontra lobos.}
+{103}{}{Você encontra escorpiões.}
+{104}{}{Você encontra plantas de esporo.}
+{105}{}{Você encontra uma Patrulha da Unity lutando contra facínoras.}
+{106}{}{Você encontra uma Patrulha da Unity lutando contra lobos.}
+{107}{}{Você encontra uma Patrulha da Unity.}
+{150}{}{Você encontra escravagistas e cães.}
+{151}{}{Você encontra escravagistas.}
+{152}{}{Você encontra geckos dourados.}
+{153}{}{Você encontra cães selvagens.}
+{154}{}{Você encontra uma patrulha e cães lutando contra escravagistas.}
+{155}{}{Você encontra escravagistas lutando contra lagartixas douradas.}
+{156}{}{Você encontra uma patrulha lutando contra escravagistas.}
+{157}{}{Você encontra uma patrulha lutando contra lagartixas douradas.}
+{158}{}{Você encontra uma patrulha lutando contra cães selvagens.}
+{159}{}{Você encontra uma patrulha.}
+{200}{}{Você é emboscado por saqueadores.}
+{201}{}{Você encontra lobos.}
+{202}{}{Você encontra uma caravana lutando contra saqueadores.}
+{203}{}{Você encontra uma caravana lutando contra saqueadores.}
+{204}{}{Você encontra uma caravana lutando contra saqueadores}
+{205}{}{Você encontra uma caravana lutando contra saqueadores.}
+{206}{}{Você encontra uma caravana.}
+{207}{}{Você encontra uma caravana.}
+{208}{}{Você encontra uma caravana.}
+{209}{}{Você encontra uma caravana.}
+{250}{}{Você encontra saqueadores.}
+{251}{}{Você encontra lobos.}
+{252}{}{Você encontra escorpiões.}
+{253}{}{Você encontra uma caravana lutando contra criminosos.}
+{254}{}{Você encontra uma caravana lutando contra criminosos.}
+{255}{}{Você encontra uma caravana lutando contra lobos.}
+{256}{}{Você encontra uma caravana se defendendo de escorpiões.}
+{257}{}{Você encontra uma caravana.}
+{258}{}{Você encontra uma caravana.}
+{259}{}{Você encontra uma caravana.}
+{260}{}{Você encontra uma caravana.}
+{261}{}{Você encontra um viajante.}
+{300}{}{Você encontra remanescentes do exército do Mestre.}
+{301}{}{Você encontra saqueadores.}
+{302}{}{Você encontra Rangers da NCR combatendo remanescentes do exército do Mestre.}
+{303}{}{Você encontra Rangers da NCR lutando contra saqueadores.}
+{304}{}{Você encontra fazendeiros se defendendo de remanescentes do exército do Mestre.}
+{305}{}{Você encontra fazendeiros se defendendo de saqueadores.}
+{306}{}{Você encontra Rangers da NCR.}
+{307}{}{Você encontra fazendeiros.}
+{350}{}{Você encontra uma caravana de escravagistas.}
+{351}{}{Você encontra assaltantes de estrada e ladrões.}
+{352}{}{Você encontra salteadores.}
+{353}{}{Você encontra ladrões.}
+{354}{}{Você encontra uma caravana repelindo salteadores.}
+{355}{}{Você encontra uma caravana lutando contra ladrões.}
+{356}{}{Você encontra uma caravana lutando contra assaltantes de estrada.}
+{357}{}{Você encontra uma caravana cercada por ladrões.}
+{358}{}{Você encontra uma caravana de escravos lutando contra uma caravana.}
+{359}{}{Você encontra assaltantes de estrada lutando contra ladrões.}
+{360}{}{Você encontra uma caravana.}
+{361}{}{Você encontra uma caravana.}
+{400}{}{Você encontra salteadores.}
+{401}{}{Você encontra ladrões.}
+{402}{}{Você encontra ladrões e assaltantes de estrada.}
+{403}{}{Você encontra lagartos dourados e escorpiões.}
+{404}{}{Você encontra geckos dourados.}
+{405}{}{Você encontra ratos-toupeira e ratos-porco.}
+{406}{}{Você encontra escorpiões.}
+{407}{}{Você encontra plantas de esporo.}
+{408}{}{Você encontra ladrões lutando com assaltantes de estrada.}
+{409}{}{Você encontra uma caravana repelindo salteadores.}
+{410}{}{Você encontra uma caravana repelindo ladrões.}
+{411}{}{Você encontra uma caravana se defendendo de escorpiões.}
+{412}{}{Você encontra lagartos lutando com escorpiões.}
+{413}{}{Você encontra uma caravana.}
+{450}{}{Você encontra assaltantes de estrada e ladrões.}
+{451}{}{Você encontra assaltantes de estrada e lagartos.}
+{452}{}{Você encontra geckos dourados.}
+{453}{}{Você encontra escorpiões e plantas de esporo.}
+{454}{}{Você encontra ladrões lutando com escorpiões.}
+{455}{}{Você encontra escorpiões lutando com ladrões.}
+{456}{}{Você encontra uma caravana repelindo salteadores.}
+{457}{}{Você encontra uma caravana repelindo ladrões.}
+{458}{}{Você encontra uns salteadores exterminando algumas plantas de esporo.}
+{459}{}{Você encontra uma caravana.}
+{500}{}{Você encontra salteadores e cães selvagens.}
+{501}{}{Você encontra ladrões e cães selvagens.}
+{502}{}{Você encontra ladrões.}
+{503}{}{Você encontra salteadores.}
+{504}{}{Você encontra um enxame de mantis e algumas plantas de esporo.}
+{505}{}{Você encontra cães e plantas de esporo.}
+{506}{}{Você encontra um enxame de mantis.}
+{507}{}{Você encontra cães selvagens.}
+{508}{}{Você encontra ladrões lutando com cães.}
+{509}{}{Você encontra uma caravana repelindo cães.}
+{510}{}{Você encontra uma caravana repelindo ladrões.}
+{511}{}{Você encontra uma caravana repelindo salteadores.}
+{512}{}{Você encontra uma caravana.}
+{550}{}{Você encontra lagartos e lobos.}
+{551}{}{Você encontra grileiros.}
+{552}{}{Você encontra lobos.}
+{553}{}{Você encontra geckos dourados.}
+{554}{}{Você encontra garimpeiros se defendendo de ladrões de reivindicação.}
+{555}{}{Você encontra armadilheiros caçando geckos.}
+{556}{}{Você encontra contrabandistas lutando contra lobos.}
+{557}{}{Você encontra colonos lutando contra ladrões de reivindicação}
+{558}{}{Você encontra colonos lutando contra lobos.}
+{559}{}{Você encontra contrabandistas.}
+{560}{}{Você encontra armadilheiros.}
+{561}{}{Você encontra garimpeiros.}
+{600}{}{Você encontra deathclaws.}
+{601}{}{Você encontra geckos de fogo.}
+{602}{}{Você encontra uma caravana fugindo de deathclaws.}
+{603}{}{Você encontra uma caravana lutando contra deathclaws.}
+{604}{}{Você encontra uma caravana lutando contra geckos de fogo.}
+{605}{}{Você encontra uma caravana lutando contra geckos de fogo.}
+{606}{}{Você encontra uma caravana.}
+{607}{}{Você encontra uma caravana.}
+{608}{}{Você encontra uma caravana.}
+{609}{}{Você encontra uma caravana.}
+{650}{}{Você encontra alienígenas e deathclaws.}
+{651}{}{Você encontra centauros e flutuantes.}
+{652}{}{Você encontra geckos de fogo.}
+{653}{}{Você encontra alienígenas.}
+{654}{}{Você encontra deathclaws.}
+{655}{}{Você encontra geckos de fogo.}
+{656}{}{Você encontra alienígenas.}
+{657}{}{Você encontra centauros.}
+{658}{}{Você encontra flutuantes.}
+{700}{}{Você encontra uns Yakuza.}
+{701}{}{Você encontra uma gangue.}
+{702}{}{Você encontra alguns lobos.}
+{703}{}{Você encontra mafiosos brigando com uns Yakuza.}
+{704}{}{Você encontra mafiosos brigando com uma gangue.}
+{705}{}{Você encontra uns mafiosos.}
+{706}{}{Você encontra um viajante.}
+{750}{}{Você encontra uma caravana se defendendo dos restos do exército do Master.}
+{751}{}{Você encontra uma caravana lutando contra os restos do exército do Master.}
+{752}{}{Você encontra uma caravana lutando contra deathclaws.}
+{753}{}{Você encontra uma caravana.}
+{754}{}{Você encontra uma caravana.}
+{755}{}{Você encontra uma caravana.}

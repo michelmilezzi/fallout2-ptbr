@@ -1,0 +1,114 @@
+{100}{}{Um terminal de computador.}
+{101}{}{Terminal de Controle de Armazenamento Bio.}
+{102}{}{Você não consegue ler o que tá no monitor.}
+{103}{}{Menu Principal da Instalação de Armazenamento Bio Recuperar Armazenar}
+{104}{}{}
+{105}{}{}
+{106}{}{}
+{107}{}{Recuperar}
+{108}{}{Armazenar}
+{109}{}{Saída}
+{110}{}{Ugh.}
+{111}{}{[Você não consegue ler o que tá no monitor.]}
+{112}{}{Este terminal está Fora de Serviço Favor contatar o administrador de rede pra mais detalhes.}
+{113}{}{}
+{114}{}{Urg}
+{115}{}{Saída}
+{116}{}{Menu Principal de Recuperação Vírus Órgãos Cadáver}
+{117}{}{}
+{118}{}{}
+{119}{}{}
+{120}{}{Selecionar Vírus}
+{121}{}{Selecionar Órgãos}
+{122}{}{Selecionar Cadáveres}
+{123}{}{Voltar ao Menu Principal}
+{124}{}{Saída}
+{125}{}{Virus Menu Anthrax Black Plague (Strain 238) Small Pox (Strain 1025) Ebola Hantavirus (Strain 304)}
+{126}{}{}
+{127}{}{}
+{128}{}{}
+{129}{}{}
+{130}{}{}
+{131}{}{Recuperar Anthrax}
+{132}{}{Recuperar a Praga Negra}
+{133}{}{Recuperar Varíola}
+{134}{}{Retrieve Ebola}
+{135}{}{Retrieve Hantavirus}
+{137}{}{Voltar ao Menu Principal de Recuperação}
+{138}{}{Saída}
+{139}{}{[You watch as the robot proceeds down the aisles of stored biological materials, and return with a small vial which it promptly deposits into an opening in the wall. You watch in fascination as the vial is transferred from the sealed environment of the storage area to the room you're standing in. Your fascination turns to horror as the vial drops to the floor and breaks. Running seems like a good idea.]}
+{140}{}{Saída}
+{141}{}{Menu de Órgãos Coração Cérebro Rim Fígado Pulmão}
+{142}{}{}
+{143}{}{}
+{144}{}{}
+{145}{}{}
+{146}{}{}
+{147}{}{Recuperar Coração}
+{148}{}{Recuperar Cérebro}
+{149}{}{Recuperar Rim}
+{150}{}{Recuperar Fígado}
+{151}{}{Recuperar Pulmão}
+{152}{}{Voltar ao Menu Principal de Recuperação}
+{153}{}{Saída}
+{154}{}{Aviso! Falha no aparelho de armazenamento. [De acordo com os dados, os dispositivos de armazenamento desses órgãos falharam há muito tempo. A menos que cê vá fazer sopa, recuperar isso não serve pra nada.]}
+{155}{}{}
+{156}{}{Voltar ao Menu de Órgãos}
+{157}{}{Voltar ao Menu Principal de Recuperação}
+{158}{}{Saída}
+{159}{}{Aviso! Falha no aparelho de armazenamento. Tanques de Armazenamento 101 - 104 Correção de Configurações Solicitada [Um conjunto de cálculos altamente preciso é necessário pra salvar os cérebros. Uma sequência de fórmulas e medições passa correndo pela tela. Pra você, tudo parece extremamente científico.]}
+{160}{}{}
+{161}{}{}
+{162}{}{}
+{163}{}{Tentar fazer ajustes}
+{164}{}{Voltar ao Menu Principal de Recuperação}
+{165}{}{Tente depois.}
+{166}{}{[Devido à sua inépcia, todos os cérebros morrem. Talvez elevar a temperatura pra 98,6 graus Celsius tenha sido um pouco demais. Ciência nunca foi seu forte.]}
+{167}{}{Sair.}
+{168}{}{[Tentativa e erro parece ser a chave da sua abordagem pro problema. Cê consegue salvar um em cada quatro cérebros. Ciência é coisa de nerd mesmo.]}
+{169}{}{Recuperar Cérebro}
+{170}{}{[Usando a lei das médias, cê consegue salvar cinquenta por cento dos cérebros. Cientista você não é.]}
+{171}{}{Recuperar Cérebro}
+{172}{}{[Claramente, cê sabe o que tá fazendo. Com exceção de um erro, cê consegue salvar 3 de 4 cérebros. Sabia que ler todas aquelas revistas científicas ia servir pra alguma coisa.]}
+{173}{}{Recuperar Cérebro}
+{174}{}{[Com algumas teclas rápidas, a crise é evitada e todos os cérebros são salvos. Ciência definitivamente é mais que um hobby pra você.]}
+{175}{}{Recuperar Cérebro}
+{176}{}{Menu de Recuperação de Cérebro Cérebro Anormal Cérebro de Chimpanzé Cérebro Humano Cérebro Cibernético}
+{177}{}{Menu de Recuperação de Cérebro Cérebro Anormal Cérebro de Chimpanzé Cérebro Humano Cérebro Cibernético - Morto}
+{178}{}{Menu de Recuperação de Cérebro Cérebro Anormal Cérebro de Chimpanzé Cérebro Humano - Morto Cérebro Cibernético - Morto}
+{179}{}{Menu de Recuperação de Cérebro Cérebro Anormal Cérebro de Chimpanzé - Morto Cérebro Humano - Morto Cérebro Cibernético - Morto}
+{180}{}{}
+{185}{}{}
+{189}{}{}
+{193}{}{}
+{196}{}{Cérebro Anormal}
+{197}{}{Cérebro de Chimpanzé}
+{198}{}{Cérebro Humano}
+{199}{}{Cérebro Cibernético}
+{200}{}{[Embora as leituras indiquem que esse cérebro está vivo, os níveis de atividade neural estão bem abaixo do normal.] Recuperar?}
+{201}{}{}
+{202}{}{Sim}
+{203}{}{Não}
+{204}{}{[As ondas cerebrais estão ativas, mas diferem das de um cérebro humano.] Recuperar?}
+{208}{}{[A atividade cerebral é a de um humano comum.] Recuperar?}
+{212}{}{[A atividade cerebral tá fora da escala! Pelo visto, os sinais são de origem tanto digital quanto humana.] Recuperar?}
+{216}{}{[O robô sai rapidamente pra recuperar seu cérebro. Ao voltar, você percebe que o robô parece ter problemas. A observação se confirma quando o robô explode de repente. Por sorte, ele conseguiu entregar o cérebro antes de se estourar.]}
+{217}{}{Saída}
+{218}{}{Menu de Recuperação de Cadáver Soldado Dobbs}
+{219}{}{}
+{220}{}{Recuperar Soldado Dobbs}
+{221}{}{Voltar ao Menu Principal de Recuperação}
+{222}{}{Saída}
+{223}{}{[De acordo com as leituras, o Soldado Dobbs está vivo! Ele está localizado no tanque de regeneração de Gel Biomédico Experimental.] Recuperar?}
+{224}{}{}
+{225}{}{Sim}
+{226}{}{Não}
+{227}{}{[O corpo do Soldado Dobbs agora está caído a seus pés, mas para sua surpresa, ele se levanta e começa a falar com você. Estranho, ele não parece morto.]}
+{228}{}{Saída}
+{229}{}{Não há cadáveres armazenados no momento.}
+{230}{}{Voltar ao Menu Principal de Recuperação}
+{231}{}{Saída}
+{232}{}{[Mesmo você vendo claramente as unidades de armazenamento vazias, o painel diz que elas estão todas cheias. Deve ser um erro no programa. Ah, tanto faz.]}
+{233}{}{Voltar ao Menu Principal}
+{234}{}{Saída}
+{300}{}{não consegue ler o que tá no monitor.}

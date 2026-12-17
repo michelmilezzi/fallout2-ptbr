@@ -1,0 +1,5 @@
+{100}{}{Você vê um terminal.}
+{101}{}{Esse terminal parece operar as portas desta área.}
+{102}{}{Você ouve algumas portas abrindo.}
+{110}{}{Parece que você deslocou algo aqui.}
+{120}{}{O piso eletrificado descarrega.}

@@ -1,0 +1,167 @@
+{100}{}{Você vê um ghoul particularmente desleixado.}
+{101}{}{Você vê Festus, o supervisor da usina de energia atômica.}
+{102}{}{Você vê um ghoul de aparência abatida e particularmente rançosa. Ele cheira feito ferida infeccionada.}
+{110}{}{Cê não é burro nem nada, né? Hah, hah, hah.}
+{111}{}{Cê é burro ou o quê? Hah, hah, hah. Parece um cidadão da Cidade do Vault.}
+{112}{}{Bom, cê é bem burrinho, né não? Devia ir pra Cidade do Vault.}
+{113}{}{Tenho tantas coisas importantes pra fazer. Por que cê não volta pra Cidade do Vault, seu lugar de origem?}
+{114}{}{Hah, hah, hah. Cê tem uma cara de bobo mesmo.}
+{120}{}{Olá. Sou Festus. Eu cuido de todo o reator. Sem mim, essa cidade inteira fecharia as portas. Sou um homem muito ocupado. Aqui me fazem trabalhar demais.}
+{121}{}{Tenho tanta coisa pra fazer aqui. Eu bem que merecia um descanso. Mas, sabe, ninguém mais consegue tocar a usina de energia atômica. Eu domino o poder do átomo, sabia? Cansa muito um sujeito.}
+{122}{}{O que cê faz aqui?}
+{123}{}{Entendi que o reator não anda funcionando muito bem. Isso é verdade?}
+{124}{}{Por que cê parece -- e cheira -- como se tivesse se desmanchando?}
+{125}{}{Bem, não queria tomar seu tempo precioso. Vou seguir meu caminho. Até mais.}
+{130}{}{Com certeza deixei o reator rodando liso agora. Sou bom assim mesmo.}
+{131}{}{O reator tá funcionando bem agora, sim senhor. Ainda podia levar um ajustezinho, talvez, mas eu diria que ficou um trabalho e tanto.}
+{132}{}{Mais trabalho? Como assim?}
+{133}{}{Bem, nada é perfeito mesmo. Até mais, Festus.}
+{141}{}{Bom, eu supervisiono a usina de energia atômica. Mas, na real, eu cuido de tudo sozinho.}
+{142}{}{Isso mesmo, eu cuido de tudo -- numa função de supervisão. Sozinho, sem ajuda de ninguém. Seria impossível se eu não fosse tão bom nisso. É um dom, sabe...}
+{143}{}{Sozinho? E o que é que todo aquele povo na sala ao lado tá fazendo, então?}
+{144}{}{Então você deve saber bastante sobre energia atômica.}
+{145}{}{Bom, não quero te atrapalhar no seu trabalho. Adeus.}
+{150}{}{Uns inúteis. É só isso que eles são. Não entendem de verdade o que precisa ser feito. Só tão ali de enfeite. Me irrita que eles pensem que sabem algo sobre usinas de energia atômica. Ora, se não fosse por mim...}
+{151}{}{Hmm. O que cê disse que faz aqui, mesmo?}
+{152}{}{Ah, sim. Bom, já vou indo agora. Adeus.}
+{160}{}{Saber sobre energia atômica? Bom, eu quase inventei ela. Sei mais sobre energia atômica do que qualquer um vivo. Se é energia atômica -— sou o seu homem.}
+{161}{}{Hmm. O que cê disse que faz aqui, mesmo?}
+{162}{}{Ah, sim. Bom, já vou indo agora. Adeus.}
+{170}{}{Sabe, eu realmente comando tudo isso aqui. É bem difícil. Mas tenho muitos anos de experiência. Sou totalmente profissional quando se trata de administrar usinas de energia atômica.}
+{171}{}{Você deve ser muito bom no seu trabalho.}
+{172}{}{Tenho certeza que é. Uh, já vou indo agora. Adeus.}
+{180}{}{A maioria das pessoas pensa que é fácil. Pensam que qualquer um pode administrar um reator atômico. Mas não é pra quem não tem treino ou é fraco de coração. Eu tô controlando o poder do átomo aqui!}
+{181}{}{Estou impressionado.}
+{182}{}{Bom, não quero te atrapalhar. Adeus.}
+{190}{}{Seria muito bom ter alguma ajuda. Mas, veja bem, mais ninguém é qualificado pra fazer o que eu faço. Eles nem entendem o básico do que eu faço.}
+{191}{}{Como alguém poderia esperar acompanhar você?}
+{192}{}{Você é realmente especial, sem dúvida nenhuma. Adeus.}
+{200}{}{Você sabe que eu sou. Consigo perceber que você realmente entende de coisas assim. Se eu não tivesse tão ocupado aqui, eu comandaria Gecko. E deixa eu te dizer, eu comandaria do jeito certo.}
+{201}{}{Você comandaria a cidade também?}
+{202}{}{Arrrrrgh! Eu vou embora agora. Vou sim. Não tenta me impedir. Adeus!}
+{210}{}{Bom, aí não teria essa história de comércio com Broken Hills por minério de urânio. A gente trocaria energia com eles, em vez disso. Eles poderiam abastecer a cidade toda usando o poder do átomo.}
+{211}{}{Cê não teria que passar linhas de energia por quilômetros e quilômetros de deserto perigoso?}
+{212}{}{Cê tá sentindo algum cheiro? Algo fétido? É melhor eu ir. Adeus.}
+{220}{}{Bom, eu acho que sim. Aí a gente faria eles comprarem baterias gigantes da gente. Sim, essa é a beleza da coisa. Assim eles teriam que comprar as baterias da gente também. E isso é só o começo; eu tenho outros planos grandiosos, como...}
+{221}{}{Cê também é político? É incrível como seus talentos cobrem áreas tão diversas.}
+{222}{}{Tem algo apodrecendo aqui? Acho que preciso de um ar fresco. Adeus.}
+{230}{}{Eu sou só multifacetado. De verdade, eu sou muito bom em tudo que eu tento. Raramente tem alguém melhor. Claro, eu só prefiro cuidar da usina de energia atômica. Mas, se eu quisesse, eu poderia fazer qualquer outra coisa.}
+{231}{}{Não acredito que todo mundo em Gecko não vê seu verdadeiro valor. Vou contar pra eles agora mesmo. Adeus.}
+{232}{}{Preciso me libertar. Forças se esvaindo. Preciso ir.}
+{240}{}{O que cê tá fazendo nessa parte do meu reator atômico?}
+{241}{}{Bom, eu tenho uma peça que cê pode usar pra arrumar o reator.}
+{242}{}{Ah, eu só tava dando uma olhada por aqui. Adeus.}
+{250}{}{Sabe, eu não tô mais tão certo que essa é a peça certa. Talvez cê devesse levar isso de volta pra Cidade do Vault pra checar. Acho que não posso te ajudar com isso, no fim das contas.}
+{251}{}{Tenho certeza que é a peça certa. Confio bastante nas suas habilidades.}
+{252}{}{Acho que cê tá certo. Melhor eu achar outro jeito de instalar a peça.}
+{260}{}{Eu não acho que aquele povo da Cidade do Vault gosta muito da gente. Não me surpreenderia se eles armassem uma armadilha nessa peça. Talvez ela só pareça a peça certa, e na verdade seja uma bomba! Cê não me engana assim tão fácil. Eu não vou instalar essa coisa.}
+{261}{}{Com sua expertise técnica, se fosse uma bomba, cê já saberia. Por favor, só instala a peça.}
+{262}{}{Acho que cê tá certo. Melhor eu achar outro jeito de instalar a peça.}
+{270}{}{Certo, eu tô aqui. Mas ainda não tenho certeza se essa é mesmo a peça certa, ou se não é uma armadilha de algum jeito. Sabe, eu sou muito valioso pra ser desperdiçado. Talvez seja melhor deixar outra pessoa fazer isso... depois... bem depois.}
+{271}{}{Precisa ser feito agora. E cê é a única pessoa que pode fazer certo. Vamo lá, todo mundo em Gecko depende de você!}
+{272}{}{Acho que cê tá certo. Melhor eu achar outro jeito de instalar a peça.}
+{300}{}{Bom, com certeza usa muito urânio. E vaza um pouco. Sabe, já pedi pra alguém arrumar isso, mas ninguém me escuta.}
+{301}{}{Ouvi dizer que tá vazando radiação pra água subterrânea. Isso é verdade?}
+{302}{}{Pensei que cê fosse o especialista. Por que não conserta então? O que exatamente cê faz aqui, afinal?}
+{310}{}{Bom, é possível, mas não acho que faria mal a nada. Afinal, é embaixo da terra.}
+{311}{}{Acho que cê tá errado. A Cidade do Vault andou reclamando que seu reator atômico tá contaminando a água deles com radiação.}
+{312}{}{Bom, se cê diz. Adeus.}
+{320}{}{Impossível. Ninguém sabe mais disso do que eu. Eles só tão procurando um culpado pro problema deles. A gente nem usa o mesmo aquífero.}
+{321}{}{Cê parece bem seguro. Mas eles também pareciam.}
+{330}{}{Bom, eles são só um bando de amadores quando o assunto é energia atômica. Eu sou o especialista de verdade aqui. Pode confiar no que eu digo. Se ainda existisse banco pra confiar, é claro.}
+{331}{}{Bom, acho que cê sabe do que tá falando. Adeus.}
+{332}{}{Não tô tão convencido quanto você. Adeus.}
+{340}{}{Cê tem um Regulador de Magnetosfera Hidroelétrica sobressalente aí?}
+{341}{}{Cê realmente sabe o que é isso?}
+{342}{}{Claro. Tá pronto pra instalar?}
+{350}{}{Surpreso? Eu falei que sei tudo sobre usinas de energia atômica. Cê devia ter me escutado.}
+{351}{}{Bom, já que cê sabe o que é, deve saber como instalar.}
+{352}{}{Acho que já escutei cê demais. Adeus.}
+{360}{}{Claro que sei. Ora, isso é moleza pra alguém com minha experiência e talento. Fui desmamado com Reguladores de Magnetosfera ainda filhote, sabe.}
+{361}{}{Que ótimo. Você podia instalar isso pra mim?}
+{370}{}{Bem, acho que eu podia instalar. Com certeza eu sou o único que faria isso direito. Instalar um Regulador de Magnetosfera Hidroelétrica é bem complicado.}
+{371}{}{Aqui está o Regulador. Eu sabia que podia contar com você.}
+{372}{}{Pensando bem, acho melhor eu achar outro jeito. Tchau.}
+{380}{}{Acho que eu podia instalar. Mas, sabe, instalar um Regulador de Magnetosfera Hidroelétrica é bem complicado. E é perigoso. Não que eu tenha medo por mim mesmo. Mas quem ia cuidar da usina atômica se algo me acontecesse? Desculpa, não posso te ajudar.}
+{381}{}{Eu devia saber que você ia se acovardar. Tchau.}
+{390}{}{Não posso te ajudar agora. Tô muito ocupado.}
+{391}{}{Volte semana que vem. Talvez eu tenha um tempinho.}
+{392}{}{Ah, cê trouxe a peça errada, aliás. É, é isso mesmo.}
+{393}{}{Desculpa, tô muito ocupado pra te ajudar.}
+{394}{}{Não posso trair Gecko me colocando em perigo.}
+{400}{}{Ah é. Rá, rá. Claro, é a peça certa. É só, uh, um modelo mais primitivo do que eu tô acostumado. Só isso.}
+{401}{}{Bom. Então vai lá e instala.}
+{410}{}{Acho que eles sabem que não dá pra tentar me enganar com uma bomba. Tenho certeza que sabem exatamente com quem estão lidando aqui.}
+{411}{}{Falavam de você direto na Cidade do Vault. Sempre num tom baixo de reverência. Agora, instala essa maldita peça.}
+{420}{}{Certo, conseguiu. Ei! Eu fiz. Eu realmente sou bom assim.}
+{421}{}{Caramba, eu sou bom.}
+{422}{}{Foi difícil, mas eu consegui. Eu sou um herói.}
+{423}{}{Eu mereço um aumento pelo trabalho que eu faço.}
+{424}{}{Gecko com certeza me deve uma agora.}
+{425}{}{Cê me viu lá fora? Nem vacilei uma vez.}
+{430}{}{O que cê quer?}
+{431}{}{Ouvi dizer que cê cuida das requisições de peças e eu preciso de uma.}
+{432}{}{Só queria saber o que cê faz aqui.}
+{440}{}{Você? Pra que cê precisa de uma?}
+{441}{}{Bom, os caras na outra sala precisam dela. Mas eu disse pra eles que queria conseguir com você só pra te ver em ação.}
+{442}{}{Eu só preciso de uma. Vai, seja gente boa. Só me dá uma. Tá?}
+{443}{}{Eu só acho melhor cê me dar uma. Trabalhando numa usina elétrica, às vezes as pessoas têm acidentes. Entendeu?}
+{444}{}{Eu preciso de uma pra- Ei, aquele Ativador de Widget Fershlubiner não tá no vermelho?}
+{450}{}{Bom, tá. Aqui tá seu Formulário de Requisição de Peça. Imagino que cê tem seus motivos pra precisar dela.}
+{451}{}{Bom, tá. Aqui tá seu... Ei? Onde eu coloquei essa coisa maldita? Deve estar aqui em algum lugar... Hmm, acho que não consigo achar agora. Mas vai aparecer.}
+{452}{}{Obrigado. Adeus.}
+{453}{}{Ah, bom. Talvez eu volte depois, então. Adeus.}
+{460}{}{Não me importa o que cê quer. Esses Formulários de Requisição de Peça são só pra assuntos oficiais. Só confiam eles ao pessoal-chave. Por isso que eu os tenho. Entendeu? Só pessoal-chave.}
+{461}{}{Sim, entendi. Adeus.}
+{462}{}{Bom, cê vai ter o seu. Talvez não hoje, mas em breve. Adeus.}
+{470}{}{Uh, bom, é assim que tem que ser. Tenho um monte de trabalho importante pra fazer. Se é só isso que cê veio buscar...}
+{471}{}{Bom, na verdade eu preciso de um Formulário de Requisição de Peça.}
+{472}{}{Acho que no fim eu não preciso de nada. Adeus.}
+{480}{}{Como assim? Ah, bom, acho que tenho trabalhado bem pesado ultimamente. Não tive tempo de me cuidar do jeito que devia. Talvez a radiação só me afete um pouco diferente.}
+{481}{}{Uh, bem... talvez cê devesse pensar em tomar um banho ou algo assim, pra cuidar desse fedor.}
+{490}{}{Bem, acho que devia mesmo. Só que toda vez que eu me banho, um monte de pele minha descasca e minhas feridas se abrem tudo. E outra coisa, minhas unhas ficam rasgando...}
+{491}{}{Peraí! Espera! Acho que já ouvi o suficiente. Uh, vamos voltar um pouco.}
+{500}{}{Festus sai e depois volta. Ele ainda tá carregando a peça.}
+{510}{}{[Concluído]}
+{520}{}{Festus te devolve a peça.}
+{530}{}{Festus sai e depois volta. Ele parece muito satisfeito com alguma coisa.}
+{600}{}{Eu tenho um disco de dados do reator que pode te ajudar a otimizar o reator.}
+{610}{}{Certo, me dá aqui que eu vejo o que posso fazer.}
+{620}{}{Aqui está.}
+{630}{}{Não, acho que vou ficar com ele por enquanto.}
+{640}{}{Certo. Parece bom. Valeu por toda ajuda.}
+{650}{}{Claro. Sem problema.}
+{700}{}{Você convenceu Festus a te ajudar com a usina de energia.}
+{800}{}{Quero dizer que o reator tá funcionando agora, mas com certeza podia funcionar melhor. Bem melhor, se a gente só tivesse uma pitada a mais de dados. Agora, se cê conseguisse os dados de otimização, a gente ia arrasar, uh, bem, cê sabe do que eu tô falando.}
+{801}{}{Dados de otimização? Onde eu conseguiria isso?}
+{802}{}{Bem, você provavelmente conseguiria essa informação no computador central da Cidade do Vault.}
+{803}{}{Bem, deixa eu ver o que posso fazer.}
+{804}{}{Hmm, é uma ideia.}
+{805}{}{Isso só vai acontecer quando um cachorro de papel conseguir caçar um gato de amianto através do inferno. Adeus, Festus.}
+{806}{}{Aposto que um espertinho como você conseguia entrar lá de fininho e usar um holodisk com a informação de desempenho do reator no computador central. Depois traz o disco de volta pra aqui, sem ninguém ver. Isso resolvia. Eu mesmo faria, mas sou muito valioso aqui pra sair, mesmo que por um instante.}
+{807}{}{Odeio deixar um trabalho pela metade.}
+{808}{}{Hmm, acho que não ia conseguir escapar dessa. Desculpa, Festus. Adeus.}
+{809}{}{Isso pode até funcionar. Acho que um pouco da minha esperteza tá pegando em você. Bom, bom. Ah, e cê devia levar isso pra um cara chamado McClure. Pelo que soube, ele é o único lá que dá ouvidos pra algo além dos preciosos cidadãos da Cidade do Vault.}
+{810}{}{O Conselheiro McClure é o homem certo pra procurar. Certo, obrigado pela dica. Acho que vou fazer isso então.}
+{811}{}{Ah, eu ia adorar ser trancado na Cidade do Vault por simpatizar com mutantes. Não, obrigado, Festus. Se vira sozinho. Adeus.}
+{812}{}{Esse é o espírito. Tava esperando você dizer isso. Ótimo. Só usa esse disco aqui no computador central da Cidade do Vault e depois traz de volta pra aqui rapidinho. Vamos gastar menos urânio, o núcleo não vai vazar tanto, e essa Cidade do Vault não vai ter motivo pra vir nos exterminar.}
+{813}{}{Não quero ver Gecko destruída de jeito nenhum. Eu faço isso.}
+{814}{}{Acho que não tô à altura disso não. Desculpa, Festus. Adeus.}
+{815}{}{Eu queria muito ter tempo pra ir fazer isso eu mesmo, mas não posso. Só posso dizer obrigado, garoto. Cê vai fazer um grande favor pra todo mundo aqui. (fungada) Cê me deixa tão orgulhoso.}
+{816}{}{Bom, é melhor eu ir andando. Adeus, Festus. Volto com os dados que você precisa o mais rápido que puder.}
+{817}{}{Não fica só enrolando aí. Vai buscar esses dados.}
+{818}{}{Não fica só parado aí. O reator não vai continuar funcionando pra sempre.}
+{819}{}{Vai andando e busca esses dados de otimização, como você disse que ia fazer.}
+{820}{}{Tem tempo de sobra pra conversa *depois* que otimizarmos o reator.}
+{821}{}{Vai até a Cidade do Vault e troca o disco Econ com o McClure pelos dados do reator que precisamos. Entendeu?}
+{822}{}{Vamos, anda. Leva esse disco pro McClure.}
+{823}{}{Cidade do Vault? Trabalho não terminado? Tá fazendo sentido nesse buraco entre suas orelhas?}
+{824}{}{Anda rápido!}
+{825}{}{Obrigado por trazer os dados que precisávamos da Cidade do Vault pra otimizar essa fera velha e furada. Cê é um espertinho, não posso negar, com toda certeza. Quase um trabalho tão bom quanto eu mesmo teria feito. Claro... se cê quiser realmente *terminar* essa maldita tarefa, só usa esse disco no Terminal de Controle de Robôs. Entendeu? Bom, então tá.}
+{826}{}{Bom, eu não ia gostar de deixar o serviço pela metade. Adeus, Festus.}
+{827}{}{É, aposto que você teria feito isso. Seu saco de gás fedorento. Adeus.}
+{828}{}{Você é um doce. Não há dúvida quanto a isso. Eu sabia que você ia fazer.}
+{829}{}{Você me deixa tão orgulhoso.}
+{830}{}{Valeu. Agora deixa eu voltar pro meu trabalho importante.}
+{831}{}{Continua assim e talvez um dia você vire igualzinho a mim.}
+{900}{}{Não tá vendo que eu tô ocupado?}

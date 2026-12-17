@@ -1,0 +1,76 @@
+{100}{}{Você vê alguém que parece ser um caçador de peles.}
+{101}{}{Você vê alguém relaxando.}
+{102}{}{Você vê um morador da cidade.}
+{103}{}{Você vê um trabalhador relaxando.}
+{104}{}{Você vê uma pessoa curtindo uma bebida.}
+{106}{}{Você vê um cliente do bar. Ele parece feliz e satisfeito.}
+{107}{}{Você vê um cliente. Ele parece bem alimentado e saudável.}
+{108}{}{Você vê um cliente conversando baixinho com alguém por perto.}
+{109}{}{Você vê um cliente bebendo uma caneca de cerveja em silêncio.}
+{110}{}{Você vê um cliente rindo sozinho de alguma coisa.}
+{120}{}{Cê tá na taverna errada, não tá?}
+{121}{}{Não precisamos de bagunceiro por aqui.}
+{122}{}{Tribal sempre significa problema.}
+{123}{}{Desde que cê não beba além da conta de aguardente...}
+{124}{}{(murmúrio, murmúrio)... sua desgraça fora da cidade...}
+{125}{}{Mais um da gangue do Dunton.}
+{126}{}{O que cê tá olhando?}
+{127}{}{Continua andando.}
+{128}{}{Paga uma rodada pra todo mundo, novato.}
+{129}{}{Espero que cê aguente a bebida.}
+{130}{}{Você não parece um canibal.}
+{131}{}{Não tem lugar pra gente como você aqui.}
+{132}{}{Muito estranho ultimamente por aqui.}
+{133}{}{Bom, pelo menos seus dentes não são afiados em ponta.}
+{134}{}{Lá se vai o bairro.}
+{135}{}{Você não devia ter um osso enfiado no nariz?}
+{136}{}{(olha pra você e depois sacode a cabeça)}
+{137}{}{(faz um gesto sutilmente grosseiro)}
+{138}{}{Você deve ser o responsável por essas mutilações de brahmin.}
+{139}{}{Alguns dos nossos caçadores desapareceram; deve ser culpa sua.}
+{140}{}{Tem bugmen rondando a cidade.}
+{141}{}{Tem um espírito num cânion a leste da cidade.}
+{142}{}{Não deixa o Espírito Andante te pegar!}
+{143}{}{É melhor você não roubar nosso brahmin.}
+{144}{}{A gente tá de olho em você.}
+{150}{}{Bom ver alguém novo na cidade.}
+{151}{}{Acho que tribal não é tão ruim assim.}
+{152}{}{Paga uma rodada de bebida pra nós!}
+{153}{}{Olá.}
+{154}{}{Você podia ser o gêmeo do Sulik.}
+{155}{}{Já deu um oi pro Sulik?}
+{156}{}{As armadilhas tão rendendo bem ultimamente.}
+{157}{}{O tempo tá pra virar, eu acho.}
+{158}{}{Tenho uma boa linha de armadilhas ao sul daqui.}
+{159}{}{Se for esperto, fica longe dos Dunton.}
+{160}{}{Se cê tá ansioso, tenta a Casa de Banhos.}
+{161}{}{Vai pro oeste, pra Trapper Town, se quiser um lugar pra dormir depois.}
+{162}{}{Seja bem-vindo, amigo.}
+{163}{}{Espero que goste da nossa cidade.}
+{164}{}{Klamath é o lugar certo pra se estar.}
+{165}{}{É bom ter você por aqui.}
+{166}{}{(levanta uma caneca pra você)}
+{167}{}{(dá uma piscadinha pra você)}
+{168}{}{Não vai andando por aí de noite.}
+{169}{}{Tem homens-inseto lá nas colinas.}
+{170}{}{Um dos nossos melhores caçadores desapareceu.}
+{201}{}{Bom, isso sim que refrescou minha garganta.}
+{202}{}{Obrigado.}
+{203}{}{Mmm-mm, bom.}
+{204}{}{Nada como o Buckner's Best.}
+{205}{}{Obrigado pela bebida.}
+{206}{}{Eba!}
+{207}{}{Tribais sabem o que é bom na vida.}
+{208}{}{Obrigado.}
+{209}{}{Obrigado, amigo.}
+{210}{}{Eu tava precisando disso. Obrigado.}
+{211}{}{Muito obrigado mesmo!}
+{212}{}{Prefiro ter uma garrafa na minha frente...}
+{213}{}{Muito agradecido, amigo.}
+{214}{}{Isso aí!}
+{215}{}{Sim! Eu tava esperando por isso.}
+{216}{}{Pensei que cê nunca ia perguntar.}
+{217}{}{Obrigado, amigo.}
+{218}{}{Igualzinho ao Sulik.}
+{219}{}{Obrigado.}
+{220}{}{É isso aí!}

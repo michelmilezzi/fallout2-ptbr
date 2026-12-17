@@ -1,0 +1,30 @@
+{100}{}{Você vê um grupo de viajantes bem armados.}
+{101}{}{Ainda são estranhos bem armados.}
+{102}{}{Eles têm armas limpas e bem cuidadas e usam algum tipo de distintivo no peito.}
+{103}{}{Tamo procurando patrulhas de escravagistas. Viu alguma, estranho?}
+{104}{}{Saudações, estranho. Espero que não seja um escravagista - pro seu próprio bem.}
+{105}{}{Prazer em te conhecer, estranho. Não se meta com a gente e não vai ter problema.}
+{106}{}{Somos os Rangers da NCR - a gente deixa o mundo melhor. Só pra você saber.}
+{107}{}{Somos Rangers. Matar escravagista é o nosso ramo.}
+{108}{}{Maldito amante de escravos. Você vai morrer sofrendo!}
+{109}{}{Merda - eu avisei!}
+{110}{}{Gente como você não é bem-vinda aqui - então morra.}
+{111}{}{Sempre com as armas. Ninguém mais se entrega, é?}
+{112}{}{Bom, é isso - temporada de caça aberta!}
+{113}{}{Uh -- vou buscar reforços. Não se mexa!}
+{114}{}{"A gente dá conta deles", ele disse. Certo…}
+{115}{}{Ai-ai-ai-ai-ai!}
+{116}{}{Merda! Eu tô fora dessa!}
+{117}{}{Não vou morrer por isso!}
+{118}{}{Vi que você tem uma tatuagem aí -- a marca dos escravagistas. Você não seria um escravagista, seria?}
+{119}{}{Sim.}
+{120}{}{Não.}
+{121}{}{Pena - pra você. Somos Rangers da NCR. Já ouviu falar da gente? A gente mata escravagistas.}
+{122}{}{Cê é um saco de mentira andando. Peguem eles!}
+{123}{}{Saudações, estranho. Sou Ezekiel, dos Rangers da NCR. Quem é você?}
+{124}{}{Não é da sua conta.}
+{125}{}{Ei, já ouvi esse nome. Cê é um Ranger, não é?}
+{126}{}{Sim.}
+{127}{}{Não é da sua conta.}
+{128}{}{Tá bom, seja anti-social então. Pelo menos não é escravagista. Adeus.}
+{129}{}{Prazer em conhecer, camarada Ranger. Fica de olho nos problemas. Até mais.}

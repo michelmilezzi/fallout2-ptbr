@@ -1,0 +1,180 @@
+{100}{}{Você vê um homem baixo, de cabelo preto como carvão e um sorriso simpático.}
+{101}{}{Você vê Ascorti, o Prefeito de Redding.}
+{102}{}{Você vê um homem bem vestido, com uma aparência meio suja.}
+{103}{}{Continua andando, camarada.}
+{104}{}{Se cê veio testar sua sorte, é bem-vindo.}
+{105}{}{Joga ou cai fora.}
+{106}{}{É bom não fazer sujeira no meu estabelecimento.}
+{107}{}{Cê devia tentar as mesas, tribal.}
+{108}{}{Cê devia tentar os slots, tribal. Tem muita magia boa aí.}
+{109}{}{Vai com calma na água de fogo, tribal.}
+{110}{}{Olá; seja bem-vindo à belíssima cidade de Redding... e ao meu casino. Aqui na casa de Ascorti, todo mundo é um Ás. Eu sou Ascorti, proprietário e prefeito desta linda cidade.}
+{111}{}{O que o Prefeito Ascorti pode fazer por você?}
+{112}{}{Tem algum trabalho aqui em Redding?}
+{113}{}{O que andou acontecendo aqui na cidade ultimamente?}
+{114}{}{Já ouviu falar de algo chamado Garden of Eden Creation Kit?}
+{115}{}{O que cê faz aqui?}
+{116}{}{Eu só tava olhando, Prefeito. Até mais. Adeus.}
+{117}{}{Eu administro esse casino aqui, e também ajudo a administrar as coisas na cidade. Fico de olho em coisas como escrituras e tal.}
+{118}{}{Escrituras? Escrituras de quê?}
+{119}{}{Entendi; deixa eu te perguntar outra coisa, Prefeito.}
+{120}{}{Escrituras como a daquela Mina Great Wanamingo que eu quero comprar de você. Já tá pronto pra vender?}
+{121}{}{Talvez. Quanto cê ia oferecer por ela?}
+{122}{}{Talvez. Deixa eu te perguntar outra coisa primeiro.}
+{123}{}{Ainda tô pensando. Até mais, Prefeito.}
+{124}{}{Bem, só aquela escritura. A que eu vendi pra você. Sabe, da Mina Great Wanamingo?}
+{125}{}{Ah, aquela escritura. Agora lembrei. Deixa eu te perguntar outra coisa, Prefeito.}
+{126}{}{Claro - só queria saber se você tinha mais alguma pechincha. Bom, é melhor eu ir limpar aquela mina. Até mais.}
+{127}{}{Só aquela escritura da Mina Great Wanamingo que você me vendeu de volta. Lembra?}
+{128}{}{Claro que lembro. É, deixa eu te perguntar outra coisa, Prefeito.}
+{129}{}{Sim, claro. Só tava checando. Até mais, Prefeito Ascorti.}
+{130}{}{Todo tipo de propriedade privada. Aliás, agora mesmo, tenho uma escritura de primeira à venda.}
+{131}{}{Que escritura é essa?}
+{132}{}{Aposto que tem, mas deixa eu te perguntar outra coisa primeiro, Prefeito.}
+{133}{}{Hmm, acho que vou dar uma olhada na cidade primeiro, Prefeito. Até mais.}
+{134}{}{É a escritura da Mina Great Wanamingo, logo fora da cidade. E ainda posso te vender por só $1.000. Oferta especial; sorte sua me pegar num dia generoso desses.}
+{135}{}{Isso parece interessante. Me conta mais.}
+{136}{}{Qual é a pegadinha, Prefeito?}
+{137}{}{Acho que não quero comprar isso agora, Prefeito. Deixa eu te perguntar outra coisa.}
+{138}{}{Bem, tem umas bichas malditas lá dentro que precisam ser mortas antes que alguém trabalhe na mina. Se cê comprasse a escritura - e depois matasse as criaturas que a infestam - eu ficaria feliz de comprar a escritura de volta por um bom lucro.}
+{139}{}{Um lucro? Quanto de lucro?}
+{140}{}{Por que cê não limpa isso sozinho, já que é tão lucrativo?}
+{141}{}{Bichos? Que tipo de bichos?}
+{142}{}{Sem pegadinha. Nenhuma pegadinha mesmo. Só precisa expulsar uns invasores que se instalaram lá. Não é nada difícil pra um cara casca-grossa como você. Posso te contar mais, se quiser.}
+{143}{}{Tá bom, eu topo. Me conta mais.}
+{144}{}{Acho que não quero entrar nesse ramo de negócio, Prefeito. Deixa eu te perguntar outra coisa.}
+{145}{}{Entendi. Acho que vou deixar isso pra outra pessoa. Adeus, Prefeito.}
+{146}{}{Caramba, mais que o dobro. Acho que é o mínimo que seu tempo vale. Não posso pagar mais que isso. Ainda tem muito trabalho pra fazer na mina antes que eu comece a ter lucro com ela.}
+{147}{}{Me parece bom. Quanto era mesmo?}
+{148}{}{Acho que não quero fazer isso. Deixa eu te perguntar outra coisa, Prefeito.}
+{149}{}{$1.000 pela escritura da Mina Great Wanamingo. Quer ela?}
+{150}{}{Sim, vou comprar a escritura.}
+{151}{}{Eu gostaria de comprar a escritura, mas não tenho dinheiro suficiente agora. Deixa eu te perguntar outra coisa.}
+{152}{}{Acho que não quero comprar isso agora. Deixa eu te perguntar outra coisa.}
+{153}{}{Talvez outra hora, Prefeito. Adeus.}
+{154}{}{Vou registrar a escritura da Mina Great Wanamingo no seu nome. Me avisa quando cê limpar tudo lá, que eu compro de volta.}
+{155}{}{Vou fazer isso. Mas deixa eu te perguntar outra coisa agora.}
+{156}{}{Certo. Te vejo daqui a um tempo, Prefeito.}
+{157}{}{Não posso fazer isso, não. Não sou muito de procurar perigo. Conheço meus pontos fortes e lutar não é um deles. Agora você, você parece um hombre casca-grossa de verdade. Isso é bem a sua praia.}
+{158}{}{Pode ser. Quanto cê tá dispost? a pagar pra comprar a escritura de volta depois que eu limpar tudo?}
+{159}{}{Talvez sim, talvez não. Vou pensar. Deixa eu te perguntar outra coisa, Prefeito.}
+{160}{}{Acho que não tenho tempo pra isso agora. Desculpe, Sr. Prefeito. Adeus.}
+{161}{}{E aí, já limpou aquela mina?}
+{162}{}{Já limpei sim.}
+{163}{}{Ainda não, mas vou limpar. Enquanto isso, deixa eu perguntar outra coisa.}
+{164}{}{Tô trabalhando nisso. Adeus, Prefeito Ascorti.}
+{165}{}{Sabe, acho que cê não pegou todos esses malditos Wanamingos. É melhor voltar lá e checar. Só vou comprar de volta quando o último deles tiver morto.}
+{166}{}{Entendi. Deixa eu perguntar outra coisa primeiro, Prefeito.}
+{167}{}{Bom, é melhor eu voltar lá e checar então.}
+{168}{}{Cê fez um ótimo trabalho limpando todos esses malditos Wanamingos da mina, mas tem um problema.}
+{169}{}{Um problema? Que tipo?}
+{170}{}{Cê limpou a mina toda. Muito obrigado. Tá pronto pra me vender a escritura? Te dou $2.500 por ela.}
+{171}{}{Acho que não. Acho que vou ficar com ela por agora. Adeus, Prefeito.}
+{172}{}{Pode crer. Vou ficar feliz de me livrar dessa escritura, Prefeito Ascorti.}
+{173}{}{A gente chama eles de Wanamingos. São uns bichos esquisitos pra caramba, com dentes horríveis e ventosas ou coisa assim. Não são muito inteligentes, mas são nojentos de perto.}
+{174}{}{Entendi. E cê quer que eu me livre deles?}
+{175}{}{Isso mesmo. Eu sabia que cê não era tão lento quanto parece. Pode ser rápido quando quer.}
+{176}{}{É. Então quanto eu vou ganhar com meus $1.000?}
+{177}{}{Ficou tão bonitinho que outro alguém se instalou lá. Um cara nojento chamado Frog Morton, uh, e a gangue dele também, pelo que eu soube.}
+{178}{}{Por que chamam ele de Frog Morton?}
+{179}{}{Como isso é problema meu?}
+{180}{}{Ótimo, e o que eu faço sobre isso?}
+{181}{}{Acho que é porque ele tem fama de matar gente. É um cliente bem desagradável que ninguém vai sentir falta... e você vai ser um herói. Cê gostaria de ser um herói, não é?}
+{182}{}{Talvez, mas ainda não vejo como isso é problema meu.}
+{183}{}{Ah, claro. O que eu faço sobre isso?}
+{184}{}{Acho que ainda tenho uma limpeza de casa pra fazer. Volto quando eu tiver chutado mais alguns traseiros, Prefeito.}
+{185}{}{Bom, até a mina ser limpa eu não posso enviar mineiros pra trabalhar nela. Então, se cê quiser me vender a mina, o problema é seu.}
+{186}{}{Por que chamam ele de Frog Morton?}
+{187}{}{Ótimo. O que eu faço sobre isso?}
+{188}{}{Melhor eu ir andando, então. Adeus, Prefeito.}
+{189}{}{Acho que cê devia voltar pra Mina Wanamingo e matar o Frog e a gangue dele. Quando fizer isso, pode voltar aqui que eu vou ficar feliz de comprar a mina de você.}
+{190}{}{Nada é fácil, né? Tá bom, Prefeito. Te vejo depois. Tenho uns assuntos pra resolver.}
+{191}{}{Já tá pronto pra me vender de volta a escritura da Mina Wanamingo?}
+{192}{}{Claro, Prefeito. Quanto era mesmo?}
+{193}{}{Ainda não, Prefeito. Adeus.}
+{194}{}{Soube que cê decidiu ajudar o Xerife. Ótimo. Não posso permitir que aquela caloteira, a Rooney, continue com a casa maravilhosa dela.}
+{195}{}{Cê quer dizer aquele barraco minúsculo e cheio de correntes de ar que cê tá cobrando caro demais dela?}
+{196}{}{Aposto que sim. Quanto ela te deve?}
+{197}{}{Bom, vou ver o que posso descobrir. Deixa eu te perguntar outra coisa, porém.}
+{198}{}{É. Então, quem é você, afinal?}
+{199}{}{Eu prefiro chamar de aconchegante, com ventilação sazonal de fluxo contínuo. E o preço é bem razoável, também.}
+{200}{}{Aposto que sim. Quanto ela te deve de aluguel atrasado?}
+{201}{}{Hmm, bem, é melhor eu ir andando, Prefeito. Adeus.}
+{202}{}{Deixe-me ver aqui... a Sra. Rooney me deve... sim, aqui está, $120. Isso mesmo. $120.}
+{203}{}{Só isso? Tenho esse valor aqui mesmo.}
+{204}{}{Não é tanto assim. Deixa eu te perguntar outra coisa.}
+{205}{}{Vou ver o que posso fazer pra fazer ela pagar. Adeus.}
+{206}{}{Isso resolve. Agora ela tá em dia. Obrigado por acertar essa conta.}
+{207}{}{Sem problema. Mas deixa eu te perguntar outra coisa.}
+{208}{}{Acho que umas pessoas são só mais generosas que outras. Adeus, Prefeito.}
+{209}{}{Obrigado por limpar minha propriedade, Xerife. Agora posso alugar pra alguém que realmente consiga pagar por ela.}
+{210}{}{Eu não fiquei nada bem com o que fiz.}
+{211}{}{Isso faz sentido.}
+{212}{}{Por que não? Devia ficar bem, sim. Ao expulsar a Viúva Rooney, você me permitiu continuar pagando todos os meus empregados. Se eu não pagasse eles, as famílias deles passariam fome. Isso não é certo, é?}
+{213}{}{Acho que não. Não tinha pensado assim. Mas ainda não me sinto bem com isso.}
+{214}{}{Não parece que cê tá sofrendo muito por aqui. Aposto que seu cassino rende bem.}
+{215}{}{É preciso ser alguém grande pra fazer a coisa certa, mesmo quando isso não deixa a gente se sentindo bem. Cê fez algo difícil, e fez bem feito. Toma uma cerveja por minha conta.}
+{216}{}{Obrigado, Prefeito; isso é muita generosidade sua.}
+{217}{}{Acho que não quero beber com você. Nem agora, nem nunca. Adeus.}
+{218}{}{Sem problema nenhum. Feliz em molhar a garganta da lei local.}
+{219}{}{Obrigado de novo, Prefeito. Mas deixa eu te perguntar outra coisa.}
+{220}{}{Obrigado, Prefeito. Te vejo por aí. Tchau.}
+{221}{}{Hoje, talvez, mas nem sempre dá essa sorte. Tenho que manter um bom equilíbrio, uma boa renda. Devo isso aos meus empregados - além de uma coisinha pra mim, claro.}
+{222}{}{Acho que é justo.}
+{223}{}{Cê é mais baixo que a barriga de um gecko. Já ouvi o suficiente. Tchau.}
+{224}{}{Só queria te agradecer de novo por fazer a coisa certa com a Sra. Rooney. Eu não queria mesmo expulsar aquela velhinha da casa dela.}
+{225}{}{Mas você teria feito isso. Bom, vamos falar de outra coisa.}
+{226}{}{De alguma forma, eu sabia que você ia dizer algo assim. Adeus, Prefeito.}
+{227}{}{Cê foi longe demais com a Viúva Rooney. Ela não era ameaça pra ninguém. Por que cê teve que ir lá e matar ela?}
+{228}{}{Ela mereceu.}
+{229}{}{Foi um acidente.}
+{230}{}{Mereceu? Ela não era nada além de uma velhinha inofensiva. Cê é completamente louco. Só sai daqui.}
+{231}{}{Tá falando comigo?}
+{232}{}{Eu já tava de saída desse barraco. Tchau.}
+{233}{}{Um acidente? Ainda não conseguiram achar todas as partes do corpo dela. É melhor cê não fazer disso um hábito. Acidentes assim são ruins pro negócio.}
+{234}{}{Entendo. Me deixa perguntar outra coisa, Prefeito.}
+{235}{}{Vou ser mais cuidadoso na próxima vez.}
+{236}{}{Sim, tô falando com você. Vê mais alguém por aqui com quem eu possa tá falando? Cai fora do meu bar.}
+{237}{}{*Você* tá falando com *eu*?}
+{238}{}{Já vou, já vou.}
+{239}{}{Quê? Cê é surdo ou só burro mesmo? *Eu* tô falando com *você*, sim. Agora sai daqui!}
+{240}{}{Bom, cê deve tá falando comigo porque não vejo mais ninguém por aqui.}
+{241}{}{Tudo bem. Já vou. Não precisa ter um troço. Adeus.}
+{242}{}{Todo mundo na sua tribo é assim burro? Chega. Quer dançar? Então vamos dançar. Guardas!}
+{243}{}{Cê deve tá falando comigo e eu não gostei do que cê disse.}
+{244}{}{Opa, ei... com calma aí, faísca. Já ia saindo.}
+{245}{}{Soube que cê tá trabalhando pro Earl Marion como uma espécie de Xerife substituto até ele melhorar. Isso deve manter suas mãos ocupadas por um tempo. Não consigo pensar em outro trabalho de verdade pra você na cidade, de qualquer forma.}
+{246}{}{Entendi. Deixa eu te perguntar outra coisa então, Prefeito Ascorti.}
+{247}{}{Ei, me fala sobre os donos da mina.}
+{248}{}{Obrigado assim mesmo, Prefeito. Adeus.}
+{249}{}{Soube que cê fez um trabalho e tanto ajudando o Xerife Marion. A cidade tem tado bem quieta desde que cê o ajudou. Não consigo pensar em nada que combine com seus talentos.}
+{250}{}{Obrigado, Prefeito. Isso significa muito vindo de você. Deixa eu te perguntar outra coisa aqui.}
+{251}{}{Ei, me fala sobre os donos da mina.}
+{252}{}{Obrigado assim mesmo. Acho que vou seguir meu caminho então. Adeus.}
+{253}{}{Pelo que entendi, o Xerife Earl Marion tá procurando alguém pra substituí-lo até sua perna ruim sarar de vez. Cê podia ir falar com ele. O escritório dele é logo ao sul daqui, do outro lado da rua.}
+{254}{}{Obrigado pela dica. Antes de ir, porém, deixa eu te perguntar outra coisa.}
+{255}{}{Ei, me fala sobre os donos da mina.}
+{256}{}{Talvez eu dê uma olhada lá então. Obrigado.}
+{257}{}{Bom, tem o Xerife, e depois os donos da mina que tão procurando alguém pra buscar algum tipo de peça pra uma das máquinas deles.}
+{258}{}{E sobre o Xerife?}
+{259}{}{E sobre os donos da mina?}
+{260}{}{Interessante. Deixa eu te perguntar outra coisa, Prefeito.}
+{261}{}{Talvez eu dê uma olhada por aí. Obrigado e até mais.}
+{262}{}{Caramba, é verdade. Ouvi dizer que cê já foi lá e conseguiu aquele chip pra um deles.}
+{263}{}{Bom, me fala sobre o Xerife, então.}
+{264}{}{Sim, fui eu mesmo. Me fala de outra coisa então, Prefeito.}
+{265}{}{Ah, pensei que tinha algo novo. Bom, até mais então.}
+{266}{}{Não sei muito sobre isso. Cê devia ir falar com o Dan McGrew, o Perigoso, na Mina Morningstar, ou com a Marge LeBarge na Mina Kokoweef. As duas ficam ao norte do centro, do outro lado do cemitério.}
+{267}{}{Obrigado. Agora, e o Xerife?}
+{268}{}{Obrigado. Mas deixa eu te perguntar outra coisa.}
+{269}{}{Talvez eu dê uma volta até lá e fale com eles. Obrigado, Prefeito. Até mais.}
+{270}{}{Ultimamente nossas remessas de ouro andam mais lentas porque os mineiros tão gastando tempo demais chapados de Jet.}
+{271}{}{Quase todos os mineiros tão passando mais tempo voando de Jet do que minerando ouro... então nossos preços subiram e as importações caíram. Ruim pro negócio de todo jeito.}
+{272}{}{Todo mundo tá tão chapado de Jet que não consegue trabalhar direito. A gente não tá nem fazendo um décimo das remessas normais de ouro, e mesmo assim o preço disparou. Isso não pode continuar assim.}
+{273}{}{Parece que todo mundo pegou um lote ruim de Jet. Todos os Jóqueis de Jet de sempre tão passando por uma desintoxicação daquelas. Acho que algo não bateu bem com eles. Não sei bem o que aconteceu, mas acho que vai acabar sendo bom.}
+{274}{}{As coisas tão quase voltando ao normal. Todo mundo que ficou doente com o Jet praticamente jurou nunca mais tocar naquilo. A produção da mina e o cronograma de envio já tão quase normais também. Parece que o piorou já passou.}
+{275}{}{Hmm. Interessante isso. Deixa eu te perguntar outra coisa, Prefeito Ascorti.}
+{276}{}{Entendi. Obrigado pela informação, Prefeito. Até mais.}
+{277}{}{Um Garden of Eden Creation Kit? Acho que eles fizeram a Cidade do Vault usando um desses. Todos os vaults deviam ter um, mas com certeza não tem nenhum por aqui.}
+{278}{}{Ah, tá bom. Deixa eu te perguntar outra coisa, Prefeito.}
+{279}{}{Melhor eu continuar procurando então. Obrigado, Prefeito Ascorti.}

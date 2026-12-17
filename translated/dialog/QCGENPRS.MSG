@@ -1,0 +1,72 @@
+{100}{}{Você vê uma pessoa emburrada com um macacão de vault.}
+{101}{}{Você vê um prisioneiro do Vault 13.}
+{102}{}{Você vê uma pessoa muito pálida usando um macacão do Vault 13.}
+{103}{}{Você vê um membro da sua tribo.}
+{104}{}{Você vê um companheiro de tribo.}
+{105}{}{Você vê um membro da sua tribo, ele não parece bem.}
+{106}{}{Esse lugar tá enferrujado demais pra ser um vault.}
+{107}{}{Acho que consigo ouvir o oceano.}
+{108}{}{Já falou com Martin Frobisher?}
+{109}{}{Cê devia falar com o Martin.}
+{110}{}{Martin é nosso porta-voz, fala com ele.}
+{111}{}{O Sr. Frobisher tá na primeira cela.}
+{112}{}{Eles nem têm fitas de entretenimento aqui.}
+{113}{}{Exijo falar com alguém sobre a qualidade da comida.}
+{114}{}{Ótimo, agora nos ameaçam com selvagens estranhos.}
+{115}{}{Você escapou?}
+{116}{}{Como você saiu?}
+{117}{}{Você parece o Escolhido.}
+{118}{}{Você é- você é o Escolhido?}
+{119}{}{Cê devia falar com o Ancião.}
+{120}{}{O Ancião disse que você ia nos salvar!}
+{121}{}{Cê já falou com o Ancião?}
+{122}{}{O Ancião tá na primeira cela. Você devia falar com ela.}
+{123}{}{Fale com o Ancião.}
+{124}{}{Nos liberta!}
+{125}{}{Nos tira daqui.}
+{126}{}{Não aguento mais essas paredes.}
+{127}{}{Eu ansiei por sentir o vento no meu rosto de novo.}
+{128}{}{Liberte-nos, Escolhido!}
+{129}{}{O Escolhido chegou!}
+{130}{}{Nos ponha em liberdade!}
+{131}{}{Faça o que o Ancião te mandou fazer.}
+{132}{}{Tira a gente daqui antes que os espíritos malignos voltem de novo!}
+{133}{}{Por favor, nos ajude, Escolhido.}
+{134}{}{Graças aos deuses, o Escolhido enfim chegou.}
+{135}{}{Ajuda a gente}
+{136}{}{Liberte-nos}
+{137}{}{Você tá aqui,}
+{138}{}{Você sabe o que fazer, então vai lá e faz!}
+{139}{}{Vai logo!}
+{140}{}{Nos tira daqui.}
+{141}{}{Corta a energia!}
+{142}{}{Nos liberta.}
+{143}{}{Vai, nos tira daqui!}
+{144}{}{Por favor, nos ajuda!}
+{145}{}{Você é nossa única esperança!}
+{146}{}{Por favor, eu não aguento mais isso.}
+{147}{}{Eu não quero mais remédio nenhum. Não, não. Nãããão!}
+{148}{}{Espíritos, nos protejam!}
+{149}{}{Cadê os espíritos quando a gente precisa deles?}
+{150}{}{Nos ajuda!}
+{151}{}{Nos liberta!}
+{152}{}{Eu quero ir pra casa.}
+{153}{}{Primeiro a seca e agora isso.}
+{154}{}{Chega de agulha, chega!}
+{155}{}{Eu não aguento mais! As paredes tão fechando em cima de mim!}
+{156}{}{(Soluço, soluço)}
+{157}{}{Deixa meu povo ir!}
+{158}{}{Ancião, nos guie.}
+{159}{}{Como que a gente ofendeu esses espíritos malignos?}
+{160}{}{Não tô muito a fim disso não.}
+{161}{}{Cadê o Martin?}
+{162}{}{Isso aqui não é um vault de jeito nenhum.}
+{163}{}{Tirem a gente daqui!}
+{164}{}{Olá? Olá!}
+{165}{}{Eu exijo ser libertado.}
+{166}{}{Sou cidadão dos Estados Unidos e exijo ver quem tá no comando.}
+{167}{}{Me deixa sair.}
+{168}{}{Isso é tão chato.}
+{169}{}{Sem mais remédio. Não aguento mais.}
+{170}{}{Eles não podem nos manter aqui pra sempre.}
+{171}{}{A guerra não acabou?}

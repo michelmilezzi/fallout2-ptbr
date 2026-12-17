@@ -1,0 +1,186 @@
+{100}{}{Você vê uma mulher de aparência rude com um grande sorriso.}
+{101}{}{Você vê Jackpot Jane, a gerente das lutas de bichos.}
+{102}{}{Você vê uma mulher de aparência competente, com um olhar astuto e atento aos detalhes.}
+{103}{}{Olá aí, amigo. Veio ver as competições de bichos?}
+{104}{}{Oooh. Peludinho.}
+{105}{}{Pelo bonito.}
+{106}{}{Ah, entendi. Deve ser novo na cidade. Bom, vou te dizer uma coisa. Vou fazer uma aposta especial pra você nas lutas de amanhã. Quer que eu faça isso?}
+{107}{}{(Você balança a cabeça) Uk, uk. (e estende a bolsa).}
+{108}{}{Muk? Gaga. Tchau, peludinho.}
+{109}{}{Boa ideia. Volte aqui amanhã e, se seu bicho ganhar as lutas, te dou seu dinheiro. Combinado?}
+{110}{}{Certo, boa escolha. Vou garantir que você receba uma aposta bem especial com isso. Até mais.}
+{111}{}{Ganhou?}
+{112}{}{Tá bom... tchauzinho.}
+{113}{}{Não, acho que não. Mas tô com um pressentimento bem bom pra próxima. Quer fazer outra aposta especial?}
+{114}{}{Certo. Danku. (você balança a cabeça e estende a bolsa).}
+{115}{}{Buu? Tchau.}
+{116}{}{Sinto muito, mas você não tem nada pra apostar. Volte quando tiver juntado uma graninha.}
+{117}{}{Tá bom, bonitinho bonitinho. Tchau.}
+{118}{}{Apareça no curral bem no meio-dia, todo santo dia.}
+{119}{}{Sem lutas agora, apareça no curral ao meio-dia.}
+{120}{}{Nada acontecendo aqui agora.}
+{121}{}{Espera até o meio-dia pras lutas. Agora me deixa em paz.}
+{122}{}{Ei, você! Te vejo no curral, senão cai fora daqui.}
+{123}{}{Isso tá parecendo promissor, gente. Eles tão se medindo direitinho.}
+{124}{}{Uns bons movimentos aí, dá pra ver que esses dois já fizeram isso antes!}
+{125}{}{Boa rodada, boa rodada. Tem muito ódio nesse curral.}
+{126}{}{Cê acredita no fôlego desses dois? Eles sabem dar e também sabem levar!}
+{127}{}{Que gancho foi aquele, com certeza doeu!}
+{128}{}{Ah, isso! Golpe no corpo! Golpe no corpo!}
+{129}{}{Acho que ele nem viu aquilo vindo, golpe de sorte.}
+{130}{}{Ai! Isso tem que ter dolorido!}
+{131}{}{Agora sim que vem o castigo de verdade, gente.}
+{132}{}{Bom movimento, boa patada ali.}
+{133}{}{Trabalhando o corpo. Ótimos golpes hoje, gente!}
+{134}{}{Boa combinação! Esse aí é um campeão nato em formação!}
+{135}{}{Ah, isso, combinação um-dois, deixou o adversário tonto!}
+{136}{}{Esses dois brutamontes tão espumando de raiva agora!}
+{137}{}{Olha todo esse sangue, e eles continuam nessa. Que luta!}
+{138}{}{É esse tipo de ação que vocês vieram ver aqui, gente. Golpes clássicos, golpes clássicos.}
+{139}{}{Rasgou ele bem na bochecha! Essa ferida vai sangrar bastante também!}
+{140}{}{Viu como o sangue esguichou longe nesse aí?! Uau, que potência!}
+{141}{}{Se movendo rápido igual raio! Olha só os pedaços de carne voando daí!}
+{142}{}{Olha só os pedaços de carne voando por todo lado! Esses dois têm o que é preciso!}
+{143}{}{Olá. Eu sou a Jackpot Jane e cuido das lutas de bestas aqui na cidade. Veio apostar no resultado de uma das nossas lutas primitivas? Besta contra besta na sua forma mais bruta?}
+{144}{}{Aproxime-se, façam suas apostas. O que vai ser?}
+{145}{}{Uh, o que acontece aqui?}
+{146}{}{Tô pronto pra fazer minha aposta.}
+{147}{}{Eu acho que essas lutas são fraudadas.}
+{148}{}{Só tava dando uma olhada. Adeus.}
+{149}{}{Bem simples, na verdade: duas dessas bestas temíveis, que você pode examinar de perto, sem truque nenhum, eu garanto, vão ser levadas pra arena. Segundos depois você vai assistir a um espetáculo do poder bruto da Mãe Natureza.}
+{150}{}{O que a Mãe Natureza tem a ver com isso?}
+{151}{}{E eu posso ganhar dinheiro com isso de algum jeito?}
+{152}{}{Venham todos, venham ver a LUTA DO SÉCULO!}
+{153}{}{Aproximem-se pra apostar no VENCEDOR!}
+{154}{}{Vejam a luta titânica entre bestas!}
+{155}{}{Façam suas apostas antes que fechem! Não hesitem, não percam essa!}
+{156}{}{Cuidado com sangue e vísceras espirrando. A administração não se responsabiliza por manchas.}
+{157}{}{Milhares de dólares distribuídos todo dia!}
+{158}{}{Faça sua própria mina de dinheiro aqui mesmo! Agora mesmo!}
+{159}{}{Venham ver o duelo do dia!}
+{160}{}{Criaturas selvagens lutam enquanto você ganha dinheiro! VOCÊ VAI AMAR!}
+{161}{}{Traga a carteira cheia e expectativas mais cheias ainda! POR AQUI, POR FAVOR!}
+{162}{}{Sai daqui, pra infernos.}
+{163}{}{Não preciso do seu tipo de negócio.}
+{164}{}{Vai levar isso pra outro lugar.}
+{165}{}{Só fica longe do meu curral.}
+{166}{}{Não tô interessado no seu dinheiro.}
+{167}{}{Bem, como eu tava dizendo, as duas criaturas vão se atirar uma contra a outra numa explosão de ferocidade, coisa que não se vê desde que as grandes máquinas dominavam a terra.}
+{168}{}{Grandes máquinas?}
+{169}{}{Uh, é, e daí?}
+{170}{}{Tá, escuta, camarada, ajudaria se eu dissesse: coisa que não se vê desde que os grandes lagartos do trovão dominavam a terra. É isso que ativa seu cérebro? Então cê tá dentro ou fora? (à parte) Deus, hoje todo mundo é crítico.}
+{171}{}{Uh, tô dentro. Acho eu.}
+{172}{}{Lagartos grandes me dão medo. Melhor eu ficar fora dessa. Valeu pelo aviso. Até mais. (você pensa) *Ufa, essa foi por pouco.*}
+{173}{}{A parte esportiva é a aposta no resultado da luta. Funciona assim. Você vem até mim e diz que quer apostar. Eu digo quais dois bichos vão lutar em seguida e você me diz em qual deles vai apostar seu dinheiro.}
+{174}{}{E depois?}
+{175}{}{Simples, se seu bicho ganhar, você dobra o dinheiro. TRIPLICA se derrubar o outro no primeiro round! Se seu bicho perder, seu dinheiro fica comigo. Geralmente tem várias lutas por dia. Enquanto o estoque de bichos não acabar, cê pode apostar em todas. Mas só uma aposta por luta. Ah, é, e pra deixar tudo bem simples, toda aposta é de $100.}
+{176}{}{Tá bom. Entendi. Deixa eu tentar.}
+{177}{}{Entendo. Hmm, acho que vou tentar isso outra hora. Até mais.}
+{178}{}{Essa aqui vai ser uma pancadaria e tanto.}
+{179}{}{enfrenta}
+{180}{}{e eles simplesmente se odeiam. Qual é a sua aposta?}
+{181}{}{Essa aqui é rixa de verdade. O melhor dos melhores}
+{182}{}{contra}
+{183}{}{. Em qual você tá apostando?}
+{184}{}{Nunca vi um confronto tão parelho quanto esse.}
+{185}{}{lutando contra}
+{186}{}{nessa rodada. Deve ser uma boa luta. Pra que lado vai sua grana?}
+{187}{}{Campeão}
+{188}{}{contra o promissor}
+{189}{}{. Que luta e tanto. Qual é o seu número da sorte hoje?}
+{190}{}{Certo. Aqui vai a parada.}
+{191}{}{tá enfrentando o bom e velho}
+{192}{}{. Cê não vai ver uma luta dessas de novo tão cedo. Qual é a sua escolha?}
+{193}{}{Vou apostar minha grana no}
+{194}{}{.}
+{195}{}{Vou apostar minha grana no}
+{196}{}{.}
+{197}{}{Hmm, acho que vou ficar de fora dessa.}
+{198}{}{Acho que já tive o suficiente por hoje. A gente se vê outra hora. Adeus.}
+{199}{}{Aqui está, campeão. Seu prêmio. Essa foi a última luta de hoje. Volte amanhã se quiser mais ação.}
+{200}{}{Mais por vir. Quer apostar na próxima luta?}
+{201}{}{Com certeza.}
+{202}{}{Acho que vou ficar de fora dessa próxima.}
+{203}{}{Olha, ninguém tá forçando você a apostar nelas, tá? Se não gostou do que viu aqui, então continua andando, não vai fazer falta. Entendeu?}
+{204}{}{Entendi.}
+{205}{}{Que tiro!}
+{206}{}{derrubou}
+{207}{}{já na primeira rodada! Que ação!}
+{208}{}{Uau, foi por pouco, mas}
+{209}{}{venceu essa, a última luta do dia. Vou pagar todo mundo, mas voltem amanhã pra mais ação e tanto.}
+{210}{}{Que banho de sangue! Nunca vi uma luta assim. O vencedor é}
+{211}{}{. Deixa eu pagar todo mundo e vamos começar a próxima rodada.}
+{212}{}{vence essa rodada de mãos, err, garras limpas! Deixa eu pagar todo mundo e vamos começar a próxima rodada.}
+{213}{}{E o Perdedor é…}
+{214}{}{por uma garra encharcada de sangue. Deixa eu pagar todo mundo e vamos começar a próxima rodada.}
+{215}{}{Só queria dizer que o Ascorti's vai ter uma promoção especial de, uh, *bifes* hoje à noite. Só um instante enquanto arrastamos o perdedor pra fora da arena.}
+{216}{}{vence essa luta! Deixa eu pagar todo mundo e vamos começar a próxima rodada.}
+{217}{}{Parece que}
+{218}{}{venceu. Nunca vi uma surra dessas. Deixa eu pagar todo mundo e vamos começar a próxima rodada.}
+{219}{}{Uhu! Eu ganhei.}
+{220}{}{É isso aí!}
+{221}{}{Eu tenho um talento de verdade pra isso.}
+{222}{}{Eu manjo mesmo de carne de bicho.}
+{223}{}{Droga. Eu perdi.}
+{224}{}{Sorte a minha.}
+{225}{}{Podia ter saído melhor.}
+{226}{}{Talvez da próxima eu escolha melhor.}
+{227}{}{Ainda bem que eu não apostei nessa.}
+{228}{}{Que bom que eu segurei meu dinheiro.}
+{229}{}{Isso teria me custado caro.}
+{230}{}{Foi uma boa luta. Mas ainda bem que eu não apostei nela.}
+{231}{}{Ok, valeu.}
+{300}{}{Ratinho Esperto}
+{301}{}{Vicky}
+{302}{}{Spike}
+{303}{}{Doug}
+{304}{}{Dimsdale}
+{305}{}{Marengo}
+{306}{}{Jackelope}
+{307}{}{Matador}
+{308}{}{Chefão}
+{310}{}{Tanker}
+{311}{}{Muttley}
+{312}{}{Spud}
+{313}{}{Larry}
+{314}{}{Joe}
+{315}{}{Kong}
+{316}{}{Gorgo}
+{317}{}{Willard}
+{318}{}{Ben}
+{320}{}{Coto}
+{321}{}{Triturador}
+{322}{}{Rasgão}
+{323}{}{Skree}
+{324}{}{Buban}
+{325}{}{Bongo}
+{326}{}{Zóio}
+{327}{}{Pintado}
+{328}{}{Lorde Wiggler}
+{330}{}{Sortudo}
+{331}{}{Zoroaster, o Grande}
+{332}{}{Shub}
+{333}{}{Usuthu}
+{334}{}{Growler}
+{335}{}{Puggsly}
+{336}{}{Precious}
+{337}{}{Fraggle}
+{338}{}{Capitão Meia-Noite}
+{340}{}{Martelo}
+{341}{}{Secretariat}
+{342}{}{Man o' War}
+{343}{}{Sancho Pança}
+{344}{}{Loki}
+{345}{}{Cerberus}
+{346}{}{Grendel}
+{347}{}{Lady Penelope}
+{348}{}{Sr. Baggins}
+{350}{}{Relâmpago}
+{351}{}{Percy}
+{352}{}{Flor}
+{353}{}{Rumplestiltskin}
+{354}{}{Shagrat}
+{355}{}{Muktar}
+{356}{}{McComb}
+{357}{}{Avellone}
+{358}{}{Zeb}

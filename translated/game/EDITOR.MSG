@@ -1,0 +1,355 @@
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+# Text labels and messages used by EDITOR.C
+#
+# (These MUST match "text message" enumeration on the top of EDITOR.C)
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+#
+{100}{}{PRONTO}
+{101}{}{OPÇÕES}
+{102}{}{CANCELAR}
+{103}{}{IMPRIMIR}
+{104}{}{IDADE}
+{105}{}{SEXO}
+{106}{}{NOME}
+{107}{}{MASCULINO}
+{108}{}{FEMININO}
+{109}{}{HABILIDADES}
+{110}{}{KARMA}
+{111}{}{MORTES}
+{112}{}{PONTOS DE PERÍCIA}
+{113}{}{Nível:}
+{114}{}{Exp:}
+{115}{}{Próximo Nível:}
+{116}{}{PONTOS DE PERSONAGEM}
+{117}{}{PERÍCIAS}
+{118}{}{Você deve usar todos os pontos de personagem} # 1
+{119}{}{antes de começar o jogo!}         # 2
+#
+{120}{}{Pontos de Personagem}
+{121}{}{Quantidade de pontos livres de personagem que podem ser adicionados a um dos atributos básicos.}
+{122}{}{Próximo Nível}
+{123}{}{A quantidade de pontos de experiência necessários para subir para o próximo nível.}
+{124}{}{Perks}
+{125}{}{Karma}
+{126}{}{Mortes}
+{127}{}{Perks adicionam habilidades extras. A cada três níveis de experiência, você pode escolher um perk.}
+{128}{}{Estes são os efeitos das escolhas que você faz durante o jogo.}
+{129}{}{Um contador que registra o tipo e o número de criaturas que você matou, ou viu serem mortas na sua presença.}
+{130}{}{Pontos de Perícia}
+{131}{}{Use pontos livres de perícia pra aumentar o nível de uma perícia. Porém, quanto melhor você fica numa perícia, mais pontos são necessários pra aumentá-la. Dominar uma perícia pode exigir muito tempo e esforço.}
+#
+{132}{}{No nível máximo.}        # 1
+{133}{}{Não é possível aumentar.}  # 2
+{134}{}{No nível mínimo.}        # 1
+{135}{}{Não é possível diminuir.}  # 2
+{136}{}{Pontos de perícia insuficientes.}
+{137}{}{Base:}
+{138}{}{PERÍCIAS MARCADAS}
+{139}{}{TRAÇOS OPCIONAIS}
+{140}{}{Você já tem o máximo de} # 1
+{141}{}{três perícias marcadas!}               # 2
+{142}{}{Você precisa selecionar todas as perícias marcadas}  # 1
+{143}{}{antes de começar o jogo!}       # 2
+{144}{}{Perícias Marcadas}
+{145}{}{Perícias marcadas são perícias nas quais seu personagem é especializado. Cada perícia marcada ganha +20% e aumenta duas vezes mais rápido. Você deve escolher três perícias marcadas.}
+{146}{}{Traços Opcionais}
+{147}{}{Traços opcionais descrevem seu personagem com mais detalhes. Todos os traços têm efeitos positivos e negativos. Você pode escolher até dois traços durante a criação.}
+{148}{}{Você já tem o máximo de} # 1
+{149}{}{dois traços!}                     # 2
+{150}{}{Perícias}
+{151}{}{Perícias são conhecimentos aprendidos. Elas aumentam com experiência ou, no decorrer do jogo, por eventos especiais. Quanto maior o nível da perícia, melhor você é nela.}
+#
+{152}{}{ESCOLHA UMA HABILIDADE}
+{153}{}{ESCOLHA UM NOVO TRAÇO}
+{154}{}{PERCA UM TRAÇO}
+{155}{}{ESCOLHA UMA NOVA PERÍCIA MARCADA}
+{156}{}{TRAÇOS}
+#
+{157}{}{Todos os atributos devem estar entre 1 e 10} # 1
+{158}{}{antes de começar o jogo!}          # 2
+# Fallout 2:
+{160}{}{Aviso: Você não mudou seu jogador} # 1
+{161}{}{nome. Usar este personagem assim mesmo?}        # 2
+
+{175}{}{Próx Nível:}  # Short for Level:
+
+
+#
+# Abbreviated basic stat levels
+#
+{200}{}{Mto Mau}  # Terrible
+{201}{}{Mau}    # Bad
+{202}{}{Fraco}   # Poor
+{203}{}{Razoável}   # Fair
+{204}{}{Médio}   # Average
+{205}{}{Bom}   # Good
+{206}{}{Mto Bom} # Very Good
+{207}{}{Ótimo}  # Great
+{208}{}{Exclnt} # Excellent
+{209}{}{Heroico} # Heroic
+
+#
+# Abbreviated Derived/Non Derived stat names
+#
+{300}{}{Pontos de Vida}
+{301}{}{Pontos de Ação}
+{302}{}{Classe de Armadura}
+{303}{}{Dano Desarmado}
+{304}{}{Dano Corpo a Corpo}
+{305}{}{Resist. a Dano}
+{306}{}{Resist. a Veneno}
+{307}{}{Resist. a Radiação}
+{308}{}{Sequência}
+{309}{}{Taxa de Cura}
+{310}{}{Chance Crítica}
+{311}{}{Peso Carregável}
+{312}{}{Envenenado}
+{313}{}{Irradiado}
+{314}{}{Dano nos Olhos}
+{315}{}{Braço Direito Aleijado}
+{316}{}{Braço Esquerdo Aleijado}
+{317}{}{Perna Direita Aleijada}
+{318}{}{Perna Esquerda Aleijada}
+
+#
+# Damage info texts
+#
+# Poisoned
+{400}{}{Seu personagem foi envenenado. O veneno causa dano ao longo do tempo, até ser curado ou sair do seu organismo.}
+# Radiation
+{401}{}{Seu personagem está sofrendo de uma quantidade significativa de envenenamento por Radiação. Quanto maior o dano de radiação, mais mortal o efeito.}
+# Eye Damage
+{402}{}{Isso significa que seu personagem foi seriamente atingido em um ou ambos os olhos. Isso afeta sua Percepção.}
+# Crippled right arm
+{403}{}{O braço direito foi gravemente ferido e não funciona bem. Se um braço estiver aleijado, você não pode usar armas de duas mãos. Se ambos os braços estiverem aleijados, você não pode atacar com armas.}
+# Crippled left arm
+{404}{}{O braço esquerdo do seu personagem foi gravemente ferido e não funciona bem. Se um braço estiver aleijado, você não pode usar armas de duas mãos. Se ambos os braços estiverem aleijados, você não pode atacar com armas.}
+# Crippled right leg
+{405}{}{Seu personagem tem a perna direita aleijada.}
+# Crippled left leg
+{406}{}{Seu personagem tem a perna esquerda aleijada.}
+
+# Month strings
+{500}{}{Janeiro}
+{501}{}{Fevereiro}
+{502}{}{Março}
+{503}{}{Abril}
+{504}{}{Maio}
+{505}{}{Junho}
+{506}{}{Julho}
+{507}{}{Agosto}
+{508}{}{Setembro}
+{509}{}{Outubro}
+{510}{}{Novembro}
+{511}{}{Dezembro}
+
+#
+# Option menu text
+#
+{600}{}{SALVAR}
+{601}{}{CARREGAR}
+{602}{}{IMPRIMIR PARA ARQUIVO}
+{603}{}{APAGAR}
+{604}{}{PRONTO}
+{605}{}{Tem certeza que quer apagar}      # line 1
+{606}{}{o personagem atual?}                 # line 2
+{607}{}{foi salvo com sucesso.}
+{608}{}{foi carregado com sucesso.}
+{609}{}{já existe.}
+{610}{}{Deseja sobrescrever?}
+{611}{}{Erro ao salvar}
+{612}{}{Erro ao carregar}
+{613}{}{Arquivo de personagem inválido.}
+{614}{}{Dados de personagem inválidos.}
+{615}{}{Erro ao ler lista de arquivos!}
+{616}{}{IMPRIMIR}
+{617}{}{JOGADOR}
+{618}{}{BLANK.GCD}
+
+#
+# ASCII text file printing text
+#
+{620}{}{FALLOUT}                   # Title line 1
+{621}{}{FICHA DE PESSOAL DO VAULT-13} # Title line 2
+{622}{}{horas} # Title line 3
+# -
+# -
+#{000}{}{Força: 00        Pontos de Vida: 000/000          Sequência: 00}
+#{000}{}{Percepção: 00       Classe de Armadura: 000          Taxa de Cura: 00}
+#{000}{}{Resistência: 00     Pontos de Ação: 000       Chance Crítica: 000%}
+#{000}{}{Carisma: 00      Dano Corpo a Corpo: 000          Peso Suportado: 000 lbs.}
+#{000}{}{Inteligência: 00       Res. a Dano: 000%}
+#{000}{}{Agilidade: 00    Res. a Radiação: 000%}
+#{000}{}{Sorte: 00       Res. a Veneno: 000%}
+#
+{623}{}{::: Estatísticas :::}
+{624}{}{Força:}
+{625}{}{Pontos de Vida:}
+{626}{}{Sequência:}
+# -
+{627}{}{Percepção:}
+{628}{}{Classe de Armadura:}
+{629}{}{Taxa de Cura:}
+# -
+{630}{}{Resistência:}
+{631}{}{Pontos de Ação:}
+{632}{}{Chance Crítica:}
+# -
+{633}{}{Carisma:}
+{634}{}{Dano Corpo a Corpo:}
+{635}{}{Peso Suportado:}
+# -
+{636}{}{Inteligência:}
+{637}{}{Resist. a Dano:}
+# -
+{638}{}{Agilidade:}
+{639}{}{Resist. a Radiação:}
+# -
+{640}{}{Sorte:}
+{641}{}{Resist. a Veneno:}
+# -
+# -
+#{000}{}{Nome: 01234567890        Idade: 00         Sexo: Feminino}
+{642}{}{Nome:}
+{643}{}{Idade:}
+{644}{}{Sexo:}
+{645}{}{Masculino}
+{646}{}{Feminino}
+#-
+#{000}{}{Nível: 00                 Exp: 000,000    Próx. Nível: 000,000}
+{647}{}{Nível:}
+{648}{}{Exp:}
+{649}{}{Próximo Nível:}
+#-
+{650}{}{::: Traços :::}
+{651}{}{::: Perks :::}
+{652}{}{::: Karma :::}
+
+#-
+{653}{}{::: Perícias :::                ::: Mortes :::}
+#-
+{654}{}{::: Inventário :::}
+#-
+{655}{}{Peso Total:}
+{656}{}{::: Dependências :::}
+{657}{}{::: Reputação :::}
+
+#
+# Karma name strings
+#
+{1000}{}{Reputação (Geral)}
+{1001}{}{Berserker}
+{1002}{}{Campeão}
+{1003}{}{Matador de Crianças}
+{1004}{}{Dependência de Nuka Cola}
+{1005}{}{Dependência de Buffout}
+{1006}{}{Dependência de Mentats}
+{1007}{}{Dependência de Psycho}
+{1008}{}{Dependência de RadAway}
+{1009}{}{Dependência de álcool}
+{1010}{}{Dependência de Jet}
+{1011}{}{Dependência trágica}
+{1012}{}{THIS GOES WITH THE TEMPORARY ONE FOR DESCRIPTIONS #1112: DON'T TRANSLATE THIS}
+{1013}{}{Sexperto}
+{1014}{}{Pugilista Premiado}
+{1015}{}{Gigolô}
+{1016}{}{Cavador de Covas}
+{1017}{}{Homem de Confiança: Salvatore}
+{1018}{}{Casado}
+{1019}{}{Estrela Pornô}
+{1020}{}{Escravagista}
+{1021}{}{Virgem do Ermo}
+{1022}{}{Homem de Confiança: Bishop}
+{1023}{}{Homem de Confiança: Mordino}
+{1024}{}{Homem de Confiança: Wright}
+{1025}{}{Separado}
+
+#
+# Karma description strings
+#
+{1100}{}{Esse é um atributo variável que representa sua reputação geral. Quanto maior o número, mais conhecido e respeitado você é. Se sua reputação for negativa, você é odiado por alguns por suas ações malignas.}
+{1101}{}{Você matou um grande número de pessoas. Geralmente não é bom ser conhecido por isso. Porém, gente do lado errado da lei vai gostar um pouco mais de você.}
+{1102}{}{Suas ações revelaram que você é um campeão do povo. Sua guerra contra o mal e a vilania é amplamente conhecida. Pessoas honradas vão te respeitar mais.}
+{1103}{}{Você matou crianças, a juventude do Ermo. Isso é considerado algo realmente terrível. Sua pessoa má, má.}
+{1104}{}{Você adora Nuka-Cola, o refrigerante do mundo pós-nuclear.}
+{1105}{}{Você é dependente do químico Buffout. Precisa tomá-lo continuamente ou vai sofrer os efeitos da abstinência.}
+{1106}{}{Você sofre de dependência de Mentats. Precisa tomar esse químico específico ou vai sofrer abstinência.}
+{1107}{}{Você tem uma dependência química. Se não tomar Psycho com regularidade, vai sofrer. Se tomar, os outros é que vão sofrer.}
+{1108}{}{Seu corpo ficou dependente de Radaway. Não é fatal, mas precisa tomá-lo regularmente.}
+{1109}{}{Você tem um problema com bebida. Na verdade, você tem muitos problemas com seus hábitos de beber.}
+{1110}{}{Você tem uma dependência química. Precisa tomar Jet regularmente.}
+{1111}{}{Tragicamente, você é dependente do Garnering. Está sempre em busca de novas expansões.}
+{1112}{}{TEMPORÁRIO - O que é isso?}
+{1113}{}{Você entende de sexo. Entende de preliminares. Sabe como satisfazer alguém do sexo oposto e deixá-lo com vontade de mais.}
+{1114}{}{Você é o campeão peso-pesado do Norte da Califórnia. Ganhou fama, respeito, o amor de milhares... e um bônus na sua resistência e na habilidade de luta desarmada.}
+{1115}{}{Sejamos sinceros: você dorme com qualquer coisa que ande em duas pernas. Às vezes, nem isso importa muito.}
+{1116}{}{"Tão mortos, não vão se importar", esse virou seu lema. Desenterrar os restos dos outros é mais que um hobby pra você.}
+{1117}{}{Você é um "Homem de Confiança" da Família Salvatore. É bem conhecido, bem respeitado, e fica ótimo de fedora.}
+{1118}{}{Cê casou. Ei, é problema seu, não nosso.}
+{1119}{}{Você é uma estrela grande e brilhante. Suas proezas sexuais são famosas por toda New Reno.}
+{1120}{}{Você foi marcado como membro da Guilda dos Escravagistas. A tatuagem na sua testa deixa sua profissão evidente pra todo mundo que cê encontra.}
+{1121}{}{Cê precisa sair mais de casa. Suas proezas sexuais têm sido... bem, bidimensionais.}
+{1122}{}{Você é um "Homem de Confiança" da Família Bishop. É bem conhecido, bem respeitado, e fica ótimo de fedora.}
+{1123}{}{Você é um "Homem de Confiança" da Família Mordino. É bem conhecido, bem respeitado, e fica ótimo de fedora.}
+{1124}{}{Você é um "Homem de Confiança" da Família Wright. É bem conhecido, bem respeitado, e fica ótimo de fedora.}
+{1125}{}{Seu cônjuge não está mais com você. Espero que esteja feliz.}
+
+#
+# Town reputations
+#
+{2000}{}{Idolatrado}
+{2001}{}{Estimado}
+{2002}{}{Aceito}
+{2003}{}{Neutro}
+{2004}{}{Antipatia}
+{2005}{}{Odiado}
+{2006}{}{Vilipendiado}
+
+{2100}{}{Todo mundo nesta área queria ser você. Você é o assunto do momento e é visto como um exemplo brilhante de tudo que uma pessoa pode ser.}
+{2101}{}{As pessoas acenam e te saúdam por onde você passa nesta área. Todos já ouviram falar de você, e gostaram do que ouviram.}
+{2102}{}{Embora não seja recebido de braços abertos, a maioria das pessoas nesta área ao menos faz um aceno de reconhecimento quando cê encontra elas. Você se encaixa como qualquer outro.}
+{2103}{}{Embora normalmente sejam desconfiadas de estranhos, as pessoas desta área ainda não formaram uma opinião sobre você.}
+{2104}{}{Você é só mais um forasteiro nesta área. Provavelmente tramando algo.}
+{2105}{}{Você provou pro povo daqui que a desconfiança inicial deles era justificada. As pessoas da área olham pra você e cochicham entre si quando você se aproxima. Elas sabem que você só traz problema.}
+{2106}{}{Olhando e cochichando, alguns cruzam a rua pra evitar passar perto de você, enquanto outros cospem e desviam o olhar quando você se aproxima. Todo mundo sabe que você é uma das piores coisas que já rastejou até essa área.}
+
+#
+# Karma status strings
+#
+{3000}{}{Salvador dos Condenados}
+{3001}{}{Guardião do Ermo}
+{3002}{}{Escudo da Esperança}
+{3003}{}{Defensor}
+{3004}{}{Andarilho}
+{3005}{}{Traidor}
+{3006}{}{Espada do Desespero}
+{3007}{}{Flagelo do Ermo}
+{3008}{}{Cria do Demônio}
+
+#
+# Karma section titles.
+#
+{4000}{}{Reputação}
+{4001}{}{Dependência}
+
+#
+# Karma section descriptions.
+#
+{4100}{}{Representa sua reputação numa localidade específica.}
+{4101}{}{Coisas das quais você se tornou dependente.}
+
+#
+# Special Demo version only text
+#
+{5000}{}{Desculpe, você só pode imprimir seu}   # 1
+{5001}{}{personagem na versão completa.}   # 2
+{5002}{}{Desculpe, você só pode salvar seu}    # 1
+{5003}{}{personagem na versão completa.}   # 2
+{5004}{}{Desculpe, você só pode carregar um} # 1
+{5005}{}{personagem na versão completa.}   # 2
+{5006}{}{MODO TRAPAÇA}
+{5007}{}{Não disponível na demo.}

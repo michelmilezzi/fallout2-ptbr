@@ -1,0 +1,54 @@
+{100}{}{Você vê uma criança.}
+{150}{}{Você vê um pequeno órfão.}
+{200}{}{Uma troco aí?}
+{201}{}{Quê?}
+{202}{}{Eu não tô fazendo nada!}
+{210}{}{Esse é o lugar do Tubby.}
+{211}{}{Tubby vende coisa ruim.}
+{212}{}{Tubby não é muito gente boa.}
+{213}{}{Tubby tem um cheiro estranho.}
+{220}{}{Essa é a loja do Flick.}
+{221}{}{Flick é gente boa.}
+{222}{}{Flick vende um monte de coisa diferente.}
+{223}{}{Não esquece de dar um oi pro Flick.}
+{230}{}{Esse é o lugar do Frankie.}
+{231}{}{Cê é amigo do Frankie?}
+{232}{}{Esse lugar tem um fedor horrível.}
+{233}{}{As bebidas do Frankie são caras... foi o que eu ouvi.}
+{240}{}{Becky é tão gente boa.}
+{241}{}{Esse é o lugar da Rebecca.}
+{242}{}{Becky tem os melhores preços em bebida... foi o que eu ouvi.}
+{243}{}{Rebecca não deixa eu jogar os jogos dela.}
+{244}{}{A Becky é tão bonita.}
+{245}{}{Já conheceu a Rebecca? Eu queria que ela fosse minha mãe.}
+{250}{}{Ei, senhora, tem uma troco aí?}
+{251}{}{Ei, senhor, tem um troco aí?}
+{270}{}{Vai ficar aí parado ou vai entrar?}
+{271}{}{Oi.}
+{272}{}{Tô com fome.}
+{273}{}{Ei, você! O Tubby's tá sempre aberto. Vem aqui.}
+{280}{}{Vai entrar ou não??}
+{281}{}{Vem ver o lugar do Flick's.}
+{282}{}{Oi.}
+{283}{}{Ei, você aí! Dá uma olhada na loja do Flick's.}
+{290}{}{E aí, vai entrar?}
+{291}{}{Oi.}
+{292}{}{Não faz isso.}
+{293}{}{Ei! O Frankie tem coisas ótimas.}
+{300}{}{Cê devia entrar, a Beck é bem simpática.}
+{301}{}{Tô de vigia.}
+{302}{}{Uau, cê é bonita.}
+{303}{}{Oi.}
+{304}{}{Qual é seu nome?}
+{305}{}{A Becky ia gostar de você.}
+{306}{}{Ei! Vem dar uma olhada na Becky.}
+{310}{}{Ahhhh! Me deixa em paz.}
+{311}{}{Socorro, tô sendo reprimido!}
+{312}{}{Agora a gente vê a violência inerente ao sistema.}
+{313}{}{Eu não fiz nada}
+{314}{}{Ahhhh!}
+{315}{}{Errou de mim.}
+{316}{}{Agora é você.}
+{317}{}{Não faz isso!}
+{318}{}{Para com isso.}
+{319}{}{Eu não fiz nada com você!}

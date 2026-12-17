@@ -1,0 +1,10 @@
+{100}{}{Um Highwayman velho e destruído.}
+{110}{}{Essa máquina tá em um estado muito pior do que parece -- nada vai fazer isso funcionar de novo. Parece que tem uma caixa de peças de motor no banco de trás que ainda tá em bom estado, porém.}
+{111}{}{Essa máquina tá em mau estado. Tem um pacote no banco de trás, porém.}
+{112}{}{Essa máquina parece igual às outras aí na frente. Parece que tem um pacote no banco de trás.}
+{113}{}{Essa máquina velha tá em ótimo estado! Aposto que eu conseguiria arrumar ela de algum jeito. Se eu tivesse as peças...}
+{120}{}{O motor parece estar enferrujado demais pra arrumar. Enquanto olhava o carro, você achou uma garrafa de aditivo de combustível que parece que queima muito bem.}
+{121}{}{O motor não é nada além de uma pilha de ferrugem que se desmancha assim que você abre o capô.}
+{122}{}{Isso aqui é um caso perdido. Acho que ainda não tenho a habilidade ou as peças pra fazer isso funcionar.}
+{123}{}{Parece que essa belezinha tá quase prontinha. Só mais umas voltas nessa porca... (Você pula pra trás, surpreso, quando o motor cai do carro, desmoronando numa pilha de ferrugem e peças soltas.)}
+{130}{}{Você encontra um sistema de injeção de combustível no banco de trás.}

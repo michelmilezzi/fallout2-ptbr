@@ -1,0 +1,196 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê um "pequeno" fofinho.}
+{101}{}{Você vê Stuart Little.}
+{150}{}{Você vê um anão vestido de criança. Ele mastiga um palito de dente e te estuda com o olhar.}
+{151}{}{Você vê Stuart Little, o agente anão de boxe. Ele mastiga um palito de dente e te estuda com o olhar.}
+{152}{}{Você vê Stuart Little, o agente anão de boxe. Ele parece tão fofo. Como um urso de pelúcia fedorento e ruivo.}
+{200}{}{Garoto, eu sabia que você ia se dar bem, mas não sabia que ia salvar o mundo também. Bom trabalho.}
+{201}{}{Você me deixou orgulhoso, garoto.}
+{202}{}{Você foi até o fim, garoto. Deixou o Stuart orgulhoso.}
+{210}{}{Queria ter visto você mandar o punho no meio do Enclave.}
+{211}{}{Aquela batalha contra o Enclave deve ter sido de outro mundo. Caramba.}
+{212}{}{Ha! Já pensou em usar essa energia toda no RINGUE em vez de salvar o mundo?}
+{220}{}{Como tá a vida, campeão?}
+{221}{}{Tá com boa aparência, cara.}
+{222}{}{Punhos de ouro é o que você tem.}
+{223}{}{Cê come raio e caga trovão, garoto.}
+{224}{}{Cê derrubou aquele filho da mãe igual hábito ruim. Bom trabalho.}
+{225}{}{Que bom que apostei em você, querida.}
+{226}{}{Tá com boa aparência, querida.}
+{230}{}{Preciso de talento novo…}
+{231}{}{Desculpa, seus fracassados…}
+{232}{}{Se eu fosse só um pouquinho mais alto…}
+{233}{}{Esses caras aí lutam tudo igual mendigo…}
+{240}{}{(O anão te estuda enquanto você se aproxima e tira o palito de dente da boca.)}
+{241}{}{É, o que CÊ quer, grandão?}
+{242}{}{O que eu posso fazer por você, gata?}
+{243}{}{Ei, herói. O que eu posso fazer por você?}
+{244}{}{Hã?}
+{245}{}{Por que cê é tããão pequeno?}
+{246}{}{Ir embora}
+{247}{}{Quem é você?}
+{248}{}{Nada. Só tava dando uma olhada.}
+{250}{}{(Faz um gesto de dispensa.) Vaza daqui, cabeça-de-bosta. Cê tá perdendo meu tempo.}
+{251}{}{Bzzzzzzz-bzzzzzz}
+{260}{}{(Suspira, parece que vai dizer algo, mas para e te estuda de cima a baixo.) Cê luta? Cê parece bem em forma.}
+{261}{}{Eu luto MUITO. Eu luto cê?}
+{262}{}{Eu não sou bonito. Cê gosta de homem? Eu topo}
+{270}{}{Não, não… lutar no RINGUE! Sabe, o ringue? (Aponta pro ringue de boxe, faz uns golpes no ar.) Isso é algo que cê ia querer fazer?}
+{271}{}{(Dar um soco na cara do homenzinho e roubar o dinheiro do almoço dele)}
+{272}{}{Aham}
+{273}{}{Eu posso ganhar sorvete se lutar?}
+{274}{}{Nada disso}
+{275}{}{Mim casado com aventura mim vai embora}
+{280}{}{(Dá um salto pra trás.) Opa, aí, cabeção! Guarda isso pro ringue. Agora me diz: cê tá dentro ou tá fora?}
+{281}{}{Eu sô caladão}
+{283}{}{Eu sô tagarela}
+{290}{}{(Sorri.) Certo, negócio fechado. Meu nome é Stuart, a maioria me chama de Stuart Pequeno, mas isso é só porque... bom, tudo que VOCÊ precisa saber é que eu sou grande onde importa. Cê tem nome, cabeção?}
+{291}{}{Eu}
+{292}{}{Eu... uh... eu...}
+{293}{}{Eu Grande Stu}
+{296}{}{Vagar por aí em busca de aventura}
+{300}{}{Eu-a-eu, é? "Miami..." Eu GOSTEI. Eu GOSTEI. Tá bom então, vamo fazer uma bagunça.}
+{301}{}{(Faz cara feia.) Espertinho, né? Hmmph... não dá pra ter respeito nessa cidade. (Dá de ombros.) Tá bom então, vamo fazer uma bagunça.}
+{302}{}{, é? Tá bom então,}
+{1302}{}{vamo fazer uma bagunça.}
+{305}{}{Fugir e se esconder}
+{310}{}{(Se enche de indignação.) Olha. Só porque eu não tenho a chamada "altura média" não significa que eu preciso curtir emoção só de olhar.}
+{311}{}{É assim, é?}
+{320}{}{Sai da minha frente, cabeção. Não tem esperança pra você nessa cidade. Cai fora!}
+{321}{}{Eu NUNCA devia ter arriscado com você, que decepção dos infernos. Agora cai fora daqui! Cai fora!}
+{322}{}{EU}
+{1322}{}{NÃO CABEÇA IDIOTA ME MATA VOCÊ MATA VOCÊ MATA VO--}
+{323}{}{E que tal um sorvete}
+{324}{}{Sair correndo e chorando}
+{326}{}{(Sorria calmamente, acene com a cabeça, depois ataque ele.)}
+{327}{}{Me dá outra chance, Stuart. Vai, só MAIS uma chance. Eu aguento o tranco!}
+{328}{}{(Ir embora.)}
+{329}{}{(Stuart parece enojado com você enquanto te arrastam pra fora do ringue.)}
+{330}{}{Quê, o Masticador arrancou suas orelhas, garoto?!}
+{331}{}{Quê, o Masticador arrancou suas orelhas, garota?!}
+{332}{}{Eu falei pra CAIR fora! Sai daqui!}
+{333}{}{Chutar o homenzinho vermelho e barulhento}
+{334}{}{Sair pisando duro com raiva}
+{336}{}{(Cair fora.)}
+{337}{}{(Fica vermelho.)}
+{340}{}{(Mais uma chance. Eu fico com 75%, sem discussão.}
+{341}{}{(Mais uma chance. Eu ainda fico com 75%, sem discussão.}
+{342}{}{Feito. Tô pronto pra lutar de novo agora mesmo. Pode ir na frente, Stuart.}
+{343}{}{Feito. Me dá um tempinho pra descansar, e vou tá pronto pra lutar de novo.}
+{344}{}{Nada vale tanta dor de cabeça.}
+{345}{}{(Stuart fica vermelho, parece que vai começar a gritar, mas depois se acalma.) Tá bom.}
+{346}{}{Erra de novo e cê tá fora daqui.}
+{350}{}{(Stuart sorri como uma hiena.) Belíssima apresentação lá em cima,}
+{1350}{}{…cê tá bem, se sentindo bem? Me avisa quando tiver pronto pra sua próxima luta.}
+{351}{}{Eu pronto agora PRONTO PRA CAUSAR DANO AGORA AGORA}
+{352}{}{Eu tirar soneca rápida daí eu pronto pra lutar de novo}
+{353}{}{Eu querer sorvete}
+{355}{}{Tô pronto. Vamos direto ao assunto.}
+{356}{}{Deixa eu descansar um pouco, daí eu fico pronto.}
+{357}{}{Acho que acabei com isso, Stuart…eu vi minha morte lá naquele ringue, e isso me deixou assustado. Vou pendurar as luvas.}
+{360}{}{(O anão pisca, depois franze a testa.) Sorve…quê?}
+{361}{}{Eu grito, cê grita, todo mundo grita por sorvete}
+{362}{}{Uh-uh. SORVETE}
+{363}{}{Vagar por aí em busca de aventura}
+{370}{}{(O anão sorri desconfortável.)}
+{371}{}{Bom, posso conseguir uma nata pra cê, parceiro…principalmente da variedade puta ou química…mas é só isso.}
+{372}{}{Bom, posso conseguir uma nata pra cê, querido…principalmente da variedade prostituto ou química…mas é só isso.}
+{373}{}{Agora cê quer lutar ou não?}
+{374}{}{Certo}
+{375}{}{Eu querer descansar um pouco antes.}
+{376}{}{Não}
+{380}{}{Bom, eu não vou te obrigar, mas podia ter sido um baita negócio, um foguete pro topo, o prêmio maior lá no céu... volta se mudar de ideia. Cê vale ouro, garoto.}
+{390}{}{Tá bom então! Bora botar esse circo na estrada!}
+{391}{}{Siga ele.}
+{400}{}{O quê... cê nunca OUVIU falar de mim? Stuart, Stuart Little? O maior agente de toda Reno?}
+{401}{}{Alguém te fez um desserviço não te falando de mim, amigão.}
+{402}{}{Alguém te fez um desserviço não te falando de mim, querida.}
+{404}{}{Hmmmph. Então. Qual é seu nome?}
+{405}{}{Eu sou}
+{1405}{}{.}
+{1406}{}{, tô procurando entrar no ringue. Pode me ajudar?}
+{407}{}{Você já trabalhou num circo, Stuart?}
+{408}{}{"Stuart Little?"}
+{409}{}{Tem mais coisa em mim do que minhas pernas, Stuart. Então seja educado, ou vai ter ainda mais dificuldade de arrumar um encontro nessa cidade, tá bom?}
+{410}{}{Na real, eu só tava dando uma olhada. Te vejo depois, Stuart.}
+{411}{}{(Enfia o palito de dente de volta na boca, mastiga.) Tem um nome?}
+{412}{}{(Te olha de cima a baixo.) Tem um nome pra combinar com essas pernas?}
+{420}{}{(Stuart concorda com a cabeça.)}
+{421}{}{Beleza,}
+{1421}{}{. Prazer em te conhecer.}
+{422}{}{...}
+{1422}{}{… Gostei. Nome bonito. Bem, é um prazer conhecer você,}
+{3422}{}{.}
+{423}{}{O que posso fazer por você?}
+{424}{}{Tô procurando lutar boxe. Pode me ajudar?}
+{430}{}{(Stuart assente e sorri quando você se aproxima.) Ei, herói! Ouvi falar do que cê fez. Parabéns. E aí, o que manda?}
+{431}{}{(Stuart assente quando você se aproxima.) Eeeei,}
+{1431}{}{! E aí? Pronto pra voltar pro ringue?}
+{432}{}{(Stuart faz uma careta quando você se aproxima.) Bem, se não é a "}
+{1432}{}{." O que te traz de volta?}
+{433}{}{Eu qué luta mais}
+{434}{}{O céu. Tchauuu}
+{435}{}{Tô prontíiiissimo pra bagunça.}
+{436}{}{Me dá outra chance, Stuart. Eu consigo IR até o fim! Vai lá…}
+{437}{}{Nada. Só tô olhando por aí.}
+{440}{}{Cê quer LUTAR BOXE? Uh… tá, deixa eu ser sincero contigo, garoto. Cê simplesmente não parece ter o porte pra isso.}
+{441}{}{Cê quer LUTAR BOXE? Tá, agora já ouvi de tudo. Olha, a maioria das oportunidades de trabalho em Reno pra mulheres são… hmm. Bem, pela sua cara, talvez esses trabalhos não sejam pra você mesmo.}
+{442}{}{Cê quer LUTAR BOXE? Tá, agora já ouvi de tudo. Olha, sem querer ser mal-educado ou nada, é só que boxe é um esporte FEIO… e deixa quem pratica feio também. No seu caso, seria uma pena e tanto.}
+{444}{}{Me dá uma chance, e eu esqueço essa piadinha que você acabou de fazer.}
+{445}{}{Me dá uma chance, Stuart.}
+{446}{}{Ah, esquece essa merda de brahmin. Tô fora daqui.}
+{450}{}{Não, foi mal, querida, é risco demais… mais que provável, eles nem iam deixar você lutar. Agora vai pra casa, tá?}
+{451}{}{Não, foi mal, amigão, é risco demais… ia ser um massacre. Agora vai pra casa, tá?}
+{452}{}{Não existe nenhuma boxeadora, Stuart, e é exatamente esse o meu ponto. Você vai ser o primeiro agente a patrocinar uma boxeadora. As pessoas vão vir EM BANDO pra ver isso.}
+{453}{}{Mas é isso mesmo, Stu… posso te chamar de Stu, né?… ia SER um massacre. Sabe quanta atenção isso ia chamar? Ia ser tipo ir ver uma execução!}
+{454}{}{Ah, isso é bosta de brahmin. Eu já vou saindo.}
+{460}{}{Não, foi mal, querida, é risco demais… mais que provável, eles nem iam deixar você lutar. Agora vai pra casa, tá?}
+{461}{}{Não, foi mal, amigão, nem ia ser um massacre divertido. Agora vai pra casa, tá?}
+{462}{}{É um risco, claro… mas sabe, Stuart, eu podia *me vestir mais leve* no ringue. Talvez atraia mais público do que cê tá acostumado…}
+{463}{}{Ah, isso é bosta de brahmin. Eu já vou saindo.}
+{470}{}{Hmmmmm… tá bom, vou te dar uma chance… mas não prometo nada. Isso prejudica meu negócio, mesmo que um pouquinho, e cê tá fora. (Coloca as mãos na cintura.) Minha parte é metade dos ganhos, sem discussão.}
+{471}{}{Hmmmmm… vou te dar uma chance… mas não prometo nada; tô te fazendo um favor pegando um desconhecido sob minha asa. Minha parte é metade dos ganhos… sem discussão.}
+{472}{}{Fechado.}
+{473}{}{Corta sua parte pra 25%, e fechamos negócio.}
+{474}{}{Ah, isso é bosta de brahmin. Eu já vou saindo.}
+{480}{}{(A carranca do Stuart aumenta. Ele parece que vai protestar, mas balança a cabeça com um sorrisinho.) Tá bom, já entendi! Agora se JÁ terminaram de destruir meu ganha-pão, vamos falar de gerenciamento.}
+{481}{}{Tá bom…}
+{490}{}{Certo… (Stuart te olha de cima a baixo.) Cê vai precisar de um nome, sabe, um apelido. Algo que soe durão. Mau. Tipo}
+{1490}{}{o Furacão,}
+{2490}{}{o Brigão, sabe.}
+{500}{}{(O anão franze a testa.) Ele não morreu contra aquele russo lá atrás? Ah, tanto faz. Vamos pro ringue?}
+{501}{}{(O anão sorri com desdém.) Parece que você e o "Mastigador" vão se dar muito bem. Só não vá arrancar orelha demais. Bom… vamos pro ringue?}
+{502}{}{(O anão sorri com desdém.) Você não parece russo. Mas seja lá o que funcionar pra você… vamos pro ringue?}
+{503}{}{(O anão sorri com desdém.) "Tenha pena do doido," hein? Tá bom… mas vamos torcer pra SUA carreira ir pra algum lugar. Vamos pro ringue?}
+{504}{}{(O anão sorri com desdém.) Olho do Tigre, hein? "Aaaydrian," "Aaaaydrian…" Rá-rá. Gostei… tem peso nisso. Vamos pro ringue?}
+{505}{}{(O anão acena com a cabeça.)}
+{2505}{}{… nada mau, nada mau. Serve. (Acena pro ringue.) Vamos nessa, então? Cê tá pronto?}
+{506}{}{Vamos nessa.}
+{510}{}{Não rola. Cinquenta-cinquenta ou NADA. Se não gostar, cai fora.}
+{511}{}{Tá bom. Apesar de eu não saber que vampiro vinha do seu tamanho.}
+{512}{}{Tá. 50/50. Qual é o próximo passo?}
+{513}{}{Eu disse 25/75? Eu quis dizer 50/50. A gente divide o lucro bem no meio. Sem problema nenhum.}
+{514}{}{Cai fora.}
+{520}{}{Sei, sei, eu sei, "Stuart Little." Minha mãe lia muito E.B. White. Agora, cê tem um nome?}
+{521}{}{Hmpf. Cê tem um nome?}
+{526}{}{Prazer em te conhecer, Stu. Não tenho tempo pra conversa agora. Te vejo depois.}
+{530}{}{E o que te faz pensar que eu já assisti a um circo, quanto mais fui escravizado por um?}
+{531}{}{Uh… bom, eu sei que muitos dos cidadãos de New Reno agem como se tivessem saído de um circo, e eu pensei…}
+{540}{}{VOCÊ pensou que, por eu ser uma pessoa de estatura baixa, a única carreira que eu conseguiria arrumar seria confinada à chamada 'lona grande'.}
+{541}{}{Uh… bom, agora…}
+{550}{}{Cê deu uma olhada RÁPIDA em mim e achou que podia deduzir a minha vida inteira. Nunca passou pela sua cabeça que uma pessoa da minha altura podia ter conseguido uma carreira em *Gerenciamento de Boxe.*}
+{551}{}{Desculpa, não quis ofender.}
+{560}{}{Por que eu ia me ofender? Só porque parece ser hábito de todo mundo nesse jogo fazer julgamentos instantâneos sobre outros NPCs baseados só na aparência física deles?}
+{561}{}{Bom, eu não diria INSTANTÂNEO…}
+{570}{}{Ora, eu fiz a mesma coisa com você, por exemplo.}
+{571}{}{Ah, é?}
+{580}{}{(Olha pra você com pena.) Mas cê percebe a TRAGÉDIA aqui? Eu reduzi você, por erro, a um estereótipo, uma caricatura, um modelo genérico de Fallout, ao invés de te ver como um personagem específico e único.}
+{581}{}{Uh, mas Stuart, eu SOU um modelo típico de herói. Aliás, eu sou o personagem jogável desse jogo.}
+{590}{}{Nem toda mulher se atrai por modelos de personagem masculino peitudo e musculoso demais. Cê ia se surpreender com quantas mulheres acham meu tamanho intrigantemente SEDUTOR.}
+{591}{}{E cê ia se surpreender com quantos homens também acham.}
+{600}{}{Eu observei seu físico ridiculamente musculoso demais, seu jeito de Mad Maxx aspirante, sua distribuição de pontos de personagem nada criativa e concluí que cê é um munchkin mini-maximizador.}
+{601}{}{Eu observei seus peitos pixelizados demais, seu rebolado ridículo quando anda, sua distribuição de pontos de personagem nada criativa e concluí que cê é uma mini-maximizadora aspirante a Laura Kroft… um "munchkin".}
+{602}{}{Eu…}
+{610}{}{Você não é nada mais que um típico 'modelo de herói masculino de RPG', se cê preferir, um dos MUITOS modelos assim que parece encher esse mundo às pencas.}
+{611}{}{Você não é nada mais que um típico 'modelo de heroína feminina de RPG', se cê preferir, um dos MUITOS modelos assim que parece encher esse mundo às pencas.}
+{612}{}{Bem…}

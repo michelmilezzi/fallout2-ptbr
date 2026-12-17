@@ -1,0 +1,206 @@
+{100}{}{Você vê um de dois homens muito parecidos entre si -- podiam ser gêmeos. Ambos são muito musculosos e têm sobrancelhas grossas e cerradas.}
+{101}{}{Você vê ou o Chuck ou o Buck Dunton, eles se parecem tanto que você não tem certeza de qual dos dois tá vendo agora.}
+{102}{}{Você vê um homem alto e muito musculoso, cujo rosto, sob as sobrancelhas grossas, tá sempre torcido num sorriso de valentão. Ele é a cara do irmão.}
+{110}{}{É melhor você dar o fora, ou eu e meu irmão vamos socar sua cabecinha até virar geleia.}
+{111}{}{Ei, calma. Eu tava só brincando. Desculpa mesmo. Não me bate, por favor. Aliás, eu queria perguntar uma coisa pra vocês dois.}
+{112}{}{Ah, desculpa, Sr. Dunton, senhor. Já tô indo.}
+{113}{}{Eu preciso de umas informações, e é melhor você me contar o que eu preciso saber.}
+{114}{}{Você e seu irmão? Tá com medo de me enfrentar sozinho? (Có, có, có)}
+{120}{}{Cai fora antes que a gente te esmague e transforme em carne seca.}
+{121}{}{Ei, desculpa mesmo. Não queria te chatear. Sou só um idiota. Volto depois, quando cês não estiverem tão enjoados de olhar pra mim.}
+{122}{}{Ah, tá, desculpa. Não me bate. Por favor.}
+{123}{}{Pelo menos não vou ter que olhar mais pras caras feias de vocês.}
+{130}{}{O que você quer saber da gente?}
+{131}{}{Acho que a gente não precisa te contar nada. Que diabos você quer, afinal?}
+{132}{}{Então, o que o bundão aí quer da gente, afinal?}
+{133}{}{Algum de vocês já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{134}{}{Eu gostaria de negociar.}
+{135}{}{Tem algum trabalho por aqui?}
+{136}{}{Ei, qual Dunton você é, afinal?}
+{137}{}{Vocês ouviram algo sobre mutilações de brahmin por aqui?}
+{138}{}{Acho que no fim das contas eu não preciso de nada. Adeus.}
+{140}{}{Cê passou dos limites. Acho melhor cê sair daqui antes que a gente te dê uma lição.}
+{141}{}{Desculpa, eu fiquei tão animado trabalhando com vocês dois. Já vou. Adeus.}
+{142}{}{Limite? Que limite? A ideia foi sua desde o início.}
+{143}{}{Vocês dois são muito covardes pra fazer o que precisava ser feito.}
+{150}{}{Bom, temos um bom estoque da nossa famosa Carne Seca Dunton. Gostosa e deliciosa - faz bem pra saúde também.}
+{151}{}{Uh, que ótimo.}
+{152}{}{Carne seca? Não parece ser o que eu preciso. Me fala de outra coisa.}
+{153}{}{Acho que no fim das contas eu não preciso negociar. Adeus.}
+{160}{}{Cê teve sua chance, amigão.}
+{161}{}{Acho que não tem trabalho pra você aqui.}
+{162}{}{Bom, tem uma coisa em que a gente podia usar uma ajudinha. ( Heh, heh, heh)}
+{163}{}{Que coisa é essa, Chuck?}
+{164}{}{Que coisa é essa, Buck?}
+{165}{}{Uh, que coisa é essa?}
+{166}{}{Ah, é. Bom, me fala de outra coisa então.}
+{167}{}{Ei, espera - eu realmente quero ajudar vocês. Me fala desse trabalho de novo.}
+{168}{}{Bom, acho que perdi a chance. Vou indo então. Adeus.}
+{169}{}{Certo. Tchau.}
+{170}{}{Seu saco de merda de gecko inútil! O que diabos cê tá fazendo na nossa frente outra vez?}
+{171}{}{Eu só queria pedir desculpa. Não foi minha intenção estragar tudo. Eu não sou tão bom em roubar gado quanto vocês dois. Além disso, preciso de uma coisa sua.}
+{172}{}{Bom, cê tem razão - eu podia ter feito um trabalho melhor. Acho que não sou um ladrão nato como vocês dois. Mas eu preciso de uma coisa.}
+{173}{}{Merda de gecko? Cê tá falando do que você come, ou do que você usa como cérebro?}
+{180}{}{De volta, hein? Bom, no que a gente pode ajudar, parceiro de negócios?}
+{181}{}{E aí, camarada. Que trabalho bom a gente fez com aquele idiota do Torr, hein? Deixa eu te dar sua parte.}
+{182}{}{Aquilo foi um baita negócio. Me avisa quando tiver outro trabalho desse tipo. Mas agora eu preciso de outra coisa.}
+{183}{}{Vim buscar minha parte, parceiros.}
+{184}{}{O que a gente fez me deixou com vergonha de mim mesmo. Enganar um idiota? Por que vocês, covardes, não pegam alguém que possa se defender, pra variar? Adeus.}
+{185}{}{Acho que não preciso de nada agora. Adeus.}
+{190}{}{Certo - aqui estão os $50 e um extra pra você também. Uns pedaços de Carne Seca da Dunton's. Valeu de novo, parceiro.}
+{191}{}{Valeu. Ei, tem mais uma coisa que eu quero saber.}
+{192}{}{Esse dinheiro vai me ajudar bastante. Mmm, (mordida) charque gostoso também. Valeu. Adeus.}
+{198}{}{Certo, é o seguinte. A gente precisa de ajuda pra, uh, libertar uns brahmins daquele idiota do Torr. Cê pode tentar convencer ele a soltar os brahmins, ou nocautear ele - só não machuca ele demais, senão vai dar rolo.}
+{199}{}{Agora eu lembrei. Valeu.}
+{200}{}{Encontra a gente na área de pastagem dos brahmins, logo a leste da cidade, às 18h de hoje.}
+{201}{}{Encontra a gente na área de pastagem dos brahmins, logo a leste da cidade, às 18h de amanhã.}
+{202}{}{Certo, eu cuido do Torr.}
+{203}{}{Certo, eu vou achar o Torr na área de pastagem e cuidar dele pra vocês.}
+{204}{}{Acho que no fim das contas eu não quero fazer isso.}
+{205}{}{Certo, eu vou tá lá. Adeus.}
+{206}{}{Enquanto isso, tem uma coisa que eu quero saber.}
+{207}{}{Adeus.}
+{208}{}{Eu sou o Chuck Dunton. O que cê é? Burro?}
+{209}{}{Eu sou o Buck Dunton. O que cê é? Burro?}
+{210}{}{Eu pareço especialmente feio? Eu sou o Chuck Dunton.}
+{211}{}{Eu pareço especialmente feio? Eu sou o Buck Dunton.}
+{212}{}{Cê é lento da cabeça? Eu sou o Chuck Dunton.}
+{213}{}{Cê é lento da cabeça? Eu sou o Buck Dunton.}
+{214}{}{Cê não consegue entender direito. Maldito tribal simplório. Eu sou o Chuck, seu idiota.}
+{215}{}{Cê não consegue entender direito. Maldito tribal simplório. Eu sou o Buck, seu idiota.}
+{216}{}{Eu sou a Sally Dunton Nariz Grande. Gostou do meu vestido? Eu sou o Chuck Dunton, seu tribal idiota.}
+{217}{}{Eu sou a Sally Dunton Nariz Grande. Gostou do meu vestido? Eu sou o Buck Dunton, seu tribal idiota.}
+{218}{}{Uh, tá bom. É, foi o que eu pensei. Desculpa.}
+{219}{}{Não se preocupe. Já entendi. Preciso de uma coisa sua, uh, Sr. Dunton.}
+{220}{}{É, tanto faz. Olha, só me diz o que eu preciso saber.}
+{221}{}{Bom, vocês dois são tão burros e feios pra caramba. Além do mais, eu tô cagando pra qual Dunton eu tô gritando. Adeus, seu babaca.}
+{222}{}{Uh, tá. Bom, me conta sobre o trabalho.}
+{230}{}{Um conselho de amigo - é melhor cê não falar nada pra ninguém. Porque se falar, isso vai deixar a gente muito bravo. Cê não vai querer nos ver bravos.}
+{231}{}{Desculpa, eu não vou contar pra ninguém. Eu prometo, Sr. Dunton, senhor. Adeus.}
+{232}{}{Não se preocupe, eu não vou contar pra ninguém. Agora me conta outra coisa.}
+{233}{}{Não quer me ver com raiva? Eu nem quero ver essas caras feias de vocês. Adeus.}
+{240}{}{Bom, foi um prazer fazer negócio com você. Heh, heh, heh. Precisa de mais alguma coisa?}
+{241}{}{Hmm... acho que esqueci de negociar uma coisa.}
+{242}{}{Sim, tenho.}
+{243}{}{Não, acho que é só isso por agora, Chuck.}
+{244}{}{Não, acho que é só isso por agora, Buck.}
+{250}{}{Ei, parceiro. Ainda tô contando com você pra hoje à noite. O que posso fazer por você?}
+{251}{}{Uh, eu reconsiderei. Acho que não quero te ajudar hoje à noite.}
+{252}{}{Pois é. Vou tá lá. Deixa eu te perguntar uma coisa, porém.}
+{253}{}{Pode crer que vou. Adeus.}
+{259}{}{Bom, se não é o nosso amigão de braços fortes.}
+{260}{}{Ei, aí. Como tá indo esse braço? Pronto pra ir de novo?}
+{261}{}{Ei, seu pirralho. O que cê tá fazendo no nosso bar? Precisa provar seu valor pros Dunton no braço de ferro comigo antes de deixar cê ficar. (ha ha ha)}
+{262}{}{Cê não parece tão duro assim. Que tal um braço de ferro comigo, Chuck Dunton, pelo direito de beber no nosso bar?}
+{263}{}{Cê não parece tão duro assim. Que tal um braço de ferro comigo, Buck Dunton, pelo direito de beber no nosso bar?}
+{264}{}{Ei, santinho. Cê tem que ganhar o direito de entrar no nosso bar. Tem que fazer um braço de ferro comigo, Chuck Dunton.}
+{265}{}{Ei, santinho. Cê tem que ganhar o direito de entrar no nosso bar. Tem que fazer um braço de ferro comigo, Buck Dunton.}
+{266}{}{Ei, parece que temos um concorrente aqui. Cê tem que fazer um braço de ferro comigo, Chuck Dunton, se quiser beber aqui.}
+{267}{}{Ei, parece que temos um concorrente aqui. Cê tem que fazer um braço de ferro comigo, Buck Dunton, se quiser beber aqui.}
+{268}{}{Vamos fazer um braço de ferro. Acho que é o único jeito de eu ter paz aqui.}
+{269}{}{Acho que não quero fazer queda de braço com você agora.}
+{270}{}{Não quero lutar agora. Só quero umas informações.}
+{271}{}{Uh, acho que entrei no bar errado. Adeus.}
+{280}{}{Você venceu essa vez. Ora, ora, um malandrinho, não é? Rápido como um gecko com o rabo em chamas. Bem, a primeira bebida é minha.}
+{281}{}{Obrigado. Talvez você possa me contar algo que eu quero saber.}
+{282}{}{Só tive sorte dessa vez. Obrigado.}
+{283}{}{Não preciso da sua cerveja, mas obrigado. Deixa eu te perguntar uma coisa, então.}
+{284}{}{Acho que não quero sua cerveja. Adeus.}
+{290}{}{Você tem sorte de eu não ter quebrado esse bracinho como um graveto seco. (Ríi, ríi, ríi) Bom, acho que ainda não tem desafio nenhum aqui na cidade.}
+{291}{}{Você já não levou apanha suficiente pra uma noite só?}
+{292}{}{Quero tentar de novo. Dessa vez eu te mostro.}
+{293}{}{Ai. tá, tá, já chega. Ei, deixa eu te perguntar uma coisa.}
+{294}{}{Pra mim já deu. Adeus.}
+{300}{}{Não quer fazer queda de braço com a gente? Quê, se acha bom demais pra encarar um dos irmãos Dunton?}
+{301}{}{Acho que você ia me machucar se eu fizesse queda de braço com você.}
+{302}{}{Talvez depois. Agora eu preciso de umas informações.}
+{303}{}{Nem seria disputa. Eu ia ganhar de qualquer jeito. Adeus.}
+{304}{}{Você parece fraquinho demais. Só faço queda de braço com homem de verdade. Cai fora, seu bostinha.}
+{310}{}{Procurando o quê? O mais perto que eu já cheguei do Jardim do Éden foi nos braços da linda Jenny, lá na casa de banhos da Ma. (ríi, ríi, ríi)}
+{311}{}{Uh, obrigado. Deixa eu te perguntar outra coisa, então.}
+{312}{}{Acho que é só isso que eu precisava saber por enquanto. Até mais.}
+{320}{}{Bem, ouvi dizer que tem uns (huk, huk) homens-inseto cortando brahmin pro leste daqui. Mas eu não acreditaria em tudo que ouço. (huk, huk, huk).}
+{321}{}{Ah, entendi; valeu. Tinha mais uma coisa que eu queria saber.}
+{322}{}{Acho que é só isso que eu precisava saber por enquanto. Até mais.}
+{330}{}{Olá. Veio trocar uns produtos pela nossa Carne Seca Dunton, Mundialmente Famosa?}
+{331}{}{E aí? Veio comprar carne seca ou o quê?}
+{332}{}{Isso parece ótimo. Eu gostaria de negociar.}
+{333}{}{Carne seca? Interessante. Me conta mais sobre isso.}
+{334}{}{Na verdade, eu tinha umas perguntas pra você.}
+{335}{}{Acho que não preciso de nada agora, valeu. Até mais.}
+{336}{}{Fiquei curioso sobre todos esses brahmin que vocês têm lá atrás. Não parece que todos têm a mesma marca.}
+{340}{}{Hã? Que diabos cê tá querendo dizer? Eles são todos nossos.}
+{341}{}{O que eu quero dizer é que alguns deles parecem ter uma marca diferente, que alguém remarcou meio sem jeito.}
+{342}{}{Ah, entendi. Heh-heh, devo ter me enganado. Vou indo então. Até mais.}
+{343}{}{Bem, acho que eu simplesmente não entendo muito de brahmin. Deve ser a coloração ou algo assim. Brahmin bonitos vocês têm aqui.}
+{350}{}{Bem, nossa carne seca é uma mistura incrível de onze ervas e temperos. Deixa eu te falar, é de lamber os dedos. Os animais também adoram. Eles vêm de todo lugar atrás de um pouco. Deve ser esse cheiro de podre.}
+{351}{}{Não tem nada igual. Em lugar nenhum. É único. E a maioria das pessoas fica feliz que seja assim.}
+{352}{}{É GENTE! Huk, huk, huk, só queria ver sua cara quando eu falasse isso. Ah, é só um pouco de gente. Huk, huk.}
+{353}{}{Não é como nada que a maioria das pessoas comeria. É diferente. Não melhor, só diferente.}
+{354}{}{Nenhuma crueldade contra animais envolvida aqui. É tudo carne achada. Às vezes demora um pouco pra achar, mas geralmente a gente se guia pelo fedor.}
+{355}{}{Depois de um longo dia no curral de brahmin, a gente pega umas raspas de bota escolhidas pra dar sabor.}
+{356}{}{Bom, a gente descobriu que um molho feito por nós mesmos, se cê entende o que eu quero dizer, dá aquele gostinho caseiro.}
+{357}{}{É feito com carne envelhecida por mais de seis meses e amaciada com as larvas de mosca-de-cavalo mais selecionadas.}
+{358}{}{Incrível. Parece que cê realmente come sua própria carne seca. Uh, quer dizer, quem não comeria? Nham-nham.}
+{359}{}{Sério? Fascinante. Me conta mais.}
+{360}{}{Acho que é tudo que eu precisava saber por agora. Adeus.}
+{361}{}{Se eu tivesse morrendo de fome, preferia cortar meu próprio braço e comer do que essa sua maldita carne seca.}
+{370}{}{Cê tá aqui porque mudou de ideia? Quer ajudar a salvar aqueles brahmin coitados do Torr?}
+{371}{}{Que diabos cê tá fazendo aqui? Veio nos ajudar ou não? A gente pode ter um trampo pra cê, se tiver interessado.}
+{372}{}{É, tô interessado. Me conta sobre esse trampo.}
+{373}{}{Acho que não quero nada com vocês dois. Adeus.}
+{374}{}{Achei que vi uma pilha de partes de inseto ali. Cês sabem o que é isso?}
+{380}{}{Que diabos cê quer? Esqueceu o que era pra tá fazendo?}
+{381}{}{Não. Eu lembro. Vou me ocupar com nosso plano.}
+{382}{}{Cê tá louco? Eles já sacaram a nossa. Vim avisar pra não seguir com isso. Aposto que tão nos vigiando agora mesmo.}
+{383}{}{Esqueci; cê pode repassar o plano pra mim de novo? Por favor.}
+{384}{}{Achei que vi uma pilha de partes de inseto ali. Cês sabem o que é isso?}
+{390}{}{Partes de inseto? Umm, err, ah, a gente não sabe nada de partes de inseto nenhuma. Do que cê tá falando?}
+{391}{}{Bom, eu vi uma pilha de partes de inseto que tinha tiras e fivelas, parecia que podiam ser vestidas como um traje. Tava tudo empilhado bem onde vocês dois estavam.}
+{392}{}{Uh, esquece isso. Adeus.}
+{400}{}{Escuta como é que é. Cê precisa ir buscar o Torr.}
+{401}{}{Beleza, eu faço isso.}
+{402}{}{Nem pensar; eu tô fora, Dunton. Adeus.}
+{403}{}{Cê tá louco? Eles já sacaram a nossa. Vim avisar pra não seguir com isso. Aposto que tão nos vigiando agora mesmo.}
+{404}{}{Quando o Torr aparecer, precisamos que cê}
+{405}{}{tire ele daqui por um tempo. Pode conversar com ele ou deixar ele inconsciente. Mas não mata ele, senão o povo vai ficar de orelha em pé. Enquanto isso, a gente pega o brahmin. Nos encontra na loja amanhã pra pegar sua recompensa.}
+{410}{}{Talvez cê tenha razão. (olhando em volta rapidamente) Não gosto da ideia de alguém me vigiando.}
+{411}{}{Cê deveria ser mais gentil com os da sua própria espécie. Agora vai pra casa.}
+{420}{}{Ninguém tá nos vigiando. A gente toma todo cuidado com isso. Cê é só um covarde, não é? Maldito medroso.}
+{421}{}{Desculpa, acho que fiquei nervoso. Não sou tão calmo sob pressão quanto vocês dois.}
+{422}{}{Desculpa, eu surtei. Vou voltar ao trabalho, então.}
+{423}{}{Nem pensar. Eu tô indo. Adeus.}
+{424}{}{Agora volta pro seu trabalho e se livra desse idiota do Torr!}
+{430}{}{Cê tá louco. Isso é só sobra de uns radscorpions que a gente matou. É, isso mesmo. É essa a história. A gente, uh, hmm, usa o veneno deles como um dos ingredientes secretos da nossa receita de carne seca.}
+{431}{}{Ah, claro. Vou acreditar nisso quando o sol nascer no oeste.}
+{432}{}{Bom, se cê diz. Pra mim já basta. Adeus.}
+{440}{}{É melhor cê ficar de boca fechada, se souber o que é bom pra você.}
+{441}{}{Ei, se calma. Eu só ia dizer que achei uma ideia genial. Nada disso, se acalma.}
+{442}{}{Desculpa. Vou fazer isso. Adeus.}
+{443}{}{É, bom, eu tô indo. Adeus.}
+{444}{}{É, acho que é melhor cê calar a boca de uma vez. Tô cansado de ouvir cê batendo esses beiços podres.}
+{449}{}{E aí, tribal.}
+{450}{}{Sou o Chuck Dunton.}
+{451}{}{Sou o Buck Dunton.}
+{452}{}{Cara feião.}
+{453}{}{Escolhido!}
+{460}{}{Feião, hã? Cê é tão burro quanto aquele idiota do Torr. Que bom, precisamos de um novo trouxa oficial na cidade. Já gastamos aquele Torr até acabar.}
+{461}{}{Gastar o Torr?}
+{470}{}{Escolhido, hã? Escolhido mais provável a levar um soco na boca. Sua mãe deixou cê cair de cabeça, ou cê já nasceu burro e feio desse jeito? Sai da minha frente.}
+{471}{}{Ook!}
+{472}{}{Escolhido!}
+{480}{}{Tá pronto pra ir? Então vamo, vem logo. Não temos a noite toda não. Tem trabalho pra fazer.}
+{481}{}{É, tô pronto. Vamo.}
+{482}{}{Tô pronto pra ensinar uma lição naquele idiota vaqueiro.}
+{483}{}{Acho que não quero fazer isso. Até mais.}
+{490}{}{Ei, espera só até a gente entrar; aí a gente conversa.}
+{500}{}{Cê luta, mas no final o irmão Dunton vence.}
+{510}{}{Cê consegue vencer o irmão Dunton depois de uma briga dura.}
+{520}{}{Tá.}
+{530}{}{Cai fora daqui. Alguns de nós tem trabalho pra fazer.}
+{531}{}{Ah, tá bom. Acho que vou seguir em frente então. Nossa, tem gente muito sensível. Tchau.}
+{532}{}{Torr pastoreia os Brahmins dele bem ao norte do Centro aqui.}
+{533}{}{Quando esse Torr idiota chegar aqui, é melhor cê se livrar dele.}
+{600}{}{Até o idiota do Torr tem mais miolo que cê, ladrão!}
+{601}{}{Pronto pra ir?}
+{700}{}{Cê arrebanhou os brahmins com sucesso.}

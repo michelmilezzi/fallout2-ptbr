@@ -1,0 +1,41 @@
+{100}{}{Você vê um ghoul. No momento, ele tá deitado embaixo do seu para-choque.}
+{101}{}{Você vê Lumpy. Você espera que ele vá ficar bem.}
+{102}{}{Você vê um ghoul que parece estar com bastante dor. Talvez se suas habilidades de direção fossem melhores, isso tivesse sido evitado.}
+{103}{}{Aaaah! Essa arde!}
+{104}{}{Ai! Meu sacro-ilíaco!}
+{105}{}{Alguém viu minha vesícula biliar?}
+{106}{}{Minha coluna! Minha coluna!}
+{107}{}{Já vou te encontrar, Elizabeth!}
+{108}{}{Socorro...}
+{109}{}{Alguém pode me ajudar? Não consigo ler direito o número da placa.}
+{110}{}{Ei, amigão!}
+{111}{}{Ei, moça!}
+{112}{}{O nome é Lumpy. Cê podia me ajudar aqui rapidinho?}
+{113}{}{Aiii. Cê tá bem, Lumpy?}
+{114}{}{Ai meu Deus! Você tá bem, Lumpy?}
+{115}{}{Ops...}
+{116}{}{Ah, tudo em paz. Fora umas fraturas expostas e um enfeite de capô enfiado uns bons palmos dentro da minha bunda, tô ótimo.}
+{117}{}{Ohh. Precisa de ajuda?}
+{118}{}{Que bom. Tchauzinho.}
+{119}{}{Tá bom, relaxa. Precisa que eu te ajude?}
+{120}{}{Graças a Deus. Achei que cê tava numa enrascada de verdade. Bom, até mais.}
+{121}{}{[Lumpy olha pra você em silêncio. Ele pisca. Pisca de novo.]}
+{122}{}{Uhhh... pergunta idiota. Sim?}
+{123}{}{Vou considerar isso um sim.}
+{124}{}{Cê tá certo, é sim! Mal consigo me mexer! Mas presta atenção, eu não tô reclamando. Já levei pancada pior. Isso aqui não é nada comparado com aquela confusão de anos atrás com o caminhão de Cola lá pro sul. Cê devia ter visto, garoto! Tampinhas pra todo lado!}
+{125}{}{Aaahhh. Engrassado!}
+{126}{}{Uau! Imagina alguém topando com isso no deserto! Ia ficar rico!}
+{127}{}{Pode apostar. Arrgh! Ai! Detesto estragar essa conversa cintilante, mas se cê pudesse me tirar debaixo desse parachoque, eu ia agradecer.}
+{128}{}{Certeza?}
+{129}{}{Cê tem certeza? Talvez não devesse se mexer.}
+{130}{}{Ahh, não esquenta. Tudo volta pro lugar em algum momento.}
+{131}{}{Tá. Se preppara!}
+{132}{}{Certo. Se prepare!}
+{133}{}{Aí, ops! Onde diabos cê aprendeu a dirigir?}
+{134}{}{Sozinnho.}
+{135}{}{Bom, na verdade eu sou autodidata.}
+{136}{}{Dá pra notar. Acredite.}
+{137}{}{Ah. Cê tá bem?}
+{138}{}{Ah... bem, eu... hmmmm. Cê... cê tá bem?}
+{139}{}{Eu falei pra eles. 'Precisamos de placas de trânsito', eu disse. Mas será que ouviram? Nããão... vamo lá não escutar o velho Lumpy!}
+{200}{}{Ah, merda!}

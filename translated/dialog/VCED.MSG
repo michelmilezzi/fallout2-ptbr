@@ -1,0 +1,67 @@
+{100}{}{Você vê um homem com dentes faltando, numa camisa azul suja. Ele tem um cheiro forte de brahmin.}
+{101}{}{Você vê Ed, o Negociante de Brahmin.}
+{102}{}{Maldito brahmin. Mugindo aqui, mugindo ali.}
+{103}{}{Juro que ouvi um desses brahmin falar. "Muuu, eu digo", ou coisa assim.}
+{104}{}{Tem sido uma temporada fraca pra vender brahmin.}
+{105}{}{Não faço ideia de onde vem toda essa bosta de brahmin. Só parece aparecer do nada.}
+{106}{}{Bem, olá aí, estranho. Sou Ed, o negociante de brahmin local. Posso ajudar em algo?}
+{107}{}{Bom te ver de novo. O que posso fazer por você?}
+{108}{}{Cê conhece um comerciante chamado Vic? Ele disse que comprou esse cantil de água do Vault com você.}
+{109}{}{Cê conhece um comerciante chamado Vic?}
+{110}{}{Meu amigo Vic aqui disse que comprou um cantil de água com você.}
+{111}{}{Alguma sorte lembrando de onde cê tirou esse cantil de água?}
+{112}{}{Tô procurando o Vault.}
+{113}{}{Pode me falar sobre a Cidade do Vault?}
+{114}{}{O que cê faz por aqui?}
+{115}{}{Tchau.}
+{116}{}{Vic?}
+{117}{}{Ele vendeu um cantil pra você? Um com "13" escrito nele?}
+{118}{}{Deixa pra lá. Eu preciso ir.}
+{119}{}{Você tem ele aí? Talvez isso ajude a acender minha memória.}
+{120}{}{Deixa pra lá então. Eu tinha mais umas perguntas pra você...}
+{121}{}{Vou ver se consigo desenterrar isso. Já volto.}
+{122}{}{Ah, é, é... eu lembro. Já faz tempo, Vic. Um cantil d'água, hã? O que tem ele?}
+{123}{}{Ah, é, é... cara gordo, né? Colete de couro? Meio careca? Eu lembro dele. O que tem ele?}
+{124}{}{Pode me dizer de onde veio o cantil?}
+{125}{}{Ele disse que vendeu um cantil d'água pra você?}
+{126}{}{Só queria saber se cê conhecia ele. Valeu.}
+{127}{}{Sabe, não lembro direito... Eu tinha um monte deles por um bom tempo. Acho que peguei numa das minhas viagens com brahmin. Não precisei muito deles depois que me estabeleci.}
+{128}{}{Viagens com brahmin?}
+{129}{}{Ah. Bom, valeu assim mesmo.}
+{130}{}{Quando eu era bem mais novo, eu conduzia brahmin pelo 'Grande Círculo'... Broken Hills, New Reno, Redding, a Toca, Modoc, e depois de volta pra cá. Ficou perigoso demais depois de um tempo, então me estabeleci aqui.}
+{131}{}{Onde ficam esses lugares?}
+{132}{}{Entendi. Bom, valeu pela informação.}
+{133}{}{Deixa eu marcar no seu mapa. Olha, Broken Hills fica ao sul... segue a oeste pela trilha a partir de lá, e cê chega em Reno. A noroeste de Reno fica Redding, depois é ao norte até a Toca, a leste até Modoc, e depois a leste até aqui, a Cidade do Vault.}
+{134}{}{Tem ideia de qual desses lugares cê pegou o cantil?}
+{135}{}{Valeu pela informação.}
+{136}{}{Foi mal, não lembro direito. Já faz tempo. Por que cê quer saber?}
+{137}{}{Tô procurando o Vault de onde veio o cantil.}
+{138}{}{Valeu pela informação.}
+{139}{}{Bom, caramba, se é um Vault que cê tá procurando, tem um dentro dos muros da Cidade do Vault.}
+{140}{}{O Vault 13 fica dentro da cidade?}
+{141}{}{Valeu pela informação.}
+{142}{}{Bom, agora, não sei se é exatamente o "13", mas tem um Vault. Se não for o que cê tá procurando, o computador central do vault deve saber onde ficam os outros. Eles catalogaram quase tudo lá dentro.}
+{143}{}{Eu tinha outras perguntas...}
+{144}{}{Valeu pela informação.}
+{145}{}{Fala. O que cê queria saber?}
+{146}{}{Cê conhece um comerciante chamado Vic? Ele disse que comprou esse cantil de água do Vault com você.}
+{147}{}{Cê conhece um comerciante chamado Vic?}
+{148}{}{Meu amigo Vic aqui disse que comprou um cantil de água com você.}
+{149}{}{Alguma sorte lembrando de onde cê tirou esse cantil de água?}
+{150}{}{Tô procurando o Vault.}
+{151}{}{Pode me falar sobre a Cidade do Vault?}
+{152}{}{O que cê faz por aqui?}
+{153}{}{Tchau.}
+{154}{}{Bom... tem aquele Vault dentro da parte principal da cidade. Já foi conferir? Pode ser o que cê tá procurando.}
+{155}{}{Bom... tem um Vault dentro da parte principal da cidade. É isso que cê tá procurando?}
+{156}{}{Talvez. Eu tinha mais umas perguntas...}
+{157}{}{Pode ser. Valeu pela informação.}
+{158}{}{Lugar tranquilo... se cê aguentar os Cidadãos. Eu não concordo com algumas ideias deles, mas ei, eu ganho a vida bem aqui.}
+{159}{}{Eu tinha outras perguntas...}
+{160}{}{Entendi. Obrigado pela informação. Adeus.}
+{161}{}{Eu vendo brahmin pra quem precisa. Me ajuda a pagar o aluguel desse lugar.}
+{162}{}{Eu tinha outras perguntas...}
+{163}{}{Entendi. Obrigado pela informação. Adeus.}
+{164}{}{Eu tenho brahmin mais esperto que você. Anda logo.}
+{165}{}{Parece ser o lugar do Ed. Foi dele que comprei aquele cantil.}
+{166}{}{Você descobriu a origem do cantil de água.}

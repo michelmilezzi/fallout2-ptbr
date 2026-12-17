@@ -1,0 +1,50 @@
+{100}{}{Você vê um Cidadão com um macacão azul brilhante. Parece o traje do Morador do Vault, mas não tem número nas costas.}
+{101}{}{Você vê a Oficial de Subamenidades Darrow.}
+{102}{}{Você vê um Cidadão com um macacão azul brilhante. Parece o traje do Morador do Vault, mas não tem número nas costas.}
+{103}{}{::aplaude::}
+{104}{}{É o herói! Olha!}
+{105}{}{Minha nossa! É o herói, aqui, na Cidade do Vault!}
+{106}{}{Bom dia, Capitão.}
+{107}{}{Que a Cidade do Vault prevaleça, Capitão.}
+{108}{}{Bom dia, Cidadão.}
+{109}{}{Cidade do Vault prevalece, Cidadão.}
+{110}{}{Um mutante! Guardas! Guardas!}
+{111}{}{Um ghoul! Guardas! Guardas!}
+{112}{}{Preciso ver sobre encomendar mais ferramentas de Redding.}
+{113}{}{Tá meio parado hoje.}
+{114}{}{Será que o Randal já terminou aquela lista de envio?}
+{115}{}{Parece que acabei de dar uma lista de estoque pro Randal ontem.}
+{116}{}{Pelo menos esse trampo é melhor que trabalhar no Escritório de Listas.}
+{117}{}{Os servos ficam gastando a maioria das ferramentas. Bem que eles podiam cuidar melhor delas...}
+{118}{}{Bem que eu podia tirar umas férias.}
+{119}{}{O Escritório de Subamenidades tá fechado por hoje... volte de manhã.}
+{120}{}{Agora tô fazendo inventário. Volte quando abrirmos de manhã.}
+{121}{}{Tamo fechado. Se precisa mesmo de algo, tenta a loja geral lá fora.}
+{122}{}{Posso ajudar em algo, Capitão?}
+{123}{}{Posso ajudar em algo, Cidadão?}
+{124}{}{Desculpe, posso ajudar com alguma coisa?}
+{125}{}{Alguma coisa? Dudu-dudu-duuuu}
+{126}{}{Se arrastar embora}
+{127}{}{Que lugar é esse?}
+{128}{}{Posso ver o que você tem em estoque?}
+{129}{}{Nada hoje, obrigado.}
+{130}{}{Espera aqui um instante, tá? Vou trazer alguém pra te acompanhar até a saída.}
+{131}{}{EU NÃO EU NÃO VOU}
+{132}{}{Ta-ta-bom}
+{133}{}{Ah, só pra você saber, tem uma loja geral no Pátio lá fora. Talvez queira comprar lá... ouvi dizer que a seleção dele é quase tão boa quanto a nossa.}
+{134}{}{Uh, valeu.}
+{135}{}{Eu compro onde eu quiser, entendeu?}
+{136}{}{Valeu por aparecer. Cidade do Vault prevalece, Cidadão.}
+{137}{}{Valeu por aparecer. Cidade do Vault prevalece, Capitão.}
+{138}{}{Cidade do Vault prevalece, Cidadão.}
+{139}{}{Bom dia, Cidadão.}
+{140}{}{Escritório de Sub-Comodidades A. Eu cuido das necessidades gerais de suprimento, tipo ferramentas e equipamento de reparo. O nome é Darrow... Oficial de Sub-Comodidades Darrow. Precisa de alguma coisa?}
+{141}{}{Aqui é o Escritório de Sub-Comodidades A... a gente cuida de ferramentas e equipamento de reparo pra cidade. Cê tem certeza que era esse o lugar que tava procurando?}
+{142}{}{Posso ver o que você tem em estoque?}
+{143}{}{Sim, é esse o lugar. Posso ver o que você tem em estoque?}
+{144}{}{Nada hoje, obrigado.}
+{145}{}{Acho que não. Adeus.}
+{146}{}{Ei! Fica longe daí!}
+{147}{}{Foi essa! Cê tá fora daqui!}
+{148}{}{Obrigado.}
+{149}{}{[continuar]}

@@ -1,0 +1,103 @@
+{100}{}{Você vê uma mulher robusta e de meia-idade coberta de poeira de pedra.}
+{101}{}{Você vê Marge LeBarge, proprietária da Mina Kokoweef.}
+{102}{}{Você vê uma mulher forte e resistente, com um ar de autoridade.}
+{103}{}{Desculpa, não tenho tempo pra casos de caridade agora.}
+{104}{}{Volta quando essa ferida na cabeça sarar.}
+{105}{}{Tô surpresa que cê consegue andar e falar ao mesmo tempo.}
+{106}{}{Parece que seu cinto não passa por todos os passadores.}
+{107}{}{Cê só tá faltando uns palhaços pra completar o circo, né?}
+{108}{}{Cê não é exatamente minha pessoa favorita agora.}
+{109}{}{Ei, obrigada por conseguir aquele chip de escavadeira. As coisas tão indo bem melhor pra Mina Kokoweef agora.}
+{110}{}{Eu te dou $1.000 por esse chip de escavadeira.}
+{111}{}{Teve sorte em conseguir aquele chip de escavadeira?}
+{112}{}{É, bom, desculpa por isso. Mas não dá pra agradar todo mundo o tempo todo.}
+{113}{}{Sempre fico feliz de pegar um trabalho que paga tão bem. Deixa eu te perguntar outra coisa.}
+{114}{}{Como cê sabia que eu tinha o chip de escavadeira comigo?}
+{115}{}{Quanto isso vale pra você?}
+{116}{}{Se eu tivesse, cê seria um dos primeiros a saber.}
+{117}{}{Acho que vou seguir meu caminho agora. Adeus.}
+{118}{}{Ei, obrigada por acabar com aquela briga. De vez em quando meus mineiros se descontrolam um pouco, mas são gente boa quando não tão chapados de Jet.}
+{119}{}{Obrigada por colocar aqueles baderneiros da Morningstar na cadeia. É lá que eles pertencem. Como posso te ajudar?}
+{120}{}{Não acredito que você prendeu algum dos meus rapazes. Tenho certeza que aqueles desgraçados do Morningstar começaram a briga. Agora, o que você quer?}
+{121}{}{Eu bem que gostaria que você não tivesse prendido meus mineiros assim. Só prender aqueles arruaceiros do Morningstar já teria mantido a paz na cidade. O que você quer?}
+{122}{}{Você sabe mesmo como resolver as coisas na porrada, hein? Ninguém precisava morrer por causa de uma briga de bar. Afinal, o que diabos você quer de mim?}
+{123}{}{Quem é você?}
+{124}{}{Eu queria te perguntar uma coisa.}
+{125}{}{Eu só tava passando por aqui. Acho que vou continuar andando. Até mais.}
+{126}{}{Olá. Eu sou a Marge. Marge LeBarge, e eu cuido dessa mina.}
+{127}{}{No que a Marge pode te ajudar?}
+{128}{}{O que vocês extraem aqui?}
+{129}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{130}{}{Você é nativa de Redding?}
+{131}{}{Sabe de algum emprego ou de mais alguma coisa acontecendo por aqui?}
+{132}{}{Eu só tava dando uma olhada por aí. Até mais.}
+{133}{}{Ouro, claro. A gente extrai bem aqui na Kokoweef, e depois manda pra Cidade do Vault, New Reno e pra New California Republic.}
+{134}{}{Vocês mandam pra todo lugar?}
+{135}{}{Por que vocês chamaram a mina de Kokoweef?}
+{136}{}{Deixa eu te perguntar outra coisa.}
+{137}{}{Entendi. Valeu. É tudo que eu preciso saber por enquanto. Até mais.}
+{138}{}{Com certeza. Todo mundo gosta de ouro. Cê devia falar com o mestre da caravana, James Hoffy, se tiver curioso mesmo sobre isso.}
+{139}{}{Deixa eu te perguntar outra coisa.}
+{140}{}{Obrigado, vou fazer isso. Adeus.}
+{141}{}{Um Garden of Eden Creation Kit, é? Parece bem impressionante. Se eu tivesse uma coisa dessas, cê não me acharia cavando terra pra sobreviver, não é mesmo?}
+{142}{}{Acho que não. Deixa eu te perguntar outra coisa.}
+{143}{}{Só quis perguntar. Adeus.}
+{144}{}{Claro que não. Eu nasci lá no norte. Bem na beira de um lago. Lago LeBarge, se chamava.}
+{145}{}{Nunca ouvi falar disso. Deixa eu te perguntar outra coisa.}
+{146}{}{Parece legal. Talvez eu vá procurar esse lugar. Adeus por agora.}
+{147}{}{Só uns rumores, nada mais.}
+{148}{}{Bom, sempre tem rumores... mas eu tenho um serviço que precisa ser feito.}
+{149}{}{Eu volto nisso depois. Deixa eu te perguntar outra coisa primeiro, porém.}
+{150}{}{Me conta sobre os rumores.}
+{151}{}{O que é isso?}
+{152}{}{Aposto que sim. Desculpa, mas tô muito ocupado agora. Adeus.}
+{153}{}{Eu tenho uma máquina escavadeira enorme lá na minha mina. O problema é que o chip de controle dela não funciona mais. Eu preciso de um novo se eu quiser expandir minhas operações.}
+{154}{}{Interessante, mas onde eu entro nessa?}
+{155}{}{A Great Wanamingo Mine, bem a oeste da cidade, deve ter uma máquina escavadeira igual. Ela tá abandonada há um bom tempo, então imagino que o chip da máquina de lá ainda funcione.}
+{156}{}{Parece bem fácil. Como é que cê ainda não fez isso?}
+{157}{}{Não é tão fácil assim. Veja bem, a Great Wanamingo Mine é mal-assombrada. As pessoas vão lá e não voltam. Esse é o grande motivo pra ela ter sido fechada. Já foi um lugar de gente importante. Mas não é mais.}
+{158}{}{Então, cê quer que eu tire o chip da máquina escavadeira dessa mina. Quanto isso vale pra você?}
+{159}{}{Eu te dou $1.000 por esse chip. O McGrew lá do Morningstar provavelmente te daria o mesmo, mas ele é chapa daqueles malditos capangas de New Reno. Eu não suporto esses bastardos violentos. Então deixa eu te dar o dinheiro, tá bem?}
+{160}{}{Vamos ver. Uma coisa, porém... isso é muita grana. Essa mina deve ser bem perigosa.}
+{161}{}{Bom, não é fácil, querida. Mas você parece ser alguém que sabe se cuidar. De qualquer forma, cê me traz o chip e leva o dinheiro. Interessada?}
+{162}{}{É, tô interessado. Pode me contar nessa.}
+{163}{}{Bom, vou pensar. Até mais.}
+{164}{}{Ótimo. Quanto mais rápido cê voltar com o chip do escavador, melhor.}
+{165}{}{Vou ver o que posso fazer. Antes, deixa eu te perguntar outra coisa.}
+{166}{}{Certo, te vejo por aí. Adeus.}
+{167}{}{Bom, sempre tem os rumores de sempre sobre Redding sendo tomada, ou sobre Wanamingos saindo do cemitério de noite. Aliás, até tem gente que jura ter visto uma espécie de máquina voadora passando por cima há alguns meses.}
+{168}{}{O que mais você tava curioso pra saber?}
+{169}{}{O que cê ouviu sobre uma tomada?}
+{170}{}{O que é um Wanamingo?}
+{171}{}{Uma máquina voadora?}
+{172}{}{Acho que o povo fala das mesmas coisas em todo lugar. Me conta outra coisa.}
+{173}{}{Eu adoraria ficar ouvindo mas preciso ir. Adeus.}
+{174}{}{Bom, o povo sempre fala que a Cidade do Vault quer tomar conta pra pegar nosso ouro. Ou que uma das famílias de New Reno quer viciar todo mundo na droga deles pra assumir o controle. Ou até que a NCR quer nos anexar. Te digo uma coisa, a NCR é nossa melhor aposta - mas eles só tão de olho no nosso ouro. Redding ainda é independente, até agora.}
+{175}{}{E os outros rumores?}
+{176}{}{Acho que é tudo que eu precisava saber por agora. Adeus.}
+{177}{}{Um Wanamingo é a criatura mais teimosa e ruim que existe. Alto como dois homens, mais forte que um brahmin touro, e com ventosas em vez de braço. Nem arma machuca esses bichos. Diz a lenda que os índios os invocaram pra se vingar do homem branco por causa da guerra. Eu, pessoalmente, não dou muita fé nisso.}
+{178}{}{E os outros rumores?}
+{179}{}{Acho que é tudo que eu precisava saber por agora. Adeus.}
+{180}{}{Ah, sim. Bem, alguns dos meus mineiros também tavam meio doidões - chapados, se cê me entende - um tempo atrás. Juraram de pé junto que viram uma nave passar voando, indo pro sudoeste.}
+{181}{}{E os outros rumores?}
+{182}{}{Acho que é tudo que eu precisava saber por agora. Adeus.}
+{183}{}{Bem, o Dan e os garotos da Morningstar tão do lado daqueles chatos da NCR. Acho que Redding vai fazer parte da New California Republic mais cedo ou mais tarde.}
+{184}{}{Isso não é problema meu. Me fala sobre outra coisa.}
+{185}{}{Ah, tá bom. Adeus.}
+{186}{}{Numa cidade desse tamanho, todo mundo sabe mais do que queria sobre todo mundo. Então, e aí?}
+{187}{}{Quanto cê ia me dar por isso?}
+{188}{}{$1.000. Aqui, agora mesmo. Quer ou não?}
+{189}{}{Certo, eu aceito. Aqui está o chip.}
+{190}{}{Acho que não quero vender agora.}
+{191}{}{Pensa que vai conseguir uma oferta melhor? Pensa de novo, parceiro. Não acho que cê vai achar coisa melhor. Mas o tempo é seu.}
+{192}{}{Tá bom, eu vendo pra você. Aqui está o chip.}
+{193}{}{Acho que ainda quero dar uma olhada por aí. Adeus.}
+{194}{}{Cê fez a escolha certa. Obrigado. Vou cuidar disso agora pra colocar essa escavadeira pra funcionar.}
+{195}{}{Ótimo. Ei, deixa eu te perguntar outra coisa primeiro, então.}
+{196}{}{Obrigado pela grana. Adeus.}
+{197}{}{É? Ah, obrigado. Tô ficando todo emocionado por dentro. O que cê quer?}
+{198}{}{Quero te perguntar uma coisa.}
+{199}{}{Nada. Só tô olhando por aí. Adeus.}
+{200}{}{Por que não? Na verdade, eu nem sei de onde veio esse nome. Acho que sempre foi chamado assim. Até antes de eu chegar aqui. Tem um som meio romântico, não tem? Ko-ko-uíf. É, ainda gosto de como isso soa.}
+{201}{}{Uh, é. Certo. Uh, o que cê disse que cês minam aqui?}
+{202}{}{Uh huh. Bom, eu vou indo agora. Tchau.}

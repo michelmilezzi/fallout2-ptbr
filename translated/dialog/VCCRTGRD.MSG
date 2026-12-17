@@ -1,0 +1,14 @@
+{100}{}{Você vê um guarda com cara de bravo.}
+{101}{}{Você vê um guarda da Cidade do Vault com cara de mau.}
+{102}{}{Vá cuidar da sua vida.}
+{103}{}{Acho que já tá na hora de você ir embora.}
+{104}{}{Não gosto da sua cara.}
+{105}{}{Se cuida.}
+{106}{}{Olá, Cidadão.}
+{107}{}{Bom te ver, Cidadão.}
+{108}{}{Dia cheio, Cidadão?}
+{109}{}{Depois de você, Cidadão.}
+{110}{}{Olá, viajante.}
+{111}{}{Vá cuidar da sua vida, Forasteiro.}
+{112}{}{Proibido ficar rondando.}
+{113}{}{Fala com o Wallace se cê tá querendo entrar na Cidade.}

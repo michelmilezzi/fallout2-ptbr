@@ -1,0 +1,15 @@
+# 1.  DISPLAY (WTG)
+{100}{}{Você vê uma grande cuba de fermentação de álcool. Ela está emitindo um zumbido baixo.}
+{110}{}{Você vê uma grande cuba de fermentação de álcool. Flutuando dentro está a cauda de radscorpion.}
+{120}{}{Você vê uma grande cuba de fermentação de álcool. Está quebrada, e o dano parece irreparável.}
+{130}{}{A cuba range até parar. Parece irreparável.}
+{140}{}{Você a deixa cair na cuba, e observa ela afundar até o fundo, veneno escorrendo da glândula.}
+{150}{}{Parece irreparável.}
+{200}{}{You have destroyed family Wright's stills.}
+{250}{}{Hmmmmmmmm}
+{251}{}{Thmmmmmmm}
+{200}{}{::Clac-clique::}
+{201}{}{::Klunk::}
+{202}{}{::Whirrrr-klunk::}
+{203}{}{::Kerrrrr-chunk::}
+{204}{}{::Kzzztttt::}

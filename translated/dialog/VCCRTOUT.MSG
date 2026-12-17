@@ -1,0 +1,21 @@
+{100}{}{Você vê um dos moradores maltrapilhos do Pátio.}
+{101}{}{A vida não parece muito próspera pra essa pessoa.}
+{102}{}{É, tá olhando o quê?}
+{103}{}{Belo dia... pra alguém.}
+{104}{}{Eu não ficaria por aqui se fosse você.}
+{105}{}{Queria poder entrar na cidade.}
+{106}{}{Cadê aquela moeda que eu tinha...?}
+{107}{}{Belas roupas.}
+{108}{}{Lugar legal... se cê aguentar a lei.}
+{109}{}{Pelo menos não tô no ermo...}
+{110}{}{Continua andando.}
+{111}{}{O dinheiro tá acabando...}
+{112}{}{Cai fora daqui, ouviu?}
+{113}{}{Sai da minha frente.}
+{114}{}{Cê é tão ruim quanto eles.}
+{115}{}{Pra trás.}
+{116}{}{Continua andando.}
+{117}{}{Fica na sua.}
+{118}{}{Não precisamos do seu tipo por aqui.}
+{119}{}{O portão é bem ali. Some da vista.}
+{120}{}{Lixo do deserto...}

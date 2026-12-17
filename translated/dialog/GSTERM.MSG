@@ -1,0 +1,217 @@
+{100}{}{Você vê um terminal funcional.}
+{101}{}{Você vê o terminal de controle do Robô de Manutenção e Reparo do Reator}
+{102}{}{Você vê um terminal. Parece estar funcional.}
+{110}{}{Olá. Bem-vindo à estação 3 do RMR&RCT.}
+{111}{}{RMRRCT?}
+{112}{}{Função?}
+{113}{}{Ação:}
+{114}{}{Inicializar:}
+{115}{}{Sair.}
+{120}{}{Terminal de Controle do Robô de Manutenção e Reparo do Reator, Estação #3.}
+{121}{}{Função?}
+{122}{}{Um robô, hein? Deixa eu ver o que consigo descobrir sobre isso.}
+{123}{}{Sair.}
+{130}{}{Esse terminal foi projetado pra coordenar e comandar um Robô de Manutenção e Reparo do Reator.}
+{131}{}{RMRRCT?}
+{132}{}{Um robô, hein? Deixa eu ver o que consigo descobrir sobre isso.}
+{133}{}{Sair.}
+{140}{}{Esse terminal é usado pra inserir dados de comando pra unidade robótica de manutenção e reparo designada ao Reator #5 da Poseidon Oil. Esse terminal também dá acesso à PoseidoNet.}
+{141}{}{Um robô? Deixa eu ver o que consigo descobrir sobre isso.}
+{142}{}{Algum tipo de rede, hein? Será que consigo acessar isso.}
+{143}{}{Sair.}
+{150}{}{Fl>)$#_~)u-*+$#\)_+@#$%-0? %#$ (dkhdsdsklfjsd? Iniciando Win21, Aguarde…. Comando do Pear OS não reconhecido. Iniciando Apagamento de HDD do DOD.}
+{151}{}{Hmmm. Ook?}
+{152}{}{Afjasdfaa kljkljl;jljljj?}
+{160}{}{Robô de Manutenção do Reator pronto para sequência de inicialização/partida. Código de Acesso Funcional?:}
+{161}{}{Função?}
+{162}{}{Ação?}
+{163}{}{35C76863}
+{164}{}{A1546761}
+{165}{}{5B576005}
+{166}{}{Sair.}
+{170}{}{Código de Acesso Funcional Inicial aceito. Digite o Código de Acesso Funcional Secundário.}
+{171}{}{Reiniciar.}
+{172}{}{Função?}
+{173}{}{Ação?}
+{174}{}{35C76863}
+{175}{}{A1546761}
+{176}{}{5B576005}
+{177}{}{Sair.}
+{180}{}{Código de Acesso Funcional Secundário aceito. Digite o Código de Acesso Funcional Terciário.}
+{181}{}{Reiniciar.}
+{182}{}{Função?}
+{183}{}{Ação?}
+{184}{}{35C76863}
+{185}{}{A1546761}
+{186}{}{5B576005}
+{187}{}{Sair.}
+{190}{}{Código de Acesso Funcional Terciário Aceito. Unidade RM&RR aquecendo… Unidade pronta pro serviço. Procedimento de Serviço?:}
+{191}{}{Unidade RM&RR pronta pro serviço. Procedimento de Serviço?:}
+{192}{}{Iniciar Sequência de Manutenção Geral.}
+{193}{}{Iniciar Sequência de Manutenção do Refrigerante.}
+{194}{}{Iniciar Sequência de Limpeza.}
+{195}{}{Iniciar Sequência de Reparo.}
+{196}{}{Permanecer em Estado de Prontidão e Sair.}
+{200}{}{Esse Procedimento de Serviço não está mais na memória. Carregar procedimento de serviço atual?}
+{201}{}{Carregar procedimento de serviço atual.}
+{202}{}{Voltar.}
+{203}{}{Sair.}
+{210}{}{Buscando…Atualização do Procedimento de Serviço não disponível localmente.}
+{211}{}{Voltar.}
+{212}{}{Download.}
+{213}{}{Sair.}
+{220}{}{Uplink com PosiedoNet central iniciado. Digite a Sequência de Código de Acesso de Segurança Primário: 70Y644, 008Z21, 9X7299, A46123.}
+{221}{}{70Y644}
+{222}{}{008Z21}
+{223}{}{9X7299}
+{224}{}{A46123}
+{225}{}{Sair.}
+{230}{}{Sequência de Manutenção de Refrigerante iniciada. Preparando pra mover até a Válvula Principal de Refrigerante.}
+{231}{}{Isso foi bem mais fácil do que eu pensei que ia ser.}
+{232}{}{Sair.}
+{240}{}{Serviço de Reparo iniciado. Procurando… Regulador Magnetosférico Hidroelétrico necessário. Preparando pra mover até a Válvula Principal de Refrigerante pra troca da peça. Coloque a peça na bandeja de transferência abaixo do terminal.}
+{241}{}{Ah, acho que é essa coisa aqui.}
+{242}{}{Acho que eu não tenho a peça que ele precisa.}
+{243}{}{Sair.}
+{250}{}{Este Terminal Foi Fechado Por Motivos de Segurança. Por favor, informe ao Supervisor da PoseidoNet.}
+{251}{}{Hmm, parece que eu não vou conseguir nada disso aqui.}
+{252}{}{Hmm, será que isso tem um reset local? Tem um sim. Deixa eu tentar.}
+{300}{}{Código de Acesso de Segurança Incorreto.}
+{301}{}{Código de Acesso de Segurança Incorreto. Acesso Negado. Por favor, digite o código correto. Mais duas tentativas permitidas.}
+{302}{}{Código de Acesso de Segurança Incorreto. Acesso Negado. Mais uma tentativa permitida.}
+{303}{}{Código de Acesso de Segurança Incorreto. Acesso Negado. Procedimentos de Segurança Internos Ativados.}
+{304}{}{Ops.}
+{305}{}{É melhor eu ter mais cuidado.}
+{306}{}{É melhor eu não errar dessa vez.}
+{307}{}{Isso não parece bom.}
+{308}{}{Sair.}
+{310}{}{Insira a Sequência Secundária de Código de Acesso de Segurança: 70Y644, 008Z21, 9X7299, A46123.}
+{311}{}{70Y644}
+{312}{}{008Z21}
+{313}{}{9X7299}
+{314}{}{A46123}
+{315}{}{Sair.}
+{320}{}{Insira a Sequência Terciária de Código de Acesso de Segurança: 70Y644, 008Z21, 9X7299, A46123.}
+{321}{}{70Y644}
+{322}{}{008Z21}
+{323}{}{9X7299}
+{324}{}{A46123}
+{325}{}{Sair.}
+{330}{}{Sequência de Código de Acesso de Segurança Aceita. Bem-vindo à PoseidoNet:}
+{331}{}{Baixar Rotinas do Robô de Manutenção}
+{332}{}{Listar outras estações}
+{333}{}{Sair.}
+{340}{}{Procurando…. Rotinas do Robô de Manutenção não encontradas.}
+{341}{}{Hmm, acho que não tão aqui.}
+{342}{}{Lista de estações.}
+{343}{}{Sair.}
+{350}{}{Procurando Comlinks…Procurando… Iron Mountain…Offline, NORAD…Offline, SAC…Offline. Procurando PoseidoNet… --Mais?--}
+{351}{}{Baixar Rotinas do Robô de Manutenção.}
+{352}{}{Mais}
+{353}{}{Sair.}
+{360}{}{Estações PoseidoNet Ativas: Usina Atômica #5, Refinaria Navarro, Estação de Controle ENCLAVE, Controle de Pesquisa Vault-ENCLAVE…AcessoNegado}
+{361}{}{As luzes tão acesas, mas não tem ninguém em casa.}
+{362}{}{Tudo tá desligado, exceto o Controle de Pesquisa Vault-ENCLAVE. Será que é o quê isso?}
+{363}{}{Hmm, parece que as coisas tão offline ou fechadas. Ah, tá bom.}
+{370}{}{Acessando…Acesso à Estação Enclave negado.}
+{371}{}{Acessando…de novo… Acesso à Estação Enclave negado.}
+{372}{}{Acessando…de novo…cê é bem teimoso, hein?… Acesso à Estação Enclave negado.}
+{373}{}{Acessando…de novo…cê ainda não cansou disso não?… Acesso à Estação Enclave negado.}
+{374}{}{Acessando…de novo…cê não tem nada melhor pra fazer não?…Acesso à Estação Enclave negado.}
+{375}{}{Chega. Já tô de saco cheio dessa cutucada insistente. Se você tentar mais uma vez, vai se arrepender.}
+{376}{}{Não diga que eu não avisei. (Assim que você lê isso, sente uma descarga elétrica passando pelos seus dedos vinda do teclado.)}
+{377}{}{Será que eu devia tentar de novo?}
+{378}{}{Já chega disso. É melhor eu fazer aquela unidade de MR&RR funcionar.}
+{379}{}{Droga, devo ter caído da conexão.}
+{380}{}{Regulador de Magnetosfera Hidroelétrica necessário antes que a sequência de Reparo possa começar.}
+{381}{}{Iniciar Manutenção de Refrigerante}
+{382}{}{Sair.}
+{390}{}{Regulador de Magnetosfera Hidroelétrica aceito. Escaneando…Peça dentro dos parâmetros nominais de QA… Transferência pra unidade de reparo concluída…Prosseguir?}
+{391}{}{Sim.}
+{392}{}{Sair.}
+{400}{}{Circuitos Lógicos danificados. Em emergência, a unidade de MR&RR pode ser operada manualmente.}
+{401}{}{Bom, isso explica tudo. Acho que vou tentar.}
+{402}{}{Hmm, isso não soa muito promissor. Vou sair.}
+{410}{}{Ativação da unidade de MR&RR iniciada. Verificando Sistemas de Tração…OK, Verificando Braço Manipulador…OK, Verificando Estabilizador Interno…OK, Circuitos Lógicos…FALHA.}
+{411}{}{Os Circuitos Lógicos falharam. Será o que isso significa?}
+{412}{}{Parece que funciona mais coisa do que não funciona. Vamos em frente.}
+{420}{}{Reconhecimento de localização de tarefas inoperante. Unidade incapaz de reconhecer locais de movimento a longas distâncias. Recomendação: Mover a unidade até locais intermediários como pontos de referência até o local final da tarefa.}
+{421}{}{Será o que acontece se eu não inserir as tarefas na ordem certa?}
+{422}{}{Acho que já li avisos demais. Tô pronto pra usar essa coisa agora.}
+{430}{}{A unidade retorna à baia se o programa de comando contiver erros terminais.}
+{431}{}{Ah, bom, isso explica. Mas ainda me pergunto sobre a falha do Circuito Lógico.}
+{432}{}{Tô pronto pra fazer essa coisa funcionar.}
+{440}{}{Direção Manual: A unidade RM&RR deve ser direcionada, manualmente, ao seu destino alvo. A unidade vai seguir os comandos de movimento que você der, mas se o caminho estiver bloqueado ou a unidade sofrer dano excessivo, ela vai retornar automaticamente à sua baia.}
+{441}{}{Pra onde eu preciso mover o robô? Deixa eu consultar os procedimentos.}
+{442}{}{Acho que tô pronto pra começar.}
+{443}{}{Sair.}
+{450}{}{Pedido de informação sobre o procedimento:}
+{451}{}{Quero saber onde eu preciso ir pra substituir o Regulador de Magnetosfera Hidroelétrica.}
+{452}{}{Preciso saber onde fica a Válvula de Fechamento Principal do Refrigerante.}
+{453}{}{Sair.}
+{460}{}{O Regulador de Magnetosfera Hidroelétrica está localizado contra a parede Leste do Núcleo do Reator. Fica logo à direita da Válvula de Fechamento Principal do Refrigerante.}
+{461}{}{Onde fica a Válvula de Fechamento Principal do Refrigerante?}
+{462}{}{Acho que tô pronto pra começar.}
+{463}{}{Sair.}
+{470}{}{A Válvula de Fechamento Principal do Refrigerante está localizada perto da parede Leste do Núcleo do Reator. A válvula é controlada por uma roda vermelha grande.}
+{471}{}{Não deve ser difícil de achar --desde que a tinta vermelha não tenha descascado.}
+{472}{}{Acho que tô pronto pra começar.}
+{473}{}{Sair.}
+{480}{}{Controle Manual de Emergência da Unidade RM&RR: Pra mover a unidade, ela precisa receber comandos de Virar à Esquerda, Virar à Direita, Mover pra Frente, e o último comando dado em qualquer sequência é o comando Executar Procedimento.}
+{482}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Comandos?: MoveVar1}
+{484}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 5% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2}
+{486}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 10% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3}
+{488}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 15% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4}
+{490}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 20% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5}
+{492}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 25% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6}
+{494}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 30% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7}
+{496}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 35% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8}
+{498}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 40% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9}
+{500}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 45% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10}
+{502}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 50% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11}
+{504}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 55% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12}
+{506}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 60% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13}
+{508}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 65% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14}
+{510}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 70% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15}
+{512}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 75% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16}
+{514}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 80% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17}
+{516}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 85% da tolerância da unidade. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18}
+{518}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 90% da tolerância da unidade. Desligamento iminente. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18, MoveVar19}
+{520}{}{Se isso já foi tentado antes, mostre aqui o conjunto anterior de comandos de movimento. Calor a 95% da tolerância da unidade. Desligamento iminente. Comandos?: MoveVar1, MoveVar2, MoveVar3, MoveVar4, MoveVar5, MoveVar6, MoveVar7, MoveVar8, MoveVar9, MoveVar10, MoveVar11,MoveVar12, MoveVar13, MoveVar14, MoveVar15, MoveVar16, MoveVar17, MoveVar18, MoveVar19, MoveVar20}
+{522}{}{Vire à Esquerda.}
+{524}{}{Vire à Direita.}
+{526}{}{Siga em Frente.}
+{530}{}{Executar Procedimento: Instalar Regulador de Magnetosfera Hidroelétrica}
+{531}{}{Executar Procedimento: Fechar Válvula Principal de Refrigerante}
+{535}{}{Controle Manual de Emergência da Unidade RM&RR:}
+{540}{}{Adicionar um comando.}
+{541}{}{Listar programa.}
+{542}{}{Relatório dos sensores ambientais.}
+{543}{}{Relatório de danos.}
+{544}{}{Excluir todos os comandos.}
+{545}{}{Executar programa.}
+{546}{}{Voltar.}
+{547}{}{Sair.}
+{550}{}{Voltar ao Menu Principal.}
+{600}{}{Selecione um comando:}
+{601}{}{Calibrar Acionador de Bastão de Urânio.}
+{602}{}{Amplificar Escudo Gama de Plutônio.}
+{603}{}{Ajustar Voltagem do Capacitor Classe Saturno.}
+{604}{}{Desarmonizar Impulsor de Neptúnio.}
+{605}{}{Testar Compilador de Onda Jupiter.}
+{606}{}{Instalar Regulador de Magnetosfera Hidroelétrica.}
+{607}{}{Desligar Válvula Principal de Refrigerante.}
+{608}{}{Ligar Válvula Principal de Refrigerante.}
+{620}{}{Listagem do Programa:}
+{630}{}{Relatório Ambiental:}
+{640}{}{Relatório de Danos:}
+{650}{}{Comandos Apagados.}
+{660}{}{--FIM DO PROGRAMA--}
+{700}{}{Aguarde. Programa em execução.}
+{710}{}{Unidade não está respondendo.}
+{720}{}{Erro: comando inválido. Núcleo despejado. Unidade retornada à doca de controle.}
+{730}{}{Erro: overflow de comando.}
+{740}{}{Ok.}
+{800}{}{O procedimento de otimização foi bem-sucedido.}
+{900}{}{Processando Arquivos em Lote. Aguarde.}
+{910}{}{[Concluído]}

@@ -1,0 +1,54 @@
+{100}{}{Você vê um apostador.}
+{101}{}{Você vê um apostador esperando ganhar uma nota.}
+{102}{}{Você vê uma pessoa nervosa e animada apostando.}
+{103}{}{Vamo lá, o bebê precisa de sapato novo.}
+{104}{}{É isso aí, é essa a jogada!}
+{105}{}{Merda!}
+{106}{}{Por que eu?}
+{107}{}{Alguém tem uma trocada pra mim?}
+{108}{}{Essa é certeza dessa vez.}
+{109}{}{Meu sistema sempre funciona.}
+{110}{}{Esse sistema é um lixo!}
+{111}{}{Esse jogo é fraudado!}
+{112}{}{Eu sou a pessoa com mais sorte do mundo!}
+{113}{}{O que eu fiz pra merecer isso?}
+{114}{}{Droga!}
+{115}{}{Yeee-haaaawww!}
+{116}{}{Eeeba!}
+{117}{}{Nunca vi ninguém com tanta sorte assim.}
+{118}{}{Isso *parece* bom demais pra ser verdade.}
+{119}{}{É bom você não ganhar de novo.}
+{120}{}{Qual é o limite da casa?}
+{121}{}{As regras da casa dizem isso mesmo?}
+{122}{}{Ah, pode crer.}
+{123}{}{Deixa rolar.}
+{124}{}{Da próxima eu dobro a aposta.}
+{125}{}{Vai, bebê, vai...}
+{126}{}{Lá se foi minha casa.}
+{127}{}{Lá se foi minha terra.}
+{128}{}{Só preciso de mais um creditozinho.}
+{129}{}{Minha sorte tá pra mudar, eu sinto isso.}
+{130}{}{Cadê minha pata de gecko da sorte quando eu preciso dela?}
+{131}{}{O que você quer?}
+{132}{}{Vaza, cumpadi.}
+{133}{}{Ei, não me azara não.}
+{134}{}{Cê tá me olhando com mau-olhado?}
+{135}{}{Ei, você é sorte boa.}
+{136}{}{Posso fazer carinho na sua cabeça pra dar sorte?}
+{137}{}{Sopra esses dados aí pra mim, parceiro?}
+{138}{}{Ou joga ou sopra.}
+{139}{}{Isso aqui não é esporte pra plateia não, cumpadi.}
+{140}{}{Espero que cê não mude as chances.}
+{141}{}{Essa mesa aqui é de má sorte.}
+{142}{}{Essa mesa aqui é de boa sorte.}
+{143}{}{Só mais uns trocados e eu paro. Falo sério dessa vez.}
+{144}{}{Não fica me apertando aqui não.}
+{145}{}{Cê viu aquilo?}
+{146}{}{Eu simplesmente não acredito nessa sorte.}
+{147}{}{Bom jogo, não é?}
+{148}{}{Tô com sorte hoje.}
+{149}{}{Dessa vez vai ser diferente.}
+{150}{}{Não sabia que vocês gostavam de jogo de azar.}
+{151}{}{É tudo habilidade, eu tô te dizendo.}
+{152}{}{Fica pra trás e vê só isso acontecer.}
+{153}{}{A gente vai quebrar a banca aqui, eu sei disso.}

@@ -1,0 +1,44 @@
+{100}{}{Você vê uma mulher muito rígida. Parece que ela não relaxa há anos.}
+{101}{}{Você vê Melinda, a Chefe de Recepção.}
+{102}{}{Olá. Acho que nunca te vi por aqui. Bem-vindo à Cidade do Vault. Posso ajudar em algo?}
+{103}{}{Sim, em que mais posso ajudar?}
+{104}{}{Essa área cercada é a cidade?}
+{105}{}{Estou procurando o Vault.}
+{106}{}{Quem é você?}
+{107}{}{Não, obrigado. Adeus.}
+{108}{}{É aqui a Cidade do Vaú?}
+{109}{}{Não, não... não deixe o entorno te confundir. Você está no Pátio agora. A cidade em si fica ao Norte.}
+{110}{}{Qual é a diferença entre as duas áreas?}
+{111}{}{Posso te perguntar mais uma coisa?}
+{112}{}{Valeu pela ajuda. Até mais.}
+{113}{}{Obrigadu}
+{114}{}{Nosso Vault? Ele fica dentro da cidade. Porém, devo avisar que só Cidadãos podem entrar no Vault.}
+{115}{}{Eu preciso entrar no Vault.}
+{116}{}{Posso te perguntar mais uma coisa?}
+{117}{}{Valeu pela ajuda. Até mais.}
+{118}{}{Meu nome? Ora, é Melinda. Sou a Chefe de Recepção da Cidade do Vault.}
+{119}{}{Parece um trabalho difícil.}
+{120}{}{Posso te perguntar mais uma coisa?}
+{121}{}{Valeu pela ajuda.}
+{122}{}{O Pátio é uma área onde protegemos os Forasteiros menos afortunados. Muitos vivem sob nossa proteção e contribuem para o esplendor da Cidade do Vault. A Cidade Interna é onde vivem os Cidadãos da cidade.}
+{123}{}{Por que só Cidadãos vivem na Cidade Interna?}
+{124}{}{Posso te perguntar mais uma coisa?}
+{125}{}{Obrigado pela ajuda.}
+{126}{}{Sinto muito, mas como eu disse, só Cidadãos têm permissão no Vault. Não posso te dar acesso. Fala com o Wallace, nosso Oficial de Alfândega. Ele talvez possa ajudar. Você vai achar o escritório dele no extremo norte do Pátio.}
+{127}{}{Posso te perguntar mais uma coisa?}
+{128}{}{Valeu pela ajuda. Até mais.}
+{129}{}{Meu trabalho beneficia a Cidade do Vault, e tenho o privilégio de poder falar com viajantes sobre a grandeza da cidade.}
+{130}{}{Ah, qualé, tem que ser um *pouco* chato às vezes.}
+{131}{}{Posso te perguntar mais uma coisa?}
+{132}{}{Obrigado pela ajuda.}
+{133}{}{Pra construir uma vida melhor pra todos, precisamos ser vigilantes na proteção contra influências externas.}
+{134}{}{E isso significa se isolar?}
+{135}{}{Tenho muito orgulho do trabalho que faço pela Cidade do Vault. Vai ter que me desculpar, mas tenho assuntos urgentes pra resolver. Bom dia.}
+{136}{}{A gente não faz isso por *nós mesmos.* Fazemos pelo bem de todos.}
+{137}{}{Ah, claro que sim. Fica melhor assim, né?}
+{138}{}{Posso te perguntar mais uma coisa?}
+{139}{}{Valeu pela ajuda.}
+{140}{}{Você não parece capaz de entender o que estamos fazendo aqui.}
+{141}{}{Cê tem razão. Não consigo entender porque isso não faz *sentido* nenhum.}
+{142}{}{Era só curiosidade. Obrigado pela ajuda.}
+{143}{}{Estou muito ocupado no momento. Fale com o Suboficial de Recepção se precisar de assistência.}

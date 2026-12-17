@@ -1,0 +1,146 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê o chefe de mesa do casino.}
+{150}{}{Você vê um homem bem vestido. Ele está observando o casino.}
+{000}{}{You see a pit boss. He is surveying the casino.}
+{000}{}{He is surveying the casino.}
+{200}{}{Uh... vai ter que tirar essa armadura.}
+{000}{}{Uh, sir…or ma'am…you'll need to remove that armor.}
+{000}{}{Sir…ma'am…you can't wear that in the casino.}
+{210}{}{Uh, por que cê tá se escondendo por aí, senhor?}
+{000}{}{Uh, are you undercover, sir?}
+{220}{}{Uh, por que cê tá se escondendo por aí, senhora?}
+{000}{}{Uh, are you undercover, ma'am?}
+{230}{}{Boa noite, [MM], senhor.}
+{000}{}{Evening, [MM], sir.}
+{240}{}{Boa noite, [MM], senhora.}
+{000}{}{Evening, [MM], ma'am.}
+{250}{}{Bom dia, [MM], senhor.}
+{260}{}{Bom dia, [MM], senhora.}
+{270}{}{Amigo, cê tá entrando no casino errado.}
+{000}{}{You better leave. Now.}
+{000}{}{This ain't the place to be gambling with your life. You better leave.}
+{000}{}{Bitch, you're walking into the wrong casino.}
+{280}{}{Senhor, sinto muito, vai ter que guardar essa arma.}
+{290}{}{Senhora, sinto muito, vai ter que guardar essa arma.}
+{300}{}{Querida, sinto muito, mas não pode entrar armada no casino. [Sorri.] Cê já é mortal o suficiente sem ela.}
+{310}{}{Querida, com um corpo desses, cê não vai conseguir se esgueirar por lugar nenhum.}
+{320}{}{Tribal, é bom cê guardar essa arma *agora mesmo.*}
+{330}{}{Tribal, é bom cê parar com essa palhaçada de ficar se esgueirando *agora mesmo.*}
+{340}{}{[Para Myron] Ei, ei… Myron! Há quanto tempo não te vejo fora do laboratório.}
+{000}{}{[To Myron] You here to sample some of the new merchandise, Myron?}
+{000}{}{[To Myron] Hey! Come on in, Myron.}
+{350}{}{[Faz sinal para Marcus.] Nada de mutante. Ele espera lá fora.}
+{000}{}{[Nods at Marcus.] I don't care if your friend one of the Ex-Men, mutants wait outside.}
+{000}{}{[Glares at Marcus.] That mutant freak ain't allowed in here.}
+{360}{}{Nada de droids.}
+{000}{}{We don't serve droids.}
+{000}{}{No droids. They wait outside.}
+{370}{}{Não sou pra ficar de conversa em serviço, mas fico feliz que cê deu uma surra na Enclave.}
+{000}{}{Hey, [X]. Take a rest from saving the world and have some fun.}
+{380}{}{Precisando de mais fichas na mesa três…}
+{000}{}{Good crowd today…}
+{390}{}{Precisando de mais fichas na mesa três…}
+{000}{}{Good crowd tonight…}
+{400}{}{Ei, [X]! Ouvi dizer que foi você quem chutou a Enclave de volta pra idade da pedra! [Fica formal.] Recebi instruções pra te dar umas fichas, cortesia da casa. Aproveite, senhor.}
+{000}{}{Hey, [X]! Heard yer the one who kicked the Enclave back to the stone age! [Becomes formal.] I've been instructed to give you some chips, courtesy of the casino. Enjoy yourself, ma'am. [Winks.]}
+{000}{}{Hey, [X]. [Smiles.] What's up, chief? Something I can do for you? Get you a drink, get you a waitress?}
+{000}{}{Hey, [X]. [Smiles.] Prettiest girl at the casino. Something I can do for you, ma'am? Get you a drink? A private table?}
+{000}{}{[The pit boss doesn't take his eyes away from the casino floor.] What can I do for you, pal?}
+{000}{}{[The pit boss doesn't take his eyes away from the casino floor.] What can I do for you, hon?}
+{000}{}{Fooooooo foo foo fooooo}
+{000}{}{Wander off [Leave.]}
+{000}{}{Who are you?}
+{000}{}{What casino is this?}
+{000}{}{Can you tell me a little about the casino?}
+{000}{}{You know somebody named Pretty Boy Lloyd?}
+{000}{}{Who's that old guy at the slot machine?}
+{000}{}{That comic you got on stage is weak. Mind if I try?}
+{000}{}{Thanks. Do you need a dancer for the night? I'm open for a limited engagement.}
+{000}{}{Thanks, I will. [Leave.]}
+{000}{}{Nothing, thanks. Sorry to bother you. [Leave.]}
+{000}{}{Just checking on things. Carry on. [Leave.]}
+{420}{}{Ei, olha quem chegou! Ei, [PS]. [Sorri.] Bem-vindo ao [CN]. Adoro seus filmes.}
+{000}{}{Fooooooo foo foo fooooo}
+{000}{}{Wander off [Leave.]}
+{000}{}{Who are you?}
+{000}{}{What casino is this?}
+{000}{}{Can you tell me a little about the casino?}
+{000}{}{You know somebody named Pretty Boy Lloyd?}
+{000}{}{Who's that old guy at the slot machine?}
+{000}{}{Thanks. Do you need a dancer for the night? I'm open for a limited engagement.}
+{000}{}{Thanks, I'm flattered. Just stopped by to say hello. [Leave.]}
+{440}{}{Manda. O que cê quer saber?}
+{000}{}{Fooooooo foo foo fooooo}
+{000}{}{Wander off [Leave.]}
+{000}{}{Who are you?}
+{000}{}{What casino is this?}
+{000}{}{Can you tell me a little about the casino?}
+{000}{}{You know somebody named Pretty Boy Lloyd?}
+{000}{}{Who's that old guy at the slot machine?}
+{000}{}{That comic you got on stage is weak. Mind if I try?}
+{000}{}{Thanks. Do you need a dancer for the night? I'm open for a limited engagement.}
+{000}{}{Nothing, thanks. Sorry to bother you. [Leave.]}
+{000}{}{Just checking on things. Carry on. [Leave.]}
+{460}{}{Uh, é melhor cê dar o fora agora, senhor.}
+{000}{}{Uh, you better run along now, ma'am.}
+{000}{}{[Sneers.] Get outta here, retard.}
+{000}{}{Mom says I was speshal}
+{000}{}{Wander off [Leave.]}
+{470}{}{É, sua mãe também disse que eu era especial. Agora cai fora... talvez ela esteja lá na Rua Virgin.}
+{000}{}{Oh goodie! Bye bye [Leave.]}
+{000}{}{Wander off [Leave.]}
+{480}{}{Eu sou o chefe do salão. [Parece meio irritado.] Agora, o que posso fazer por você?}
+{000}{}{I run the floor of the casino here. You need anything, just ask.}
+{000}{}{What casino is this?}
+{000}{}{Can you tell me a little about the casino?}
+{000}{}{Nothing, thanks. Sorry to bother you.}
+{490}{}{Isso aqui é o [CN]. Precisando de algo, é só falar.}
+{000}{}{This is [CN]. At least, last time I checked the sign outside the door. [Frowns.] Now what can I do for you?}
+{000}{}{Who are you?}
+{000}{}{Can you tell me a little about the casino?}
+{000}{}{Nothing, thanks. Sorry to bother you.}
+{500}{}{Melhor cassino maldito da cidade... mas eu sou meio suspeito pra falar. [Ri.] Mais alguma coisa que cê quer saber?}
+{000}{}{Best goddamn casino in town, best goddamn tables…now why don't you run along now, check 'em out? All right?}
+{000}{}{Who are you?}
+{000}{}{Who owns this casino?}
+{000}{}{Okay, thanks. Sorry to bother you. [Leave.]}
+{510}{}{A família [CA]. Eles injetaram muita vida nesse lugar, fizeram dele um point da noite de verdade, uma joia reluzente em New Reno.}
+{000}{}{The [CA] Family. [Glances at you.] That a problem? Cause if you ain't here to gamble, then this ain't the place for you. Understand?}
+{000}{}{Who are you?}
+{000}{}{Can you tell me a little about the casino?}
+{000}{}{I see. Thanks for your time. [Leave.]}
+{520}{}{Aquele cara? Velho McGee? Filho da mãe louco... ele fica jogando nessa máquina aí faz uns bons anos, esperando o jackpot grande. A fortuna da vida dele deve tá presa nessa coisa, mas ela não solta nem uma ficha pra ele.}
+{000}{}{That guy? Old Man McGee? Crazy sumabitch, that's for sure. Heh. Sure was pissed about you winning his fortune. I'd be careful around him.}
+{000}{}{Is the machine rigged?}
+{000}{}{I had some other questions…}
+{000}{}{Thanks for the information. [Leave.]}
+{530}{}{[Sacode a cabeça.] Não, ela só é cabeçuda... igual ele. [Dá de ombros.] Podia usar um conserto, mas a gente não tem mecânico de slot que dê jeito nessa desgraça.}
+{000}{}{I had some other questions…}
+{000}{}{Interesting. Thanks for the information. [Leave.]}
+{540}{}{É, esse filho da puta apareceu aqui uns sete dias atrás, roubou uma mesa de umas mil fichas, e caiu fora. Não sei onde ele tá agora, mas ele costumava ter um quarto no Desperado.}
+{000}{}{Yeah, some guy by that name was rentin' one of th' rooms upstairs...204. He was all paid up, but he bailed a few days ago and nobody saw him leave.}
+{000}{}{Mr. Salvatore mentioned that there was a specific dealer that Lloyd won the money from. Who was that?}
+{000}{}{I had some other questions…}
+{000}{}{Thanks for the information. [Leave.]}
+{550}{}{Nikki? [Olha ao redor.] É, ela tá ali, na mesa do meio. Tem algum problema?}
+{000}{}{No problem. Just wanted to meet her. I had some other questions…}
+{000}{}{Thanks for the information. [Leave.]}
+{560}{}{O nome dela *era* Nikki. Ela trabalhava aqui, mas foi liquidada… não faz muito tempo.}
+{000}{}{Hmmm. Do you mind if I ask you some other questions…?}
+{000}{}{Interesting. Thanks for the information. [Leave.]}
+{570}{}{O nome dela era Nikki. Ela trabalhava aqui, mas caiu fora não faz muito tempo. Só pegou as coisas e sumiu.}
+{000}{}{Do you mind if I ask you some other questions…}
+{000}{}{Interesting. Thanks for the information. [Leave.]}
+{580}{}{Claro, vai ser bom pro negócio. O camarim é lá atrás…}
+{000}{}{[Perform.]}
+{000}{}{Not right now. I had some other questions…}
+{000}{}{Not right now, but I'll be back. [Leave.]}
+{590}{}{[Balança a cabeça.] Não, ainda tamo se recuperando do seu último show. Talvez cê queira tentar outro cassino.}
+{000}{}{All right, thanks. Say, I had some other questions…}
+{000}{}{Okay…though I *will* be back. [Leave.]}
+{600}{}{Você conta o resultado da noite. [C] = fichas. Nada mau essa arrecadação.}
+{000}{}{The leather was a nice touch.}
+{000}{}{Aquela mordaça bola que cê tinha também não fez mal nenhum.}
+{000}{}{[Done.]}
+{610}{}{Sim, ele fede pior que merda de brahmin. Ainda assim, você…? [Olha você de cima a baixo, meio desconfiado.] Ah, por que não. Uma improvisada não vai fazer mal, mas a galera é dura...é melhor você ser bom.}
+{000}{}{Oh, I'm good…just watch me go.}

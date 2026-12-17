@@ -1,0 +1,122 @@
+{100}{}{Você vê um caçador muito alto e magricela.}
+{101}{}{Você vê Slim Picket, o chefão da Cidade dos Caçadores.}
+{110}{}{Bem, senhor, o senhor não parece ter sido mastigado por essas ratazanas ainda -- mas vai ser se continuar cutucando elas. Só não traga nenhuma pra cá com você.}
+{111}{}{Bem, mocinha, a senhorita não parece ter sido mastigada por essas ratazanas ainda -- mas vai ser se continuar cutucando elas. Só não traga nenhuma pra cá com você.}
+{112}{}{Não se preocupe. Não vou trazer.}
+{113}{}{Não, graças a você.}
+{114}{}{Uh, tá.}
+{120}{}{Eu só não quero ter nada a ver com esses bichos. Eu deixo eles em paz e espero que façam o mesmo por mim. Se cuida.}
+{130}{}{Só toma cuidado. Parece que quanto mais fundo você vai, maiores eles ficam lá atrás.}
+{140}{}{Olá, tribal. Meu nome é Slim Picket e você pode falar comigo sobre a Cidade dos Caçadores. A gente não quer confusão por aqui.}
+{141}{}{Olá aí, amigo. Que bom você visitar todo mundo aqui. Meu nome é Slim Picket. Eu falo pela Cidade dos Caçadores.}
+{142}{}{Olá, Slim. Meu nome é}
+{143}{}{. Por que vocês chamam isso de Cidade dos Caçadores?}
+{144}{}{Você sabe onde eu poderia achar uma coisa chamada Garden of Eden Creation Kit?}
+{145}{}{Prazer em conhecê-lo, Sr. Picket. Mas por enquanto tô só dando uma olhada por aí. Até mais.}
+{150}{}{Olá aí, meu nome é Slim Picket. Eu falo por essa parte da cidade.}
+{151}{}{Gruk.}
+{152}{}{Ook, oople.}
+{153}{}{(aponta pra si mesmo) Eu}
+{154}{}{, eu com fome}
+{160}{}{Ei, sua antena não capta todos os canais, né? Bom, deixa eu te dizer uma coisa. Aqui tá uma chave pra aquela porta atrás de mim. Tem todo tipo de rato lá atrás - até um bem grande, segundo dizem. Você entra aí e mata quantos ratos malditos conseguir. Que tal?}
+{161}{}{Aquele rato grandão que tava incomodando todo mundo por aqui parece que desapareceu. Mas eu não acho que um idiota como você teve algo a ver com isso.}
+{162}{}{Certo. Rá, rá, matança de rato. Rá, rá, rá.}
+{163}{}{Não! Rato dá muuuuito medo! Não. Eu vou agora.}
+{170}{}{Que diabos você quer dessa vez?}
+{171}{}{Oi. Como posso te ajudar?}
+{172}{}{Acho que preciso de uma chave pra entrar na parte norte da Trapper Town.}
+{173}{}{Tenho umas perguntas que queria te fazer.}
+{174}{}{Acho que não preciso de nada. Até mais.}
+{180}{}{Bom, essa parte da cidade aqui é onde todos nós, caçadores, moramos quando não tamos por aí caçando gecko. O único problema dessa moradia de graça são os ratos do lado norte. Mas a gente já barricou bem a maioria das entradas pra aquela parte do shopping.}
+{181}{}{O que você queria saber?}
+{182}{}{Você já foi pro lado norte alguma vez?}
+{183}{}{Me conta sobre caçar geckos.}
+{184}{}{Você sabe algo sobre um Garden of Eden Creation Kit?}
+{185}{}{Cê tem bastante carro aqui, hein.}
+{186}{}{Ratos? Me conta mais sobre os ratos.}
+{187}{}{Obrigado pela informação. Acho que não preciso saber de mais nada. Até mais.}
+{190}{}{Ah, cê tá falando de um GECK, né? Bom, eu vi um anúncio de um desses numa revista antiga. Mas acho que eles não existem mais. Com certeza não por aqui, em lugar nenhum.}
+{191}{}{Sério? Bom, então me conta sobre outra coisa.}
+{192}{}{Ah, bom, é só isso que eu queria saber. Obrigado.}
+{200}{}{Cê quer a chave do lado norte de Trapper Town? Pra que cê quer isso?}
+{201}{}{Ainda quer aquela chave? Por quê?}
+{202}{}{Sou um explorador; quero explorar todo canto que eu puder. Além disso, talvez tenha um GECK esquecido numa estante lá no fundo.}
+{203}{}{Vou te ajudar com esse seu problema de rato.}
+{204}{}{Só quero tentar chegar naquele carro do outro lado da cerca.}
+{205}{}{Eu daria qualquer coisa pra conseguir essa chave. Eu realmente quero ir pro outro lado de Trapper Town.}
+{206}{}{Acho que eu não quero essa chave não. Parece que é bem perigoso lá.}
+{210}{}{Bom, tá, aqui tá a chave. Só não vai lá causar muita bagunça, e garante que cê fecha a porta atrás de si.}
+{211}{}{Que graça! Eu precisava mesmo disso, gatinha. Cê só cuida bem desse seu rabinho bonito, hein. (rá, rá, rá)}
+{212}{}{Obrigado pela chave, Slim. Antes de eu ir, tenho umas perguntas pra você.}
+{213}{}{Obrigado, Slim. Vou garantir que a porta fique fechada atrás de mim. Até mais.}
+{220}{}{Se cê quer a chave, vai ter que comprar ela de mim.}
+{221}{}{Não me importo de trocar pela chave.}
+{222}{}{Não quero trocar por essa chave não. Não vai custar nada pra você me deixar pegá-la de empréstimo. Vou garantir que fecho a porta depois.}
+{223}{}{Se cê me deixar levar a chave, tenho certeza que vai ter bem menos rato pra se preocupar depois que eu usar ela.}
+{224}{}{Acho que não quero essa chave não. Até mais.}
+{230}{}{Acho que cê conseguiu o que queria. Só se cuida, agora.}
+{231}{}{Obrigado.}
+{232}{}{Cê negocia pesado. Espero que tenha valido a pena.}
+{240}{}{Bom, acho que cê não precisava tanto dessa chave assim, né? Tem certeza que conseguiu o que queria?}
+{241}{}{Opa, eu sabia que tinha mais alguma coisa que eu queria.}
+{242}{}{Ei, Slim, eu tenho umas coisas que eu queria te perguntar.}
+{243}{}{Não preciso de mais nada. Valeu de qualquer jeito.}
+{250}{}{A gente bloqueou todas as entradas do lado norte da cidade, exceto uma. Eu tenho a chave dessa entrada -- só por precaução, caso alguém precise ir pra lá por algum motivo. Mas eu não consigo entender por que alguém ia querer isso; eu com certeza não ia.}
+{251}{}{Interessante, me conta mais alguma coisa.}
+{252}{}{Eu tô interessado em conseguir essa chave com você.}
+{253}{}{É tudo que eu preciso saber por agora. Tchau.}
+{260}{}{Cê tá interessado em armar armadilhas, hein? (Ele te olha de cima a baixo.)}
+{261}{}{[MAIS]}
+{270}{}{Eu não tentaria isso se fosse você. Pode acabar sujando e calejando as mãos. (heh, hee, hee) Mais alguma coisa que cê quer saber?}
+{271}{}{Bom, eu realmente não ia querer sujar as mãos. Me conta mais alguma coisa.}
+{272}{}{Eu queria muito ser um armador de armadilhas tão habilidoso quanto você. Aposto que cê podia me ensinar bastante coisa.}
+{273}{}{É tudo que eu preciso saber por agora. Tchau.}
+{280}{}{Bom, agora sim cê parece que sabe se virar. Os gecko vêm de dois tipos -- comum ou dourado. Os comuns são fáceis de capturar e caçar, mas os dourados valem mais dinheiro.}
+{281}{}{Me fala mais sobre os geckos dourados.}
+{282}{}{Interessante. Me conta outra coisa.}
+{283}{}{É tudo que eu preciso saber por agora. Tchau.}
+{290}{}{Os dourados são traiçoeiros e duas vezes mais ferozes que os comuns. E além disso, quando mordem, eles não soltam e roem até o osso. Isso sem contar o veneno deles. Mas a pele deles fica muito bonita, então valem bem mais.}
+{291}{}{Me conta mais.}
+{300}{}{Um armador de armadilhas muito bom, de nome Smiley, foi pro norte procurar de onde eles vêm. Ele tava convencido que todos vinham de um mesmo lugar. Acontece que ninguém tem notícia dele já faz uns dois meses.}
+{301}{}{O que você acha que aconteceu com ele?}
+{310}{}{Talvez ele tenha achado de onde eles vêm e foi todo devorado. (rá, ré, ré) Mas eu vou te dizer uma coisa: o coração da Sra. Buckner quase partiu quando ele não voltou. Sabe, ele era o namorado dela. A Sra. Buckner cuida da casa Buckner, sabia?}
+{311}{}{Interessante. Me conta outra coisa.}
+{312}{}{É tudo que eu preciso saber por agora. Tchau.}
+{320}{}{A gente tem um monte cheio de carros. Todos prontinhos pros donos voltarem das compras. Só que eles nunca voltaram. E nenhum deles funciona, aliás. Tem um Highwayman da Chrysalis Motors, uma beleza, lá pro leste daqui, mas ainda não descobri como chegar até ele.}
+{321}{}{Um Highwayman? Interessante. Me conta sobre outra coisa.}
+{322}{}{É tudo que eu preciso saber por agora. Tchau.}
+{330}{}{Bem, eles até que têm um gosto bom se você assá-los no espeto com um tiquinho de ervas. Mas na maior parte do tempo, eles são um baita incômodo, e tá piorando. A gente já barricou a parte norte do shopping -- bem, a Trapper Town, digo -- mas eles tão se infiltrando mesmo assim. Tem uma porta bem aqui atrás do meu quarto, mas eu deixo ela trancada.}
+{331}{}{Lá em casa, minha mãe fritava eles na frigideira com um pouco de manteiga. Mas me conta mais sobre os ataques de ratos.}
+{332}{}{Interessante. Me conta sobre outra coisa.}
+{333}{}{É tudo que eu preciso saber por agora. Tchau.}
+{335}{}{Bem, eles até que têm um gosto bom se você assá-los no espeto com um tiquinho de ervas. Mas na maior parte do tempo, eles são um baita incômodo, e tá piorando. A gente barricou o lado norte da cidade, mas eles tão se infiltrando mesmo assim. Tem uma porta pro lado norte, bem aqui, mas eu deixo ela trancada.}
+{336}{}{Bem, costumava ter um problema sério de ratos por aqui, mas ultimamente não tem mais tantos ratos assim. É como se todos tivessem se assustado e ido embora daqui.}
+{337}{}{Lá em casa, minha mãe fritava eles na frigideira com um pouco de manteiga. Mas me conta mais sobre os ataques de ratos.}
+{340}{}{Gente andou desaparecendo. Só os mais lerdos e doentios, por enquanto. Claro, eles não param pra cozinhar a comida deles feito a gente. Só roem tudo até virar uns amontoados sangrentos de pelo e trapo. Pelo menos é só isso que a gente acha de manhã. Já até ouvi falar que tem uma espécie de deus-rato gigante que manda neles.}
+{341}{}{Interessante. Talvez alguém devesse fazer alguma coisa sobre isso. Diga, você tem uma chave pro lado norte da Trapper Town?}
+{342}{}{Interessante. Me conta sobre outra coisa.}
+{343}{}{É tudo que eu preciso saber por agora. Tchau.}
+{350}{}{Bem, você não é lá essas coisas, mas faz tempo que eu não via ninguém. Acho que posso te dar a chave, desde que você me dê o que eu preciso. (rá, ré, ré)}
+{351}{}{Bem, você é uma coisinha bem bonitinha, não é? Tenho certeza que a gente consegue arrumar essa chave que você quer. Só precisa me dar uma coisinha que eu quero. (rá, ré, ré)}
+{352}{}{Tá, mas eu só espero que te chamem de Magrelo por causa da sua altura.}
+{353}{}{Uh, não é exatamente isso que eu tinha em mente.}
+{354}{}{Tira essa cara de tarado. Acho melhor eu ir andando antes que cê se machuque. Adeus.}
+{360}{}{Eu podia te ensinar umas coisas sobre a vida ao ar livre. Mas vai custar $100.}
+{361}{}{Sempre tenho prazer em compartilhar minha habilidade com os outros. Posso te ensinar uns truques por só $50.}
+{362}{}{Bom, é bom que tenha muita coisa pra me ensinar por esse preço.}
+{363}{}{Isso é muita grana. Só me conta o que cê sabe sobre outras coisas.}
+{364}{}{Acho que não preciso aprender nada agora. Adeus.}
+{370}{}{Sua tribo é basicamente de fazendeiros, não é? Acho que não posso te ensinar nem uma droga.}
+{371}{}{Já sou bom assim, é? Bom, me conta sobre outra coisa então.}
+{372}{}{Acho que vou indo então. Adeus.}
+{380}{}{Bom, isso deve ter te ensinado uma coisa ou três sobre a vida ao ar livre. Espero que cê use isso bem. Lembra da bosta, hein.}
+{381}{}{Cê tem razão. Bosta velha não tem nem metade do gosto da fresca. Obrigado, Magrelo. Agora me fala mais sobre esses gecos.}
+{382}{}{Obrigado por todas as dicas, Magrelo, mas ainda acho que só cheirar a bosta já basta. Eu tava curioso sobre outra coisa, porém.}
+{383}{}{Obrigado pela informação, Magrelo. Vou treinar agora mesmo. Adeus.}
+{390}{}{Me fala sobre esses ratos.}
+{400}{}{Cê tirou toda a vontade de luta desses ratos.}
+{401}{}{Olá. Que bom viver num ambiente livre de ratos.}
+{402}{}{Isso mesmo. Menos ratos do que nunca agora.}
+{403}{}{Será o que aconteceu com os ratos?}
+{404}{}{Boa viagem, lixo de roedor.}
+{405}{}{Cê é um flautista de mão cheia, né não? Muito obrigado.}

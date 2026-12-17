@@ -1,0 +1,74 @@
+{100}{}{Você vê um frequentador do bar olhando pra você.}
+{101}{}{Você vê um frequentador do bar comendo um charque.}
+{102}{}{Você vê um frequentador do bar bebendo uma caneca de cerveja.}
+{103}{}{Você vê um frequentador do bar.}
+{104}{}{Você vê um frequentador do bar de aparência desalinhada. Talvez seja um caçador.}
+{105}{}{Você vê um frequentador de aparência dura. Provavelmente um caçador.}
+{106}{}{Você vê um frequentador do bar castigado pelo tempo. Provavelmente um caçador ou fazendeiro.}
+{107}{}{Você vê um frequentador de aparência saudável. Pode ser um pastor de brahmin ou fazendeiro.}
+{110}{}{Cê vai se encaixar bem aqui.}
+{111}{}{Paga uma rodada de bebida pra galera, por que não?}
+{112}{}{Vai fazer queda de braço com os Dunton?}
+{113}{}{Cê parece ter vindo do norte, do Den.}
+{114}{}{Tá olhando o quê?}
+{115}{}{Cê tem uma pele bem bonitinha, gata. Rá, rá, rá.}
+{116}{}{Urp, eu bem que aceitaria mais uma caneca de mijo de gecko.}
+{117}{}{Se precisa de grana, os Dunton tão procurando ajuda.}
+{118}{}{Cê não é tão ruim assim pra um tribal.}
+{119}{}{96 canecas de mijo na parede, 96 canecas de mijo...}
+{120}{}{Eu vou pro sul, pro Den; tem bastante trabalho lá.}
+{121}{}{Mais mijo de gecko aqui, Salvadore!}
+{122}{}{As armadilhas tão mal ultimamente; deve ter um jeito mais fácil de ganhar grana.}
+{123}{}{Eu não tô tão bêbado quanto cê pensa que eu tô.}
+{124}{}{Ei, parceiro, esses dados parecem viciados pra você? (chacoalha, chacoalha)}
+{125}{}{Fala com os Dunton ou com o barman pra conseguir trabalho, amigo.}
+{126}{}{Cê escolheu o lugar certo pra beber, amigo.}
+{127}{}{Não, Bishop, não é aquela coisa com a faca de novo!}
+{128}{}{Alguém topa um jogo de dados?}
+{129}{}{Que bom não ter o Aldo fedendo o lugar todo.}
+{130}{}{Já pegou algum brahmin que não era seu?}
+{131}{}{Cuidado com o Espírito que Anda!}
+{132}{}{Tem um espírito num cânion a leste daqui.}
+{133}{}{Armadilha é perigoso; perdi um bom armadilheiro umas semanas atrás.}
+{134}{}{Adoro pregar peça naquele Torr.}
+{140}{}{Olha só quem veio nos visitar.}
+{141}{}{(resmunga, resmunga) ...tipo bonzinho por aqui... (resmunga)}
+{142}{}{Cê não tá na parte errada da cidade não?}
+{143}{}{Não precisamos do seu tipo aqui, tribal.}
+{144}{}{Talvez se cê pagar uma bebida pra todo mundo a gente deixe cê ficar.}
+{145}{}{Cai fora, tribal.}
+{146}{}{O que cê tá olhando com tanta atenção?}
+{147}{}{Os Dunton vão te ajeitar, tribal.}
+{148}{}{Cê escolheu o lugar errado pra beber.}
+{149}{}{Sua mãe não tá aqui não, garoto; tenta a Casa de Banhos.}
+{150}{}{Por que cê não vai brincar em outro lugar?}
+{151}{}{Tem um cânion bem bonito pra você, ali a leste.}
+{152}{}{O que cê quer?}
+{153}{}{Melhor cuidar da sua vida.}
+{154}{}{Seu nome é Torr? (héhéhé)}
+{155}{}{Vai beber com o Aldo, por que não vai?}
+{156}{}{Esse lugar não é pra você, moleque.}
+{157}{}{Cê não é o tipo de gente com quem eu bebo.}
+{158}{}{Humpf. (cospe no chão)}
+{159}{}{Cê não é lá essas coisas pra se olhar.}
+{160}{}{Já tá se sentindo mal recebido... ou ainda não?}
+{162}{}{Já ia tardando, tribal.}
+{163}{}{Obrigado.}
+{164}{}{Nii!}
+{165}{}{Ecky, ecky, p'tang!}
+{166}{}{Vou ficar de porre.}
+{167}{}{Nada como Mijo de Gecko.}
+{168}{}{Obrigado pela Piss.}
+{169}{}{Eba!}
+{170}{}{Tribais sabem o que é bom na vida.}
+{171}{}{Obrigado.}
+{172}{}{Mais Piss pra todo mundo!}
+{173}{}{Eu tava precisando disso; obrigado.}
+{174}{}{Muitíssimo obrigado!}
+{175}{}{Preferia levar uma lobotomia frontal…}
+{176}{}{Piss Dourada!}
+{177}{}{Isso aí!}
+{178}{}{Adoro essa piss.}
+{179}{}{Cê é um bom Tribal.}
+{180}{}{Jogada inteligente.}
+{181}{}{Isso!}

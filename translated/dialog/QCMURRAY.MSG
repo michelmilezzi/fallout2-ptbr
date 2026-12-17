@@ -1,0 +1,65 @@
+{100}{}{Você vê um homem meio careca de jaleco.}
+{101}{}{Você vê Tom Murray, o chefe da Comissão de Energia Atômica.}
+{102}{}{Você vê um velho bem nervoso, de jaleco impecável.}
+{103}{}{Minha máquina! Minha linda máquina, se foi. (Soluça, soluça.)}
+{104}{}{Estamos condenados.}
+{105}{}{Sem o computador online, o reator vai entrar em meltdown!}
+{106}{}{Eu nem sei nadar.}
+{107}{}{Talvez eu consiga arrumar isso….}
+{108}{}{Por que esse alarme tá tocando?}
+{109}{}{O que tá acontecendo aqui?}
+{110}{}{Ninguém entre em pânico. NÃO ENTREM EM PÂNICO!!!!!!!!!!!!}
+{111}{}{OK, fica calmo.}
+{112}{}{Talvez seja só um treino.}
+{113}{}{Volta pro nível de detenção.}
+{114}{}{Cê realmente consegue notar a diferença.}
+{115}{}{Sua testa é bem saliente.}
+{116}{}{Sua capacidade cranial não tá lá essas coisas, né?}
+{117}{}{Se cê for bonzinho, garanto que cê ganha um biscoito quando voltar pra sua cela.}
+{118}{}{Ei você, não pode usar esses trapos aqui.}
+{119}{}{Eu uso minha armadura onde eu quiser.}
+{120}{}{Ah, desculpa, senhor. Já vou indo.}
+{121}{}{Vai, é? Bom, então vou ter que te denunciar.}
+{122}{}{Vai lá. Faça o meu dia.}
+{123}{}{Ah, por favor não faz isso. Já tô saindo. Adeus.}
+{124}{}{Sou Tom Murray, chefe da Comissão de Energia Atômica. Controlo nossa usina atômica aqui. Quem diabos é você e o que faz aqui?}
+{125}{}{Que diabos você quer agora?}
+{126}{}{Preciso desligar seu reator atômico.}
+{127}{}{Só tava curioso pra saber como seu reator funciona.}
+{128}{}{Preciso te exterminar.}
+{129}{}{Socorro! Me ajudem! Socorro!}
+{130}{}{Invasores! Alerta!}
+{131}{}{Corram pra salvar suas vidas! Os primitivos estão soltos!}
+{132}{}{Guardas! Socoooorroooo!}
+{133}{}{Alerta de invasor! Alerta de invasor!}
+{134}{}{Desligar? Você tá louco? Você não vai desligar *meu* reator.}
+{135}{}{Vou sim. É melhor me dizer como, ou vou te desligar de vez.}
+{136}{}{Eu disse desligar? Desculpa, só queria saber como o seu reator funciona.}
+{137}{}{Ah, é seu? Desculpa, não tinha percebido. Bom, adeus então.}
+{138}{}{Olha, vou te dizer uma coisa. Eu mesmo faço isso pra você. Mas se tentar desligar rápido demais, ele vai superaquecer.}
+{139}{}{Não me importo com isso. Só desliga o reator, ou vou te estripar como um peixe.}
+{140}{}{Isso parece perigoso. Bom, tá, esquece. Adeus.}
+{141}{}{Cê tá de bluff. Você não teria coragem.}
+{142}{}{Sim, eu teria. Se não me ajudar, você é um homem morto.}
+{143}{}{Tentei deixar você cooperar, mas não quis. Ah bom, não posso deixar você soar o alarme.}
+{144}{}{Ei, era só brincadeira. Como que funciona seu reator afinal?}
+{145}{}{É, acho que cê tem razão. Mas é melhor ficar quietinho um tempo depois que eu sair. Adeus.}
+{146}{}{Tá bom, tá bom. Eu faço. Só se calma agora. Mas tô te avisando - vai superaquecer assim que eu baixar as barras de contenção. Se a gente fizer um desligamento forçado desse jeito, vai ter que dar scram no reator inteiro - ou é melhor aprender chinês.}
+{147}{}{Sei, tanto faz. Só desliga essa merda agora!}
+{148}{}{Isso parece perigoso. Talvez seja melhor procurar outro jeito. Não quero machucar nada aqui. Adeus.}
+{149}{}{Eu não vou arriscar a vida de todo mundo aqui. Nem pensar.}
+{150}{}{Que pena ouvir isso. Acho que vou ter que te matar então. Nada pessoal.}
+{151}{}{Como isso arriscaria a vida de todo mundo? Como que funciona seu reator afinal?}
+{152}{}{Acho que vou ter que achar outro jeito de desligar a energia. É melhor não fazer barulho nenhum depois que eu sair. Adeus.}
+{153}{}{Entendido. Certo, uh, desliza isso pro verde. (Ele mexe no painel de controle por alguns minutos enquanto murmura pra si mesmo.) Pronto, tá feito, mas isso não vai ficar estável por muito tempo.}
+{154}{}{Você fez a coisa certa. Agora eu tenho que ir. É melhor ficar quietinho aqui por um tempo.}
+{155}{}{Bom trabalho. Agora eu tenho que te matar. Desculpa, mas não posso deixar testemunhas.}
+{156}{}{Eu tenho que ir. Adeus.}
+{157}{}{Eu não controlo tanto assim da operação do reator. O computador central logo ao norte do reator controla a maior parte das funções da usina. Se não fosse por ele, a gente não teria energia nenhuma.}
+{158}{}{Nenhuma energia?}
+{159}{}{Bem, não o suficiente pra muita coisa. As luzes, suporte de vida e defesas funcionariam por um tempo, mas os campos de força e outros aparelhos que consomem muita energia seriam desligados imediatamente.}
+{160}{}{Parece que você ficaria bem fodido mesmo.}
+{161}{}{Bom, não seria nada bom. Todo tipo de porta de segurança à prova d'água se fecha quando isso acontece. Não tem jeito de abrir de novo depois que o corte de energia trava tudo. É um recurso de segurança.}
+{162}{}{Interessante. Mas tem mais uma coisa que eu queria saber.}
+{163}{}{Isso é tudo que eu precisava saber. Obrigado, você ajudou muito. É melhor você ficar de boca calada depois que eu for.}
+{164}{}{Obrigado. Pena que você não vai viver pra ver isso. Adeus.}

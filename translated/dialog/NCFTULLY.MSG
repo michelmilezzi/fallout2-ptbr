@@ -1,0 +1,270 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê o Padre Tully.}
+{150}{}{Você vê um homem idoso de vestes marrons com manchas de uísque nas bochechas. Ele parece um poooquinho instável.}
+{151}{}{Você vê o Padre Tully. Ele parece ter entornado uns bons goles.}
+{200}{}{Eu sou abençoadíssimo.}
+{201}{}{E as mulherfolk devem me saudar com um beijo sagrado.}
+{202}{}{Eu bebo o capeta pra fora de mim se precisar.}
+{203}{}{Um verdadeiro sermão não tem palavras…}
+{204}{}{Eu sinto o Além em mim.}
+{205}{}{Maldição, tô ficando sóbrio. Preciso de um gole.}
+{206}{}{Por que o chão tá deslizando tudo em volta…}
+{207}{}{Uma garrafa de aguardente vai me ajudar a falar em línguas.}
+{208}{}{Um quinto de aguardente mataria esse capeta na minha cabeça.}
+{209}{}{Ooohhh. Já faz uma hora desde meu último gole…}
+{210}{}{Hora de beber fundo do espírito sagrado.}
+{211}{}{Eu bebo em nome de tudo que é sagrado.}
+{220}{}{Quer saber a posição da igreja sobre sexo oral?}
+{221}{}{Pecaminosidade! Maldade! Ah...o que cê vai fazer mais tarde?}
+{222}{}{Meretriz! Rameira! Vagabunda! Ah...o que cê vai fazer mais tarde?}
+{225}{}{Oioi, cê? Eu te conheço?}
+{226}{}{Saudaçõiz…no que o Padre Tully pode ajudá te agora...}
+{227}{}{Foi ocê que surrô a Enclave feito um deus…quer dizê, cachorro? Cê é um herói.}
+{228}{}{Mim herói}
+{229}{}{Mim tchau}
+{230}{}{Me enrolei com a Enclave, sim. Eles começaram -- eu acabei. Mas não me entenda mal, Padre. Sou só um homem, tentando sobreviver nesse mundo sem piedade...não sou herói nenhum.}
+{231}{}{Me enrolei com a Enclave, sim. Eles começaram -- eu acabei. Mas não me entenda mal, Padre. Sou só uma mulher, tentando sobreviver nesse mundo sem piedade...não sou heroína nenhuma.}
+{232}{}{Melhor eu ir, Padre. Foi um chero…digo, um prazer falar com o senhor.}
+{235}{}{Cê é um HERÓI. Eu tenhu argo pra ocê. Nem sabia bem o que era no comêço, mas achei que ocê ia percisá.}
+{236}{}{Mim pega}
+{237}{}{Mim não percisa…mim qué ir lá fora}
+{238}{}{Claro. Eu pego o que o senhor tiver, Padre. Uh, bem, dentro dos limites da decência.}
+{239}{}{Er...não, valeu, Padre. Eu realmente preciso ir.}
+{240}{}{(Tully vai até um dos bancos da igreja, arranca uma tábua do assento, e puxa um livro de capa mole todo encardido.) Toma aí. Tá um pouco sujin, mas… (Entrega a você.)}
+{241}{}{Vardeu}
+{242}{}{Obrigado, Padre. Eu acho.}
+{245}{}{Cê é um herói. Ocê merece. Nem todo mundo hoje em dia TERMINA os jogo, mas ocê foi até o fim. Eu tô orgulhoso de ocê. Toda a NEW RENO tá orgulhosa de ocê.}
+{246}{}{Vardeu, Padre. Tchauzinho}
+{247}{}{Obrigado, Padre. O senhor se cuida, tá ouvindo?}
+{250}{}{Saudaçõesz, meu filho. O que qui o Padre Tully pode fazê por ocê nessa noite tão boa de Reno?}
+{251}{}{Saudaçõesz, meu filho. O que qui o Padre Tully pode fazê por ocê nesse dia tão bom de Reno?}
+{252}{}{Hi-hi. Cê fede a destilaria. Cê fede a xixi}
+{253}{}{Eu gosta do sol}
+{254}{}{Bons sonhos.}
+{255}{}{Uh, na verdade é dia, Padre.}
+{256}{}{Uh, na verdade é noite, Padre.}
+{257}{}{Quem é você?}
+{258}{}{Cê tá bêbado?}
+{259}{}{'Padre' Tully, hã? Cê faz divórcio?}
+{261}{}{Ó, eu trouxe uma bebidinha, Padre. Podemos conversar um instante…?}
+{262}{}{Nada. Desculpa incomodar.}
+{270}{}{(Cheira as próprias axilas, depois a batina.) Minha palavra, tô fedendo forte, não é? Maldição, tô fedendo a alambique! Melhor me limpar antes que a Sinhora Wright me pegue…}
+{271}{}{Tchau tchau homem do xixi}
+{275}{}{Diabos, devo ter dormido demais… teria notado senão… que diabos eu tava dizendo?}
+{290}{}{Padre Tully, ao seu dispor. Sô o conselheiro espiritual do bom p... bem, do povo de New Reno.}
+{291}{}{Ficar bêbado é o único jeito de cê conseguir isso?}
+{292}{}{Eu tinha umas perguntas sobre New Reno…}
+{295}{}{Entendo. Bem, obrigado por falar comigo.}
+{300}{}{Certamente não! No PASSADO, eu era conhecido por me entregar às bebidas, mas a União da Temperança me ajudô a quebrar esse hábito sujo!}
+{301}{}{A Temper --?}
+{302}{}{Ah. Eu não --}
+{303}{}{Quebrar th--?}
+{305}{}{Uniãosh da Temperánça, Dona Wright…mesma pessoa. Tentanu limpá New Reeno. Fez um bão trabalho cumigo.}
+{306}{}{Fez sim. Eu tinha mais umas pergunta…}
+{315}{}{Perguntash? Não posso dizê que sei muita coisa sobre elash. Mas pode perguntá.}
+{316}{}{Já ouviu falar do Vault 13?}
+{317}{}{Tô aqui porque tô procurando minha tribo. Eles foram raptados da minha vila.}
+{318}{}{Cê não sabe como conserta um tanque de óleo, sabe?}
+{319}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{320}{}{Pode me contá um pouco sobre New Reno?}
+{323}{}{Talvez eu volte quando cê tivé um pouco mais seco.}
+{325}{}{Bem… Reno... éh… bem, éh... bem... um, então...}
+{326}{}{Um Garden o' Eden Creashun Kit? Não. Não posso dizê que já ouvi falá dum. Então, um...}
+{327}{}{Vault trêz? Sem ideia...bem, quer dizê, tem a Cidade do Vault lá pro nordeste. Talvez seje isso que cê procura? Hmmmm...então, um...}
+{328}{}{Escravagishta, talvez? Ouvi falá que é onde eles pegam boa parte do estoque...um...então...}
+{329}{}{Tanque? Coisa com esteira e um cano...? Não sei muito sobre isso....um...então...}
+{330}{}{Sim...?}
+{335}{}{Desculpa perguntá, cê num teria uma garrafa aí com você? Preciso de uma pras cerimônia...e, éh, minha garganta tá um pouco seca.}
+{336}{}{Claro. Toma aqui.}
+{337}{}{Não tô com nenhuma, receio.}
+{338}{}{Eu posso ir buscá uma, se quisé.}
+{440}{}{Agora tô no caminho certo, graçash à Dona Wright...que Deus a bendiga. Tô limpo há quase um...éh, mês. Ou era uma semana? Ah, diabo, sei não.}
+{441}{}{Uma semana pode ser demais. Olha, eu tinha umas perguntas pra você…}
+{442}{}{Seco que nem areia, hein? Quantos dedos eu tô levantando?}
+{443}{}{União da Temperança?}
+{444}{}{Senhora Wright?}
+{445}{}{Talvez eu volte quando cê tiver sóbrio.}
+{450}{}{(Tully cambaleia até a caixa de esmolas ao lado do púlpito, e remexe lá dentro.)}
+{451}{}{Uh…hmmnn. (Suas mãos saem vazias.) Receio que num tenho chipz afinal.}
+{452}{}{Hmnnn. Toma aí…(Ele despeja umas fichas na sua mão.) Abençoadoz sejam oz pobrez. Vai gastar em nome de tudo que é sagradu.}
+{453}{}{Valeu assim mesmo, Padre. Vou ver se arranjo uma bebida por aí.}
+{454}{}{Valeu, Padre. Já volto com a bebida.}
+{460}{}{Num dá nem duas bola pra mulher e a filha dele...num é à toa que as duas cresceram tão selvagens. Eh-eh...tudo sai na confissão, sabe…}
+{461}{}{Ah, e o que o Sr. Bishop fala na confissão?}
+{462}{}{Ah, e o que a Sra. Bishop fala na confissão?}
+{463}{}{O que a Sra. Bishop fala na confissão? Ela num fala de mim, né...digo, porque num tem nada pra falar. Tudo mentira.}
+{464}{}{Ah, e o que a filha do Bishop fala na confissão?}
+{465}{}{Uh, o que a filha do Bishop fala na confissão? Nada sobre mim, eu esp...er, nada de ruim, espero.}
+{466}{}{Imagino. Posso te fazer mais umas perguntas, Padre?}
+{470}{}{Nah, a Cidade do Vault mandou ele enfiar no rabo. Aí...pouco depois, a Cidade do Vault começa a sofrer ataques. Rápido. Pesado. E o tempo todo, lá tava o Bishop, dizendo pra eles: "Eu PODERIA ajudar, SE vocês se aliarem com New Reno."}
+{471}{}{Hmmm. O que mais cê pode me contar sobre os Bishop?}
+{472}{}{Então, chantagem é o jogo do Bishop? Uns ataques, umas mortes, e a Cidade do Vault talvez fique pronta pra ser amiga de New Reno. Nada sutil, mas eficiente. O que mais cê pode me contar sobre os Bishop?}
+{473}{}{Isso parece uma tática estranha... quer dizer, é bem mais provável que a Cidade do Vault tentasse conseguir ajuda de outra pessoa antes de ceder à pressão dos Bishop. O que mais cê pode me contar sobre os Bishop?}
+{474}{}{Isso parece uma tática estranha... quer dizer, é bem mais provável que a Cidade do Vault tentasse conseguir ajuda de outra pessoa... tipo a NCR, por exemplo... antes de ceder à pressão dos Bishop. O que mais cê pode me contar sobre os Bishop?}
+{475}{}{Posso te fazer mais umas perguntas, Padre?}
+{476}{}{Muito interessante, Padre. Obrigado por conversar comigo.}
+{480}{}{(Fica olhando pra sua mão.) É seis? Ou é três...}
+{481}{}{Muito bem. Os dois tão certos. Ei, eu tinha umas perguntas...}
+{482}{}{Cê faz divórcio?}
+{484}{}{Talvez eu volte quando cê ficar sóbrio.}
+{490}{}{Que o diabo me carregue, claro que posso! Reno já era a capital do divórcio antes mesmo da Grande Bomba.}
+{491}{}{Essa é a potranca que cê quer romper os votos?}
+{492}{}{Esse é o garanhão que cê quer romper os votos?}
+{493}{}{(Fica confuso por um instante olhando pra vocês dois. Depois dá de ombros e bebe.)}
+{494}{}{Pode crer. Podemos começar agora?}
+{495}{}{Talvez... ainda tô pensando nisso. Mas posso voltar.}
+{500}{}{Bem, parece que eu perdi meu livro de sermões com todas as coisas ofishiais...}
+{501}{}{Esquece o livro. Toma um trago. Cê pode inventar alguma coisa?}
+{502}{}{Toma um trago. Cê pode inventar alguma coisa?}
+{503}{}{Esquece o livro. Se eu trouxer uma garrafa, cê acha que consegue inventar alguma coisa?}
+{504}{}{Se eu trouxer uma garrafa, cê acha que consegue inventar alguma coisa?}
+{505}{}{Ah, bem. Talvez o livro apareça.}
+{510}{}{Bem, num seria certo…a menos que a bebida fosse reeealmente boa.}
+{511}{}{Sem medo. Eu volto já.}
+{512}{}{Bem, eu posso ir buscar um pouco. Mas vou precisar de umas fichas primeiro.}
+{520}{}{Claro! Deixa eu só terminar essa aqui, acender o fogo…(Ele engole a garrafa com uma velocidade assustadora.)...tá bom então, subam ao pódio, vocês dois…}
+{521}{}{Suba aí…}
+{530}{}{Ah. Tá bom então. Num custa nada perguntar…então…uh…desculpa, quem é você mesmo?}
+{531}{}{Sabe, eu podia ir pegar uma bebida pra você, se quiser.}
+{540}{}{Aí sim, que ideia boa! Que você seja trizabençoado! É…eu conheço um LUGAR no Lado Leste, na estação de trem velha, que vende o tipo de água benta que eu preciso.}
+{541}{}{Tá. Vou buscar um pouco. Já volto.}
+{542}{}{Tá. Vou buscar um pouco. Mas vou precisar de umas fichas pra comprar.}
+{550}{}{Craro, craro…fichaz, fichaz…onde qui eu guardo as fichaz…(Os olhos dele se voltam pra caixa de esmolas ao lado do pódio.) Ah! Num sei por que num pensei nisso antes...Pera um poquinho...}
+{551}{}{Espere pacientemente enquanto ele faz o saque da caixa de esmolas.}
+{552}{}{Uh, deixa pra lá, Padre. Essa é por minha conta.}
+{560}{}{(Padre Tully olha pra...agora...garrafa vazia nas mãos dele.) Diz aí, num quero abusar, amigo: será que você num teria outra garrafa dessa boa safra aí com você? Toda essa conversa tá me deixando ressequido.}
+{570}{}{Obrigado, gentileza sua! (Pega a garrafa, toma um gole.) Ahhh…desculpa…que diabos eu tava falando mesmo?}
+{571}{}{É…bem, agora, com certeza! (Pega a garrafa.) Num costumo tocar nessa coisa, sabe…(Toma um gole profundo.)...ahhhh…um, desculpa, o que eu tava dizendo?}
+{572}{}{É…que gentileza a sua! (Pega a garrafa.) Num costumo beber tanto assim, sabe…(Toma um gole longo.) Ahhhh…desculpa, o que eu tava dizendo?}
+{573}{}{Você tava falando da família Bishop.}
+{574}{}{Você tava falando da família Wright.}
+{575}{}{Você tava falando da família Mordino.}
+{576}{}{Cê tava falando da família Salvatore.}
+{578}{}{Cê tava falando da morte do Richard Wright.}
+{579}{}{Eu volto quando cê tiver sóbrio.}
+{590}{}{Hã? Os Bishop, né...faminto por poder é o sangue da famelia toda. Acontece que o velho John Bishop tá tão preocupado em tomar conta de tudo que nem cuida dos assunto de casa...}
+{591}{}{Assuntos de casa?}
+{600}{}{Bem, num é muita coisa, mas eu escuto coisa FORA do confessionário sobre o veio Bishop. Diabo esperto. Tem colhão de ferro, esse aí...deve fazer barulho quando anda. Eu acho que ele tá atrás daqueles ataque na Cidade do Vault...cê já ouviu falar disso?}
+{601}{}{Não.}
+{602}{}{Sim.}
+{603}{}{Padre, fala mais baixo. Esse tipo de conversa pode matar cê nessa cidade...}
+{604}{}{Olha, talvez eu volte quando cê tiver sóbrio.}
+{610}{}{(Te ignora.) Veja, uns mês atrás, o veio Bishop manda uma caravana pra Cidade do Vault, SUGERINDO um casamento de conveniência entre a Cidade do Vault e New Reno.}
+{611}{}{Eles chegaram a um acordo?}
+{612}{}{Eu confio que eles não chegaram a um acordo?}
+{620}{}{Basicamente o que cê ia esperar de uma mulherzinha negligenciada com um corpo cujas curva ia curar até cego. Basicamente adultério. Quer dizer, cê já VIU os peitão dela? Minha nossa!}
+{621}{}{Uh...o que mais cê pode me contar sobre os Bishop, Padre?}
+{622}{}{É, ela tem uns peitão bonito mesmo. Quer dizer...foi o que eu ouvi falar. Uh, o que mais cê pode me contar sobre os Bishop, Padre?}
+{623}{}{Er...ela não disse COM QUEM ela tava sendo adúltera, disse, Padre?}
+{625}{}{Combinado. Bem, obrigado por falar comigo.}
+{630}{}{Oooh, a doce e pequena Angela? Mais parece uma DEMÔNIA! A menina tem diabo demais na calça. Sempre andando à toa, se metendo com os empregado do pai e se enchendo de jet...}
+{631}{}{Uh, se metendo com os empregado do pai? Ela disse quem era?}
+{632}{}{Jet?}
+{633}{}{Isso parece uma família e tanto. O que mais pode me contar sobre os Bishop?}
+{634}{}{Eu tinha mais algumas perguntas, Padre…}
+{635}{}{Acho que criança é criança mesmo. Bem, obrigado por conversar comigo.}
+{640}{}{Quem? Claro que ela deu um jeito, mas a lista de quem ela NÃO andou dando uma de louca seria mais fácil de citar. Ela conta pra todo mundo, se vangloria disso. Diga...qual era seu nome mesmo?}
+{641}{}{Uh, nada…o que mais pode me contar sobre os Bishop, Padre?}
+{642}{}{Eu? Monges celibatários como eu não têm nome. Diga, eu tinha mais algumas perguntas, Padre…}
+{643}{}{Eu? Freiras celibatárias como eu não têm nome. Diga, eu tinha mais algumas perguntas, Padre…}
+{644}{}{Falo com você depois, Padre.}
+{650}{}{Sangue do diabo! Maldade! Secreção nojenta direto da teta do mal!}
+{651}{}{Então…cê não gosta de Jet, é isso?}
+{652}{}{Uh, sim. Teta do mal. Posso te fazer mais algumas perguntas, Padre?}
+{653}{}{Tá bom então. Falo com você depois, Padre.}
+{660}{}{Essa droga vai ser a morte de todos nós. Não consigo pensar em outra droga…(Bebe, arrota.)…que faça mais estrago que Jet…Mata a mente e o corpo. Malditos Mordino…}
+{661}{}{O que era aquilo sobre os Mordino?}
+{663}{}{Uh, eu ia cuidar melhor dessa garrafa na próxima vez, Padre. Falo com você depois.}
+{670}{}{Heh-heh! Wright, é? (Sorri, levanta as sobrancelhas.) Deixa eu te contar uma coisinha sobre os WRIGHT…são uma mistura de tarados bêbados e puritanos empedernidos, isso sim!}
+{671}{}{Ah, é mesmo?}
+{672}{}{Acho que já ouvi o suficiente, Padre. Obrigado por conversar comigo.}
+{680}{}{Esses Wright não param de fazer filhos…o velho Orville Wright deve querer repopular o mundo sozinho. Espero que a Senhora Wright resista ao esforço. Heh-heh. E as coisas que eles DIZEM no confessionário…}
+{681}{}{Ah, é mesmo? O que a Dona Wright diz no confessionário?}
+{682}{}{Ah, é mesmo? O que o velho ORVILLE Wright diz no confessionário?}
+{683}{}{O que a Família Wright controla em New Reno?}
+{684}{}{Ah, aposto que é coisa bem suculenta. Talvez a gente possa falar disso outra hora.}
+{690}{}{ETHYL Wright? Essa mulher bendita! Me mantém longe da bebida, e no caminho certo. (Toma um gole.) Ela consegue arrancar o pecado de você, ela consegue... uh, mas... que diabos eu tava dizendo?}
+{691}{}{Sobre a Dona Wright no confessionário...}
+{692}{}{Cê tava falando da Família Wright...}
+{693}{}{Deixa isso. Eu tinha outras perguntas...}
+{694}{}{Nada mais, eu acho. Obrigado por falar comigo.}
+{700}{}{Ah, é, é. Bem, uh, no confessionário, ela não tem muito o que dizer. Principalmente culpa por pisar em insetos... ou por gostar demais do sexo com o maridão. Rá-rá. (Toma um gole.) Eu aaamo culpa.}
+{701}{}{Eu tinha outras perguntas sobre os Wright...}
+{702}{}{Entendi. Eu tinha outras perguntas...}
+{703}{}{Dá pra notar. Obrigado por falar comigo.}
+{710}{}{O velho Orville? Bom, ele carrega uma bela carga de culpa nos ombros. Veja, ele prometeu pra Dona que ia parar com o negócio do álcool, mas tem um alambique secreto na estação de trem atrás da casa! Ela vai deixar ele mais feio do que já é se descobrir isso...}
+{711}{}{Rá-rá, aqui vem a parte engraçada... veja, o velho Sr. Wright prometeu pra Dona que ia parar com o negócio do álcool, mas tem um alambique secreto na estação de trem atrás da casa! Ha! Ela vai deixar ele mais feio do que já é se descobrir isso...}
+{712}{}{Me fale sobre a Sra. Wright...}
+{713}{}{Me fale mais sobre os Wright...}
+{715}{}{Um alambique secreto na estação de trem atrás da casa, hein? Muito interessante, Padre. Obrigado pela informação.}
+{720}{}{Nada! (Toma um gole.) Eles são os mais fracos das famílias, pois só destilam alco-ol. Mal ganham um tostão, eles ganham. As outras famílias compram alco-ol deles mais por pena.}
+{721}{}{De onde vem esse álcool?}
+{722}{}{Interessante. Me fala mais sobre os Wright…}
+{724}{}{Muito interessante, Padre. Obrigado pela informação.}
+{730}{}{Os Mordino? (Levanta três dedos.) São dois deles. (Levanta a mão bem alto.) O Jesus Grande… (Abaixa a mão.) …e o Jesus Pequeno. O Pai e o Filho. Eles controlam os chems e as put*s em Reno.}
+{731}{}{Me fala sobre o Jesus Grande.}
+{732}{}{Me fala sobre o Jesus Pequeno.}
+{733}{}{Então eles são a fonte dos chems e controlam a maioria das put*s em New Reno?}
+{740}{}{Jesus? Ele é um filho da mãe e tanto…(Toma um gole, mistura na boca.) Negocia com escravoz, Jet e put*s. A única pessoa piors que ele é seu filho nojento.}
+{741}{}{Filho dele?}
+{742}{}{Então Jesus Mordino Pai controla a maioria dos chems e das put*s em New Reno?}
+{743}{}{Família e tanto. Posso te fazer mais umas perguntas, Padre?}
+{744}{}{Filho de peixe, peixinho é. Bom, valeu por conversar comigo, Padre.}
+{750}{}{Jesuz Pequeno? Bastardo! É como um carrapato do deserto, sugando o sangue do trabalho do pai dele. Vai dar problema pra Reno toda se ele assumir. Não ia conseguir manter as coisas juntaz, chemz, put*z...tudo cai.}
+{752}{}{Os Mordino são a fonte dos chems e da maioria das put*s em New Reno?}
+{754}{}{Igual você vai ficar em poucos segundos. Bom, valeu por conversar comigo.}
+{760}{}{(Tully fica te olhando.)}
+{761}{}{Ssssim… (Sorri, lambe os lábios.) …put*s… (Começa a acariciar o gargalo da garrafa.)}
+{762}{}{Uh, Padre? Sobre os chems?}
+{763}{}{Acho melhor eu ir. Valeu por conversar comigo, Padre.}
+{770}{}{Eh? Chemz…sim, os chems. Jet. Jet nojento. Fazem coisas horríveiz com isso, horríveiz…Redding…os Estábulos. (Toma um gole.) Tudo por ouro…}
+{772}{}{E sobre Redding?}
+{773}{}{E os Estábulos?}
+{775}{}{Interessante. Valeu por conversar comigo, Padre.}
+{780}{}{(Faz um gesto de caminhada com os dois dedos.) Jet sai da cidade, vai pra Redding. Ouro sai de Redding, vai pro Mordino. (Toma um gole.) Mineiro morre, Mordino mente.}
+{782}{}{O que cê tava dizendo sobre os Estábulos?}
+{784}{}{Então os Mordino tão vendendo Jet pra Redding, hein? Interessante. Valeu, Padre.}
+{790}{}{Mordino tem uma...fazenda...fora da cidade. Mantêm escravos lá. Testa...Jet...neles. Mata eles aos montes. (Estremece.) Só os Mordino sabem onde ficam os Estábulos.}
+{792}{}{O que cê tava dizendo sobre Redding?}
+{794}{}{Os Mordino tão testando Jet em escravos, hein? Interessante. Valeu, Padre.}
+{800}{}{Eu tava falando dos Salvatore? (Pisca, dá de ombros, depois bebe.) Nem imagino o que eu tava dizendo. Família é silenciosa que nem a morte. E cê não quer se meter com eles, também...sabe por quê?}
+{803}{}{Não preciso saber por quê agora, Padre. Posso te fazer outras perguntas?}
+{804}{}{Olha, talvez eu volte quando cê tiver sóbrio.}
+{810}{}{(Cambaleia bêbado.) Porque eles têm armas que parecem fogo do céu, armas que ninguém NUNCA viu em New Reno nem em lugar nenhum. Disparam feixes de luz, cortam um homem ao meio, deixam ele se contorcendo na poeira.}
+{811}{}{Disparam feixes de luz?}
+{812}{}{Disparam feixes de luz? Cê tá falando de armas laser?}
+{814}{}{Uau...talvez eu devesse tentar conseguir uma. Bem, valeu por conversar comigo.}
+{820}{}{Foi assim que ouvi eles chamando...lêiseres...mas pra mim, essas armas são coisa do diabo, portadoras de luz nojentas, ferramentas feitas só pra morte!}
+{821}{}{Sim, claro, Padre. Ferramentas do diabo e tal. O que as outras famílias acham desses 'portadores de luz'?}
+{823}{}{Ferramentas do diabo, hein? Talvez eu devesse tentar conseguir uma. Bem, valeu por conversar comigo.}
+{830}{}{Um desses portadores de luz pode matar uma dúzia de homens...As outras famílias costumavam brigar com os Salvatore, mas agora ninguém mexe com eles. É uma espécie de paz...boa enquanto durar, eu acho.}
+{831}{}{Quem manda nos Salvatore, Padre?}
+{833}{}{Suponho que sim. Bom, obrigado por conversar comigo, Padre.}
+{840}{}{Louie…LOUIS…Salvatore que manda no negócio. (Toma um gole da garrafa, tosse levemente.) Aleijado. Precisa de um tanque de oxigênio pra respirar... os pulmões dele tão detonados. Fica no último andar do estabelecimento dele, nunca sai de lá.}
+{841}{}{Interessante. Posso te fazer mais umas perguntas, Padre?}
+{842}{}{Hmmmm. Tanque de oxigênio, hein? Interessante. Bom, obrigado por conversar comigo, Padre.}
+{850}{}{Aquele coitado do garoto…o Jet tirou ele da família dele, tirou sim. Essa porcaria maldita! O pior veneno pra mente que já inventaram…}
+{852}{}{O senhor sabe onde o Richard conseguiu o Jet que matou ele?}
+{853}{}{Eu tinha mais umas perguntas…}
+{854}{}{Entendi. Obrigado por conversar comigo, Padre.}
+{860}{}{Ele podia ter conseguido de qualquer um em New Reno! Tem uma farmácia bem ali do outro lado da rua, tocada por um traficante de químicos, e se não for ele vendendo, é só parar e perguntar pra qualquer um na rua! Maldito Jet!}
+{862}{}{A farmácia do outro lado da rua? Vou dar uma olhada. Obrigado por conversar comigo, Padre.}
+{957}{}{Certo, escutem bem…}
+{958}{}{::Toma um gole::}
+{959}{}{::Continua bebendo, esvazia a garrafa::}
+{960}{}{…pelo poder a mim conferido, eu vos divorcio.}
+{961}{}{Cê já pode chutar a noiva. O noivo. Sei lá.}
+{962}{}{::Faz um gesto largo com o braço::}
+{963}{}{Ughhhhh}
+{964}{}{Zzzzronczzzzz}
+{967}{}{Zzzzronczzzzz}
+{968}{}{Ah, para com isso, Dona Wright, para…sznnzzzz}
+{969}{}{Zzzpare, Sszenhora Wright, eu sszou um homem da izzgreja}
+{970}{}{Pecadzzo…zzz…pecado…zzzz…tão divertido}
+{971}{}{É crlaro que eu tava szzóbrio}
+{1000}{}{Oh bênção seja... *BLEEECHH*}
+{1001}{}{Bebi essa porra toda de sangue de... AI CRISTO, *HUUUURRRRRRLLLL*.}
+{1002}{}{Ai Deus, *ELCHHHH*}
+{1003}{}{Ai Jesus, Maria e José, nunca mais bebo assim.}
+{1004}{}{Melhor eu levantar cedo e ir se confessar.}
+{1005}{}{Talvez eu só vá me deitar um pouquinho.}

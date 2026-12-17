@@ -1,0 +1,123 @@
+{100}{}{Você vê um homem de aparência desleixada com uma barba grande.}
+{101}{}{Você vê Athabaska Dick.}
+{102}{}{Esse homem parece um mineiro que conhece bem os caminhos de uma mina.}
+{103}{}{Você é burro demais pra trabalho de mina.}
+{104}{}{Bem-vindo à cidade grande.}
+{105}{}{Sua clarabóia vaza um pouco, né não?}
+{106}{}{Cê é mais ou menos tão esperto quanto isca.}
+{107}{}{Já usei pá com mais miolo que cê.}
+{108}{}{A mesma coisa de sempre, na maioria. Todos nós, mineiros, trabalhando só o suficiente pra pegar nosso próximo voo de Jet.}
+{109}{}{Deixa eu te perguntar mais uma coisa.}
+{110}{}{Jet? Que é Jet?}
+{111}{}{Entendi. Adeus.}
+{112}{}{Bom, a maioria de nós tá trabalhando feito condenado pra conseguir Jet suficiente. Maldito preço só sobe agora. Odeio como me sinto quando não tô voando de Jet.}
+{113}{}{Deixa eu te perguntar mais uma coisa.}
+{114}{}{Jet? Que é Jet?}
+{115}{}{Entendi. Adeus.}
+{116}{}{Mal dá pra trabalhar o suficiente pra pegar o Jet que preciso pra me sentir bem. Talvez a gente consiga arrumar um jeito com New Reno, direto assim. Ouvi dizer que o Ascorti pode tá trabalhando nisso.}
+{117}{}{Deixa eu te perguntar mais uma coisa.}
+{118}{}{Ascorti? Quem é esse?}
+{119}{}{Jet? Que é Jet?}
+{120}{}{Entendi. Adeus.}
+{121}{}{Não tô me sentindo bem ultimamente, e parece que não sô o único, não. Tentei fumar mais Jet, mas parece que num ajuda em nada. Acho que só tá me deixando pior do que nunca. Me sinto mais por baixo que barriga de cobra - que nem a maioria dos mineiros.}
+{122}{}{Deixa eu te perguntar mais uma coisa.}
+{123}{}{Jet? Que é Jet?}
+{124}{}{Entendi. Adeus.}
+{125}{}{Não sei o que aconteceu, mas quase todo mundo desistiu do Jet depois daquele último lote. Senti como se fôssemos voar de Jet direto pra aquele aeroporto grande no céu. Ninguém mais tem muito interesse em usar essa porcaria. Só de pensar já dá nojo.}
+{126}{}{Deixa eu te perguntar mais uma coisa.}
+{127}{}{Jet? Que é Jet?}
+{128}{}{Entendi. Adeus.}
+{129}{}{E aí. Meu nome é Athabaska Dick. Quase todo mundo só me chama de Dick. Claro, tem uns que me chamam de Athabaska. Mas quase todo mundo só chama de Dick, mesmo.}
+{130}{}{E aí. No que o velho Athabaska Dick pode te ajudar?}
+{131}{}{Tem que ser rápido. Mais rápido, mais rápido! E então? Cê tá esperando o quê? Se quer falar com Athabaska Dick, precisa falar mais rápido que isso.}
+{132}{}{Quê, o que cê quer? Não vê que eu tô ocupado? (murmura pra si mesmo) preciso ficar ocupado sempre... ocupado... ocupado...}
+{133}{}{(geme) O que cê quer do velho Athabaska Dick? (pra si mesmo) Me sinto como se tivesse levado um chute na cabeça de uma mula.}
+{134}{}{Tô me sentindo bem mal. O que cê quer incomodar o velho Dick?}
+{135}{}{Olá, meu nome é Athabaska Dick. Eu passava o tempo todo fumando Jet. Mas não faço mais essa merda.}
+{136}{}{Nunca me senti tão acabado e maltrapilho em todos os meus dias de vida.}
+{137}{}{Dick, o que cê faz aqui?}
+{138}{}{Ei Dick... o que tá acontecendo na cidade ultimamente?}
+{139}{}{Ouviu algum rumor interessante?}
+{140}{}{O que significa Na-cesta?}
+{141}{}{O que que cê tem?}
+{142}{}{O que aconteceu com você?}
+{143}{}{Eu faço uns bicos de vez em quando aqui na Morningstar. Eles sempre podem usar ajuda experiente.}
+{144}{}{Deixa eu te perguntar outra coisa, então.}
+{145}{}{Entendi. Bom, é só isso que eu precisava saber. Até mais.}
+{146}{}{Bom, não muita coisa ultimamente, só sobre esses malditos Wanamingos.}
+{147}{}{Quero-mongóis? Que diabos é isso?}
+{148}{}{Claro. Deixa eu te perguntar sobre outra coisa.}
+{149}{}{Bom, é só isso que eu precisava saber. Até mais.}
+{150}{}{Atha-baska, Athabaska. Não é tão difícil de falar assim, é? Cruzes. É só meu apelido. Cê quer mesmo saber como eu ganhei esse apelido?}
+{151}{}{Uh, não muito. Deixa eu te perguntar outra coisa.}
+{152}{}{Acho que é só isso que eu preciso saber. Até mais.}
+{153}{}{Cruz-credo! Tô mais doente que um cachorro e já faz dias que fico gritando com meus pés... desde a última vez que usei Jet. Alguma coisa deu errado com aquele lote. Se eu sobreviver a isso, nunca mais encosto em Jet.}
+{154}{}{Parece ruim. Deixa eu te perguntar outra coisa, então.}
+{155}{}{Entendi. Bom, é só isso que eu precisava saber. Até mais.}
+{156}{}{Eu fiz isso. Ainda não tô me sentindo muito bem com isso. Mas acho que vai valer a pena no final.}
+{157}{}{Como assim? O que aconteceu?}
+{158}{}{Cê tá me dizendo que nunca ouviu falar dos Wanamingos?}
+{159}{}{Uh, bom, é... Claro que já ouvi falar dos Wanamingos. Deixa eu te perguntar outra coisa.}
+{160}{}{Não, nunca ouvi falar de nada assim. Me conta sobre eles.}
+{161}{}{Nunca ouvi falar desses Wana-comosseja, e não tenho tempo pra perder com sua historinha agora. Adeus.}
+{162}{}{Eu larguei o vício - foi isso que aconteceu. Nunca mais vou usar Jet de novo. Aquela última leva quase me matou. Depois disso, descobri que não queria mais tanto assim. Não quis mais desde então.}
+{163}{}{Bom, que bom pra você, eu acho. Deixa eu te perguntar uma coisa.}
+{164}{}{Interessante. Bom, vou te deixar em paz com sua recuperação. Adeus.}
+{165}{}{Bom, uns dizem que eles já tavam aqui antes das bombas A, bombas H e todo o resto cair. Outros dizem que eles foram enge-genhados como armas. E tem uns que dizem que eles vêm de um planeta totalmente diferente.}
+{166}{}{O que *são* eles? Quem se importa de onde vieram, só me diz o que *são*.}
+{167}{}{É, claro. Já ouvi o suficiente, veterano. Adeus.}
+{168}{}{Bom, eu não sei bem o que eles são de verdade. Mas posso te dizer isso: fecharam a Mina Wanamingo, lá a oeste da cidade, uns anos atrás.}
+{169}{}{A mina Wanamingo?}
+{170}{}{Que bom. Bom, é melhor eu ir andando, veterano. Obrigado pela história. Adeus.}
+{171}{}{Ah sim. E a Grande Wanamingo foi a jazida mais rica dessas bandas, também. Mas agora, ninguém chega perto dela. Aliás, cê podia até comprar ela do Ascorti se quisesse. Mas ninguém quer.}
+{172}{}{Como eu tava dizendo. A Grande Wanamingo era a mina mais rica da região, mas agora cê podia comprar ela por uma bagatela.}
+{173}{}{Eu podia comprar? Ela vale alguma coisa?}
+{174}{}{Quem é Ascorti?}
+{175}{}{Parece perigoso demais pra mim. Adeus.}
+{176}{}{Bom, agora não vale mesmo. Cê não ouviu nada do que eu disse? Tá cheia daqueles malditos Wanamingos. Mas se alguém limpasse o lugar - aí sim seria um brahmin de outra cor. Aliás, nem precisaria matar todos eles.}
+{177}{}{O que cê quer dizer?}
+{178}{}{Brahmin de outra cor? Isso é tipo um paquiderme rosa? Vou te deixar em paz com seu delírio agora. Adeus.}
+{179}{}{Bom, tem umas coisas lá dentro que os donos das minas Morningstar e Kokoweef aqui na cidade pagariam bem caro por elas.}
+{180}{}{Que tipo de coisa?}
+{181}{}{Dinheiro. Hmm. Bom, tenho que ir andando. Adeus.}
+{182}{}{Bem, veja, as minas costumavam ser escavadas por máquinas grandes. Ora, essas máquinas foram feitas pra durar. As duas minas têm escavadeiras grandes. Mas - e aqui que tá a questão do dinheiro - os malditos chips de controle não foram feitos tão resistentes assim. Nenhuma das minas tem um chip que funcione. Heh-hee.}
+{183}{}{Não tenho certeza se entendi aonde cê tá querendo chegar.}
+{184}{}{Quanto mais peças tem, mais coisa pra quebrar. Obrigado pela informação. Adeus.}
+{185}{}{Bom, o que eu tô dizendo é que qualquer um dos donos de mina pagaria por um desses chips de controle de escavadeira. Ora, se um tivesse uma máquina funcionando e a outra mina não, eles fechariam a outra mina - ou comprariam ela - rapidinho.}
+{186}{}{Pena que ninguém sabe onde conseguir um desses chips, então.}
+{187}{}{Vou ter que ver quanto pagariam por um chip desses. Obrigado. Adeus.}
+{188}{}{Limpa esses dois buracos de ouvido, rapaz! Já te disse onde procurar o maldito chip. Cê não escutou uma palavra do que eu disse? A mina Wanamingo tinha máquinas, e elas funcionavam até a hora que a mina foi fechada. Provavelmente ainda tem chips lá. Só esperando alguém aparecer e levar.}
+{189}{}{Hmm, talvez sim. Deixa eu te perguntar outra coisa.}
+{190}{}{Me conta sobre esses Vai-que-mangulos, então.}
+{191}{}{Obrigado. Vou ter que investigar isso. Adeus.}
+{192}{}{Bem, veja - aqui vai a mais pura verdade - conheço alguém que viu um de perto, era... (o tempo passa)... Com presas enormes que ele usa pra...(mais tempo passa)...}
+{193}{}{Eu tinha um amigo com quem trabalhava numa reivindicação de terra e um dia...(o tempo passa)...grande como um brahmin e fedia pior...(mais tempo passa)...}
+{194}{}{Cê vai acabar cochilando de qualquer jeito, mas vamos lá. Era tarde da noite, veja, e então...(o tempo passa)...pegadas tipo uma mistura de Escorpião de Radiação e Gecko...(mais tempo passa)... Viu, eu falei que cê ia cochilar.}
+{195}{}{Huh, quê? (sua cabeça levanta de repente; você deve ter cochilado).}
+{196}{}{Melhor eu achar alguma coisa pra me manter acordado. Adeus.}
+{197}{}{...Então, agora cê sabe. Os escravos que trabalhavam na mina explodiram os estoques de dinamite e fugiram, em vez de enfrentar aqueles Wanamingos. Fecharam a mina logo depois e ninguém voltou.}
+{198}{}{Onde cê disse que fica a Grande Mina Wanamingo?}
+{199}{}{Parece bem sensato. Bom, adeus por agora.}
+{200}{}{Bem a oeste da cidade. Mas ouvi dizer que uns Wanamingos andaram vindo pra cidade tarde da noite. Então talvez cê nem precise ir lá pra ver eles. Rá-rá.}
+{201}{}{Acho que já ouvi o suficiente sobre os Wanamingos. Deixa eu te perguntar outra coisa.}
+{202}{}{Vou ficar de olho em quem tiver Querendo-se-misturar. Adeus.}
+{203}{}{Ascorti é o prefeito. Ele toca o Ascorti's Ace no centro. Cuida de comprar e vender um monte de coisa. Tá bem no meio de tudo que rola por aqui.}
+{204}{}{Ascorti é o Prefeito de Redding. Mas não sei bem onde ele tá. Não vejo ele por aqui há um tempão.}
+{205}{}{Deixa eu te perguntar sobre outra coisa.}
+{206}{}{Ah, tá bom. Então, continua o resto da sua história.}
+{207}{}{Acho que já ouvi você o suficiente. Adeus.}
+{208}{}{Jet é só uma coisinha de New Reno. Eu só tomo o suficiente pra suavizar as arestas.}
+{209}{}{Deixa eu te perguntar mais uma coisa.}
+{210}{}{Interessante. Obrigado e até mais.}
+{211}{}{Jet é o caminho, cara. Se eu não tô voando de Jet, eu simplesmente não me sinto bem. Cê tem que conseguir um pouco.}
+{212}{}{Deixa eu te perguntar mais uma coisa.}
+{213}{}{Interessante. Obrigado e até mais.}
+{214}{}{Eu não consigo viver sem tomar um pouco de Jet. Todo mundo tá voando nessa ultimamente. Preciso disso só pra levar a vida. Aliás, não me sinto tão bem com ela quanto me sinto uma merda sem ela.}
+{215}{}{Deixa eu te perguntar mais uma coisa.}
+{216}{}{Interessante. Obrigado e até mais.}
+{217}{}{O Jet tá ruim, cara. Todo mundo que usa fica todo doente, como se fosse morrer. Acho melhor eu... (se curva e tem uns engasgos secos)...desculpa. Ei parceiro, a gente pode falar de outra coisa?}
+{218}{}{Claro, desculpa. Deixa eu te perguntar outra coisa.}
+{219}{}{Interessante. Obrigado e até mais.}
+{220}{}{Eu não quero nunca mais ouvir falar naquele maldito Jet. Essa merda mata. Bem pior que veneno de Radscorp. Nem acredito que um dia eu gostei dessa porcaria. Aquela última vez... eu pensei que ia me estrepar.}
+{221}{}{Deixa eu te perguntar mais uma coisa.}
+{222}{}{Interessante. Obrigado e até mais.}

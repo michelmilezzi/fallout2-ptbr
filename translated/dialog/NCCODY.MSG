@@ -1,0 +1,99 @@
+# 0. QUICK LOOK (CODY ALIVE) (WTG)
+{125}{}{Você vê Cody.}
+{175}{}{Você vê um órfão de aparência esfarrapada. Nos restos de sua camisa rasgada está rabiscado "Cody".}
+{176}{}{Você vê Cody. Ele te encara com cara feia.}
+{177}{}{Você vê Cody. Seu olhar poderia fazer montanhas saírem do caminho.}
+{178}{}{Você vê Cody. O nome dele tá rabiscado nos restos da camisa rasgada.}
+{200}{}{(A criança te encara com cara feia enquanto você se aproxima... você quase não consegue ver o rosto dele embaixo de tanta sujeira. Nos restos da camisa está rabiscado "Cody".)}
+{201}{}{(Cody te encara com cara feia enquanto você se aproxima.)}
+{202}{}{Coçinha coçinha}
+{203}{}{Encarar ele de volta}
+{204}{}{carro perdido.}
+{1204}{}{triste. Cê viu}
+{2204}{}{carro?}
+{205}{}{Cody, cê pode levar}
+{1205}{}{até o carro agora? Por favooor?}
+{206}{}{Ir embora}
+{207}{}{Ei, Cody. Tá tudo bem com você? Quer comer alguma coisa, talvez?}
+{208}{}{Ei, Cody. Tá com sede? Quer beber alguma coisa?}
+{209}{}{Onde estão seus pais?}
+{210}{}{Ei, Cody. Você viu meu carro?}
+{211}{}{Cody, cê pode me levar até meu carro agora?}
+{212}{}{Cody, você pode me levar até o lugar onde meu carro tá?}
+{213}{}{Cody, você pode me levar até o lugar onde meu carro tava?}
+{214}{}{Você pode me dizer quem roubou ele?}
+{215}{}{Adeus.}
+{220}{}{(Cody mostra o dedo pra você e sai correndo.)}
+{221}{}{(Os olhos de Cody se arregalam, e ele sai correndo.)}
+{223}{}{EU MATO VOCÊ EU MATO VOCÊ EU MATO VOCÊ EU MATO --}
+{224}{}{Talvez na próxima, então.}
+{225}{}{Pirralho de merda…}
+{230}{}{(Cody continua encarando você.)}
+{231}{}{Uh, cê tá bem, Cody?}
+{239}{}{Bom, até mais, Cody. Se cuida.}
+{251}{}{Ei, Cody. Quer um pouco de nuka cola?}
+{252}{}{Quer uma cervejinha, garoto? Nunca é cedo demais pra começar, minha mãe sempre dizia. Uh, quando ela tava sóbria, quero dizer.}
+{253}{}{Eu tenho um pouco de Jet aqui, Cody. Quer voar alto com o Tio}
+{254}{}{Eu tenho um pouco de Jet aqui, Cody. Quer voar alto com a Tia}
+{1254}{}{?}
+{255}{}{Ei, Cody…quer umas metanfetaminas poderosas? Cê podia caçar e comer sua própria caça. Até outras crianças, quem sabe.}
+{256}{}{Uh, bom, se cuida, Cody.}
+{257}{}{Desculpa garoto, parece que eu não tenho nada pra te dar.}
+{261}{}{Quer uma fruta, Cody?}
+{262}{}{Quer uma iguana, Cody? Mmmmmm gostoso.}
+{263}{}{Hey, Cody. Quer um delici...er, comível...pedaço de carne seca do Dunton? Mmmmmm…é...gostoso.}
+{270}{}{(Cody agarra o item e sai correndo.)}
+{271}{}{::Reclame baixinho sobre como a juventude de hoje anda.::}
+{272}{}{De nada, garoto…! Não precisa agradecer…!}
+{273}{}{Sheesh. Pirralho.}
+{274}{}{Devia vender esse ingrato pra escravidão…hmmmm, espera um pouco…}
+{280}{}{(Cody assente!)}
+{281}{}{(Pra sua surpresa, Cody assente.)}
+{282}{}{Você vê}
+{1282}{}{carro! Onde! Onde! Me leva! Me leva! Poooor favor? Você leva? Hein?}
+{283}{}{É bom você saber onde}
+{1283}{}{o carro tá…ah, olha! Coisa brilhante! (Sai andando.)}
+{284}{}{Você sabe?! Pode me mostrar onde é?}
+{286}{}{Bem, eu só tava curioso. Eu volto já.}
+{290}{}{(Cody olha com medo pro Jules do outro lado da rua, que tá encarando vocês dois.)}
+{291}{}{(Cody olha com medo pro homem negro do outro lado da rua, que tá encarando vocês dois.)}
+{292}{}{Ah, É MESMO... bem, parece que o Jules e o meu punho vão ter uma conversinha, então.}
+{293}{}{Ah, É MESMO... bem, sabe o que vai acontecer agora, Cody? O homem mau que roubou}
+{1293}{}{carro de}
+{2293}{}{o punho dele vai ter uma conversa privada do outro lado da rua.}
+{294}{}{Ah, é? Bom, eu me acerto com ele depois. Você pode me levar até onde o carro tá agora?}
+{300}{}{(Cody dá de ombros.)}
+{301}{}{Você pode me levar até onde o carro tá agora?}
+{302}{}{Bom, era só curiosidade. Tchau.}
+{310}{}{(Cody balança a cabeça de novo e sai correndo.)}
+{311}{}{(Correr atrás dele.)}
+{312}{}{Ah que bom, eu seguir…oooh, olha areia! Tão bronzeada! Uh...cadê Cody foi?}
+{313}{}{Cody, para! Eu não quero ir lá agora…tenho umas coisas pra resolver primeiro. Já volto.}
+{320}{}{(O garoto te encara feio conforme você se aproxima. Ele tá vestido em trapos, e você mal consegue ver o rosto dele sob toda aquela sujeira. Quando você chega perto, os olhos dele se voltam pra sua testa, se arregalam, e então ele sai correndo.)}
+{321}{}{(De longe, o garoto parece vestido em trapos. Mas quando você se aproxima com sua Power Armor, os olhos dele se arregalam e ele sai correndo.)}
+{322}{}{Tchau Tchau}
+{324}{}{Devia vender esse pirralho pra escravidão…hmmmm, espera aí…}
+{330}{}{(De longe, o garoto parece vestido em trapos. Mas quando você se aproxima, os olhos dele se arregalam, e ele sai correndo.)}
+{340}{}{(De longe, o garoto parece vestido em trapos. Mas quando ele vê Marcus se aproximar, os olhos dele se arregalam, e ele sai correndo.)}
+{350}{}{(De longe, o garoto parece vestido em trapos. Mas quando ele vê Lenny se aproximar, os olhos dele se arregalam, e ele sai correndo.)}
+{360}{}{(O olhar fixo de Cody se quebra quando você se aproxima. Ele pisca ao te ver, depois dá um leve sorriso.)}
+{361}{}{(O garoto te encara emburrado conforme você se aproxima...você mal consegue ver o rosto dele sob toda aquela sujeira. Nos restos da camisa dele tá rabiscado "Cody." Quando você chega perto, o olhar dele se quebra e ele sorri de leve.)}
+{362}{}{Eeee Codee}
+{363}{}{Biii-ye, Codee}
+{364}{}{Como cê tá, Cody?}
+{365}{}{Ei, Cody. Acabei salvando o mundo. Cara, que DOR DE CABEÇA. Quem diria que o presidente podia ser um bastardo desses? Ufa. Então... como tão as coisas com você?}
+{366}{}{Só pensei em passar aqui pra dar um alô, Cody. Cuida bem de New Reno, tá?}
+{370}{}{(Cody continua sorrindo pra você.)}
+{371}{}{(Cody continua sorrindo pra você.)}
+{372}{}{(Cody sorri.)}
+{375}{}{Então... como cê tá, Cody? Bem, né?}
+{377}{}{Bom, só pensei em passar aqui pra dar um alô, Cody. Cuida bem de New Reno, tá?}
+{380}{}{(Cody pisca, depois murmura algo.)}
+{381}{}{Hã? O que cê disse?}
+{382}{}{O quê, Cody? O que você acabou de dizer?}
+{390}{}{(Cody pisca, depois murmura de novo. Cê quase não escuta, mas pareceu 'obrigado.')}
+{391}{}{(Cody pisca, depois murmura de novo. Cê quase não escuta, mas pareceu 'vai se foder.')}
+{392}{}{Obrigado a VOCÊ, Codee. Sem Enepecê como você, eu num mundo MUITO chato}
+{393}{}{EU MATO VOCÊ EU MATO VOCÊ}
+{394}{}{Ei, sem problema, Cody. Salvar o mundo parece ser coisa de família. Se cuida, tá ouvindo?}
+{395}{}{Seu merdinha! Eu vou te matar! Eu vou te matar --!}

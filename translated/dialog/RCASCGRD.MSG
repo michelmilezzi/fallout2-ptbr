@@ -1,0 +1,93 @@
+{100}{}{Você vê um guarda de aparência forte te encarando.}
+{101}{}{Você vê um dos seguranças de Ascorti.}
+{102}{}{Você vê um guarda competente e atento vigiando a multidão.}
+{103}{}{Tira as mãos da nossa grana, Jack.}
+{104}{}{Ficar ganancioso vai te custar caro.}
+{105}{}{Cê devia saber que isso não ia dar certo.}
+{106}{}{Achou mesmo que ia se safar dessa?}
+{107}{}{Agora cê não vai poder gastar nada.}
+{108}{}{Vai ter uma taxa pra esse saque.}
+{109}{}{E eu pensando como tava entediado. Valeu, forasteiro.}
+{110}{}{Isso aí, a festa vai começar.}
+{111}{}{Que trouxa.}
+{112}{}{Eu pensei que até alguém como você soubesse mais que isso.}
+{113}{}{E eu tava começando a ficar entediado também.}
+{114}{}{Isso aí! Bora pra festa!}
+{115}{}{Vamo dançar.}
+{116}{}{Pronto pra briga?}
+{117}{}{Ah sim, vem com tudo, malandro.}
+{118}{}{Quero ver como são suas tripas por dentro.}
+{119}{}{Ainda bem que não vou ter que limpar a bagunça que suas tripas vão fazer aqui.}
+{120}{}{Não arranjo uma boa briga há uma semana.}
+{121}{}{Ah sim, aaaah siiiim!}
+{122}{}{Tudo pronto por aqui.}
+{123}{}{Não fode com os clientes.}
+{124}{}{Vai ver o que é serviço completo.}
+{125}{}{Não dá pra atacar os convidados e sair impune.}
+{126}{}{Aqui não é esse tipo de lugar, amigão.}
+{127}{}{Nada de atrapalhar os negócios do chefe.}
+{128}{}{Você apostou sua vida e perdeu.}
+{129}{}{Parece que cê vai perder essa.}
+{130}{}{Vou te transformar em sucata por começar briga aqui.}
+{131}{}{Seu idiota.}
+{132}{}{Não dá pra fazer isso e continuar vivo.}
+{133}{}{Hora de te tirar do banco genético}
+{134}{}{Cê devia saber mais.}
+{135}{}{Desculpa ter chegado a esse ponto.}
+{136}{}{Seu perdedor.}
+{137}{}{Tenho que manter a paz aqui.}
+{138}{}{Isso vai doer mais em você do que na gente.}
+{139}{}{Tem que pagar pra jogar, amigo.}
+{140}{}{Falei pra você parar. Pena que não escutou.}
+{141}{}{Agora vamos ter que pesar a mão com você.}
+{142}{}{Isso vai doer muito... em você.}
+{143}{}{Melhor guardar esse berro, amigão.}
+{144}{}{A gente não quer confusão aqui, amigo. Guarda isso.}
+{145}{}{Melhor guardar esse troço.}
+{146}{}{Deixa no coldre, cumpadi.}
+{147}{}{Guarda essa arma.}
+{148}{}{Melhor abaixar essa arma.}
+{149}{}{Mantenha as mãos longe das armas enquanto estiver aqui.}
+{150}{}{Guarda essa arma, amigão.}
+{151}{}{Desculpa, mas vou ter que pedir pra guardar essa arma.}
+{152}{}{Guarda sua arma. A gente quer manter as coisas amigáveis aqui.}
+{153}{}{Só mantendo a ordem por aqui.}
+{154}{}{Se comporta.}
+{155}{}{Mantém tudo na paz e no gelo.}
+{156}{}{Circulando.}
+{157}{}{Não tem nada pra ver aqui.}
+{158}{}{Tenha um bom dia.}
+{159}{}{Bem-vindo ao Ascorti's.}
+{160}{}{Joga limpo.}
+{161}{}{Tenha um bom dia.}
+{162}{}{Todo mundo é fera aqui na Ascorti's.}
+{163}{}{Aí eu falei pra eles, tira a mão do meu…}
+{164}{}{Não acredito que alguém seria burro o bastante pra dobrar essa aposta.}
+{165}{}{Pois é, essa é a maior roubada que eu já vi.}
+{166}{}{Cara, eu não tô me sentindo muito bem não.}
+{167}{}{Aquele Ascorti é um cliente osso duro.}
+{168}{}{Psiu, se ajeita, o chefe tá de olho.}
+{169}{}{Olha só como foi, tinha uns vinte, no mínimo…}
+{170}{}{Essa torta de Gecko tá me dando azia.}
+{171}{}{Noite mal dormida ontem?}
+{172}{}{Cê ainda deve tá de ressaca depois daquilo.}
+{173}{}{Quebrando a lei, quebrando a lei.}
+{174}{}{Você não pode chegar na nossa cidade e fazer isso.}
+{175}{}{Você não pode aprontar esse tipo de merda aqui.}
+{176}{}{A gente não precisa da sua espécie aqui.}
+{177}{}{Alguém precisa te esmagar de vez.}
+{178}{}{Tem um fedor nessa cidade e acho que é você.}
+{179}{}{Sinto cheiro de merda... ah, aí que você tava.}
+{180}{}{Sai da nossa cidade, seu merda.}
+{181}{}{Já faz tempo que eu não estouro um crânio.}
+{182}{}{Vou adorar ver cê sangrar por causa dessa.}
+{183}{}{Achou mesmo que a gente não ia notar?}
+{184}{}{Não acredito que cê tá fazendo essa merda bem na nossa frente.}
+{185}{}{Com licença. PARA COM ESSA MERDA!}
+{186}{}{Para de mexer na porta, seu idiota.}
+{187}{}{O que cê tá fazendo?}
+{188}{}{Nossa, a qualidade dos criminosos só piora a cada dia.}
+{189}{}{Afasta da porta.}
+{190}{}{Não encosta nessa porta de novo.}
+{191}{}{Afasta da porta.}
+{192}{}{Não encosta nessa porta de novo.}

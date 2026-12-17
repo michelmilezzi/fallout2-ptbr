@@ -1,0 +1,54 @@
+{100}{}{Você vê um guarda.}
+{101}{}{Você vê o guarda do portão.}
+{102}{}{Você vê um guarda usando uma power armor de design incomum. Há um emblema no peitoral que você não reconhece.}
+{103}{gate1}{Alto lá! Isto é propriedade federal – proibida a entrada sem autorização adequada.}
+{104}{}{Uh... fed er al?}
+{105}{}{Eu ter passe... onde eu pôs?}
+{106}{}{Eu novo. Disseram que vocês esperar eu.}
+{107}{}{Ah. Foi mal, eu vou.}
+{108}{}{Eu tenho meu passe... tava bem aqui.}
+{109}{}{Sou um novo recruta. Me disseram que vocês estariam me esperando.}
+{110}{}{Ah, desculpe. Já vou indo então.}
+{111}{gate2}{Cê é meio lerdo, né? Bom, só continua andando e não volta aqui. Vai ficar tudo bem. Entendeu?}
+{112}{}{Eu querer entrar.}
+{113}{}{Tá. Eu vou.}
+{114}{gate3}{Ninguém entra... Droga. (devagar) Precisar passe pra entrar. Você não ter passe. Você ir embora. Você não ir embora, você se machucar. Entendeu?}
+{115}{}{Que tal eu machucar você em vez disso?}
+{116}{}{Tá. Eu vou.}
+{117}{gate14}{(coloca a mão na arma) Não me venha com desculpas! Ou você me mostra seu passe ou me dá a senha!}
+{118}{}{Não achar passe, não lembrar senha!}
+{119}{}{Foda-se isso. Eu matar.}
+{120}{}{Desculpa, eu perdi meu passe e não sei de nenhuma senha.}
+{121}{}{Vai se ferrar, você e todo mundo parecido com você!}
+{122}{gate5}{Sugiro que saia desta instalação imediatamente e não volte aqui sem autorização adequada. Fui claro?}
+{123}{}{Sim.}
+{124}{gate6a}{Entendi. Pode me dar sua senha?}
+{125}{gate6b}{Entendi. (coloca a mão na arma) Todos os novos recrutas devem se apresentar sozinhos. Sugiro que saia desta instalação imediatamente e não volte aqui com sua comitiva. Fui claro?}
+{126}{}{Sheepshead.}
+{127}{}{Sim.}
+{128}{gate7a}{Um momento. (pausa) Ok, você tá liberado. Apresente-se ao chefe de instrução. Passe pelo portão, depois do canil, é a primeira porta à direita.}
+{129}{gate7b}{(resmunga) Esses cabeças-de-vento tão ficando mais burros a cada hora.}
+{130}{}{Ok.}
+{131}{gate8a}{Alto lá! – Ah. Vejo que voltou e dessa vez tá sozinho. Certo, recruta, qual é a senha?}
+{132}{gate8b}{Alto lá! – Você de novo. Vejo que ainda tá com seu grupo. (coloca a mão na arma) Sugiro que saia desta instalação imediatamente e não volte aqui. Fui claro?}
+{133}{}{Sheepshead.}
+{134}{}{Sim.}
+{135}{gate9}{Alto lá! – De volta de novo, hein? É bom que tenha seu passe ou saiba sua senha dessa vez. Bom, tô esperando?}
+{136}{}{Uh... eu não sei. Eu volto depois.}
+{137}{}{Que se dane isso. Eu passo por cima do seu corpo.}
+{138}{}{Olha, eu perdi meu passe...}
+{139}{}{Ah, dane-se isso. Aguenta a bala, seu babaca!}
+{140}{gate10}{Este é seu último aviso. Sugiro que deixe esta instalação imediatamente e não volte aqui. Fui claro?}
+{141}{}{Ok, eu vai de novo...}
+{142}{}{Nas palavras dos antigos... Vai se fuder!}
+{143}{}{Tudo bem, já vou.}
+{144}{}{Nas palavras dos antigos... Vai se fuder!}
+{145}{gate11a}{Parado! – Você de novo? Foi avisado. Alarme! Intruso no portão!}
+{146}{}{Merda!}
+{147}{}{Intruso no portão!}
+{148}{}{Entrada principal sob ataque!}
+{149}{}{Pro portão! Intruso no portão!}
+{200}{}{...seu merda...}
+{201}{}{...é, é melhor cê ir andando mesmo...}
+{202}{}{...que puxa-saco de merda...}
+{203}{}{...sim, senhor! sim, seu merda de senhor!...}

@@ -1,0 +1,26 @@
+{100}{}{Você vê alguém vestindo power armor.}
+{101}{}{Você vê o Comandante da base de Navarro.}
+{102}{}{Você vê alguém vestindo uma power armor de design pouco comum. Há uma insígnia no peitoral que você não reconhece.}
+{103}{}{Quem diabos são vocês... Alerta! Intrusos na base!}
+{104}{}{Não tenho tempo pra ficar de conversa com soldadinho. Dispensado.}
+{105}{}{Hora de morrer.}
+{106}{}{Certo.}
+{107}{}{Já disse que não tenho tempo pra você. Saia deste escritório e não volte aqui a menos que eu chame por você. Dispensado!}
+{108}{}{Desobedecer uma ordem direta de um oficial superior é traição. Não tenho tempo pra levar você à corte marcial, então vou resolver isso eu mesmo. Guardas! Matem esse idiota!}
+{109}{}{Certo.}
+{110}{}{Vai se ferrar!}
+{111}{}{O Fob tá no armário lá. Peça ao oficial de serviço pra me contatar assim que ele estiver seguro. Dispensado!}
+{112}{}{Sim, senhor!}
+{113}{}{Seja rápido, soldado, não tenho o dia todo pra ficar parado aqui.}
+{114}{}{Sim, senhor!}
+{115}{}{Deixa meu armário em paz ou vou distribuir uma dor séria.}
+{116}{}{Sim, senhor!}
+{117}{}{Essa base está em alerta e eu não reconheço você. Me mostre seus documentos, soldado.}
+{118}{}{Que documentos?}
+{119}{}{Vai chupar!}
+{120}{}{Parece que não tô com eles aqui comigo...}
+{121}{}{Papéis? Seus papéis tão bem aqui!}
+{122}{}{Resposta errada, verme. Cê deve carregar seus papéis com você o tempo todo. Devia saber disso!}
+{123}{}{Vai se foder.}
+{124}{}{Deixa meu armário em paz ou vou distribuir uma dor séria.}
+{125}{}{Hora de morrer.}

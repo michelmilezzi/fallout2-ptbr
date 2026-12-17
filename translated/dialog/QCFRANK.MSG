@@ -1,0 +1,31 @@
+{100}{}{Você vê uma figura enorme, blindada, com forma humana.}
+{101}{}{Você vê o agente do Serviço Secreto Frank Horrigan.}
+{102}{}{Você vê uma criatura enorme, de forma humana, encarando você com um olhar de puro ódio.}
+{103}{}{Você não vai sair daqui vivo, mutante.}
+{104}{}{Seu mutante maldito.}
+{105}{}{Mutante vermelho!}
+{106}{}{Você destruiu todos nós.}
+{107}{}{Você vai pagar pelo que fez.}
+{108}{ssa2}{Você (tosse), você não venceu aqui. Você e seus amiguinhos mutantes-bastardos vão se juntar a mim numa bela despedida em forma de cogumelo atômico. Acabei de ativar a autodestruição. (Rá, rá; tosse, tosse...) O trabalho vai continuar. Você não fez nada aqui, exceto assinar sua própria sentença de morte. Dever, (tosse) honra... coragem... Semper Fiiiii........}
+{109}{ssa2}{Você (tosse), você não venceu aqui. Você e seus amiguinhos mutantes-bastardos vão se juntar a mim numa bela despedida em forma de cogumelo atômico. Acabei de ativar a autodestruição. (Rá, rá, tosse, tosse...) O trabalho vai continuar. Você não fez nada aqui, exceto assinar sua própria sentença de morte. Dever, (tosse) honra... coragem... Semper Fiiiii........}
+{110}{}{Ui-oh. Coisa ruim aconteceu aqui. Mim correr pra nave agora.}
+{111}{}{É melhor eu chegar até a nave e sair daqui pro inferno.}
+{112}{ssa3alt}{Você chegou bem mais longe do que devia, mas ainda não conheceu o Frank Horrigan. Sua jornada acabou, mutante. Hora de morrer.}
+{113}{}{Vou passar por você, queira ou não.}
+{114}{}{Não dá pra conversar sobre isso?}
+{115}{ssa4a}{Jogar essa porcaria de toxina F.E.V. no nosso ar não faz de você um herói. Você é só mais um mutante que precisa ser abatido.}
+{116}{ssa4b}{Fazer nosso reator entrar em colapso significa que as coisas vão esquentar bastante por aqui em breve. Pena que você não vai viver o suficiente pra ver isso. Você não é um herói, é só um cadáver ambulante.}
+{117}{}{Você fala grosso, mas será que aguenta o tranco? Acho que não.}
+{118}{}{Espera um minuto! Peraí! Não dá pra conversar sobre isso?}
+{119}{ssa5}{Já conversamos. Hora da conversa acabou.}
+{120}{}{Que seja.}
+{121}{}{Espera!}
+{140}{ssa6}{Sua escória mutante! Bem típico de você tentar um truque desses. Mas não vai te ajudar, nada mais vai te ajudar agora.}
+{141}{}{Vou passar por você e não tem nada que possa fazer sobre isso.}
+{142}{}{Espera, vamos conversar sobre isso.}
+{130}{ssa7}{Eu, Frank Horrigan, é quem. Serviço Secreto dos Estados Unidos. Você não vai a lugar nenhum a partir de aqui.}
+{131}{}{Vou passar por você, queira ou não.}
+{132}{}{Espera, vamos conversar sobre isso.}
+{133}{}{Não vou a lugar nenhum até esmagar essa sua cara feia até ela desaparecer.}
+{134}{}{Hã? Frank quem?}
+{135}{}{Só tem um mutante aqui, e é você. Hora de morrer, aberração.}

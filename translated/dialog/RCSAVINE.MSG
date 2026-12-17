@@ -1,0 +1,60 @@
+{100}{}{Você vê um homem de cabelo engordurado. Ele tá coberto de poeira.}
+{101}{}{Você vê Savinelli, o cara responsável pelas Caravanas de New Reno pra Redding.}
+{102}{}{Você vê um cara baixinho e nervoso, com cabelo grudado pra trás.}
+{103}{}{Se cê voltar por aqui de novo, é bem possível que cê tenha um acidente.}
+{104}{}{Cê foi avisado. Agora cai fora daqui.}
+{105}{}{Faz essas moo-moos andarem!}
+{106}{}{Uh, moo-moos? Ok, tanto faz. Vamos lá.}
+{107}{}{Olá. Eu sou Enrico Savinelli. Eu chefio a caravana entre New Reno e Redding. A gente precisa de um guarda extra, se cê tiver disposto a partir agora mesmo.}
+{108}{}{Olá. Eu sou Savinelli. Eu chefio a caravana entre New Reno e Redding. Sempre procurando um ou dois guardas confiáveis. A gente sai da cidade no dia 21 de cada mês. Se cê quiser ir com a gente, garanta que tá aqui no dia 21.}
+{109}{}{O que cê quer?}
+{110}{}{Moo-moos?}
+{111}{}{Cê precisa de um guarda, né?}
+{112}{}{O que cês negociam?}
+{113}{}{Por que cês tão esperando até o dia 21?}
+{114}{}{Acho que isso não é pra mim. Adeus.}
+{115}{}{Com certeza escolheram a caravana errada pra bagunçar.}
+{116}{}{Se metendo com a minha caravana, é?}
+{117}{}{Esses filhos da puta deviam saber que não é pra tentar isso com minha caravana.}
+{118}{}{Bom, agora tão dormindo com os peixes. Vamos nos mover.}
+{119}{}{Cada vez mais desses merdas por aí.}
+{120}{}{Você abandona minha caravana e ainda volta pra pedir emprego? Cai fora daqui.}
+{121}{}{Eu disse pra cair fora. Cê é surdo ou só covarde mesmo?}
+{122}{}{Eu respeito ladrões... mas só os bons. Você não é nada além de um verme. Cai fora antes que eu tenha que te machucar.}
+{123}{}{Ladrão? Até que combina comigo, seu ingrato desgraçado. Vou embora. Adeus.}
+{200}{}{Vem que tem!}
+{124}{}{Cê vai se arrepender de ter cruzado meu caminho. Adeus.}
+{125}{}{Essa foi uma das piores caravanas que tive em anos. Eu não tô ganhando dinheiro com ela, então adivinha? Você também não. Sai da minha frente.}
+{126}{}{É? Eu queria ver cê tentar isso, seu miserável avarento. Adeus.}
+{127}{}{Bom, às vezes a sorte é maior pra uns que pra outros. Essa foi uma das vezes ruins. Adeus.}
+{128}{}{Merda. Minha situação tá feia aqui. A gente perdeu muita coisa nessa viagem. Eu devia ter contratado profissionais. Aqui tá $500 pelo seu tempo, seu saco de merda inútil.}
+{129}{}{Bom, mais vale pouco que nada, eu acho. Adeus.}
+{130}{}{Seu desgraçado sortudo! Ninguém teria feito trabalho melhor. Adeus.}
+{131}{}{Isso sim que é papo. Essa viagem foi lisa como cocô de ganso escorregando. Aqui tá seus $1500, parceiro.}
+{132}{}{Acho que não quero passar tanto tempo olhando pra traseira de um brahmin de novo. Adeus.}
+{133}{}{Obrigado. Até mais. Adeus.}
+{134}{}{É assim que uma viagem de caravana deveria ser. Lisa como a bunda de um bebê. Aqui tá seus $1500, e ainda vou botar mais $200 extra pelo serviço impecável.}
+{135}{}{Bom encontrar alguém que reconhece qualidade quando vê. A gente se vê por aí, talvez. Adeus.}
+{136}{}{Obrigado pelo troco extra, Savinelli. Adeus.}
+{137}{}{Não sei bem quanto tempo esses malditos cavadores de terra vão levar pra juntar meu carregamento de ouro. Vamos estar prontos pra ir no dia 21, custe o que custar. Volta a falar comigo se ainda quiser um emprego.}
+{138}{}{Ei, tô organizando um carregamento de coisas delicadas. Coisa que exige tempo. Não pode apressar qualidade, sabe como é. Deve estar pronto pra sair no dia 21. Volta aqui se ainda quiser um emprego.}
+{139}{}{O que vocês costumam transportar?}
+{140}{}{Deixa eu te perguntar outra coisa.}
+{141}{}{Obrigado, vou fazer isso. Até mais.}
+{142}{}{A gente geralmente tá procurando guardas de caravana, mas ainda não tô pronto pra partir. Vou tá pronto pra sair no dia 21. Volta então se quiser um emprego.}
+{143}{}{Quando é o dia 21?}
+{144}{}{O que essa caravana transporta?}
+{145}{}{OK, obrigado. Até mais.}
+{146}{}{Ei, amigo, tem que saber quando dizer não. E *eu* sei. Então NÃO!}
+{147}{}{Ah, tá bom.}
+{148}{}{Bem, a gente pega principalmente, uh, suprimentos médicos - é, isso mesmo - em New Reno, e troca com Redding por minério de ouro.}
+{149}{}{Interessante. Cê disse que tá procurando guardas?}
+{150}{}{Deixa eu te perguntar outra coisa.}
+{151}{}{Ah, tá bom. Até mais.}
+{153}{}{Cê chegou na hora certa. A gente tá pronto pra sair agora mesmo. O serviço paga $1500. Tá pronto pra se juntar a nós?}
+{152}{}{Cê chegou na hora certa. A gente tá pronto pra sair agora mesmo. O serviço paga $1500, mas só vou te pagar por esse serviço já que só preciso de mais um guarda. Tá pronto pra se juntar a nós?}
+{154}{}{Parece ótimo. Tô pronto. Vamos lá.}
+{155}{}{Acho que não quero ser guarda de caravana. Te vejo por aí. Até mais.}
+{156}{}{Cê foi um macaquinho divertido, mas agora tô cansado de você. Sai daqui, seu babaca.}
+{157}{}{Babaca é a mãe? Tchau tchau.}
+{158}{}{Grrr! Mim matar!}

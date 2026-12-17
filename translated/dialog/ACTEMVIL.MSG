@@ -1,0 +1,85 @@
+{100}{}{Você vê Cameron, um companheiro tribal.}
+{101}{}{Você vê Cameron.}
+{102}{}{Você vê um jovem com músculos avantajados e um ar muito confiante.}
+{103}{}{Saudações,}
+{104}{}{. Tenho a honra de ser seu desafio final. Pra continuar sua jornada, cê precisa me derrotar em combate desarmado. Vamos começar?}
+{105}{}{Eu ter perguntas.}
+{106}{}{Certo, nós lutar.}
+{107}{}{Não, mim se prepara primeiro.}
+{108}{}{Tenho algumas perguntas pra você antes.}
+{109}{}{Claro, vamos nessa.}
+{110}{}{Acho que preciso de um momento pra me preparar pra isso.}
+{111}{}{O que gostaria de saber?}
+{112}{}{Por que nós lutar?}
+{113}{}{Nós lutar até morte?}
+{114}{}{Nós lutar desarmados?}
+{115}{}{Certo, nós lutar agora.}
+{116}{}{Eu precisar me preparar.}
+{117}{}{Por que temos que lutar?}
+{118}{}{Essa é uma luta até a morte?}
+{119}{}{Cê tá dizendo que vamos lutar desarmados?}
+{120}{}{Vamos acabar com essa luta.}
+{121}{}{Preciso de um momento pra me preparar pra luta.}
+{122}{}{O caminho do Escolhido não é uma trilha fácil de seguir,}
+{123}{}{. Você vai enfrentar muitos desafios ao longo da sua vida, e o mais difícil deles será lidar com seus semelhantes. Vai chegar a hora em que diplomacia e tato vão se mostrar inúteis e sua mão terá que se levantar no lugar deles. Esse desafio te prepara pra encarar outro ser humano, olhar nos olhos dele, e saber que talvez você tenha que matá-lo.}
+{124}{}{Certo.}
+{125}{}{Entendi.}
+{126}{}{Não, meu amigo, você só precisa me derrotar. Quando chegar a hora, vamos terminar a batalha.}
+{127}{}{Mim entende.}
+{128}{}{Tudo bem.}
+{129}{}{Sim. Armas tendem a nos distanciar da batalha e a insensibilizar os efeitos de nossas ações contra os outros. Quando você golpeia outro ser humano com o punho nu, você vê e sente a dor que causa. A batalha se torna algo bem pessoal e real demais. Essa é uma lição importante pra você,}
+{130}{}{.}
+{131}{}{Mim entendeu.}
+{132}{}{Entendo.}
+{133}{}{Muito bem. Vamos começar?}
+{134}{}{Mim pronto.}
+{135}{}{Não, mim se prepara primeiro.}
+{136}{}{Estou pronto.}
+{137}{}{Não, preciso de um tempo pra me preparar.}
+{138}{}{Muito bem. Volte e me diga quando estiver pronto pro seu desafio.}
+{139}{}{Você tá pronto pro seu desafio,}
+{140}{}{?}
+{141}{}{Mim pronto.}
+{142}{}{Mim não pronto ainda.}
+{143}{}{Acho que sim.}
+{144}{}{Não, me dá um minuto.}
+{145}{}{Excelente! Seu equipamento vai ficar guardado no baú fora da sala. Cê pode pegar depois da luta. Que a luta comece! Boa sorte pra você}
+{146}{}{.}
+{147}{}{É bom te ver de novo, Escolhido. Como posso te ajudar?}
+{148}{}{Mim quer visitar templo de novo.}
+{149}{}{Quer lutar de novo?}
+{150}{}{Só vim dizer oi. Mim vai agora.}
+{151}{}{Eu gostaria de visitar o templo de novo.}
+{152}{}{Olá, Cameron. Pronto pra outra luta?}
+{153}{}{Só passei pra dar um oi. Até mais.}
+{154}{}{Pegue o caminho à minha esquerda, Escolhido. Ele leva ao templo propriamente dito. A entrada da caverna atrás de mim vai te levar de volta pra última câmara.}
+{155}{}{Certo, mim vai.}
+{156}{}{Tá bom. Valeu}
+{157}{}{Não, obrigado, Escolhido. Ainda carrego os hematomas do nosso último confronto e vou precisar de anos pra me recuperar!}
+{158}{}{Tchau, Cameron.}
+{159}{}{Ha! Bom dia pra você, Cameron.}
+{160}{}{Escolhido, uma ova. Vou fazer de você o Falecido!}
+{161}{}{Você me derrotou. Você é digno, Escolhido.}
+{165}{}{Discordo de você. Acho que uma solução pacífica pra qualquer problema é possível.}
+{166}{}{Pode ser que você tenha razão,}
+{167}{}{, mas não na nossa situação atual. Você precisa me derrotar pra passar na sua prova.}
+{168}{}{Olha, eu não sei todas as suas forças e fraquezas, e você não sabe as minhas. Acidentes acontecem, então e se um de nós acabar matando o outro sem querer? Vamos acabar com isso agora em vez de arriscar, tá bom?}
+{169}{}{Hmm... Entendo seu ponto. Eu não ia querer ser responsável por te matar quando só queria testar sua garra. Muito bem -- pode passar, Escolhido.}
+{170}{}{Hmm... Entendo seu ponto. Mesmo assim, precisamos lutar. Vou só ter cuidado pra não te machucar demais.}
+{171}{}{Obrigado! Te vejo de volta na vila.}
+{172}{}{Entendi.}
+{200}{}{Não parece que eu lembro da nossa última batalha, Escolhido. Sempre vou ficar pensando como você conseguiu passar por mim.}
+{201}{}{Você tem uma língua da mais pura prata, Escolhido. Sua habilidade com palavras vai abrir muitas portas pra você.}
+{300}{}{E pra você também, Escolhido. Que os espíritos guiem sua jornada.}
+{301}{}{Obrigado, Cameron.}
+{302}{}{Escolhido, não pude deixar de notar que você não tem grandes habilidades de combate. Pela minha experiência, nem sempre se pode confiar na inteligência ou nas palavras pra se proteger. Com sua permissão, vou te ensinar algumas coisas que acho que vai achar bem úteis.}
+{303}{}{Sim, você ensina.}
+{304}{}{Não, eu não preciso.}
+{305}{}{Sim, por favor me ensine tudo que puder.}
+{306}{}{Obrigado, mas acho que consigo me cuidar bem sozinho.}
+{307}{}{Você aprende bem, Escolhido. Acho que agora você vai conseguir se defender numa luta. Mas lembre-se: até o mais forte dos guerreiros às vezes precisa recuar. Não há vergonha em viver pra lutar outro dia.}
+{308}{}{Mim agradece, Cameron.}
+{309}{}{Obrigado, Cameron. Vou lembrar das suas palavras.}
+{310}{}{Muito bem. Volte se mudar de ideia.}
+{311}{}{Mim agradece, Cameron.}
+{312}{}{Obrigado, Cameron. Vou lembrar da sua oferta.}

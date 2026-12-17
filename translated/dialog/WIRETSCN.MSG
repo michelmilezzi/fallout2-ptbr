@@ -1,0 +1,6 @@
+{100}{}{Acesso concedido para o Nível}
+{101}{}{Acesso Negado}
+{102}{}{Padrão de retina desconhecido.}
+{103}{}{Falha de segurança no Nível}
+{104}{}{Acesso concedido para o Nível 4.}
+{105}{}{Falha de segurança no Nível 4.}

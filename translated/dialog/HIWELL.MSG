@@ -1,0 +1,66 @@
+{100}{}{Você vê o poço da cidade de Broken Hills.}
+{101}{}{O poço da cidade é feito de tijolos rachados e soltos. Um cheiro úmido e mofado emana lá de baixo.}
+{102}{}{Lembrando do que Typhon disse sobre esconder o tesouro em algum lugar "indispensável" e "que não seria provável de ser demolido ou arado", você faz uma checagem minuciosa do velho poço. Alguns metros abaixo, na parte interna, você nota um tijolo se destacando bastante do resto da parede.}
+{103}{}{Boaaa! Tesôro!}
+{104}{}{Cha-ching! Vou ficar podre de rico!}
+{105}{}{Puxando com cuidado o tijolo solto da parede, você olha pra escuridão em busca do butim que você tanto merece.}
+{106}{}{Cadê dinheiim?}
+{107}{}{Hmm... não dá pra ver direito aí embaixo.}
+{108}{}{Você joga o tijolo inútil dentro do poço, na esperança de liberar as mãos.}
+{109}{}{Huunngh! Pega dinheeim!}
+{110}{}{Hunnngh! Beleza. Hora de pegar a grana!}
+{111}{}{De repente, saindo do buraco na parede do poço, uma bolsa considerável com uma corda amarrada mergulha na escuridão do poço. Na sua pressa pra recuperar o tesouro, você não percebeu que o tijolo que jogou fora estava amarrado justamente ao butim que você procurava.}
+{112}{}{Cocô!}
+{113}{}{Merda! Isso é um saco!}
+{114}{}{Pois é, realmente é um saco. Parece que você vai precisar descobrir um jeito de tirar o tesouro do poço. Você é grande demais pra descer sem ficar entalado. Parece que vai precisar de ajuda.}
+{115}{}{Grande demais pra descer poço.}
+{116}{}{Não dá. Não consigo descer o poço. Sou grande demais.}
+{117}{}{Uh... amigo, isso não é... uh... bem o que eu tinha em mente.}
+{118}{}{VAI, baixinho!}
+{119}{}{Baixinho legal. Gosta de baixinho.}
+{120}{}{Continua, Short Round.}
+{121}{}{Cê tá indo bem! Só um pouquinho mais.}
+{122}{}{Certo, certo. Já vou... Aaargh... Fede aqui embaixo! Ok. Quase lá... ISSO!}
+{123}{}{Tem dineru?!}
+{124}{}{Cê conseguiu?!}
+{125}{}{É, tá bem aqui! Meu DEUS! Esse saco é ENORME! O velho não tava brincando. Deve ter uma nota gigante aqui dentro!}
+{126}{}{DAAAME!!!}
+{127}{}{Amarra o saco na corda! Eu puxo!}
+{128}{}{Ah, claro! Aí cê sai correndo com minha parte? Acho que não! Só me dá um segundo pra checar.}
+{129}{}{Ok.}
+{130}{}{Tanto faz. Cê não vai a lugar nenhum.}
+{131}{}{Tô abrindo o saco. É... é lindo! É tão brilhante! É... é... Ah não...}
+{132}{}{Ah não?}
+{133}{}{'Ah não'? Cê disse 'Ah não'. Por que cê disse 'Ah não'?}
+{134}{}{Ah... esquece! [risadinha]... Vem ver isso.}
+{135}{}{[Micky amarra o saco na corda, e cê puxa pra cima. Tá bem pesado. Talvez o Micky esteja errado.]}
+{136}{}{Óia, óia!}
+{137}{}{Vamo vê o que temos aqui.}
+{138}{}{[Cê abre o saco com cuidado, curtindo a adrenalina. O tecido do saco se abre pra revelar.....]}
+{139}{}{Éé, éé?}
+{140}{}{O que é?}
+{141}{}{10000 tampinhas.}
+{142}{}{TAMPINHAS?!}
+{143}{}{Tampinhas do caralho?!}
+{144}{}{Isso é osso, né moleque? Bem, sorte melhor na próxima. Me tira daqui!}
+{145}{}{Ghoul velho conta piada boa! Ha Ha!}
+{146}{}{Aquele ghoul velho desgraçado me enganou! Ele só queria que eu perdesse tempo correndo por aí pra poder rir de mim!}
+{147}{}{Uh... amigo? Uma ajudinha aqui?}
+{148}{}{Ele sabia que eu ia gastar horas... não, DIAS, correndo por todo canto pra achar aquela porcaria que ele queria só pra ele dar boas risadas!}
+{149}{}{Uh... escuta. Tem uma coisa grande com um monte de pernas aqui embaixo que eu queria muito me livrar. Cê pode se apressar?}
+{150}{}{O Typhon devia saber que tampinhas não valem nada hoje em dia. Não devia?}
+{151}{}{Ai meu DEUS! Tá subindo em mim! SOCORRO!}
+{152}{}{Sabe, é meio fofo quando cê para pra pensar. Ele achava mesmo que tava me ajudando. Talvez eu não devesse ser tão dura com o velho. ::suspiro:: Lá se vai o tesouro. Acho que tenho lugares pra ir.}
+{153}{}{::Choraminga...::}
+{154}{}{Num ligo mais pro poço não.}
+{155}{}{Hmmmm... Fico com essa sensação de que esqueci algo sobre o poço. Ah, deixa pra lá, sem tempo a perder.}
+{156}{}{Alguém podia me ajudar aqui?}
+{157}{}{SOCORRO!!!}
+{158}{}{Ooooh! Musgo! Tô com fome!}
+{159}{}{Tá subindo em mim! Ai meu Deus!}
+{160}{}{Vou te pegar por isso!}
+{161}{}{Meu Deus! Morlocks!}
+{162}{}{[assobio] Quando eu tô com um pouco de medo, eu [tremor] canto essa cançãozinha alegre... [assobio]}
+{163}{}{Tão... irritado... agora!}
+{164}{}{Acho que uma passagem secreta seria pedir demais.}
+{165}{}{O que tá acontecendo aí em cima?}

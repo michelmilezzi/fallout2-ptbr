@@ -1,0 +1,69 @@
+{100}{}{Este terminal está exibindo uma série de barras verdes brilhantes que sobem e descem de forma irregular.}
+{101}{}{Você vê um terminal médico da Cidade do Vault.}
+{102}{}{Este terminal está exibindo uma série de barras verdes brilhantes que sobem e descem de forma irregular.}
+{103}{}{Você conseguiria extrair mais informações desse terminal com uma abordagem mais científica.}
+{104}{}{Você não consegue entender como esse terminal funciona.}
+{105}{}{Malditos computadores.}
+{106}{}{Você não consegue entender como esse terminal funciona.}
+{107}{}{Cum-pu-ta-dô bu-rru}
+{108}{}{Você entrou no Banco de Dados Médico da Cidade do Vault. Apesar da interface ser difícil de entender, o banco de dados parece estar dividido em uma série de arquivos.}
+{109}{}{Buscar nos arquivos a localização de Vaults.}
+{110}{}{Buscar nos arquivos qualquer menção ao Garden of Eden Creation Kit.}
+{111}{}{Procurar no banco de dados médico algo de interesse.}
+{112}{}{Sair do terminal.}
+{113}{}{Você não encontra nenhuma menção a Vaults no banco de dados. É principalmente informação médica relacionada a anatomia, doenças conhecidas, tratamentos, chems e implantes.}
+{114}{}{Buscar nos arquivos qualquer menção ao Garden of Eden Creation Kit.}
+{115}{}{Procurar no banco de dados médico algo de interesse.}
+{116}{}{Sair do terminal.}
+{117}{}{Você não encontra nenhuma menção ao GECK no banco de dados. São principalmente arquivos médicos relacionados a anatomia, doenças conhecidas, tratamentos, chems e implantes.}
+{118}{}{Buscar nos arquivos qualquer menção a Vaults.}
+{119}{}{Procurar no banco de dados médico algo de interesse.}
+{120}{}{Sair do terminal.}
+{121}{}{Você procura no banco de dados, mas a terminologia médica é muito complexa pra entender. Se você soubesse mais sobre a profissão médica, talvez não fosse um problema.}
+{122}{}{Continuar procurando nos arquivos do computador.}
+{123}{}{Sair do terminal.}
+{124}{}{Você procura no banco de dados e fica impressionado com as informações contidas nos arquivos. A pesquisa atual conduzida na Cidade do Vault é fascinante, e a tecnologia médica deles é além de tudo que você já viu.}
+{125}{}{Você procura no banco de dados de novo mas não descobre nada novo. Os esquemas do implante eram a informação mais útil dos arquivos. É possível que você tenha perdido algo, mas acha isso improvável.}
+{126}{}{Você procura no banco de dados... de novo... mas não descobre nada novo. Talvez se procurasse mais vinte vezes, ache algo novo.}
+{127}{}{A gente tava só brincando. Não tem mesmo mais nada aqui. Talvez se você vasculhasse os arquivos mais trinta vezes, ache algo enterrado bem no fundo de um dos arquivos. Ha-ha.}
+{128}{}{Uh... olha. Vai jogar o resto do jogo. Cê não pode ficar trancado aqui pra sempre.}
+{129}{}{Tá bom. Continua procurando. Vê se eu me importo.}
+{130}{}{Cê tá só perdendo tempo.}
+{131}{}{Sua inteligência é 4, né?}
+{132}{}{Para com isso.}
+{133}{}{Por que cê não vai brincar com a enfermeira?}
+{134}{}{Não tem nada aqui!}
+{135}{}{Você procura nos arquivos e não encontra nada.}
+{136}{}{Você já procurou nesse terminal 53 vezes. Não encontrou mais nada de interessante.}
+{137}{}{Precisava fazer mais uma vez, né? Aff.}
+{138}{}{Ok, olha. Aqui vai o grande segredo. Não deixe de visitar o computador principal no nível três depois que terminar o jogo. Agora sai do terminal e vai jogar lá fora.}
+{139}{}{Você procura nos arquivos e não encontra nada.}
+{140}{}{Continuar a pesquisar os arquivos.}
+{141}{}{Pesquisar no banco de dados de novo pra garantir que cê não perdeu nada.}
+{142}{}{Continuar a pesquisar os arquivos.}
+{143}{}{Sair do terminal.}
+{144}{}{Você passa quase uma hora estudando os arquivos. Ao se aprofundar no banco de dados, encontra uma série de arquivos antigos que contêm esquemas de algum tipo de "implantes de combate".}
+{145}{}{Estudar as informações sobre o implante.}
+{146}{}{Os esquemas detalham uma operação pra enxertar placas de impacto e membranas de dissipação térmica num esqueleto humano, dando ao paciente resistência a trauma físico e calor. Parece um procedimento complicado.}
+{147}{}{Anotar isso, depois continuar pesquisando o banco de dados por mais informações.}
+{148}{}{Registrar a informação, depois sair do terminal.}
+{149}{}{Você voltou ao menu principal. Uma série de arquivos e programas de busca estão listados na tela do terminal.}
+{150}{}{Procurar qualquer menção ao Vault 13 nos arquivos.}
+{151}{}{Procurar qualquer referência ao Garden of Eden Creation Kit.}
+{152}{}{Procurar no banco de dados médico algo de interesse.}
+{153}{}{Sair do terminal.}
+{200}{}{Você terminou de estudar o banco de dados médico da Cidade do Vault.}
+{201}{}{Seu amigo tenta te interessar na caixinha colorida com janela que faz BIP BIP, mas cê não consegue descobrir como abrir, então acaba enjoando e deixa pra lá.}
+{202}{}{Ir embora.}
+{203}{}{*Beep*}
+{204}{}{*Biii-up*}
+{205}{}{*Dwiii-up*}
+{206}{}{*Bee-Oop*}
+{207}{}{*Beep*}
+{208}{}{PING!}
+{209}{}{Sinto muito, Dave. Não posso fazer isso.}
+{210}{}{Perigo! Will Robinson!}
+{211}{}{Trinta segundos pra alcançar distância mínima de segurança.}
+{212}{}{PING! Ora essa!}
+{213}{}{Por favor, retire seu cartão pra receber o dinheiro.}
+{214}{}{Jogo estranho. A única jogada vencedora é não jogar.}

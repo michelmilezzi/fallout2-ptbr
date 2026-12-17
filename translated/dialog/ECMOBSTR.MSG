@@ -1,0 +1,15 @@
+{100}{}{Você vê um mafioso.}
+{101}{}{Bem, bem - o que temos aqui?}
+{102}{}{Simples viajantes, hein? Não existe isso. Precisa de ajuda com seus valores?}
+{103}{}{Cuidado por onde anda em Reno, ou vai se machucar. Fica fora do meu caminho.}
+{104}{}{Olá,}
+{105}{}{.}
+{106}{}{O que cê tá fazendo aqui fora,}
+{107}{}{?}
+{108}{}{A gente já ia sair pra ver como cê tava,}
+{109}{}{. Belo dia hoje, hein,}
+{110}{}{?}
+{111}{}{Veio pra cá pra fugir de tudo,}
+{112}{}{?}
+{113}{}{Tava me perguntando o que cê andava aprontando,}
+{114}{}{.}

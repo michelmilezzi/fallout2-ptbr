@@ -1,0 +1,67 @@
+{100}{}{Você vê um fazendeiro maltrapilho.}
+{101}{}{Você vê Smith.}
+{102}{}{Acho que nunca te vi por aqui antes, estranho. Meu nome é Smith. Posso ajudar em algo?}
+{103}{}{Queria mais alguma coisa?}
+{104}{}{Pode me falar sobre a Cidade do Vault?}
+{105}{}{O que você faz por aqui?}
+{106}{}{Tô procurando o Vault.}
+{107}{}{Eu adoraria te ajudar com esse arado.}
+{108}{}{Sua esposa disse que as coisas andam difíceis.}
+{109}{}{Não, só de passagem. Até mais.}
+{110}{}{Hã... Waga Nu-kik?}
+{111}{}{Bem, o que cê tá vendo aqui não é bem a Cidade do Vault... na verdade, cê tá parado no Pátio da cidade.}
+{112}{}{Por que você não tá na cidade?}
+{113}{}{O que você faz aqui?}
+{114}{}{Posso perguntar outra coisa?}
+{115}{}{Valeu. Adeus.}
+{116}{}{Minha família e eu cuidamos de uma fazenda aqui no Pátio. A gente se vira. Mas não sei por quanto tempo ainda.}
+{117}{}{Qual é o problema?}
+{118}{}{Por que você não tá na cidade?}
+{119}{}{Posso perguntar outra coisa?}
+{120}{}{Pois é, tempos difíceis. Adeus.}
+{121}{}{Isso mesmo, grandalhão. Preciso ir andando.}
+{122}{}{Cê tá falando do Vault dentro da cidade? Só vi ele uma vez... fica dentro dos portões, perto do penhasco, eu acho. Mas só deixam os Cidadãos entrarem.}
+{123}{}{Posso perguntar outra coisa?}
+{124}{}{Valeu pelas instruções. Adeus.}
+{125}{}{Eu e minha família não somos o tipo de gente que eles deixam entrar lá. Então a gente vive aqui, sob a proteção deles.}
+{126}{}{Por que vocês não podem viver na cidade?}
+{127}{}{Proteção? Que tipo de proteção?}
+{128}{}{Posso perguntar outra coisa?}
+{129}{}{Entendi. Bom, obrigado pelo seu tempo. Adeus.}
+{130}{}{Bom, é difícil sem um arado. Eu e minha esposa tentamos, mas a plantação anda devagar.}
+{131}{}{Posso ajudar?}
+{132}{}{Posso perguntar outra coisa?}
+{133}{}{Ah, bem, lamento ouvir isso. Adeus.}
+{134}{}{Claro.}
+{135}{}{Bom, a gente é do ermo... que nem você. Então tudo que a gente consegue é proteção da Cidade do Vault.}
+{136}{}{Que tipo de proteção?}
+{137}{}{Posso perguntar outra coisa?}
+{138}{}{Valeu. Adeus.}
+{139}{}{Eles nos mantêm seguros do lado de fora, mas isso custa caro pra mim e pra minha esposa. E sem um arado... bom, é difícil fazer as contas fecharem.}
+{140}{}{Posso ajudar com o arado?}
+{141}{}{Posso perguntar outra coisa?}
+{142}{}{Ah, bem, lamento ouvir isso. Adeus.}
+{143}{}{Eu e minha mulher não falamos com gente como você.}
+{144}{}{Mary, fica longe desse cara.}
+{145}{}{Cê ajudaria gente como nós? Não podemos oferecer muito, mas ia ser bem-vindo.}
+{146}{}{Opa! Se não pode pagar, não posso te ajudar.}
+{147}{}{Sem problema. Eu adoraria ajudar.}
+{148}{}{Posso perguntar outra coisa?}
+{149}{}{Vou pensar nisso. Adeus.}
+{150}{}{Bem, temos umas cento e cinquenta guardadas, se isso ajudar. Mas não vamos conseguir pagar a próxima prestação se não tivermos o arado até semana que vem.}
+{151}{}{Vou ficar com o dinheiro.}
+{152}{}{Esquece o dinheiro. Vou te ajudar de qualquer jeito.}
+{153}{}{Deixa pra lá... não posso te ajudar. Adeus.}
+{154}{}{Bem, muito obrigado, estranho.}
+{155}{}{Sabe onde posso achar um arado?}
+{156}{}{Tem um lá perto da loja de Armas e Munições. O Harry deve estar vendendo.}
+{157}{}{Certo, vou procurar.}
+{158}{}{Achou o arado?}
+{159}{}{Desculpa, ainda não.}
+{160}{}{Acho que não vou conseguir arranjar um pra você.}
+{161}{}{Bom, ainda dá pra ficar sem por mais um tempo. Mas não muito além disso.}
+{162}{}{Meu pai me disse pra ficar de olho em gente como você... sai daqui. Vai, cai fora!}
+{163}{}{Muito obrigado. Aqui tá uma coisinha que meu pai me deu antes de partir desse mundo. Com os guardas nos protegendo, não precisamos disso... mas talvez você consiga dar um uso pra ela.}
+{164}{}{Muito obrigado. Tenho certeza que isso vai ser útil. Se cuida.}
+{165}{}{Obrigado pela ajuda, estranho. Muito agradecido.}
+{166}{}{Você encontrou um arado pro Sr. Smith e sua família.}

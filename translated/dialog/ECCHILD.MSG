@@ -1,0 +1,12 @@
+{100}{}{Você vê um garotinho.}
+{101}{}{Você vê uma garotinha.}
+{200}{}{Já chegamos?}
+{201}{}{Tô cansado.}
+{202}{}{Cê vai me carregar?}
+{203}{}{Não posso falar com estranhos.}
+{204}{}{Mamãe e papai saíram por aqui.}
+{205}{}{Viu minha pedrinha brilhante?}
+{206}{}{Cê quer brincar comigo?}
+{207}{}{Lá lá lá lá lá lá. Não tô te ouvindo.}
+{208}{}{Por que eu não posso brincar agora?}
+{209}{}{Cê quer brincar?}

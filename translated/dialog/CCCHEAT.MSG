@@ -1,0 +1,14 @@
+{100}{}{Você vê o Sr. Trapaça.}
+{101}{}{Ele ainda parece um trapaceiro.}
+{200}{}{Olá, eu sou o Sr. Trapaça. Como posso ajudar?}
+{201}{}{Você vai sequestrar minha tribo?}
+{202}{}{Você vai me colocar na missão dos Shi?}
+{203}{}{Você vai me colocar na missão do Elron?}
+{204}{}{Você vai me colocar na missão da Brotherhood?}
+{205}{}{Faz eu já ter ido à base militar.}
+{206}{}{Eu sequestrei sua tribo.}
+{207}{}{Eu te coloquei na missão dos Shi.}
+{208}{}{Eu te coloquei na missão do Elron.}
+{209}{}{Eu te coloquei na missão da Brotherhood.}
+{210}{}{Agora você já esteve na base militar.}
+{211}{}{Obrigado, Sr. Trapaça.}

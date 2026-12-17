@@ -1,0 +1,8 @@
+{103}{}{Esse robô parece não ter interesse em falar com você.}
+{104}{}{Esse robô parece estar desativado.}
+{105}{}{Alerta de Intruso! Alerta de Intruso!}
+{106}{}{Destruir Alvo!}
+{107}{}{Mau Funcionamento do Sistema de Segurança!}
+{108}{}{Erro de Sistema!}
+{150}{}{Parece que você desativou o robô.}
+{151}{}{Parece que você reparou o robô completamente.}

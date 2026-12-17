@@ -1,0 +1,58 @@
+{100}{}{Você vê uma pessoa vestindo Power Armor.}
+{101}{}{Você vê um soldado da Enclave.}
+{102}{}{Você vê uma pessoa com um Power Armor de aparência muito avançada.}
+{103}{}{Quem tá aí?}
+{104}{}{Circulando.}
+{105}{}{Tá olhando o quê?}
+{106}{}{Anda logo, circula.}
+{107}{}{Proibido ficar parado aqui.}
+{108}{}{Vou te denunciar.}
+{109}{}{Volta pro trabalho.}
+{110}{}{Você tem autorização pra essa seção?}
+{111}{}{Não pode parar aqui, cumpadi.}
+{112}{}{Continua andando.}
+{113}{}{Fecha tudo.}
+{114}{}{Isso não é simulação, repito, não é simulação.}
+{115}{}{Iniciar procedimentos de contenção.}
+{116}{}{Vá pra uma área livre. Agora!}
+{117}{}{Temos uma situação de risco aqui.}
+{118}{}{É melhor você se proteger.}
+{119}{}{Você não notou o alarme?}
+{120}{}{Rads ou toxinas, que dia maravilhoso.}
+{121}{}{Tem dia que não vale nem levantar da cama.}
+{122}{}{Toda inspeção é um desfile.}
+{123}{}{Eu amo meu trabalho.}
+{124}{}{Cê ouviu alguma coisa?}
+{125}{}{Meus pés tão me *matando*.}
+{126}{}{E aí, já ouviu essa do novo segundo-tenente?}
+{127}{}{Nunca acontece nada aqui mesmo.}
+{128}{}{Eu bem que queria que rolasse algo emocionante.}
+{129}{}{Ouvi dizer que o Vice-Presidente tá bem doente, da cabeça mesmo.}
+{130}{}{Cê não tá dormindo, né?}
+{131}{}{Checagem de rádio. Testando, testando. Tá me ouvindo?}
+{132}{}{(Bocejo)}
+{133}{}{Ei, jogo de pôquer hoje à noite. Cara, tô me sentindo sortudo.}
+{134}{}{Fiquem alertas, pessoal.}
+{135}{}{Fiquem espertos.}
+{136}{}{Isso não é um simulado.}
+{137}{}{Levem os civis pra um lugar seguro.}
+{138}{}{Verifiquem o perímetro.}
+{139}{}{Todas as unidades, reportem-se.}
+{140}{}{Eles tão perto, eu sinto isso.}
+{141}{}{Fiquem de olho, gente.}
+{142}{}{A gente tem um trabalho pra fazer aqui.}
+{143}{}{Pode crer, sargento.}
+{144}{}{Sim, senhor.}
+{145}{}{Seção B, tudo limpo.}
+{146}{}{Corredor limpo.}
+{147}{}{Retornando ao posto de serviço.}
+{148}{}{Time Bravo se reportando.}
+{149}{}{Time Gama se reportando.}
+{150}{}{./~Brilha o nome, brilha o nome, brilha o nome de Rodger Young ./~}
+{151}{}{Certo, quem que tá mascando chiclete no headset?}
+{152}{}{Para de pisar essas uvas.}
+{153}{}{./~ Jody tá em casa agora, fumando maconha ./~ Jody tá pegando sua mulher…./~}
+{154}{}{./~ Grita alto, 1-2-3-4, manda ver ./~}
+{155}{}{Nível 2, tudo limpo.}
+{156}{}{Setor 7, limpo.}
+{157}{}{Holodeck limpo.}

@@ -1,0 +1,115 @@
+{100}{}{Você vê um homem mais velho com uma barba rala e um narigão vermelho.}
+{101}{}{Você vê Whiskey Bob.}
+{110}{}{E aí, meu nome é Whiskey Bob. Qual é o seu, cara?}
+{111}{}{Ei, cê é uma gracinha. Meu nome é Bob, Whiskey Bob -- e o seu?}
+{112}{}{Uisqui Gob? Zug, zug?}
+{113}{}{Nariz brilhante (rá, rá)}
+{114}{}{Eu}
+{115}{}{Vazai}
+{120}{}{Cê não é lá essas coisas na cabeça, né? Bom, foi bom falar com você mesmo assim. Até mais.}
+{121}{}{Querida, cê parte meu coração toda vez que abre a boca. Quem sabe outra hora eu te levo pra Trapper Town e te mostro minhas gravuras (rá, rá). Tchau, gracinha.}
+{130}{}{Bom, moço, talvez eu te veja por aqui mais tarde. Tchau.}
+{131}{}{Bom, espero te ver de novo por aqui, gracinha. Adeus}
+{140}{}{Humpf, se cê não vai ser meu parceiro de bebida, então cai fora.}
+{141}{}{Humpf, acho que prefiro ir na casa de banho da Sally do que ficar com você. Agora cai fora.}
+{150}{}{E aí, forasteiro, meu nome é Whiskey Bob. Qual é o seu?}
+{151}{}{Meu nome é}
+{152}{}{. Prazer em te conhecer, Whiskey Bob.}
+{153}{}{Eu sou}
+{154}{}{. O que tá pegando aqui na cidade?}
+{155}{}{Acho que você não precisa saber meu nome.}
+{160}{}{Sempre é bom achar outro parceiro de bebedeira. Quer me pagar uma bebida? Falar sempre me dá sede.}
+{161}{}{Claro, Bob. Não me importo nem um pouco.}
+{162}{}{Não posso pagar isso agora.}
+{163}{}{Não quero te pagar uma bebida, Whiskey Bob.}
+{164}{}{Com um apelido desses, Whiskey Bob, talvez cê devesse ser quem paga as bebidas.}
+{170}{}{Obrigado pela bebida, parceiro. Agora que molhei a garganta, sinto que posso contar um pequeno problema que eu tenho. Ei -- talvez cê possa me ajudar?}
+{171}{}{Bom, tô bem ocupado agora. Acho que não posso te ajudar.}
+{172}{}{Como posso te ajudar?}
+{173}{}{Se não demorar muito, acho que posso te ajudar. Por um preço, claro.}
+{174}{}{Talvez eu possa te ajudar, desde que não seja muito perigoso.}
+{175}{}{Alguma coisa estranha acontecendo na cidade ultimamente?}
+{180}{}{Parece que sua carteira secou. Cê não tem dinheiro suficiente pra pagar uma bebida pro velho Bob.}
+{181}{}{[MAIS]}
+{190}{}{Bom, veja, eu tenho um pequeno negócio paralelo que precisa de uma ajudinha. Tenho um alambique de destilar lá fora da cidade que precisa ser abastecido de vez em quando. Desde que um gecko me mordeu a perna, não consigo mancar até lá antes que o combustível acabe. Se eu te disser onde é, cê podia reabastecer pra mim? Isso vale $50 pra mim.}
+{191}{}{Não parece tão mal -- me conta mais.}
+{192}{}{Acho que não quero fazer isso por você. Desculpa, Whiskey Bob.}
+{200}{}{Muito bem, não vai te tomar muito tempo e não é nada perigoso. Provavelmente. Cê quer ouvir ou não?}
+{201}{}{Tá bom, pode me contar.}
+{202}{}{Acho que já ouvi o suficiente. Adeus.}
+{210}{}{Justo. Cê é um cara astuto, não dá pra negar. Aqui tem umas bebidas. Agora, em troca, cê vai ouvir meu pequeno problema.}
+{220}{}{Tudo que cê tem que fazer é achar um barraco logo ao sul da cidade. Entra lá e joga um pouco de lenha no alambique. Depois volta aqui e te dou seu dinheiro. Mas precisa ser feito até o próximo dia, ou minha remessa de aguardente vai estragar.}
+{221}{}{Parece bem fácil. Tá, eu faço.}
+{222}{}{Não quero te ajudar com isso. Desculpa, Bob.}
+{223}{}{$50 não parece nem de longe suficiente pra um trampo desses.}
+{230}{}{Vai fazer, é? Ótimo. Lembra, precisa fazer rapidinho ou minha aguardente vai estragar. Muito obrigado. Te vejo em breve.}
+{231}{}{Sem problema, Bob. Te vejo daqui a um dia.}
+{232}{}{Fico feliz em ajudar. Mas antes, me conta o que tá acontecendo na cidade ultimamente.}
+{240}{}{Bem, cê é um negociador esperto, não posso negar. Tá, vou fazer por $65. Vai fazer?}
+{241}{}{Boa tentativa, mas $50 é tudo que o trampo vale pra mim. Diabos, não posso pagar mais que isso.}
+{242}{}{Tá, eu faço.}
+{243}{}{Não quero fazer por essa quantia. Meu tempo vale muito mais.}
+{250}{}{Olá aí, rapaz. De volta pra ver o Whiskey Bob de novo, hein? Pronto pra falar de bebida, negócio e tal?}
+{251}{}{Ei, mocinha. Quer falar com o Whiskey Bob de novo sobre bebida, negócio e tal? Posso te deixar sentar no meu colo! (rá, rá) Brincadeira.}
+{252}{}{Claro, Bob -- me fala sobre bebida e negócio.}
+{253}{}{Acho que já tive o suficiente disso na última vez.}
+{260}{}{Terminou de abastecer meu alambique? Não, acho que ainda não. Bom, não esquece de voltar quando terminar.}
+{270}{}{Alguém quebrou meu alambique todo! E cê é a única pessoa pra quem eu contei sobre isso. Ora, se eu fosse mais jovem, com mais sangue nas veias, ia te ensinar uma lição. Some da minha vista, seu traidor!}
+{280}{}{Bem, obrigado por reabastecer meu alambique. Aqui tá seu $50 também. Alguma pergunta que eu possa responder?}
+{281}{}{Obrigado. Agora não preciso me arrastar até lá eu mesmo -- mesmo que tenha me custado $65. Aqui tá seu dinheiro. Alguma pergunta que eu possa responder?}
+{282}{}{Sim. Me conta o que tá acontecendo na cidade ultimamente.}
+{283}{}{Não, valeu, Bob. Acho que já sei o que preciso saber.}
+{290}{}{Um monte de coisa rolando por aqui ultimamente. Temos mutiladores de brahmin, espíritos andantes, ratos gigantescos e gente sumindo. Uns até dizem que o Den tá envolvido.}
+{291}{}{Me conta sobre as mutilações de brahmin.}
+{292}{}{Me conta tudo sobre os espíritos andantes.}
+{293}{}{Ratos gigantescos? Preciso ouvir mais sobre isso.}
+{294}{}{Um antro? Que tipo de antro?}
+{295}{}{Gente sumindo? Me conta mais.}
+{296}{}{Preciso te perguntar outra coisa. Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{297}{}{Acho que não preciso ouvir tudo isso agora.}
+{298}{}{Claro, Bob, e deixa eu te contar sobre um peixe do meu tamanho que pesquei num barril de chuva.}
+{310}{}{Valeu por me ajudar com meu alambique. Já devo conseguir fazer sozinho assim que minha perna sarar um pouco. Tem alguma pergunta pra um velho beberrão como eu?}
+{311}{}{Bom, eu andei pensando sobre uns boatos que ouvi pela cidade.}
+{312}{}{Acho que não preciso de mais informação agora, Bob.}
+{320}{}{Dizem que umas criaturas parecidas com insetos gigantes com formato humano, com casca e tudo, andam mutilando brahmin de noite. Só acham as carcaças rasgadas e horrivelmente picadas.}
+{321}{}{Isso parece horrível.}
+{330}{}{Poucas pessoas viram os homens-inseto, mas quem viu melhor foi o Torr, o filho dos Buckner. O que ele viu deixou o garoto apavorado, e o pobre coitado já é meio tímido por natureza.}
+{331}{}{Incrível! Deixa eu perguntar outra coisa.}
+{332}{}{Acho que é tudo que preciso saber por agora, até mais.}
+{340}{}{Tem um cânion logo a oeste da cidade que teve uma luz forte nele uns meses atrás. Desde então, de vez em quando, sai um guincho horrível de lá de dentro. Brahmin que entram não voltam mais. Todo mundo tem medo de chegar perto.}
+{341}{}{Sim, com certeza é sinal de infestação espiritual. Se ao menos cê tivesse um xamã competente. Me conta sobre outra coisa.}
+{342}{}{Já chega por agora. Acho que vou ficar remoendo isso um pouco. Até mais.}
+{350}{}{Bom, atrás da Trapper Town, a oeste do centro, tem uma área tomada por ratos. Quanto mais fundo cê vai, maior eles ficam. Alguns dizem que existe um espírito de rato gigante que lidera todos eles. Uns trapper nem ficam mais lá. Dizem que é perigoso demais.}
+{351}{}{Trappers expulsos por ratos? Me conta mais sobre outras coisas.}
+{352}{}{Medo de ratos. Hmm, devem ser ratos bem diferentes dos que a gente tem em casa. Já ouvi o suficiente. Até mais.}
+{360}{}{Não é 'um antro', é 'The Den.' Cê não vai achar um ninho maior de escória e vilania. Onde foi mesmo que eu ouvi isso? De qualquer forma, é um lugar bruto, uns dias de viagem ao sul de Klamath. Lá cê acha qualquer coisa por um preço... até escravos. Mas tem que tomar muito cuidado lá -- muito estopim curto ligado a armas perigosas. Acho que eles não têm muito a ver com a gente, porém; somos pobres demais aqui.}
+{361}{}{Acho que eu ficaria seguro o bastante lá; sei me virar. Mas deixa eu te perguntar outra coisa.}
+{362}{}{Já ouvi o suficiente por agora, Whiskey Bob. Até mais.}
+{370}{}{Ultimamente, sumiram duas pessoas daqui. Um mercador chamado Vic, especializado em coisas de antes da guerra, e um dos nossos melhores trappers.}
+{371}{}{Me conta mais sobre esse mercador que chamam de... Vic?}
+{372}{}{Quero saber mais sobre o trapper.}
+{373}{}{Deixa eu te perguntar outra coisa.}
+{374}{}{É tudo que eu precisava saber. Até mais, Whiskey Bob.}
+{380}{}{Bom, Vic era um cara e tanto. Não gostava muito de trabalhar, então se especializou em coisas caras de antes da guerra e ia vendê-las no Den -- ou até empurrar pra tribais bobos como se fossem artefatos religiosos (ri sozinho). Ops, sem ofensa. De qualquer jeito, não vejo ele faz um tempo. Ouvi dizer que foi pro sul vender umas coisas. Talvez pro Den.}
+{381}{}{E o trapper desaparecido?}
+{382}{}{Deixa eu te perguntar outra coisa, Bob.}
+{383}{}{Valeu, tenho que pensar no que cê me contou. Até mais, Whiskey Bob.}
+{390}{}{A pessoa certa pra te contar sobre o trapper desaparecido seria a Sra. Buckner. Ela e o Smiley eram bem próximos. Ele foi pro norte procurar a caverna dos geckos dourados e nunca mais foi visto. Isso já faz um tempo também.}
+{391}{}{E o mercador desaparecido?}
+{392}{}{Hmm, interessante. Mas me conta sobre outra coisa.}
+{393}{}{Já chega por agora pra mim. Até mais, Whiskey Bob.}
+{400}{}{Eu bem que queria que cê tivesse cumprido sua palavra comigo. Cê não chegou no meu alambique a tempo e minha última leva de bebida foi pro lixo! Não quero mais nada com cê e espero que os outros também não queiram.}
+{401}{}{Mas eu, eu pensei que tinha mais tempo….}
+{402}{}{Provavelmente tem o mesmo gosto, tenha eu reabastecido o alambique ou não.}
+{403}{}{Sua bebida tem gosto de xixi de cachorro de qualquer jeito.}
+{404}{}{O combustível não parece ter dado uma chama na temperatura certa pra uma fermentação adequada.}
+{410}{}{Não quero ouvir suas desculpas do cacete. Só saia da minha frente! Mas vou te dizer uma coisa: todo mundo vai saber o quanto sua palavra não vale nada antes que eu termine.}
+{420}{}{Um Garden of Eden Creation Kit? Ora, acho que vi um listado numa página de um catálogo velho que eu tava lendo enquanto sentava lá atrás. Mas não sei muito mais que isso.}
+{421}{}{Sério? Eu queria ver esse catálogo.}
+{430}{}{Uh, (envergonhado) eu meio que usei essa página pra resolver uns negócios, se cê entende o que eu quero dizer.}
+{431}{}{Negócios? Ah, aquele tipo de negócio. Eu prefiro jornal velho, no meu caso. Bom, então me conta outra coisa.}
+{432}{}{Droga, eu pensei que tava tão perto. Acho que já chega de decepção por hoje. Adeus, Bob.}
+{500}{}{E aí, o que posso fazer por cê?}
+{501}{}{O que tá acontecendo por aqui?}
+{502}{}{Nada não, obrigado.}
+{550}{}{Bob não parece querer falar com cê.}

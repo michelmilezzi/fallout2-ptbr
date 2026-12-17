@@ -1,0 +1,1246 @@
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+# Text labels and messages used in PIPBOY.C
+#
+# (These MUST match "text message" enumeration on the top of PIPBOY.C)
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+
+#
+# Special holiday dates
+#
+{100}{}{Feliz Ano Novo!}      # New years
+{101}{}{Feliz Dia dos Namorados!}     # April fools
+{102}{}{Feliz Dia da Mentira!}      # April fools
+{103}{}{Feliz Dia do Navio!}            # Shipping day!
+{104}{}{Feliz Dia da Independência!}    # Independence day
+{105}{}{Feliz Halloween!}           # Halloween
+{106}{}{Feliz Dia de Ação de Graças!}    # Thanksgiving
+{107}{}{Feliz Natal!}           # X-mas
+
+#
+# System messages
+#
+{200}{}{MAIS}
+{201}{}{VOLTAR}
+{202}{}{STATUS}
+{203}{}{Nenhuma tarefa no momento.}
+{204}{}{PISTAS}  # clues gone
+{205}{}{AUTOMAPAS}
+{206}{}{ARQUIVOS DE VÍDEO}
+{207}{}{DADOS}
+{208}{}{}
+{209}{}{}
+{210}{}{Status}
+{211}{}{DADOS}
+{212}{}{de}
+{213}{}{Página}
+{214}{}{PRONTO}
+{215}{}{Você não pode descansar neste local!}
+
+#
+# Alarm clock
+#
+{300}{}{DESPERTADOR}
+{301}{}{Pontos de Vida}
+{302}{}{Descansar por dez minutos}
+{303}{}{Descansar por trinta minutos}
+{304}{}{Descansar por uma hora}
+{305}{}{Descansar por duas horas}
+{306}{}{Descansar por três horas}
+{307}{}{Descansar por quatro horas}
+{308}{}{Descansar por cinco horas}
+{309}{}{Descansar por seis horas}
+{310}{}{Descansar até de manhã (0800)}
+{311}{}{Descansar até o meio-dia (1200)}
+{312}{}{Descansar até o entardecer (1800)}
+{313}{}{Descansar até a meia-noite (0000)}
+{314}{}{Descansar até se curar}
+{315}{}{Descansar até o grupo se curar}
+
+#
+# Holodisk titles
+#
+{400}{}{Holodisco do Vault 13}
+{401}{}{Base Militar - Exterior}
+{402}{}{Base Militar Nível 1}
+{403}{}{Base Militar Nível 2}
+{404}{}{Base Militar Nível 3}
+{405}{}{Base Militar Nível 4}
+{406}{}{Diário Exp. do Depósito Sierra}
+{407}{}{Diário Médico do Depósito Sierra}
+{408}{}{Aviso de Evac. do Depósito Sierra}
+{409}{}{Transcrição GNN do Depósito Sierra}
+{410}{}{Declaração de Missão Sierra}
+{411}{}{Ensinamentos Hubologistas}
+{412}{}{Notas do Designer da Cidade do Vault}
+{413}{}{Diário de Viagem da Cidade do Vault}
+{414}{}{Holodisco do Espião da NCR}
+{415}{}{Holodisco de História da NCR}
+{416}{}{Holodisco de Westin}
+{417}{}{Estado da Nação}
+{418}{}{Lista de Palavras}
+{419}{}{O Projeto}
+{420}{}{Operações da Usina de Energia}
+
+#
+# Movie archive titles
+# Order must match the list (see gmovie.h)
+#
+{500}{}{Logo da InterPlay}               # Not shown in Pipboy
+{501}{}{Introdução}
+{502}{}{Discurso do Ancião}
+{503}{}{Recuperação do Traje do Vault}
+{504}{}{Fracasso de Arroyo}
+{505}{}{Arroyo Destruída}
+{506}{}{Ligando o Carro}
+{507}{}{Família Cartucci}
+{508}{}{Líder Deathclaw}
+{509}{}{Petroleiro até a Plataforma}
+{510}{}{Prisioneiros no Enclave}
+{511}{}{Explosão da Plataforma}
+{512}{}{Sonho de Arroyo 1}
+{513}{}{Sonho de Arroyo 2}
+{514}{}{Sonho de Arroyo 3}
+{515}{}{Sonho de Arroyo 4}
+{516}{}{Créditos}
+
+#
+# Things for the Mac version to speak
+#
+#
+{600}{}{Status}
+{601}{}{Pistas}  # Clues gone
+{602}{}{Automapas}
+{603}{}{Arquivos}
+{604}{}{Despertador}
+{605}{}{Doo da doo da dum dee dee doodly doo dum dum dum doo da doo da doo da doo da doo da doo da doo}
+{606}{}{Bem-vindo ao Pipboy 2000 da Rob Co.}
+{607}{}{Até mais.}
+{608}{}{Acorde.}
+
+
+#
+# Status thread text
+#
+# Format:
+# 0 City name
+# 1 ... 9 thread/quest name
+#
+{700}{}{Vault 13}
+{701}{}{Calmar a facção rebelde.}
+{702}{}{Destruir o líder Mutante.}
+{703}{}{Destruir a fonte dos Mutantes.}
+{704}{}{Encontrar o Chip d'Água.}
+{705}{}{Encontrar o Ladrão d'Água.}
+#
+{710}{}{Vault Enterrado}
+#
+{720}{}{Shady Sands}
+{721}{}{Curar Jarvis do Veneno de Radscorpion.}
+{722}{}{Fazer Antídoto pro Veneno.}
+{723}{}{Resgatar Tandi dos Raiders.}
+{724}{}{Deter os Radscorpions.}
+#
+{730}{}{Junktown}
+{731}{}{Ajudar Saul.}
+{732}{}{Matar Killian.}
+{733}{}{Resgatar Sinthia.}
+{734}{}{Salvar Trish.}
+{735}{}{Deter Gizmo.}
+{736}{}{Desmantelar a gangue Skulz.}
+#
+{740}{}{Raiders}
+#
+{750}{}{Necropolis}
+{751}{}{Destruir os Super Mutantes na Watershed.}
+{752}{}{Arrumar a bomba de água de Necropolis.}
+#
+{760}{}{Hub}
+{761}{}{Destruir Deathclaw.}
+{762}{}{Se livrar de Jain.}
+{763}{}{Se livrar do mercador.}
+{764}{}{Achar as caravanas desaparecidas.}
+{765}{}{Roubar o colar dos Mercadores.}
+#
+{770}{}{Brotherhood}
+{771}{}{Se tornar um Iniciado.}
+{772}{}{Resgatar o Iniciado do Hub.}
+#
+{780}{}{Base Militar}
+#
+{790}{}{Glow}
+{791}{}{Desarmar armadilhas do Complexo.}
+{792}{}{Ligar a energia do Glow.}
+#
+{800}{}{Boneyard}
+{801}{}{Tornar-se um Blade.}
+{802}{}{Entregar o Relicário pro Romero.}
+{803}{}{Entregar pacote dos Gun Runners.}
+{804}{}{Achar o espião das Children entre os Followers.}
+{805}{}{Arrumar as fazendas hidropônicas em Adytum.}
+{806}{}{Resgatar Jason Zimmerman.}
+{807}{}{Impedir as Gangues de atacar Adytum.}
+#
+{810}{}{Cathedral}
+
+
+#
+# Holodisk text
+#
+
+# GVAR_NCR_FAKE_VAULT13_HOLODISK
+#
+{1000}{}{HOLODISCO DO VAULT 13 por Ziggy}
+{1001}{}{**FIM-REL**}
+{1002}{}{Este holodisco revela a localização do Vault13. A}
+{1003}{}{localização foi marcada no seu mapa.}
+{1004}{}{**FIM-DO-DISCO**}
+# *** ***
+# GVAR_HOLODISK_MB_OUTSIDE
+{2000}{}{Para: QG}
+{2001}{}{Nossa equipe de cientistas terminou de testar a amostra}
+{2002}{}{obtida na base. Foi confirmado que é 99%}
+{2003}{}{puro. Pode esperar a amostra chegar em breve. Como}
+{2004}{}{esperado, a população de trabalhadores mutou rapidamente uma vez}
+{2005}{}{exposta à fonte pura. Perdas pesadas, mas aceitáveis,}
+{2006}{}{foram relatadas. Ordenei a evacuação da base.}
+{2007}{}{Assim que a última pessoa sair, vamos explodir a}
+{2008}{}{entrada da base e selar os bastardos lá dentro.}
+{2009}{}{}
+{2010}{}{Coronel Sanders}
+{2011}{}{**FIM-DO-DISCO**}
+
+# *** ***
+# GVAR_HOLODISK_MB_LEVEL_1
+{3000}{}{Aqui é o Capitão Pickard reportando do checkpoint 1.}
+{3001}{}{O contato com os checkpoints 2 e 3 foi cortado. Só}
+{3002}{}{podemos assumir o piorr. Os monstros estão enxameando}
+{3003}{}{pelos poços da mina. Todos os esforços pra atrasá-los}
+{3004}{}{falharam. Vamos tentar segurá-los nessa posição o quanto}
+{3005}{}{conseguirmos.}
+{3006}{}{**FIM-DO-DISCO**}
+
+# *** ***
+# GVAR_HOLODISK_MB_LEVEL_2
+{4000}{}{O checkpoint 3 está sob ataque. Desligamos os}
+{4001}{}{elevadores da mina por precaução, mas dá pra ouvi-los}
+{4002}{}{subindo pelo poço. Puta merda! Criaturas enormes, feias,}
+{4003}{}{verdes, estão saindo dos níveis inferiores!}
+{4004}{}{Isso deve ser o que os graúdos tanto queriam. Algum tipo de}
+{4005}{}{super soldado. Na mesma velocidade que atiramos, mais dois sobem}
+{4006}{}{pelo poço da mina e os que atiramos se levantam e}
+{4007}{}{continuam vindo pra cima da gente! Precisamos de reforç_}
+{4008}{}{**FIM-DO-DISCO**}
+
+# *** ***
+# GVAR_HOLODISK_MB_LEVEL_3
+{5000}{}{Sargento Bracks reportando no checkpoint 3. Tudo}
+{5001}{}{normal, igual ontem e anteontem.}
+{5002}{}{Não sei por que os graúdos nos mandaram vigiar esses}
+{5003}{}{mineiros infelizes. Eles são tão magricelas e fracos, mal}
+{5004}{}{conseguem levantar uma picareta. Enfim, os cabeças de ovo}
+{5005}{}{passaram por aqui faz um tempo com algum tipo de amostra. Eles}
+{5006}{}{pareciam bem animados com isso. Cê sabe se acharam}
+{5007}{}{o que estavam procurando? Talvez a gente finalmente consiga}
+{5008}{}{sair desse lugar maldito. Me dá arrepio.}
+{5009}{}{Espera um segundo, mais uma leva tá subindo pelo}
+{5010}{}{poço da mina. Meu Deus! O que são essas coisas? Tão cercando}
+{5011}{}{nossa posição! Manda ajuda! Repito, aqui é o checkpoint 3}
+{5012}{}{manda ajud_}
+{5013}{}{**FIM-DO-DISCO**}
+
+# *** ***
+# GVAR_HOLODISK_MB_LEVEL_4
+{6000}{}{A escavação tá indo conforme o planejado. Pelo que}
+{6001}{}{pelas plantas antigas da base, devemos estar chegando na}
+{6002}{}{área dos tanques em breve. Níveis elevados do vírus FEV}
+{6003}{}{estão presentes tanto no ar quanto nas amostras de solo que}
+{6004}{}{coletamos. Por sorte nossos trajes filtram o vírus. Avise}
+{6005}{}{os membros da Enclave que eles devem ter uma amostra pura}
+{6006}{}{do mutagênico em breve.}
+{6007}{}{**FIM-REL**}
+#
+{6008}{}{Além disso, comecei a notar algumas mudanças nos mineiros.}
+{6009}{}{Eles parecem apresentar sinais de força aumentada,}
+{6010}{}{resistência e uma leve mudança no tom de pele; sinais}
+{6011}{}{óbvios de mutações causadas pelo FEV. Os homens estão ficando}
+{6012}{}{nervosos, já que também notaram a mudança. Embora eu tenha}
+{6013}{}{aumentado o número de guardas, temo que se os trabalhadores}
+{6014}{}{mutarem completamente, ficaremos em grande desvantagem numérica. É}
+{6015}{}{minha esperança que, já que estamos usando os habitantes locais}
+{6016}{}{como mão de obra, a mutação total não ocorra}
+{6017}{}{a menos que sejam diretamente expostos (mergulhados) numa fonte}
+{6018}{}{pura ou haja exposição prolongada ao vírus. Como}
+{6019}{}{você deve lembrar, quantidades mínimas do vírus foram}
+{6020}{}{detectadas por toda essa região. Testes nos sujeitos}
+{6021}{}{vivendo nessa área mostraram que desenvolveram}
+{6022}{}{uma tolerância ao vírus FEV. Contudo, eu aconselho}
+{6023}{}{cautela, já que a exposição a esse nível do vírus FEV}
+{6024}{}{nunca foi incluída nos cálculos. Eu recomendo que}
+{6025}{}{você prepare a entrada da base pra desmoronar assim}
+{6026}{}{que uma amostra pura for obtida. Isso vai selar os}
+{6027}{}{mineiros expostos dentro da base e evitar que hostis}
+{6028}{}{obtenham o vírus depois que formos embora.}
+{6029}{}{**FIM-DO-DISCO**}
+#
+{7000}{}{Depósito do Exército Sierra - P & D}
+{7001}{}{Médico Responsável - Dr. H. Lector}
+{7002}{}{Diário Pessoal}
+{7003}{}{**FIM-REL**}
+{7004}{}{28 de junho de 2077}
+{7005}{}{Hoje os garotos do depósito bio me fizeram uma ótima}
+{7006}{}{brincadeira. Um dos pequenos brincalhões alterou as}
+{7007}{}{configurações do meu extrator automático de órgãos Vault-Tec.}
+{7008}{}{Cara, como eu fiquei surpreso quando o Soldado Callow saiu}
+{7009}{}{da sala de operação sem um cólon. Bom que ele já estava}
+{7010}{}{morto, senão eu teria problemas. Eu religuei}
+{7011}{}{a máquina pra extrair só cérebros pra isso não}
+{7012}{}{acontecer de novo. Vou fazer eles pagarem por isso.}
+{7013}{}{**FIM-REL**}
+{7014}{}{29 de junho de 2077}
+{7015}{}{Removi o fígado do Soldado Callow e cozinhei. Depois}
+{7016}{}{mandei pra rapaziada do armazenamento biológico}
+{7017}{}{com favas e um bom Chianti. Eles pensam que foi}
+{7018}{}{um agradecimento especial do general por um trabalho}
+{7019}{}{bem feito. Eu amo meu trabalho.}
+{7020}{}{**FIM-REL**}
+{7021}{}{30 de junho de 2077}
+{7022}{}{Testei um novo coquetel químico de Buffout e Psychos}
+{7023}{}{num dos meus pacientes, misturado com uns intensificadores}
+{7024}{}{especiais com que ando brincando. Os resultados foram}
+{7025}{}{promissores, se não meio bagunçados. O sujeito ficou muito}
+{7026}{}{violento e conseguiu escapar do quarto dele.}
+{7027}{}{Por sorte, os novos robôs de segurança já estavam no}
+{7028}{}{lugar e conseguiram dominá-lo. Vou chamar a}
+{7029}{}{manutenção pra vir trocar essa porta.}
+{7030}{}{**FIM-REL**}
+{7031}{}{1 de julho de 2077}
+{7032}{}{Meu experimento favorito morreu. Eu venho alimentando}
+{7033}{}{ele com uma dieta constante de Mentats misturados com meus}
+{7034}{}{potencializadores especiais. Ele saiu de um QI de 39 pra}
+{7035}{}{um QI de 200 em poucas semanas. Fico triste,}
+{7036}{}{já que ele era uma das poucas pessoas com quem eu conseguia}
+{7037}{}{realmente conversar. Vai deixar uma falta enorme.}
+{7038}{}{**FIM-REL**}
+{7039}{}{5 de julho de 2077}
+{7040}{}{A gente acha que o novo cérebro cibernético finalmente está}
+{7041}{}{pronto. Precisamos rodar mais alguns testes, mas parece}
+{7042}{}{promissor.}
+{7043}{}{**FIM-REL**}
+{7044}{}{6 de julho de 2077}
+{7045}{}{A Robótica não está feliz que o precioso}
+{7046}{}{computador deles está sendo modificado pra cuidar da segurança}
+{7047}{}{da base durante a evacuação. Não posso dizer que estou}
+{7048}{}{feliz também, já que o Skynet foi inestimável}
+{7049}{}{no desenvolvimento do novo cérebro cibernético.}
+{7050}{}{**FIM-REL**}
+{7051}{}{9 de julho de 2077}
+{7052}{}{A evacuação foi antecipada. Que timing}
+{7053}{}{podre. Estávamos prestes a começar a}
+{7054}{}{instalação do novo cérebro cibernético. Dizem}
+{7055}{}{que a evacuação é temporária, então vou poder}
+{7056}{}{continuar minha pesquisa quando eu voltar. Esse}
+{7057}{}{deve ser meu último registro por um tempo,}
+{7058}{}{já que vou ficar ocupado reunindo o máximo}
+{7059}{}{possível da minha pesquisa.}
+{7060}{}{**FIM-DO-DISCO**}
+#
+{8000}{}{5 de julho de 2077}
+{8001}{}{Depósito Militar Sierra - Enfermaria}
+{8002}{}{Médico Responsável - Dr. Solomon}
+{8003}{}{Paciente - Cabo Dixon}
+{8004}{}{Relatório de Acidente # 8332-523D}
+{8005}{}{**FIM-REL**}
+{8006}{}{O paciente tentava armar uma mina de ataque no}
+{8007}{}{depósito, como parte das defesas de evacuação}
+{8008}{}{do Depósito Militar Sierra. A mina detonou antes}
+{8009}{}{da hora, ferindo gravemente o Cabo Dixon e o General}
+{8010}{}{Clifton.  O Cabo Dixon sofreu graves}
+{8011}{}{lacerações nas mãos, peito e rosto.}
+{8012}{}{A mão direita foi completamente decepada}
+{8013}{}{e não conseguimos localizar o membro}
+{8014}{}{perdido. Ferimentos graves de perfuração no peito}
+{8015}{}{e no rosto exigiram cirurgia extensa pra}
+{8016}{}{reparar. 32 fragmentos de mina foram removidos no total.}
+{8017}{}{O olho direito ficou danificado sem chance de reparo. Cirurgia}
+{8018}{}{foi feita pra remover o olho direito}
+{8019}{}{do Cabo Dixon. É nossa esperança que, colocando o}
+{8020}{}{olho danificado, mas ainda vivo, num novo gel}
+{8021}{}{Biomed experimental, o olho consiga}
+{8022}{}{se regenerar. Com sorte, conseguiremos}
+{8023}{}{reimplantar o olho mais adiante.}
+{8024}{}{Esse gel Biomed experimental mostra grande}
+{8025}{}{promessa em estimular o crescimento de células vivas.}
+{8026}{}{É lamentável, porém, testar esse novo gel}
+{8027}{}{sob tais circunstâncias.}
+{8028}{}{**FIM-DO-DISCO**}
+#
+{9000}{}{9 de junho de 2077}
+{9001}{}{Liberação Prioritária}
+{9002}{}{Aviso Geral}
+{9003}{}{}
+{9004}{}{Aviso a todo o pessoal. Evacuação do Depósito}
+{9005}{}{do Exército Sierra foi adiantada em 1 semana.}
+{9006}{}{Instalação de medidas de segurança e defesa}
+{9007}{}{deve estar concluída até então. Todo o pessoal deve}
+{9008}{}{se reportar aos chefes de seção pra ordens}
+{9009}{}{revisadas. Durante esse período, a segurança será}
+{9010}{}{rigorosamente aplicada; crachás devem ser usados}
+{9011}{}{o tempo todo.}
+{9012}{}{}
+{9013}{}{Por ordem do General Clifton}
+{9014}{}{**FIM-DO-DISCO**}
+
+# Sierra Base Mission Statement
+{10000}{}{Depósito Militar Sierra}
+{10001}{}{Declaração de Missão 1942 - 1991}
+{10002}{}{Armazenar e manter um suprimento defensivo de material militar.}
+{10003}{}{Em caso de invasão, o Depósito do Exército Sierra deve dar}
+{10004}{}{suporte às bases militares vizinhas, garantindo que estejam}
+{10005}{}{devidamente supridas e equipadas.}
+{10006}{}{**FIM-REL**}
+{10007}{}{Depósito Militar Sierra}
+{10008}{}{Declaração de Missão 1992 - 2050}
+{10009}{}{Responsável pela desmilitarização de estoques excedentes}
+{10010}{}{de munição considerada inadequada ou obsoleta para}
+{10011}{}{fins militares. Essa missão deve ser supervisionada pelo}
+{10012}{}{Comando de Operações Industriais (COI) em cooperação com}
+{10013}{}{a Agência de Proteção Ambiental (APA), oferecendo uma}
+{10014}{}{forma mais limpa e ecológica de descartar armamento militar.}
+{10015}{}{**FIM-REL**}
+{10016}{}{Depósito Militar Sierra}
+{10017}{}{Declaração de Missão 2050 - 2076}
+{10018}{}{CLASSIFICADO}
+{10019}{}{Autorização Nível 5 Necessária}
+{10020}{}{A base deve ser reformada com tecnologia de ponta}
+{10021}{}{e usada como instalação secreta de pesquisa para}
+{10022}{}{desenvolver e testar armas robóticas, biológicas e}
+{10023}{}{convencionais.}
+{10024}{}{**FIM-REL**}
+{10025}{}{Depósito Militar Sierra}
+{10026}{}{Declaração de Missão 2077}
+{10027}{}{Devido à escassez de pessoal treinado, o Depósito do Exército Sierra}
+{10028}{}{será modificado numa base de defesa automatizada. Todo}
+{10029}{}{o pessoal deve ser realocado pra instalações vizinhas ou}
+{10030}{}{enviado pra linha de frente.}
+{10031}{}{**FIM-DO-DISCO**}
+
+# Sierra Base GNN Transscript
+{11000}{}{Galaxy News Network}
+{11001}{}{Transcrição da Transmissão de 11 de Janeiro de 2073}
+{11002}{}{A manchete de hoje na GNN. Num golpe financeiro,}
+{11003}{}{os EUA conseguiram ser os primeiros a explorar a última}
+{11004}{}{reserva de petróleo restante no mundo. Até pouco tempo,}
+{11005}{}{essa reserva de petróleo era considerada inacessível}
+{11006}{}{por causa do depósito estar localizado a milhares}
+{11007}{}{de metros abaixo da superfície do Oceano Pacífico.}
+{11008}{}{Com o suprimento mundial de petróleo perto de acabar,}
+{11009}{}{uma corrida pra ser o primeiro a criar um método de}
+{11010}{}{extrair esse depósito se seguiu. Nós da GNN}
+{11011}{}{temos orgulho de anunciar que os EUA foram os primeiros a}
+{11012}{}{conseguir isso e assim reivindicar o petróleo como propriedade dos Estados}
+{11013}{}{Unidos. Mandou bem, EUA!}
+{11014}{}{**FIM-REL**}
+{11015}{}{China grita injustiça com a notícia do sucesso}
+{11016}{}{se espalhando pelo globo. Segundo o Presidente Xin,}
+{11017}{}{da China, o projeto da plataforma de perfuração deles}
+{11018}{}{estava previsto pra terminar meses antes do projeto}
+{11019}{}{americano, porém a plataforma chinesa sofreu uma série}
+{11020}{}{de acidentes infelizes que atrasaram bastante o projeto.}
+{11021}{}{O Presidente Xin também é citado dizendo que tem}
+{11022}{}{provas definitivas de que os EUA estão por trás da}
+{11023}{}{sabotagem da plataforma de petróleo e pede formalmente}
+{11024}{}{que um painel internacional seja nomeado pra investigar.}
+{11025}{}{**FIM-REL**}
+{11026}{}{Em outras notícias, tumultos abalam a nação enquanto}
+{11027}{}{os preços da gasolina disparam a níveis inéditos. Recordes}
+{11028}{}{foram quebrados quando o preço do combustível superou}
+{11029}{}{a cotação atual do ouro em barra.}
+{11030}{}{**FIM-REL**}
+{11031}{}{Aqui em casa, a temperatura de inverno tá em geladas}
+{11032}{}{100-110F, com mínimas chegando a congelantes 90F ao}
+{11033}{}{longo da costa. Se agasalhe bem hoje!}
+{11034}{}{**FIM-REL**}
+{11035}{}{Galaxy News Network}
+{11036}{}{Transcrição da Transmissão de 24 de Junho de 2074}
+{11037}{}{As negociações entre os EUA e outras potências mundiais}
+{11038}{}{chegaram a um fim dramático, com o Presidente saindo}
+{11039}{}{das negociações de petróleo com as outras potências. Após}
+{11040}{}{um debate acalorado, o Presidente saiu da}
+{11041}{}{reunião e declarou que a última reserva conhecida de}
+{11042}{}{petróleo será usada exclusivamente pelos EUA e os}
+{11043}{}{EUA não vão vender ou negociar petróleo com nenhuma parte externa.}
+{11044}{}{Ameaças de sanções da ONU caem em ouvidos surdos.}
+{11045}{}{**FIM-REL**}
+{11046}{}{A indústria para bruscamente ao redor do globo conforme as reservas}
+{11047}{}{de petróleo se esgotam. Os clamores dos desesperados,}
+{11048}{}{porém, não caem em ouvidos surdos, já que as exportações}
+{11049}{}{dos EUA aumentam vinte vezes, apesar das sanções da ONU. A}
+{11050}{}{economia dos EUA está vendo seu maior crescimento desde a}
+{11051}{}{Era Reagan.}
+{11052}{}{**FIM-REL**}
+{11053}{}{Galaxy News Network}
+{11054}{}{Transcrição da Transmissão de 14 de Fevereiro de 2075}
+{11055}{}{A história foi feita hoje quando o Canadá, por demanda popular}
+{11056}{}{de seus cidadãos, concordou em ser anexado pelos EUA.}
+{11057}{}{O Presidente é citado dizendo: "O Canadá é uma das}
+{11058}{}{maiores fontes mundiais de jogadores de hóquei" e será}
+{11059}{}{uma adição bem-vinda aos EUA. Em troca, fontes dizem que}
+{11060}{}{o Canadá vai receber 10% inteiros do estoque mundial}
+{11061}{}{restante de petróleo, controlado exclusivamente pelos EUA, além}
+{11062}{}{de uma redução de 50% nos impostos, já que agora caem sob as leis}
+{11063}{}{tributárias dos EUA.}
+{11064}{}{**FIM-REL**}
+{11065}{}{Nos esportes de hoje, os Little Rock Saints e os Anaheim}
+{11066}{}{Jets se enfrentaram no Super Bowl CXII. Foi de}
+{11067}{}{roer as unhas, mas J. Montana IV conseguiu salvar o dia}
+{11068}{}{correndo com a bola desde a linha de 5 jardas}
+{11069}{}{até marcar o touchdown da vitória nos segundos finais}
+{11070}{}{do jogo. Placar final: 95 a 90. Os Anaheim}
+{11071}{}{Jets vencem o Super Bowl CXII.}
+{11072}{}{**FIM-REL**}
+{11073}{}{Galaxy News Network}
+{11074}{}{Transcrição da Transmissão de 15 de Fevereiro de 2075}
+{11075}{}{Em uma impressionante demonstração de solidariedade, a Câmara}
+{11076}{}{dos Deputados e o Congresso votaram unanimemente para}
+{11077}{}{impedir o Presidente por atravessar fora da faixa. Ambas as casas afirmaram}
+{11078}{}{que o Presidente não está acima da lei e devia ter}
+{11079}{}{sabido melhor do que atravessar fora da faixa. Ambos os lados negam que isso tenha}
+{11080}{}{algo a ver com a recente anexação do Canadá.}
+{11081}{}{**FIM-REL**}
+{11082}{}{Galaxy News Network}
+{11083}{}{Transcrição da Transmissão de 30 de Março de 2076}
+{11084}{}{Hoje o Presidente ordenou que a Frota do Pacífico fosse até a}
+{11085}{}{plataforma de petróleo de águas profundas Poseidon, localizada em um}
+{11086}{}{local secreto no Pacífico. Ele citou preocupações de que}
+{11087}{}{os exercícios militares realizados pela frota chinesa estão}
+{11088}{}{"inaceitavelmente perto de nossas reservas estratégicas de petróleo."}
+{11089}{}{O governo chinês negou qualquer intenção hostil.}
+{11090}{}{**FIM-REL**}
+{11091}{}{Uma pesquisa recente sugere que 54% dos telespectadores da GNN acham}
+{11092}{}{que o Presidente está usando isso como uma tática}
+{11093}{}{de diversão pra desviar a atenção do público do}
+{11094}{}{admissão recente de ter tido vários casos extraconjugais}
+{11095}{}{com membros da equipe de campanha. Nossa pesquisa também mostra que 70%}
+{11096}{}{não se importam com esses casos e estão satisfeitos com a forma}
+{11097}{}{como o Presidente governa o país. Impressionantes 60% também}
+{11098}{}{acham que ele deveria continuar tendo esses casos se for isso}
+{11099}{}{que for preciso pra manter o país funcionando bem.}
+{11100}{}{**FIM-REL**}
+{11101}{}{Galaxy News Network}
+{11102}{}{Transcrição da Transmissão de 10 de outubro de 2077}
+{11103}{}{GUERRA! Um estado de guerra é declarado quando a China invade os}
+{11104}{}{Estados Unidos pelo Alasca! Os protestos dos EUA caem}
+{11105}{}{em ouvidos surdos, já que o conselho da ONU escolhe ignorar esse}
+{11106}{}{ato flagrante de agressão. A Presidente dos Estados}
+{11107}{}{Unidos está convocando VOCÊ para ajudar a defender nosso país}
+{11108}{}{contra aqueles que querem lhe causar mal. VOCÊ é convocado a}
+{11109}{}{ir até o posto de recrutamento local e se juntar às}
+{11110}{}{forças armadas. O Tio Sam precisa de VOCÊ! Pela Justiça, pela}
+{11111}{}{Liberdade e pela Torta de Maçã da Mamãe.}
+{11112}{}{**FIM-REL**}
+{11113}{}{Galaxy News Network}
+{11114}{}{Transcrição de Transmissão de 22 de outubro de 2077}
+{11115}{}{Graças às almas corajosas das forças armadas e nossos}
+{11116}{}{trajes de combate power armor recém-desenvolvidos, as forças dos EUA}
+{11117}{}{repeliram os invasores chineses. Paralisadas pela falta de}
+{11118}{}{combustível, as forças dos EUA empurraram os invasores de volta pra sua}
+{11119}{}{capital, Pequim.}
+{11120}{}{**FIM-DO-DISCO**}
+
+
+# Elron Bible
+{12000}{}{Bem-vindo!}
+{12001}{}{Bem-vindo ao Holodisco de Hubologia! Dentro destas páginas}
+{12002}{}{eletrônicas, você vai encontrar uma descrição rápida das nossas crenças,}
+{12003}{}{incluindo os ensinamentos antes reprimidos do Hub.}
+{12004}{}{Este holodisco não pretende ser a palavra final sobre}
+{12005}{}{a Hubologia - pense nele como uma cartilha, e em nós como seus}
+{12006}{}{guardiões espirituais.}
+{12007}{}{**FIM-REL**}
+{12008}{}{MENU PRINCIPAL}
+{12009}{}{História}
+{12010}{}{Filosofia}
+{12011}{}{Pequeno Glossário de Termos}
+{12012}{}{Bibliografia do Hub}
+{12013}{}{**FIM-REL**}
+{12014}{}{HISTÓRIA}
+{12015}{}{Fomos fundados antes do Grande Dilúvio por um}
+{12016}{}{autor e visionário de grande promessa, um homem chamado Dick}
+{12017}{}{Hubbell. Ele viu o fracasso da medicina daquela época,}
+{12018}{}{e o fracasso da religião, e o fracasso do}
+{12019}{}{governo. Ele sabia que o mundo precisava de algo}
+{12020}{}{novo... o mundo precisava de Hubologia. Inspirado pela música da}
+{12021}{}{época e por sua própria experiência pessoal com seres}
+{12022}{}{extraterrestres, ele se propôs a nos mostrar rodas no céu, a mantê-las}
+{12023}{}{queimando, e a entender a Grande Roda da Vida.}
+{12024}{}{**FIM-REL**}
+{12025}{}{Nós o chamamos de Hub, pois é através dele que}
+{12026}{}{entendemos nosso lugar na Roda - ele é o nosso centro, e}
+{12027}{}{nós somos seus raios. É em torno de seus ensinamentos que}
+{12028}{}{nós giramos.}
+{12029}{}{**FIM-REL**}
+{12030}{}{Com a publicação de inúmeros livros e periódicos,}
+{12031}{}{o Hub começou a espalhar a palavra da Hubologia - e}
+{12032}{}{imediatamente se tornou alvo de seus detratores. Eles}
+{12033}{}{chamavam o trabalho dele de "pseudociência" e "baboseira perigosa}
+{12034}{}{que só pode prejudicar seus seguidores." Apesar dos registros}
+{12035}{}{de avistamentos de Veículos Extraterrestres pelo globo,}
+{12036}{}{eles insistiram em sufocar a palavra do Hub. Sabemos que}
+{12037}{}{eram simplesmente burros e mal orientados, mas eram}
+{12038}{}{poderosos; incluíam governos, corporações e}
+{12039}{}{outras entidades assim, escondendo a maior notícia de todos os tempos}
+{12040}{}{do povo da terra.}
+{12041}{}{**FIM-REL**}
+{12042}{}{A Hubologia foi empurrada pra clandestinidade por um tempo, reunindo}
+{12043}{}{suas forças contra os ataques daqueles que tinham invéja da sua}
+{12044}{}{simplicidade e facilidade de uso pro homem comum. Quando por}
+{12045}{}{fim os Hubologistas daquela época contra-atacaram, eles fizeram}
+{12046}{}{de um jeito que poucos conseguiam enfrentar - eles}
+{12047}{}{infiltraram as organizações que buscavam destruí-los}
+{12048}{}{e criaram programas de "televisão" que buscavam expor as}
+{12049}{}{mentiras que o governo tinha alimentado o povo.}
+{12050}{}{**FIM-REL**}
+{12051}{}{Isso causou uma reação sutil contra nossa religião. O}
+{12052}{}{homem comum encontrou motivo pra duvidar da Hubologia por causa}
+{12053}{}{os ensinamentos distorcidos da mídia, e tivemos que travar}
+{12054}{}{uma longa campanha contra os que nos chamavam de malucos.}
+{12055}{}{Durante esse tempo, infelizmente, o grande Hub faleceu.}
+{12056}{}{**FIM-REL**}
+{12057}{}{Fortalecidos pelo saber que o Hub havia alcançado}
+{12058}{}{a união com o Pai Estelar, ajudando a girar a roda}
+{12059}{}{cósmica em nossa direção, atingindo outro nível de}
+{12060}{}{consciência, seguimos confiantes de que}
+{12061}{}{o nosso era o caminho verdadeiro. Pelo caminho, ganhamos}
+{12062}{}{adeptos, muitos dos quais só queriam acreditar}
+{12063}{}{que existia um lugar por aí melhor do que}
+{12064}{}{este mundo. Oferecemos provas de vida em outros planetas,}
+{12065}{}{e uma filosofia que nos permite entender o funcionamento}
+{12066}{}{do universo. As pessoas vêm até nós através dos tempos,}
+{12067}{}{impressionadas com a retidão de nossas mentes. E o fato}
+{12068}{}{de termos sobrevivido ao Grande Dilúvio ilesos}
+{12069}{}{nos ensina que a Grande Roda gira rumo aos nossos}
+{12070}{}{ensinamentos!}
+{12071}{}{**FIM-REL**}
+{12072}{}{FILOSOFIA}
+{12073}{}{A Hubologia contém uma filosofia simples, extraída das}
+{12074}{}{melhores mentes religiosas e filosóficas da Terra pré-Dilúvio}
+{12075}{}{-- nós acreditamos que a vida, o universo e}
+{12076}{}{tudo mais pode ser melhor simbolizado por uma roda giratória.}
+{12077}{}{A borda externa da roda contém aqueles que não}
+{12078}{}{entendem nossos ensinamentos e que não entendem a}
+{12079}{}{verdade. Nós os chamamos de "carne de borda", pois a Roda gira sobre}
+{12080}{}{eles e os tritura, e eles não apreciam seu}
+{12081}{}{funcionamento.}
+{12082}{}{**FIM-REL**}
+{12083}{}{Aqueles que praticam a Hubologia são os Raios da Roda.}
+{12084}{}{Nós entendemos o movimento da Roda e fazemos o possível pra}
+{12085}{}{facilitar seu giro. Aqueles que controlam uma parte}
+{12086}{}{da roda são chamados de Hubs -- e até onde sabemos, houve}
+{12087}{}{apenas alguns Hubs, indivíduos iluminados que}
+{12088}{}{buscam melhorar a sorte de seus semelhantes terráqueos. Nós}
+{12089}{}{nos referimos ao fundador da Hubologia como O Hub, pois ele é}
+{12090}{}{aquele com o ensinamento mais correto.}
+{12091}{}{**FIM-REL**}
+{12092}{}{Na prática de nossa religião, nós simplesmente aplicamos princípios científicos}
+{12093}{}{técnicas desenvolvidas pelo Hub e aperfeiçoadas por seus}
+{12094}{}{herdeiros para alinhar os neurodines falhos que criam}
+{12095}{}{desarmonia e uma roda assimétrica. Isso nos permite}
+{12096}{}{nos purificar e nos preparar pro autoexame. É}
+{12097}{}{só através do autoexame que conseguimos}
+{12098}{}{ter sucesso, e só através do autoexame que}
+{12099}{}{entendemos nosso lugar no cosmos e na Grande}
+{12100}{}{Roda. É só através do autoexame que}
+{12101}{}{descobrimos que somos dignos de embarcar nos anéis}
+{12102}{}{flamejantes quando eles nos encontrarem no planeta Quetzel.}
+{12103}{}{**FIM-REL**}
+{12104}{}{Nos vemos como uma religião combinada com a melhor}
+{12105}{}{técnica científica - espiritualidade científica é como}
+{12106}{}{chamamos isso...e esperamos que cê vá chamar também não}
+{12107}{}{vai demorar!}
+{12108}{}{**FIM-REL**}
+{12109}{}{Essa é a nossa história da criação:}
+{12110}{}{Eras atrás, todos viviam em paz e em harmonia uns}
+{12111}{}{com os outros. Corpo, mente e espírito eram unidos em todas as}
+{12112}{}{criaturas, e a tecnologia que existia deixava a}
+{12113}{}{imaginações. Foi uma era de paz, criatividade e}
+{12114}{}{alinhamento - e então vieram os Dias Sombrios. Thrakazog do}
+{12115}{}{Buraco Fétido começou a ensinar o dualismo mente-corpo e a}
+{12116}{}{fragmentação do espírito, e a guerra surgiu. A Grande Guerra}
+{12117}{}{destruiu almas e corpos e espalhou seus restos}
+{12118}{}{pelo universo. A Grande Roda quase chegou a}
+{12119}{}{se separar do eixo da existência, seus raios quebrados}
+{12120}{}{no sulco que Thrakazog criara. Uma nova vida precisava surgir.}
+{12121}{}{**FIM-REL**}
+{12122}{}{E surgir ela surgiu, no planeta Terra, assim como em outros}
+{12123}{}{planetas por todo o universo. (Focamos principalmente na vida que}
+{12124}{}{surgiu na Terra, pois embora acreditemos que um dia iremos}
+{12125}{}{curar os raios fragmentados da Roda junto com nossos}
+{12126}{}{irmãos estelares, precisamos primeiro nos concentrar em nos tornar}
+{12127}{}{raios úteis.) Essa nova vida foi contaminada pelos}
+{12128}{}{pedaços de alma dos mortos. Isso levou ao ódio e à}
+{12129}{}{incompreensão, e guerras assolaram a superfície da Terra}
+{12130}{}{até que um dia um visionário percebeu que a única forma de}
+{12131}{}{criar paz, compreensão e iluminação era}
+{12132}{}{purificar esses pedaços de alma dos espíritos da humanidade.}
+{12133}{}{Aquele visionário foi The Hub. Sua purificação continua até hoje.}
+{12134}{}{**FIM-REL**}
+{12135}{}{PEQUENO GLOSSÁRIO}
+{12136}{}{AHS/Buscador Alinhado do Hub: Os níveis de iluminação são}
+{12137}{}{medidos pela purificação dos seus neurodines, limpando}
+{12138}{}{a energia negativa básica da sua carne e}
+{12139}{}{convertendo-a em energia mental positiva. Quando você}
+{12140}{}{atingir um nível forte de energia zetana, você pode}
+{12141}{}{viajar pra Quetzel, ou esperar e ter esperança de que a}
+{12142}{}{Elevação venha durante sua vida.}
+{12143}{}{**FIM-REL**}
+{12144}{}{Alinhamento: Quando um neurodine está poluído e mantém}
+{12145}{}{os níveis Zeta de um buscador baixos, nós "alinhamos" os níveis à}
+{12146}{}{Roda universal fazendo um Escaneamento Zeta no}
+{12147}{}{neurodine afetado, purificando-o da mácula. Alinhar demais}
+{12148}{}{e rápido demais, porém, faz mal ao espírito.}
+{12149}{}{**FIM-REL**}
+{12150}{}{Iluminação: Iluminação é o estado alcançado além do}
+{12151}{}{AHS-9 - quando o buscador ganhou tanto conhecimento que}
+{12152}{}{se torna parte integral da Grande Roda e deixa}
+{12153}{}{essa existência terrena. Alguns dos Iluminados}
+{12154}{}{permanecem na Terra pra guiar o resto de nós a um estado de}
+{12155}{}{graça, pra nos mostrar como assumir o controle da Roda de nossas}
+{12156}{}{próprias vidas.}
+{12157}{}{**FIM-REL**}
+{12158}{}{Grande Roda: Isso se refere à natureza cíclica do}
+{12159}{}{universo, do espaço e do tempo. Tudo faz parte da}
+{12160}{}{Grande Roda. Há alguns que conseguem tomar controle da}
+{12161}{}{Roda - ou talvez apenas entendam a direção}
+{12162}{}{pra onde ela viaja - e nós os chamamos de deuses, profetas}
+{12163}{}{e visionários. Aqueles que dominam a Grande Roda são}
+{12164}{}{verdadeiramente iluminados.}
+{12165}{}{**FIM-REL**}
+{12166}{}{Neurodyne: Neurodynes são as estações do espírito.}
+{12167}{}{Religiões antigas as chamavam de "shakras". Elas podem ser}
+{12168}{}{poluídas por fragmentos de alma e energia negativa emanando}
+{12169}{}{de opressores.}
+{12170}{}{**FIM-REL**}
+{12171}{}{Opressores: Opressores são aqueles indivíduos que estão}
+{12172}{}{tão cheios de energia negativa e fragmentos de alma poluídos que}
+{12173}{}{eles puxam pra baixo aqueles que buscam a iluminação pela}
+{12174}{}{própria presença. Devem ser evitados - muitos deles são}
+{12175}{}{tão poluídos que não reconhecem o valor de se encontrar}
+{12176}{}{numa boa purificação, e fazem de tudo pra desviar}
+{12177}{}{o curso da Grande Roda.}
+{12178}{}{**FIM-REL**}
+{12179}{}{Quetzel: O planeta pra onde o Pai Estelar vai nos levar}
+{12180}{}{quando formos Otimizados, onde vamos encontrar}
+{12181}{}{nossos irmãos estelares e nos juntar a eles em suas rodas}
+{12182}{}{flamejantes no céu.}
+{12183}{}{**FIM-REL**}
+{12184}{}{Carne de Órbita: Uma pessoa básica, alguém que ainda não foi}
+{12185}{}{alinhado pra purificar seus neurodines.}
+{12186}{}{**FIM-REL**}
+{12187}{}{Pai Estelar: Alguns chamariam o Pai Estelar de "deus". Nós}
+{12188}{}{preferimos pensar no Pai Estelar como a força universal}
+{12189}{}{da qual tiramos nossa energia, e pra qual}
+{12190}{}{devolvemos nossa energia - de novo, uma relação cíclica.}
+{12191}{}{**FIM-REL**}
+{12192}{}{Elevação: O momento em que o Pai Estelar nos chama pra casa}
+{12193}{}{pro Quetzel, onde encontramos nossos irmãos extraterrestres}
+{12194}{}{e nos aproximamos do centro da Grande Roda. Aqueles que}
+{12195}{}{se esforçaram pra entender e abraçar as}
+{12196}{}{palavras do Hub, não importa seus níveis de AHS, serão}
+{12197}{}{convidados a se juntar ao Pai Estelar nos céus no planeta}
+{12198}{}{Quetzel.}
+{12199}{}{**FIM-REL**}
+{12200}{}{Escaneamento Zeta: Outra palavra pra "alinhamento", o Escaneamento Zeta}
+{12201}{}{ajuda a purificar seus neurodines e limpar seu espírito.}
+{12202}{}{Consiste numa máquina que passa doses massivas de}
+{12203}{}{eletricidade pela sua pele - essa eletricidade foi}
+{12204}{}{cuidadosamente formulada, ao volt exato, na}
+{12205}{}{quantidade de energia necessária pra expulsar a energia negativa}
+{12206}{}{de um neurodine. Ao aceitar um Escaneamento Zeta, seu rumo}
+{12207}{}{é levemente corrigido pra ficar mais alinhado com o}
+{12208}{}{movimento da Roda.}
+{12209}{}{**FIM-REL**}
+{12210}{}{BIBLIOGRAFIA}
+{12211}{}{Livros do Hub}
+{12212}{}{(Há centenas e centenas de livros listados aqui,}
+{12213}{}{incluindo títulos como: Espiritualidade Científica,}
+{12214}{}{Campo de Batalha Quetzel, Pai Estelar Acima, Coletânea de}
+{12215}{}{Listas de Compras, Anotações e Reflexões, Como Processar Seus}
+{12216}{}{Inimigos com Eficiência, Como Criar um Culto, e Futuros}
+{12217}{}{Livros a Serem Escritos Quando Eu Estiver Morto.)}
+{12218}{}{**FIM-DO-DISCO**}
+
+{13000}{}{NOTAS DOS DESIGNERS DA CIDADE DO VAULT}
+{13001}{}{**FIM-REL**}
+{13002}{}{A Cidade do Vault passou por muitas encarnações. Ela foi}
+{13003}{}{projetada por Leonard Boyarsky, Jason Anderson, Feargus}
+{13004}{}{Urquhart e Chris Avellone. Scott Everts construiu os}
+{13005}{}{mapas, e os homens valentes que programaram essa arquitetura}
+{13006}{}{Frankenstein foram Rob Hertenstein III e Dan Spitzley.}
+{13007}{}{E, por fim, Eric Pribish quase deu a vida testando}
+{13008}{}{a monstruosidade que é a Cidade do Vault.}
+{13009}{}{**FIM-REL**}
+{13010}{}{Chris gostaria de agradecer às seguintes pessoas que}
+{13011}{}{ajudaram durante a produção de Fallout 2: Rob, Scotty,}
+{13012}{}{e Dan (claro), Eileen Suh, Sarah Smart, Emily}
+{13013}{}{Yance, Thuy Dang (a quem eu nunca agradeço por nada),}
+{13014}{}{Chris Wright, e Tim Winkle.}
+{13015}{}{**FIM-REL**}
+{13016}{}{Scotty gostaria de agradecer às seguintes pessoas: Don &}
+{13017}{}{Aileen Everts e Avis Andre. E obrigado ao Bill}
+{13018}{}{Bridges por todos os livros irados de Fading Suns!}
+{13019}{}{**FIM-REL**}
+{13020}{}{Dan gostaria de agradecer às seguintes pessoas:}
+{13021}{}{Split Enz pelas ótimas músicas, James Cameron por}
+{13022}{}{Mentiras Verdadeiras, Joe Viskocil pelas explosões sensacionais,}
+{13023}{}{Chong's na Triangle Square por me manter alimentado, Carlos}
+{13024}{}{Kotkin por finalmente encarar o desafio (vocês vão ver}
+{13025}{}{a estreia do primeiro longa dele muito em breve),}
+{13026}{}{Jon Land pelos divertidos e inverossímeis romances do Blaine}
+{13027}{}{McCracken, Red Dwarf pelas risadas e, por fim,}
+{13028}{}{como sempre, Mãe e Pai por serem gente boa.}
+{13029}{}{**FIM-REL**}
+{13030}{}{Rob Hertenstein gostaria de agradecer às seguintes pessoas:}
+{13031}{}{Becky Warner (ainda tentando me manter longe de encrenca),}
+{13032}{}{Billie Ryder (por me manter são durante todo esse}
+{13033}{}{projeto), Pequeno Ryder (que deve chegar em}
+{13034}{}{ao mesmo tempo em que esse jogo, e Nicole Roman (por}
+{13035}{}{estar presente).}
+{13036}{}{**FIM-REL**}
+{13037}{}{Eric Pribish gostaria de agradecer às seguintes pessoas:}
+{13038}{}{Tommy Hood, Jr., Joe Isip e Julio Mata por não}
+{13039}{}{me renegarem quando eu tive que abandonar o D&D. Aos meus velhos}
+{13040}{}{amigos Brad e Dave Carnes por manterem contato}
+{13041}{}{(todos esses anos). Por último, mas mais importante, eu}
+{13042}{}{gostaria de agradecer à minha amada namorada Rhonda Lauffer por}
+{13043}{}{entender todas as noites e fins de semana longos em que}
+{13044}{}{o trabalho me levou embora e por estar sempre presente}
+{13045}{}{quando eu voltava pra casa.}
+{13046}{}{**FIM-REL**}
+{13047}{}{Como recompensa por derrotar o Enclave, Chris, Scotty,}
+{13048}{}{Rob, Dan e Eric gostariam de aproveitar essa oportunidade}
+{13049}{}{pra dizer que você vá até o terminal de computador no canto}
+{13050}{}{superior esquerdo deste nível e o use.}
+{13051}{}{**FIM-REL**}
+{13052}{}{Parabéns por salvar o mundo. E obrigado de novo}
+{13053}{}{por jogar Fallout 2.}
+{13054}{}{**FIM-DO-DISCO**}
+
+{14000}{}{DIÁRIO DE VIAGEM DA CIDADE DO VAULT NORTE DA CALIFÓRNIA}
+{14001}{}{**FIM-REL**}
+{14002}{}{AVISO: Se os cidadãos da Cidade do Vault acharem necessário viajar}
+{14003}{}{para fora da Cidade do Vault, eles devem manter a seguinte}
+{14004}{}{lista de itens consigo:}
+{14005}{}{}
+{14006}{}{1. Um suprimento de rações pré-embaladas da Cidade do Vault.}
+{14007}{}{Nunca coma nenhuma comida oferecida por um Forasteiro, pois você}
+{14008}{}{pode introduzir bactérias ou partículas radioativas no}
+{14009}{}{seu organismo!}
+{14010}{}{}
+{14011}{}{2. Um contador Geiger. Sempre certifique-se de monitorar}
+{14012}{}{os níveis de radiação ambiente onde quer que você viaje!}
+{14013}{}{}
+{14014}{}{3. Pelo menos dois stim-packs a todo momento. O menor}
+{14015}{}{corte ou arranhão pode introduzir bactérias nocivas no}
+{14016}{}{seu organismo!}
+{14017}{}{**FIM-REL**}
+{14018}{}{REDDING: Pequena comunidade de mineração a oeste do Vault}
+{14019}{}{City. Redding troca minério de ouro por suprimentos médicos}
+{14020}{}{da Cidade do Vault. Todos os Cidadãos do Vault são aconselhados}
+{14021}{}{a ter extrema cautela ao viajar dentro de}
+{14022}{}{Redding, já que os mineiros provinciais não são fortemente}
+{14023}{}{governados.}
+{14024}{}{}
+{14025}{}{POPULAÇÃO: Um censo não está disponível, mas acredita-se que Redding}
+{14026}{}{tenha centenas de moradores.}
+{14027}{}{GOVERNO: Prefeito e conselho municipal.}
+{14028}{}{CONTAGEM DE RADIAÇÃO DE FUNDO: As leituras atuais estão}
+{14029}{}{indisponíveis.}
+{14030}{}{TAXA DE MUTAÇÃO: Desconhecida, acredita-se baixa.}
+{14031}{}{**FIM-REL**}
+{14032}{}{NEW RENO: Cidade a sudoeste da Cidade do Vault. Troca minério}
+{14033}{}{de ouro por suprimentos médicos da Cidade do Vault. Reno}
+{14034}{}{sofreu poucos danos estruturais durante a guerra}
+{14035}{}{(embora saques e danos à propriedade tenham cobrado}
+{14036}{}{seu preço), então muitas ruas e prédios permanecem intactos.}
+{14037}{}{Aviso! Não há governo central nem aplicação da lei}
+{14038}{}{Jogo, prostituição e uso de chems}
+{14039}{}{estão desenfreadas. Cidadãos do Vault são avisados a evitar New}
+{14040}{}{Reno a QUALQUER custo!}
+{14041}{}{}
+{14042}{}{POPULAÇÃO: Sem censo atual, mas acredita-se ser}
+{14043}{}{vários milhares de..."pessoas."}
+{14044}{}{GOVERNO: New Reno atualmente existe em um estado de}
+{14045}{}{quase anarquia. Segundo relatos, várias "famílias}
+{14046}{}{criminosas" dividiram a cidade entre si.}
+{14047}{}{CONTAGEM DE RADIAÇÃO DE FUNDO: As leituras atuais estão}
+{14048}{}{indisponíveis.}
+{14049}{}{TAXA DE MUTAÇÃO: Desconhecida, acredita-se baixa.}
+{14050}{}{**FIM-REL**}
+{14051}{}{NEW CALIFORNIA REPUBLIC: Os territórios da NCR estão}
+{14052}{}{localizados muito ao sul da Cidade do Vault. Comercializa}
+{14053}{}{equipamentos mecânicos, ouro e vários produtos}
+{14054}{}{excedentes em troca de tecnologia médica da Cidade do Vault.}
+{14055}{}{A NCR intensificou recentemente os esforços pra anexar a Cidade}
+{14056}{}{do Vault como território de fronteira, então Cidadãos do Vault devem}
+{14057}{}{ter extrema cautela ao viajar pra NCR.}
+{14058}{}{}
+{14059}{}{POPULAÇÃO: Embora um censo tenha sido feito, não temos}
+{14060}{}{acesso aos números. Acredita-se que a NCR tenha}
+{14061}{}{muitas dezenas de milhares de pessoas.}
+{14062}{}{GOVERNO: Presidente e um Congresso.}
+{14063}{}{CONTAGEM DE RADIAÇÃO DE FUNDO: As leituras atuais estão}
+{14064}{}{indisponíveis.}
+{14065}{}{TAXA DE MUTAÇÃO: Varia entre os territórios.}
+{14066}{}{**FIM-REL**}
+{14067}{}{BROKEN HILLS: Uma comunidade mineira ao sul da Cidade}
+{14068}{}{do Vault que extrai minério de urânio. O minério é trocado com a Cidade}
+{14069}{}{do Vault por suprimentos médicos, principalmente RadX e}
+{14070}{}{RadAway. Acredita-se que humanos sejam forçados a viver com}
+{14071}{}{mutantes e ghouls dentro da cidade. Devido à natureza}
+{14072}{}{dos habitantes e à alta probabilidade de}
+{14073}{}{contaminação, os Cidadãos do Vault devem evitar Broken Hills}
+{14074}{}{a TODO custo!}
+{14075}{}{}
+{14076}{}{POPULAÇÃO: Sem censo atual, mas acredita-se que esteja na}
+{14077}{}{casa das centenas de residentes.}
+{14078}{}{GOVERNO: Rumores dizem que um MUTANTE atua como Primeiro}
+{14079}{}{Cidadão desta comunidade. Isso é extremamente improvável,}
+{14080}{}{já que a maioria dos mutantes é incapaz de raciocínio superior. Se}
+{14081}{}{esse boato FOR verdade, é mais um motivo pra evitar}
+{14082}{}{Broken Hills de vez.}
+{14083}{}{CONTAGEM DE RADIAÇÃO DE FUNDO: As leituras atuais estão}
+{14084}{}{indisponíveis. Acredita-se que seja alta.}
+{14085}{}{TAXA DE MUTAÇÃO: Acredita-se alta. Broken Hills provavelmente}
+{14086}{}{tem uma alta taxa de mutações degenerativas.}
+{14087}{}{**FIM-REL**}
+{14088}{}{CIDADE DO VAULT: Essa utopia é livre de crimes e outros}
+{14089}{}{males sociológicos que afligem as outras comunidades}
+{14090}{}{do Norte da Califórnia. Existe de forma independente}
+{14091}{}{desde que emergiu do Vault 8, e mantém uma}
+{14092}{}{economia próspera baseada na exportação de tecnologia médica}
+{14093}{}{pras comunidades Forasteiras do Norte da Califórnia. Todos os}
+{14094}{}{Cidadãos são incentivados a permanecer na Cidade do Vault}
+{14095}{}{sempre que possível.}
+{14096}{}{}
+{14097}{}{POPULAÇÃO: Censo Atual 103 Cidadãos.}
+{14098}{}{GOVERNO: Primeiro Cidadão e Conselho.}
+{14099}{}{CONTAGEM DE RADIAÇÃO DE FUNDO: Arquivos foram apagados,}
+{14100}{}{faltando as seguintes strings: [-$Gecko-/-$Contaminação}
+{14101}{}{de Águas Subterrâneas-]}
+{14102}{}{TAXA DE MUTAÇÃO: Arquivos foram apagados, faltando as}
+{14103}{}{seguintes strings: [-$Taxa de Natalidade %-]}
+{14104}{}{**FIM-DO-DISCO**}
+
+{15000}{}{DISCO DE INFORMAÇÕES DA NEW CALIFORNIA REPUBLIC 5}
+{15001}{}{**FIM-REL**}
+{15002}{}{Esse disco parece estar cheio de relatórios sobre a NCR -}
+{15003}{}{totais de produção mensal, cronogramas de caravanas,}
+{15004}{}{listas de segurança, atas de audiências no Congresso,}
+{15005}{}{relatórios secretos do conselho, correspondência diplomática}
+{15006}{}{de New Reno, Redding e Cidade do Vault, e até várias}
+{15007}{}{semanas da agenda de compromissos da Presidente Tandi.}
+{15008}{}{Mas não tem nada aqui sobre o Vault 13 ou um GECK.}
+{15009}{}{Todos os relatórios são endereçados a Darion e assinados}
+{15010}{}{"F-".}
+{15011}{}{**FIM-DO-DISCO**}
+
+{16000}{}{DISCO DE INFORMAÇÕES DA NEW CALIFORNIA REPUBLIC 1}
+{16001}{}{**FIM-REL**}
+{16002}{}{Nós Estamos Aqui! Por que não se juntar a nós?}
+{16003}{}{**FIM-REL**}
+{16004}{}{Existe um futuro maravilhoso pela frente - e ele pode ser}
+{16005}{}{seu com a New California Republic!}
+{16006}{}{**FIM-REL**}
+{16007}{}{Mas o que é isso, você quer saber?}
+{16008}{}{**FIM-REL**}
+{16009}{}{QUÃO GRANDE É A NCR?}
+{16010}{}{Fundada há oitenta anos, a NCR é hoje formada pelos}
+{16011}{}{estados de Shady, Los Angeles, Maxson, Hub, e}
+{16012}{}{Dayglow. Aproximadamente 700.000 cidadãos se orgulham}
+{16013}{}{de chamar a NCR de casa.}
+{16014}{}{**FIM-REL**}
+{16015}{}{O QUE SIGNIFICA NCR?}
+{16016}{}{A New California Republic se dedica a trazer}
+{16017}{}{paz, segurança e justiça ao povo do grande}
+{16018}{}{oeste. As excelentes forças policiais da NCR patrulham sem parar e}
+{16019}{}{prendem qualquer saqueador, canibal, escravagista e mutante}
+{16020}{}{fora da lei dentro do país, e o exército da NCR valentemente}
+{16021}{}{protege as fronteiras contra saqueadores de fora. Para}
+{16022}{}{garantir justiça e liberdade, todos os cidadãos têm acesso}
+{16023}{}{às cortes da NCR e o direito de votar por um}
+{16024}{}{representante de sua escolha pra sentar no Salão do}
+{16025}{}{Congresso. Nas palavras da Presidente Tandi,}
+{16026}{}{"Um povo seguro é um povo forte."}
+{16027}{}{**FIM-REL**}
+{16028}{}{QUEM MANDA AQUI?}
+{16029}{}{A NCR pode ser um pouco diferente do que cê tá acostumado.}
+{16030}{}{Aqui não tem chefes de tribo, mandões de cidade, reis, nem}
+{16031}{}{ditadores. Nossos líderes são eleitos pelo povo!}
+{16032}{}{Isso mesmo -- cada estado tem o direito de enviar}
+{16033}{}{representantes ao Salão do Congresso. Esses}
+{16034}{}{representantes escolhem o Presidente e}
+{16035}{}{o Vice-Presidente pra chefiar o conselho, e é o conselho}
+{16036}{}{que aconselha as decisões da Presidente. Por}
+{16037}{}{dez mandatos agora, a Presidente Tandi foi a escolha}
+{16038}{}{unânime do conselho, que respeita sua sabedoria e}
+{16039}{}{visão de futuro.}
+{16040}{}{**FIM-REL**}
+{16041}{}{QUE ÓTIMO! COMO EU ENTRO NA NCR?}
+{16042}{}{Todas as pessoas pacíficas que respeitam a lei, humanas ou mutantes,}
+{16043}{}{são elegíveis pra se tornarem cidadãs da NCR. Pra virar}
+{16044}{}{cidadão, tudo que cê precisa fazer é se mudar pra NCR e apresentar}
+{16045}{}{seu pedido de imigração. Após o treinamento de cidadania}
+{16046}{}{e o processamento da sua inscrição, você será notificado}
+{16047}{}{do seu novo status de PC (Cidadão Provisório). A partir}
+{16048}{}{daí, é só um pequeno passo até a cidadania plena!}
+{16049}{}{**FIM-REL**}
+{16050}{}{Claro, a NCR não é pra todo mundo - escravagistas,}
+{16051}{}{mutantes não-reformados, saqueadores conhecidos, e outros}
+{16052}{}{indesejáveis não precisam se candidatar!}
+{16053}{}{**FIM-REL**}
+{16054}{}{MAS E SE MINHA CIDADE INTEIRA QUISER SE JUNTAR?}
+{16055}{}{Dependendo de onde sua cidade fica, a NCR}
+{16056}{}{aceita petições de vilas, cidades, bases,}
+{16057}{}{cidades-estado, até pequenos reinos, pra anexação pela}
+{16058}{}{NCR. Uma vez aceita a petição, a NCR vai conceder}
+{16059}{}{status territorial à sua cidade. Uma vez estabelecida a presença}
+{16060}{}{policial e militar necessária, e resolvido qualquer bandidismo ou}
+{16061}{}{outra desordem, sua vila}
+{16062}{}{pode solicitar condição de estado pleno na NCR. É}
+{16063}{}{simples assim!}
+{16064}{}{**FIM-REL**}
+{16065}{}{Então lembre-se - NÓS ESTAMOS AQUI. POR QUE NÃO SE JUNTAR A NÓS?}
+{16066}{}{**FIM-REL**}
+{16067}{}{Preparado pelo Painel Consultivo de Relações da New California}
+{16068}{}{**FIM-REL**}
+{16069}{}{NCRAP Pub. #A7-7893b}
+{16070}{}{Esta página foi deixada em branco intencionalmente.}
+{16071}{}{**FIM-DO-DISCO**}
+
+{17000}{}{Primeira Cidadã Lynette;}
+{17001}{}{**FIM-REL**}
+{17002}{}{O correio entregou o disco que você enviou. Você estava}
+{17003}{}{certa, é claro. A informação deve se provar bem}
+{17004}{}{útil no próximo debate do conselho. Com o que você me}
+{17005}{}{enviou, tenho certeza que posso dificultar, se não frustrar, qualquer}
+{17006}{}{nova tentativa de Aliança NCR/New Reno.}
+{17007}{}{**FIM-REL**}
+{17008}{}{Só posso lhe garantir que, se as coisas saírem como eu}
+{17009}{}{espero, não haverá mais interferência ou}
+{17010}{}{provocação da NCR em qualquer um dos assuntos da Cidade do Vault.}
+{17011}{}{Eu, por exemplo, respeito a soberania de vocês, e não concordo}
+{17012}{}{com os encrenqueiros que querem tirar dos nossos}
+{17013}{}{vizinhos inocentes as liberdades deles.}
+{17014}{}{**FIM-REL**}
+{17015}{}{Seu amigo e aliado,}
+{17016}{}{Roger Westin}
+{17017}{}{**FIM-DO-DISCO**}
+
+# State of the Nation
+{18000}{}{Memorando: Estado da Nação}
+{18001}{}{De: Presidente Dick Richardson}
+{18002}{}{Para: O Povo desta Grande Nação}
+{18003}{}{Assunto: O Discurso do Estado da União}
+{18004}{}{**FIM-REL**}
+{18005}{}{Compatriotas americanos, tenho a honra de ser o timoneiro}
+{18006}{}{que vai levar o povo americano de volta ao continente}
+{18007}{}{pra reconquistar os Estados Unidos pros próprios cidadãos. Seremos}
+{18008}{}{a primeira geração livre da ameaça mutante}
+{18009}{}{em mais de cem anos.}
+{18010}{}{**FIM-REL**}
+{18011}{}{Foi uma longa espera, e o trabalho que tornou isso possível}
+{18012}{}{possível tem sido difícil. Às vezes parecia}
+{18013}{}{impossível, porém através dos esforços bravos e incansáveis}
+{18014}{}{do nosso próprio chefe do Corpo Químico, Dr.}
+{18015}{}{Charles Curling, a hora da nossa salvação está}
+{18016}{}{próxima.}
+{18017}{}{**FIM-REL**}
+{18018}{}{Bravo, firme, blá, blá, blá. Nossa, será que alguém}
+{18019}{}{realmente escuta essa coisa?}
+{18020}{}{**FIM-REL**}
+{18021}{}{--Notas pra mim mesmo-}
+{18022}{}{1) Continuar assim por um tempo pra cobrir o projeto do Curling.}
+{18023}{}{2) Dizer a todos como são firmes, etc.}
+{18024}{}{Blá, blá, blá}
+{18025}{}{**FIM-REL**}
+{18026}{}{Não esquecer de fazer propaganda pra reeleição.}
+{18027}{}{**FIM-REL**}
+{18028}{}{Lembrar de NÃO abraçar minha estagiária ao descer do}
+{18029}{}{pódio.}
+{18030}{}{**FIM-REL**}
+{18031}{}{Importante: Terminar de escrever isso em breve. Vamos poder}
+{18032}{}{gaseia aqueles malditos mutantes daqui a uma semana se o relatório do Curling}
+{18033}{}{estiver certo.}
+{18034}{}{**FIM-DO-DISCO**}
+
+# Word List
+{19000}{}{Memorando: Lista de Palavras}
+{19001}{}{De: Vice-Presidente Daniel Bird}
+{19002}{}{Para: Eu mesmo}
+{19003}{}{Assunto: Minha Lista de Palavras}
+{19004}{}{**FIM-REL**}
+{19005}{}{Palavras Difíceis:}
+{19006}{}{--------------------}
+{19007}{}{Batata}
+{19008}{}{Tomate}
+{19009}{}{Psycho}
+{19010}{}{Califórnia}
+{19011}{}{Estar preparado}
+{19012}{}{Verbosidade}
+{19013}{}{Inarticulado}
+{19014}{}{Sutil}
+{19015}{}{**FIM-REL**}
+{19016}{}{Palavras pra Mudar:}
+{19017}{}{----------------------}
+{19018}{}{Batata}
+{19019}{}{Tomate}
+{19020}{}{Sycho}
+{19021}{}{Kalifórnia}
+{19022}{}{Estar preparado}
+{19023}{}{Suttell}
+{19024}{}{Jackelope-fazer disso a nova mascote nacional (isso é}
+{19025}{}{uma criatura americana?)}
+{19026}{}{**FIM-DO-DISCO**}
+
+# The Project
+{20000}{}{Memorando: Os Projetos, Relatório Trimestral}
+{20001}{}{De: Ten. Cel., Dr Charles Curling, Corpo Químico dos EUA.}
+{20002}{}{Para: Gabinete}
+{20003}{}{Assunto: Projeto perto de atingir status operacional pleno.}
+{20004}{}{**FIM-REL**}
+{20005}{}{É minha honra, e feliz privilégio, relatar que O Projeto}
+{20006}{}{está perto da conclusão. Depois de anos de trabalho, conseguimos}
+{20007}{}{isolar os elementos mais tóxicos do vírus F.E.V.}
+{20008}{}{Algumas das informações só recentemente decodificadas}
+{20009}{}{que recuperamos da base militar abandonada no}
+{20010}{}{o continente tem sido fundamental pro avanço da nossa pesquisa.}
+{20011}{}{**FIM-REL**}
+{20012}{}{Descobrimos que o vírus F.E.V. não foi originalmente}
+{20013}{}{projetado pra ser usado como agente na criação de super-}
+{20014}{}{soldados. Inicialmente, parece que o F.E.V. era}
+{20015}{}{projetado como uma toxina virulenta. Só depois o F.E.V.}
+{20016}{}{vírus manipulado numa tentativa de criar super-soldados.}
+{20017}{}{**FIM-REL**}
+{20018}{}{Refazendo um pouco nossa pesquisa, e com a}
+{20019}{}{ajuda das informações adicionais fornecidas pelos militares}
+{20020}{}{registros da base, conseguimos transformar nossa versão de}
+{20021}{}{o F.E.V. (F.E.V. Curling-13) em algo bem mais tóxico}
+{20022}{}{agente.}
+{20023}{}{**FIM-REL**}
+{20024}{}{Testes finais conduzidos nos indivíduos descendentes do vault,}
+{20025}{}{da vila "Arroyo" mostraram uma taxa de sobrevivência}
+{20026}{}{de zero por cento, com a maioria das mortes ocorrendo dentro de}
+{20027}{}{one-hour of exposure to a .0001% aerosol solution. By }
+{20028}{}{em contraste, os indivíduos extraídos do Vault 13 tendem}
+{20029}{}{a sofrer hemorragia subdural e convulsões dentro de}
+{20030}{}{uma hora de exposição, sem ocorrer morte, em}
+{20031}{}{média, por mais 14,5 horas.}
+{20032}{}{**FIM-REL**}
+{20033}{}{De qualquer forma, os níveis de toxicidade do F.E.V. agora estão}
+{20034}{}{suficiente pra garantir uma "limpeza total" de todos os infestados}
+{20035}{}{(ou seja, locais não-Enclave). Níveis liberáveis atuais}
+{20036}{}{de F.E.V. Curling-13 mostram uma probabilidade de 95% de .00007%}
+{20037}{}{saturação média. Enquanto o consenso do Químico}
+{20038}{}{O Corpo entende que esse seria um nível suficiente pra garantir}
+{20039}{}{o sucesso do Projeto, acreditamos que vale a pena}
+{20040}{}{esperando até conseguirmos acumular toxina de F.E.V. suficiente pra}
+{20041}{}{atingir nossa saturação de .0001% e exterminação de 99.5%}
+{20042}{}{objetivo de nível.}
+{20043}{}{**FIM-REL**}
+{20044}{}{F.E.V. Curling-13 atual, níveis de produção mostram que}
+{20045}{}{vamos atingir nossa meta de liberação de 250.000 galões, dentro de}
+{20046}{}{seis semanas.}
+{20047}{}{**FIM-REL**}
+{20048}{}{Parabéns, senhoras e senhores, nossos longos anos de}
+{20049}{}{o trabalho tá quase no fim.}
+{20050}{}{Deus abençoe a América.}
+{20051}{}{**FIM-DO-DISCO**}
+
+# Power Plant Operations
+{21000}{}{Memorando: C.E.A., Resumo de Status}
+{21001}{}{De: Tom Murray, Presidente, Comissão de Energia Atômica}
+{21002}{}{Para: Gabinete}
+{21003}{}{Assunto: Perigo da dependência excessiva do}
+{21004}{}{computador central pra todo controle de reator.}
+{21005}{}{**FIM-REL**}
+{21006}{}{NOTA ao GABINETE: Odeio ficar insistindo}
+{21007}{}{nisso o tempo todo, mas não posso deixar de enfatizar a}
+{21008}{}{importância de diversificar os sistemas de controle}
+{21009}{}{da nossa Usina Atômica. Aqui está meu relatório oficial. Acho que}
+{21010}{}{depois que ler, vai entender por que precisamos ter}
+{21011}{}{um sistema reserva.}
+{21012}{}{--Tom}
+{21013}{}{**FIM-REL**}
+{21014}{}{Regulador do Reator de Energia Atômica}
+{21015}{}{------------------------------------------}
+{21016}{}{O novo Reator Nuclear de Urânio da Vault-Tec vem funcionando}
+{21017}{}{com eficiência máxima até agora. Com a tecnologia de ponta}
+{21018}{}{sistemas de computador feitos especificamente para a}
+{21019}{}{tarefa de regular a temperatura do refrigerante, bem como}
+{21020}{}{muitas outras funções chave, conseguimos permitir que o}
+{21021}{}{reator funcione com supervisão mínima.}
+{21022}{}{**FIM-REL**}
+{21023}{}{Os novos multiprocessadores Synchronic que construímos}
+{21024}{}{na placa-mãe tri-processador conseguem multitarefar}
+{21025}{}{a temperatura do refrigerante, a entrada de água do mar fria,}
+{21026}{}{a saída do refrigerante usado e dos resíduos das}
+{21027}{}{reações, e a regulação do bombardeio de neutrons}
+{21028}{}{sobre o urânio. Sem os sistemas de computador, o}
+{21029}{}{reator ficaria desequilibrado quase imediatamente,}
+{21030}{}{causando um bombardeio em cadeia dos isótopos}
+{21031}{}{de urânio. Em duas horas, ou menos, isso resultaria}
+{21032}{}{numa explosão nuclear equivalente à faixa de}
+{21033}{}{100 quilotons.}
+{21034}{}{**FIM-REL**}
+{21035}{}{A soma das partes principais do reator fica}
+{21036}{}{submersa, sob a estação. Esse arranjo}
+{21037}{}{permite que a temperatura natural do oceano mantenha o}
+{21038}{}{resfriador exterior. Água do mar, de 500 metros, é bombeada}
+{21039}{}{pra câmara de refrigerante. Uma parte da água fria do mar}
+{21040}{}{é desviada pra unidade de contenção, onde ficam o núcleo e}
+{21041}{}{as barras de controle. Lá, ela circula pelo núcleo,}
+{21042}{}{esquentando com a reação nuclear que acontece.}
+{21043}{}{A água do mar chega ao ponto de ebulição e o vapor}
+{21044}{}{resultante é usado pra girar a turbina geradora e criar}
+{21045}{}{toda a nossa eletricidade. O vapor então condensa e}
+{21046}{}{retorna a um tanque de filtro. A água limpa é colocada}
+{21047}{}{de volta num tanque de preparação, pronta pra começar o ciclo}
+{21048}{}{tudo de novo.}
+{21049}{}{**FIM-REL**}
+{21050}{}{Água severamente irradiada, e materiais tóxicos}
+{21051}{}{diversos, são bombeados pra fora da estação por um}
+{21052}{}{conduíte de rejeitos, que termina a uma milha ao sul.}
+{21053}{}{Relatórios de nossas equipes de levantamento dizem que nosso efluente}
+{21054}{}{desliza pela costa do sul da Califórnia e México,}
+{21055}{}{causando dano ecológico irreversível. Muitas das}
+{21056}{}{praias agora estão saturadas de lixo tóxico, e vida marinha}
+{21057}{}{altamente irradiada. Felizmente, isso não nos afeta.}
+{21058}{}{**FIM-REL**}
+{21059}{}{De qualquer forma, se nosso reator for desligado, temos}
+{21060}{}{algumas baterias reserva que podem alimentar sistemas}
+{21061}{}{vitais por toda a Enclave até a energia ser restaurada.}
+{21062}{}{Porém, elas não cobrem itens extras e de alta energia,}
+{21063}{}{como campos de força. Além disso, por precaução,}
+{21064}{}{certas portas estanques pela estação vão}
+{21065}{}{se fechar quando a energia cair (pra evitar alagamento em caso}
+{21066}{}{de emergência). Isso vai restringir o trajeto pela}
+{21067}{}{estação, mas chegar ao topo dela ainda é}
+{21068}{}{possível, por rotas alternativas.}
+{21069}{}{**FIM-REL**}
+{21070}{}{O problema real é que, se o computador for}
+{21071}{}{desligado ou destruído, embora ambos sejam improváveis,}
+{21072}{}{o reator vai atingir criticidade a ponto de derreter}
+{21073}{}{em até duas horas. Precisamos instalar algum}
+{21074}{}{tipo de sistema reserva operado por humano. Eu sei que}
+{21075}{}{cê pode pensar que eu sou alarmista por trazer essas}
+{21076}{}{providências pra um evento impensável, mas sempre}
+{21077}{}{vale a pena estar preparado.}
+{21078}{}{**FIM-REL**}
+{21079}{}{Enquanto isso, vamos só garantir que ninguém explode nosso}
+{21080}{}{computador (rá, rá).}
+{21081}{}{**FIM-REL**}
+{21082}{}{Atenciosamente, Tom Murray, Presidente, A.E.C.}
+{21083}{}{**FIM-DO-DISCO**}

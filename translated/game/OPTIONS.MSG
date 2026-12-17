@@ -1,0 +1,83 @@
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+# Text labels and messages used in OPTIONS.C
+#
+# (These MUST match "text message" enumeration on the top of OPTIONS.C)
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+
+# ° Main option panel °
+#
+# Buttons
+{0}{}{SALVAR JOGO}
+{1}{}{CARREGAR JOGO}
+{2}{}{PREFERÊNCIAS}
+{3}{}{SAIR DO JOGO}
+{4}{}{FEITO}
+#
+# Preferences
+#
+{100}{}{PREFERÊNCIAS DO JOGO}
+{101}{}{DIFICULDADE DO JOGO}
+{102}{}{DIFICULDADE DE COMBATE}
+{103}{}{NÍVEL DE VIOLÊNCIA}
+{104}{}{DESTAQUE DE ALVO}
+{105}{}{VISUAL DO COMBATE}  # Was: BURNING GUYS
+{106}{}{MENSAGENS DE COMBATE}
+{107}{}{PROVOCAÇÕES DE COMBATE}
+{108}{}{FILTRO DE LINGUAGEM}
+{109}{}{CORRIDA}
+{110}{}{LEGENDAS}
+{111}{}{DESTAQUE DE ITEM}
+{112}{}{VELOCIDADE DE COMBATE}
+{113}{}{ATRASO DE TEXTO}
+{114}{}{VOLUME GERAL DE ÁUDIO}
+{115}{}{VOLUME DE MÚSICA/FILME}
+{116}{}{VOLUME DE EFEITOS SONOROS}
+{117}{}{VOLUME DE FALA}
+{118}{}{NÍVEL DE BRILHO}
+{119}{}{SENSIBILIDADE DO MOUSE}
+{120}{}{PADRÃO}
+{121}{}{CANCELAR}
+{122}{}{Afeta a velocidade do jogador}
+{123}{}{Fala do Pipboy}
+#
+# Label text
+#
+{201}{}{Ativado}             # 1
+{202}{}{Desativado}            # 2
+{203}{}{Fácil}           #  1
+{204}{}{Normal}         #  2
+{205}{}{Difícil}           #  3
+{206}{}{Fracote}          # 1
+{207}{}{Normal}         # 2
+{208}{}{Bruto}          # 3
+{209}{}{Normal}         #  1
+{210}{}{Mais rápido}        #  2
+{211}{}{Detalhado}        # 1
+{212}{}{Breve}          # 2
+{213}{}{Só Mira}
+{214}{}{Nenhum}           # 1
+{215}{}{Mínimo}        # 2
+{216}{}{Sangue Máximo}  # 3
+{217}{}{Lento}           #  1
+{218}{}{Mais Rápido}         #  2
+{219}{}{Sempre}
+{220}{}{Muito}
+{221}{}{Silencioso}          # 1
+{222}{}{Alto}           # 2
+{223}{}{Mais Claro}
+{224}{}{Amplo}
+
+
+#
+# Pause window
+#
+{300}{}{FEITO}
+{301}{}{PAUSADO}
+#
+# Demo versions only
+#
+{1000}{}{Desculpe, o menu de preferências não está}  # 1
+{1001}{}{disponível na versão demo.}      # 2

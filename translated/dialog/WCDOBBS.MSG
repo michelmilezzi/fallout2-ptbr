@@ -1,0 +1,27 @@
+{100}{}{Um homem vestindo armadura de combate militar padrão.}
+{101}{}{Ele parece saudável, mas bem desorientado.}
+{102}{}{Ai, minha cabeça.}
+{103}{}{Quem é você?}
+{104}{}{Argh!}
+{105}{}{E-eu sou Dobbs... Soldado Raso, Primeira Classe.}
+{106}{}{Pode me dizer como você chegou aqui?}
+{107}{}{Tchau.}
+{108}{}{Eu tava numa batalha. É, uma batalha. Tinha tiroteio e explosão pra todo lado. Gente morrendo. Eu tava com medo, mas tinha que continuar lutando. Aí veio um clarão cegante.}
+{109}{}{O que aconteceu depois?}
+{110}{}{Tchau,}
+{111}{}{A próxima coisa que lembro foi ver meu próprio corpo, como se eu tivesse olhando de cima. Ouvi os médicos dizendo que eu tava morto e depois jogaram meu corpo numa pilha de outros corpos.}
+{112}{}{E então?}
+{113}{}{Tchau.}
+{114}{}{Uns homens vieram e levaram meu corpo pra um laboratório. Ouvi eles falando algo sobre tentar regenerar meu corpo mergulhando ele numa coisa chamada Gel Biomédico.}
+{115}{}{O que mais?}
+{116}{}{Tchau.}
+{117}{}{Aí eu acordei aqui. Eu preciso ir! Preciso voltar pra minha unidade.}
+{118}{}{Tchau.}
+{200}{}{Onde eu tô?}
+{201}{}{Minha cabeça tá doendo.}
+{202}{}{Por que eu tô cheio de gosma?}
+{300}{}{Tenho que voltar pra minha unidade.}
+{301}{}{Ah não! Eu tô ausente sem permissão!}
+{302}{}{Qual caminho pra linha de frente?}
+{303}{}{Isso é pra você, Jonny.}
+{400}{}{O Soldado Dobbs sofre de Síndrome Pós-Criogênica.}

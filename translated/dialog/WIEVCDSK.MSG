@@ -1,0 +1,3 @@
+{100}{}{Você vê uma fita gasta.}
+{101}{}{Pip Boy mostra: Arquivo Encontrado no Sistema. Abortando download.}
+{102}{}{Pip Boy mostra: Baixando dados do Disco.}

@@ -1,0 +1,12 @@
+{100}{}{Um duto de ventilação, que fornece ar limpo e processado para todo o complexo do vault. Você ouve um chocalhar fraco vindo de dentro do duto.}
+{101}{}{Você vê um duto de ventilação.}
+{102}{}{Um duto de ventilação, que fornece ar limpo e processado para todo o complexo do vault. Você ouve um chocalhar fraco vindo de dentro do duto.}
+{103}{}{Um duto de ventilação, que fornece ar limpo e processado para todo o complexo do vault.}
+{104}{}{Você vê um duto de ventilação.}
+{105}{}{Um duto de ventilação, que fornece ar limpo e processado para todo o complexo do vault.}
+{106}{}{::Chocalho::}
+{107}{}{Não parece ter nada de errado com esse duto, pelo que você percebe.}
+{108}{}{Você abre o duto e procura a origem do chocalhar. Você percebe algo entalado dentro e puxa pra fora.}
+{109}{}{Parece que alguém escondeu isso no duto.}
+{110}{}{Você abre o duto e procura a origem do bloqueio. Você percebe algo entalado dentro e puxa pra fora.}
+{111}{}{Parece que alguém escondeu isso no duto.}

@@ -1,0 +1,49 @@
+{100}{}{Um terminal de computador.}
+{101}{}{Este computador parece ter uma câmera montada nele.}
+{102}{}{Você não consegue ler o que tá no monitor.}
+{103}{}{[Uma pequena câmera gira em sua direção.] Sistema de Segurança Skynet Sobrepondo Terminal de Segurança - Nível 3 Recuperando dados do pessoal - Cabo Dixon Nenhuma Correspondência Quem...é...você?}
+{104}{}{}
+{105}{}{}
+{106}{}{}
+{107}{}{}
+{108}{}{}
+{109}{}{Mas que...quem diabos é você?}
+{110}{}{Eu sou o Cabo Dixon.}
+{111}{}{Eu sou}
+{112}{}{Argh!}
+{113}{}{[Você não consegue ler o que tá no monitor.]}
+{114}{}{Erro! Nenhum arquivo de programa presente Por favor reinicie}
+{115}{}{}
+{116}{}{}
+{117}{}{Ugh}
+{118}{}{Sair}
+{119}{}{Eu sou Skynet. Projeto de Inteligência Artificial número 59234. Propósito primário Pesquisa e Desenvolvimento. Propósito secundário Proteger o Depósito do Exército Sierra de entidades hostis. Por favor Insira Identidade}
+{120}{}{}
+{121}{}{Eu sou o Cabo Dixon.}
+{122}{}{Eu sou}
+{123}{}{Sou um amigo.}
+{124}{}{Sair}
+{125}{}{Foto não corresponde à do arquivo pessoal do Cabo Dixon. Conclusão: Sujeito está mentindo. Conclusão: Inimigo. Conclusão: Eliminar. -Fim da Transmissão-}
+{126}{}{}
+{127}{}{}
+{128}{}{}
+{129}{}{}
+{130}{}{Sair}
+{131}{}{Nenhum registro desse nome nos arquivos pessoais. Escaneando Humano - Fêmea. Prosseguir à sala de controle para análise adicional. -Fim da Transmissão-}
+{132}{}{}
+{133}{}{}
+{134}{}{}
+{135}{}{Nenhum registro desse nome nos arquivos pessoais. Escaneando Humano - Macho. Prosseguir à sala de controle para análise adicional. -Fim da Transmissão-}
+{136}{}{}
+{137}{}{}
+{138}{}{}
+{139}{}{Sair}
+{140}{}{Definição: Amigo Substantivo - Aquele que não é hostil. Prossiga para a sala de controle para análise adicional. -Fim da Transmissão-}
+{141}{}{}
+{142}{}{}
+{143}{}{Sair}
+{200}{}{não consegue ler o que tá no monitor.}
+{300}{}{O computador parece ter algum tipo de mecanismo de defesa.}
+{301}{}{Você leva um choque de}
+{302}{}{leva um choque de}
+{303}{}{pontos de dano.}

@@ -1,0 +1,110 @@
+{100}{}{Você vê um homem baixo e moreno sorrindo pra você.}
+{101}{}{Você vê Sajag, o dono e barman do Golden Gecko.}
+{110}{}{Olá, estranho. Bem-vindo à Taverna, Hotel e Posto de Troca Golden Gecko. Eu sou o Sajag; eu que cuido do lugar. O que posso te servir?}
+{111}{}{Oh eh oh?}
+{112}{}{Grink! (aponta pro copo)}
+{113}{}{Vou querer uma bebida.}
+{114}{}{Eu queria pagar uma rodada de bebidas pro bar inteiro, pra me apresentar.}
+{115}{}{Eu queria negociar.}
+{116}{}{Eu queria um quarto pra noite.}
+{120}{}{Ah, se não é outro idiota infernal. Igualzinho ao Torr. Sai do meu bar agora.}
+{130}{}{Você é da nossa turma. Veio na taverna certa pra gastar seu dinheiro. O que posso fazer por você, parceiro?}
+{131}{}{Você não parece muito popular por essas bandas. Bem, talvez ainda dê pra formar uma opinião sobre você. Como posso ajudar?}
+{132}{}{Eu preciso de uma cerveja.}
+{133}{}{Eu queria pagar uma rodada de bebidas pra todo mundo no bar.}
+{134}{}{Eu queria negociar.}
+{135}{}{Eu queria um quarto pra noite.}
+{136}{}{Valeu pela ajuda. Até mais.}
+{137}{}{Até mais.}
+{140}{}{Uma caneca cheia de Mijo do Golden Gecko na área. Só $5 pela melhor cerveja ao norte de Redding.}
+{141}{}{Você me serviu uma caneca de mijo?!?}
+{142}{}{Obrigado pela cerveja. Mas eu preciso de umas informações.}
+{143}{}{Obrigado. É só o que eu precisava por agora. Até mais.}
+{150}{}{Então uma rodada de mijo pra todo mundo aqui no bar! Eba! Vai ficar $30. (Sorriso largo)}
+{151}{}{Todo mundo aqui tá bebendo mijo de lagarto!?!}
+{152}{}{Espero que todos gostem da cerveja. Sajag, eu preciso de umas informações.}
+{153}{}{Aproveitem o mijo, pessoal. Até mais.}
+{160}{}{Parece que cê não tem dinheiro suficiente pra isso agora. Foi mal, amigo. Aqui não tem fiado. (sorri)}
+{161}{}{Bem típico dos da sua espécie, tentando levar de graça. Sem dinheiro, sem serviço; agora cai fora.}
+{170}{}{Relaxa, parceiro; é só como a gente chama a cerveja aqui. (ri) Isso é o Golden Gecko, lembra?}
+{171}{}{É só cerveja. Golden Gecko, Mijo de Lagarto? Cê é lento ou o quê? (sacode a cabeça) Tribais, francamente.}
+{172}{}{Ah. Rá, rá; bem, lá em Arroyo a gente na verdade... Ah, deixa quieto.}
+{173}{}{Ah, entendi. Bom, vocês são bem espertos, né?}
+{174}{}{Eu não vou beber mijo! Não importa onde tá sendo servido ou como cê chama isso!}
+{180}{}{Bem, agora que resolvemos o principal... como posso ajudar? (sorri)}
+{181}{}{Que gentileza beber com a gente, seus zé-ruelas. (dá risadinha) O que cê quer, afinal?}
+{182}{}{Acho que vou querer mais uma bebida.}
+{183}{}{Eu queria pagar uma rodada pra todos os meus novos amigos aqui.}
+{184}{}{Eu tenho umas perguntas pra você.}
+{185}{}{Acho que é só isso que eu precisava, obrigado.}
+{190}{}{Bem, informação é nosso negócio, parceiro. O que cê quer saber?}
+{191}{}{É? O que diabos cê quer saber?}
+{192}{}{Tem algum outro povoado por perto?}
+{193}{}{Tem algum comerciante aqui em Klamath?}
+{194}{}{Tá rolando alguma coisa estranha aqui em Klamath?}
+{195}{}{Tô procurando emprego. Alguma pista?}
+{196}{}{Onde posso conseguir suprimentos de cura?}
+{197}{}{Tô procurando uma coisa chamada Garden of Eden Creation Kit. Sabe onde posso achar isso?}
+{198}{}{É só o que eu precisava saber por agora. Mas tem mais uma coisa que eu preciso.}
+{199}{}{Acho que já é o bastante por enquanto.}
+{210}{}{E aí, amigo. Um passarinho me contou que cê sabe onde o velho Whiskey Bob tem o alambique dele. Eu adoraria saber onde é isso.}
+{211}{}{Cê tá enganado. Nunca conheci ninguém chamado Whiskey.}
+{212}{}{Acho que não quero te contar isso.}
+{213}{}{Por que cê quer saber onde é isso?}
+{214}{}{Posso até saber disso. Quanto isso vale pra você?}
+{215}{}{Não aguenta um pouco de concorrência, hein?}
+{220}{}{Esquece que eu falei então. Não é nada demais. (sorri)}
+{230}{}{Bem, o Bob tá atrapalhando uns parceiros de negócio meus. Eu não me importo com a concorrência. (sorri) Mas eles se importam, e muito. Eu pago $50 pra um espertinho que me disser onde é o alambique. Nenhuma outra ação necessária. (sorri)}
+{231}{}{A história é que a bebida caseira do Bob tá deixando as pessoas doentes. Eu pago $50 só pra saber onde é o alambique, aí a gente consegue fazer o conselho da cidade fechar ele. (sorri calorosamente)}
+{232}{}{$50 é um bom preço -- ainda mais quando eu não preciso fazer nada pra ganhar. (você dá as direções até o alambique)}
+{233}{}{Acho que não devo te contar onde fica o alambique.}
+{234}{}{Eu simplesmente não acho que o whiskey do Bob esteja deixando as pessoas doentes.}
+{235}{}{Eu te digo onde é por $50. Mas quero saber mais sobre os seus parceiros de negócio. (você dá as direções pro alambique)}
+{240}{}{Obrigado pela informação, amigo. Vou garantir que seja bem aproveitada. (sorri) Aqui está seu $50 e um mijo por conta da casa também. Mais alguma coisa em que eu possa ajudar?}
+{241}{}{Acho que eu ia gostar de um bom mijo pra celebrar.}
+{242}{}{Que tal um mijo pra todos os meus amigos aqui?}
+{243}{}{Eu tenho umas perguntas que eu gostaria de fazer pra você.}
+{244}{}{É só isso que eu preciso por enquanto. Tchau.}
+{250}{}{Bom, vamos só dizer que eu tenho contatos com umas pessoas importantes lá pro sul -- no Den.}
+{251}{}{Bom, vou guardar isso na cabeça. Obrigado pelo dinheiro.}
+{260}{}{Eu tenho de tudo aqui, garoto: suprimentos de cura, bebida, um monte de coisa. Eu tenho fontes especiais, cê pode dizer assim. Sempre disposto a olhar uma boa pele de gecko também.}
+{261}{}{Deixa eu ver o que você tem.}
+{262}{}{Acho que não preciso de nada agora. Mas eu tenho umas perguntas.}
+{263}{}{Fontes especiais? Então cê deveria conseguir me dar um preço bem bom.}
+{270}{}{Sempre tem bastante quarto aqui pros nossos amigos. Vai custar só $20 por oito horas de soninho seguro e confortável. Um quarto todo seu. Faça uma festa.}
+{271}{}{A gente não tem quarto nenhum aqui, parceiro. Foi mal, tá tudo ocupado.}
+{272}{}{$20 parece um preço justo pra mim. Eu aceito.}
+{273}{}{Acho que não vou aceitar essa oferta agora, Sajag. E que tal outra coisa?}
+{280}{}{Ei parceiro, obrigado pela informação. Meus amigos lá no Den não vão mais se preocupar com concorrência nenhuma. (sorriso maligno)}
+{281}{}{Obrigado pela informação, amigo. O conselho da cidade, hã, votou pra fechar o alambique do Whiskey Bob. Ele não vai envenenar mais ninguém por um bom tempo. (sorriso de aparência sincera)}
+{282}{}{Fico feliz de ter podido ajudar; claro, os $50 também não fizeram mal nenhum.}
+{283}{}{Bem, vou dormir mais tranquilo sabendo que Klamath tá a salvo da bebida do Bob.}
+{284}{}{Não é problema meu, amigo.}
+{290}{}{Bem, deixa eu ver. Um monte de coisa acontecendo na cidade ultimamente. (conta nos dedos) Tem os homens-inseto que mutilam brahmin, roedores de tamanho anormal, um espírito ambulante e um caçador desaparecido. Klamath virou um verdadeiro ponto quente ultimamente.}
+{291}{}{Me conta sobre os homens-inseto que mutilam brahmin, por favor.}
+{292}{}{Me conta sobre os RGTs, por favor.}
+{293}{}{Me conta sobre o espírito ambulante, por favor.}
+{294}{}{Não me surpreende que um caçador tenha sumido com tanta agitação, mas me fala dele também.}
+{295}{}{Eu gostaria de perguntar sobre outras coisas.}
+{296}{}{Não quero saber de mais nada.}
+{300}{}{Bem, os irmãos Dunton sempre tão procurando alguém pra fazer o trabalho sujo deles. E por falar nisso, o Torr, garoto dos Buckner, tá com medo de cuidar do brahmin à noite por causa dos homens-inseto.}
+{301}{}{Valeu; tenho outra pergunta pra você.}
+{302}{}{Acho que é isso que eu precisava saber. Mas preciso de mais uma coisa.}
+{303}{}{É só isso que eu preciso por enquanto. Tchau.}
+{310}{}{Tem uns povoados por perto. Tem uns tribais a noroeste daqui -- mas acho que cê já sabe disso. (sorri) Depois tem o Den, uns dias ao sul daqui -- é o mais perto -- e tem uma cidade de mineração chamada Redding, bem longe a sudoeste.}
+{320}{}{Não tem muitos mercadores na cidade. Só o Vic, que eu me lembre. Ele tem uma casa na parte leste da cidade. Costumava vender coisas de antes da guerra no Den e pros tribais. Mas não vejo ele faz um tempo.}
+{330}{}{Bem, eu não tenho preços desses pra qualquer um. Não é fácil trazer essas coisas do Den.}
+{331}{}{Eu queria te fazer uma das minhas amigas especiais, querida. (sorri) Não é fácil trazer essas coisas do Den. Vou te falar uma coisa -- vou te dar um preço especial no que eu tenho.}
+{340}{}{Não sei do que cê tá falando, amigo. Quer negociar ou não?}
+{341}{}{Sim, claro que quero negociar. Desculpa perguntar.}
+{342}{}{Acho que no fim das contas não quero negociar com você.}
+{343}{}{Cê tem contatos com o Den. Vamos lá - eu sei que cê pode me fazer um preço melhor.}
+{350}{}{Bem, dizem que umas criaturas parecidas com insetos do tamanho de um homem, andando em duas pernas, tão rasgando brahmins no meio da noite. Só o Torr conseguiu ver bem, mas mesmo assim. Dá medo, né?}
+{360}{}{Alguns dizem que existe um rato gigante, do tamanho de um Corvega, que manda em todos os ratos lá em Trapper Town (a oeste do centro). Dizem que ele vive numa mina velha debaixo de Trapper Town e que os outros ratos levam pra ele qualquer objeto brilhante que acham. (lambe os lábios) Mmm, bugigangas brilhantes.}
+{370}{}{Bem, a oeste da cidade tem um cânion. Uns meses atrás teve uma luz forte vindo de lá e depois as criaturas começaram a desaparecer. As pegadas levam pro cânion, mas nenhuma sai. Assustador, né? Alguns já ouviram um som estranho de gemido ecoando nas paredes do cânion também.}
+{380}{}{Bem, Smiley era um dos melhores caçadores que já existiu. Ele saiu e deixou a Sra. Buckner um dia, dizendo que ia descobrir de onde vêm todos os geckos dourados. Disse que ficaria rico se achasse o lugar. Mas ele não voltou -- e isso já faz um tempão.}
+{381}{}{Isso é incrível. Me conta mais notícias locais.}
+{382}{}{É tudo que eu precisava saber por agora.}
+{390}{}{Jardim do Éden, hein? Bem, a Jenny é o mais próximo que eu já cheguei do Jardim do Éden. Só uns dólares pra criar aquilo. (sorri) Parece bom, mas eu não sei onde cê ia achar isso.}
+{391}{}{Bem, não é bem isso que eu tava procurando. Deixa eu te perguntar outra coisa.}
+{392}{}{É tudo que eu precisava saber por agora.}

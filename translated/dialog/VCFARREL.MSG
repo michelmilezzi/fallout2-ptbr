@@ -1,0 +1,48 @@
+{100}{}{Você vê um Cidadão num macacão azul brilhante. Parece o traje do Morador do Vault, mas não tem número nas costas.}
+{101}{}{Você vê a Oficial de Subamenidades Holden.}
+{102}{}{Você vê um Cidadão num macacão azul brilhante. Parece o traje do Morador do Vault, mas não tem número nas costas.}
+{103}{}{::aplaude::}
+{104}{}{É o herói! Olha!}
+{105}{}{Minha nossa! É o herói, aqui, na Cidade do Vault!}
+{106}{}{Bom dia, Capitão.}
+{107}{}{A Cidade do Vault prevalece, Capitão.}
+{108}{}{Bom dia, Cidadão.}
+{109}{}{A Cidade do Vault prevalece, Cidadão.}
+{110}{}{Um mutante! Guardas! Guardas!}
+{111}{}{Um ghoul! Guardas! Guardas!}
+{112}{}{Vamos ver... três stimpacks, uma caixa de Rad-X...}
+{113}{}{Ainda preciso fazer aquela lista de inventário pro Oficial Randal.}
+{114}{}{Vamos ver: preciso checar o estoque, listar o inventário, conferir a lista, depois inserir a lista no sistema...}
+{115}{}{Preciso ver sobre conseguir mais kits de primeiros socorros...}
+{119}{}{Desculpe, o Escritório de Subamenidades tá fechado por hoje.}
+{120}{}{Por favor, volte de manhã. Obrigada.}
+{121}{}{Agora tô fazendo o inventário. Vamos abrir de manhã.}
+{122}{}{Posso ajudar, Capitão?}
+{123}{}{Posso ajudar, Cidadão?}
+{124}{}{Sim, o que é?}
+{125}{}{Eu pod ajudá vc?}
+{126}{}{Cambaleia pra lá}
+{127}{}{Que lugar é esse?}
+{128}{}{Posso ver o que você tem em estoque?}
+{129}{}{Nada hoje, obrigado.}
+{130}{}{Ótimo, outro Forasteiro... guardas! Temos um Forasteiro que precisa ser escoltado até o portão! Guardas!}
+{131}{}{NAO GST GRDS. VC MORT}
+{132}{}{*Suspiro* Eu VOU com GRDS}
+{133}{}{Na próxima, tente a loja no Pátio, fora da cidade. Eles devem ter tudo que você... Forasteiros precisam.}
+{134}{}{Ah, obrigado.}
+{135}{}{Eu faço compra onde eu quiser, entendeu?}
+{136}{}{Obrigado. A Cidade do Vault prevalece, Cidadão.}
+{137}{}{Obrigado. A Cidade do Vault prevalece, Capitão.}
+{138}{}{A Cidade do Vault prevalece, Cidadão.}
+{139}{}{Bom dia, Cidadão.}
+{140}{}{Isso? Isso é o Escritório de Sub-Amenidades B, responsável pelo armazenamento e distribuição de produtos farmacêuticos na Cidade do Vault. Eu sou o Oficial de Sub-Amenidades Holden. Como posso ajudar hoje, Cidadão?}
+{141}{}{Este é o Escritório de Sub-Amenidades B... nós cuidamos da distribuição de suprimentos farmacêuticos na Cidade do Vault. Talvez você estivesse procurando outro lugar?}
+{142}{}{Posso ver o que você tem em estoque?}
+{143}{}{Não, é este o lugar que eu tava procurando. Posso ver o que você tem em estoque?}
+{144}{}{Nada hoje, obrigado.}
+{145}{}{Pode ser. Adeus.}
+{150}{}{Isso? Ora, isso é o Escritório de Sub-Amenidades B, responsável pelo armazenamento e distribuição farmacêutica na Cidade do Vault. Eu sou o Oficial de Sub-Amenidades Holden. Como posso ajudar hoje, Capitão?}
+{151}{}{Ei! Fique longe daí!}
+{152}{}{É isso! Cê tá fora daqui!}
+{153}{}{Obrigado.}
+{154}{}{[continuar]}

@@ -1,0 +1,2 @@
+{100}{}{Esta porta precisa de um cartão de acesso pra ser destrancada.}
+{101}{}{Usando o cartão de acesso, você destranca a porta.}

@@ -1,0 +1,141 @@
+{100}{}{Você vê Madame Modjeska.}
+{101}{}{Você vê Madame Modjeska.}
+{102}{}{Quero ficar sozinha.}
+{103}{}{Por favor, vá embora.}
+{104}{}{Não me incomode.}
+{105}{}{Por favor, me deixe em paz.}
+{106}{}{Não tenho paciência pra gente simplória.}
+{107}{}{A maioria dessa gentalha só trabalha pra conseguir Jet o bastante. Precisam de algo pra esquecer esse lugar.}
+{108}{}{Deixa eu te perguntar outra coisa.}
+{109}{}{Jet? O que é Jet?}
+{110}{}{Entendi. Adeus.}
+{111}{}{Jet tem sua utilidade. Faz a gente se importar um pouco menos com a miséria ao redor.}
+{112}{}{Deixa eu te perguntar outra coisa.}
+{113}{}{Jet? O que é Jet?}
+{114}{}{Entendi. Adeus.}
+{115}{}{O Jet tá tão caro ultimamente. É um crime. Falando nisso... ouvi dizer que nosso querido Prefeito Ascorti tá se esforçando pra conseguir mais Jet pra nós. Sempre um defensor do povo, esse homem.}
+{116}{}{Deixa eu te perguntar outra coisa.}
+{117}{}{Prefeito Ascorti? Quem é exatamente?}
+{118}{}{Jet? O que é Jet?}
+{119}{}{Entendi. Adeus.}
+{120}{}{Parece que todo mundo tá doente. Aquela última remessa de Jet fez todo mundo jurar que ia parar. Mas eu aposto que vão voltar pro Jet rapidinho.}
+{121}{}{Deixa eu te perguntar outra coisa.}
+{122}{}{Jet? O que é Jet?}
+{123}{}{Entendi. Adeus.}
+{124}{}{Parece que eu tava errado. A maioria dos pilotos de Jet de verdade jurou que ia parar. Depois daquela remessa ruim, quase nenhum de nós consegue nem cheirar aquilo sem passar mal.}
+{125}{}{Deixa eu te perguntar outra coisa.}
+{126}{}{Jet? O que é Jet?}
+{127}{}{Entendi. Adeus.}
+{128}{}{Eu sou... Madame Modjeska. O que cê deseja de mim?}
+{129}{}{Olá. No que eu posso te ajudar?}
+{130}{}{Não tenho tempo a perder. O que cê quer de Madame Modjeska?}
+{131}{}{Mal consigo me incomodar com isso agora. O que cê quer?}
+{132}{}{Madame Modjeska não tá se sentindo bem hoje. O que cê quer dela?}
+{133}{}{Minha cabeça parece que vai partir em dois. O que cê quer de mim?}
+{134}{}{Eu sou Madame Modjeska. Já fui usuária de Jet, entre outras coisas. Agora só me dedico a outras coisas. Descobri que o Jet não me faz mais bem.}
+{135}{}{O que a Madame pode fazer por você?}
+{136}{}{O que a senhora faz aqui, Madame Modjeska?}
+{137}{}{Parece que muita gente aqui usa químicos. O que tá acontecendo na cidade ultimamente?}
+{138}{}{Ouviu algum boato interessante?}
+{139}{}{Por que te chamam de Madame Modjeska?}
+{140}{}{Qual é o seu problema?}
+{141}{}{O que aconteceu com você?}
+{142}{}{Ultimamente, não faço muita coisa não. Eu costumava tocar parte da operação do Lou no Malamute Saloon - mas a gente brigou, então eu saí.}
+{143}{}{Deixa eu te perguntar outra coisa, então.}
+{144}{}{Entendi. Bom, era só isso que eu precisava saber. Até mais.}
+{145}{}{Só ouço falar de política. Sempre parece ser o grande assunto por aí.}
+{146}{}{Política? Como assim?}
+{147}{}{Claro. Deixa eu te perguntar outra coisa.}
+{148}{}{Bom, era só isso que eu precisava saber. Até mais.}
+{149}{}{Eu costumava trabalhar no Malamute Saloon. Fazia parte do trampo, as pessoas me chamavam de Madame. O nome pegou, mesmo eu não trabalhando mais lá.}
+{150}{}{Onde você trabalha agora?}
+{151}{}{Uh, não muito. Deixa eu te perguntar outra coisa.}
+{152}{}{Acho que é só isso que eu precisava saber. Até mais.}
+{153}{}{Fumei um pouco de Jet uns dias atrás e fiquei bem mal. Deve ter sido um lote contaminado. Não tô muito afim de tentar de novo. Ah, bom, de volta pra garrafa, eu acho.}
+{154}{}{Parece ruim. Deixa eu te perguntar outra coisa, então.}
+{155}{}{Entendi. Bom, era só isso que eu precisava saber. Até mais.}
+{156}{}{Eu me sinto melhor do que pareço. Não muito melhor, mas o suficiente.}
+{157}{}{Como assim? O que aconteceu?}
+{158}{}{Você já viu uma competição de brahmin engraxado?}
+{159}{}{Claro que já. Uh, várias vezes. Deixa eu te perguntar outra coisa.}
+{160}{}{Não, nunca ouvi falar de nada assim. Me conta sobre eles.}
+{161}{}{Não sei o que isso tem a ver com política local, e acho que nem quero saber. Adeus.}
+{162}{}{Depois daquele último lote contaminado de Jet, jurei que não uso mais essa porcaria. Talvez quando eu tiver melhor eu me embebede em vez disso. (ela ri)}
+{163}{}{Bom, que bom pra você, então. Deixa eu te perguntar uma coisa.}
+{164}{}{Interessante. Bom, vou te deixar em paz pra se recuperar. Adeus.}
+{165}{}{O que eles fazem é engordurar um bezerro de brahmin, e aí todo mundo na multidão tenta pegar o bezerro. Se cê não consegue pegar, cê garante que ninguém mais consiga também.}
+{166}{}{Não vejo o que isso tem a ver com política.}
+{167}{}{Ah, claro. Já ouvi o suficiente, Madame Modjeska. Adeus.}
+{168}{}{Nesse jogo, Redding é o brahmin engordurado - e um dourado, ainda por cima. New Reno, a New California Republic, e a Cidade do Vault tão todas tentando nos pegar... ou pelo menos impedir que as outras nos peguem.}
+{169}{}{Como assim?}
+{170}{}{Que legal. Bom, é melhor eu ir indo, Madame. Valeu pela dica. Adeus.}
+{171}{}{Aqui em Redding a gente extrai ouro. Depois mandamos pra New Reno, pra NCR, e pra Cidade do Vault em troca de mercadorias. Cada um desses lugares queria ter o ouro - e o comércio - só pra eles.}
+{172}{}{Por que eles simplesmente não atacam vocês e pegam o ouro, então?}
+{173}{}{Quem não ia querer? Acho que vou tentar achar um pouco desse ouro eu mesmo. Valeu, e adeus.}
+{174}{}{A gente é grande o bastante, e longe o bastante, pra fazer uma dominação sair cara e perigosa. É bem mais eficiente ter a gente do lado deles por vontade própria.}
+{175}{}{Como assim?}
+{176}{}{Isso faz sentido. Valeu por me esclarecer. Adeus.}
+{177}{}{As três potências tão tentando fazer Redding escolher de que lado se aliar. Todas elas têm aliados poderosos na cidade, e parece que as coisas tão chegando num ponto crítico. Logo, Redding vai ter que fazer uma escolha.}
+{178}{}{Uma escolha?}
+{179}{}{Quem tá trabalhando pra quem?}
+{180}{}{Dinheiro. Hmm. Bom, eu tenho que ir. Adeus.}
+{181}{}{A graxa desse bezerro Brahmin tá ficando meio rala. Em breve, um dos poderes vai ter que fazer uma jogada e tanto pra tomar Redding antes dos outros. Quando isso acontecer, gente vai se machucar. Muita gente.}
+{182}{}{Quem tá trabalhando pra quem?}
+{183}{}{Por que as pessoas vão se machucar?}
+{184}{}{Valeu pela informação. Até mais.}
+{185}{}{Não tô totalmente certo, mas acho que a fila é essa: Dan McGrew é todo a favor de New Reno, Marge LeBarge é a favor da NCR, Doc Johnson é a favor da Cidade do Vault, e eu ainda não sei pra que lado o Prefeito Ascorti tá.}
+{186}{}{Como essas pessoas podem ajudar numa tomada de poder?}
+{187}{}{Quem é Marge LeBarge?}
+{188}{}{Quem é Dan McGrew?}
+{189}{}{Quem é o Doc Johnson?}
+{190}{}{Quem é o Prefeito Ascorti?}
+{191}{}{Valeu pela informação. Até mais.}
+{192}{}{As pessoas vão se machucar porque esse tipo de mudança não vem fácil. Aqueles que acham que não vão ganhar o prêmio decidem que ninguém mais vai ganhar também. O único jeito de evitar isso é se a gente decidir apoiar um dos poderes e fazer uma aliança rápida antes que os outros percebam.}
+{193}{}{O que você acha que vai acontecer?}
+{194}{}{Entendi. Obrigado. Adeus.}
+{195}{}{Eu acho que a galera aqui vai seguir a liderança do Prefeito Ascorti. Ele é um vigarista, mas as pessoas confiam nisso. Ele vai pro lado de quem for mais forte. Sabe, o que é bom pro Ascorti também vai ser bom pra Redding. Acho que ele só não decidiu ainda quem tá mais perto do topo. Mas ele tem que escolher em breve.}
+{196}{}{Deixa eu te perguntar outra coisa.}
+{197}{}{Obrigado por me contar o que tá acontecendo aqui. Adeus.}
+{198}{}{Marge LeBarge é a proprietária da Mina Kokoweef. Ela e a Mina Morningstar são as únicas duas minas que ainda funcionam em Redding. Acho que a Marge é mais do tipo NCR. Não acho que ela gosta do puritanismo deles, mas ela reconhece poder quando vê um.}
+{199}{}{Quem é Dan McGrew?}
+{200}{}{Quem é o Doc Johnson?}
+{201}{}{Quem é o Prefeito Ascorti?}
+{202}{}{Como essas pessoas podem ajudar numa tomada de poder?}
+{203}{}{Valeu pela informação. Até mais.}
+{204}{}{Dangerous Dan McGrew, ah, sim. É o dono da Mina Morningstar. Ela e a Mina Kokoweef são as únicas duas minas ainda funcionando em Redding. Acho que o Dan tá mais inclinado pra New Reno, se eu tiver que arriscar um palpite. Ele gosta de manter os mineiros dopados e felizes.}
+{205}{}{Quem é Marge LeBarge?}
+{206}{}{Quem é o Doc Johnson?}
+{207}{}{Quem é o Prefeito Ascorti?}
+{208}{}{Como essas pessoas podem ajudar numa tomada de poder?}
+{209}{}{Valeu pela informação. Até mais.}
+{210}{}{Ascorti é o Prefeito. Ele cuida do Ascorti's Ace no centro. Ele fica encarregado de comprar e vender um monte de coisa. Tá bem no meio de todo tipo de negócio.}
+{211}{}{Ascorti é o Prefeito de Redding. Mas eu não sei bem onde ele tá. Não vejo ele por aqui já faz um tempo.}
+{212}{}{Deixa eu te perguntar outra coisa.}
+{213}{}{Acho que já ouvi você o suficiente. Adeus.}
+{214}{}{Jet é uma química maravilhosa que me ajuda a suportar essa existência miserável, querido.}
+{215}{}{Deixa eu te perguntar outra coisa.}
+{216}{}{Interessante. Obrigado e adeus.}
+{217}{}{Jet é uma química que me faz sentir verdadeiramente viva. Com Jet, eu voo de verdade.}
+{218}{}{Deixa eu te perguntar outra coisa.}
+{219}{}{Interessante. Obrigado, e adeus.}
+{220}{}{Mmmm, deixa eu te contar o que é Jet. É uma delícia, isso sim. Jet tem algo pra todo mundo.}
+{221}{}{Deixa eu te perguntar outra coisa.}
+{222}{}{Interessante. Obrigado, e adeus.}
+{223}{}{Jet já foi o auge. Agora tá virando minhas tripas de um lado pro outro, como uma máquina de lavar velha. Eu não recomendaria nenhum desse lote atual. Esse Jet ficou sem combustível e caiu, querido.}
+{224}{}{Claro, foi mal. Deixa eu te perguntar outra coisa.}
+{225}{}{Interessante. Obrigado, e adeus.}
+{226}{}{Tinha algo muito errado com o último lote de Jet que passou pela cidade. Decolou e já caiu em chamas. Acho que já parei de voar. Agora, beber - isso sim é algo com que cê pode contar.}
+{227}{}{Deixa eu te perguntar outra coisa.}
+{228}{}{Interessante. Obrigado, e adeus.}
+{229}{}{O Doc Johnson, Sem Dor, é meio um homem misterioso. Não sei de onde ele veio, mas é um médico de verdade, isso é certo. O único lugar onde ele teria treinamento desse tipo é na Cidade do Vault. Aposto que ele foi plantado aqui pra favorecer os interesses de lá. Mas ele deve ter irritado alguém pra pegar essa missão; esses da Cidade do Vault não gostam muito do mundo de fora.}
+{230}{}{Quem é Marge LeBarge?}
+{231}{}{Quem é Dan McGrew?}
+{232}{}{Quem é o Prefeito Ascorti?}
+{233}{}{Como essas pessoas podem ajudar numa tomada de poder?}
+{234}{}{Valeu pela informação. Até mais.}
+{235}{}{O Prefeito é um homem que sabe jogar dos dois lados enquanto rouba o meio. Ele ainda tem alguns escrúpulos, mas na maior parte do tempo ele faz o que é certo pra Redding, pra manter os próprios interesses seguros.}
+{236}{}{Quem é Marge LeBarge?}
+{237}{}{Quem é Dan McGrew?}
+{238}{}{Quem é o Doc Johnson?}
+{239}{}{Como essas pessoas podem ajudar numa tomada de poder?}
+{240}{}{Valeu pela informação. Até mais.}

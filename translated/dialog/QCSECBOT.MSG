@@ -1,0 +1,4 @@
+{100}{}{Você vê um robô de segurança.}
+{101}{}{Você vê um robô de segurança fortemente armado.}
+{102}{}{Parece que só um desses já basta pra acabar com um esquadrão inteiro.}
+{103}{}{Ele não responde a você.}

@@ -1,0 +1,2 @@
+{100}{}{Este é o gerador de energia de Broken Hills.}
+{101}{}{O gerador parece ser alimentado com cápsulas de urânio, e parece estar funcionando bem.}

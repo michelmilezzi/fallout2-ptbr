@@ -1,0 +1,9 @@
+{100}{}{Você vê Jordan, girando sua lança como sempre.}
+{101}{}{Você vê Jordan, girando sua lança como sempre.}
+{102}{}{Boa sorte! Nossa vila depende de você.}
+{103}{}{Escolhido, do jeito que cê usa uma lança, vai virar comida de lagarto rapidinho. Posso te ensinar uns truques.}
+{104}{}{Claro.}
+{105}{}{Não, valeu.}
+{106}{}{Isso vai levar um tempinho.}
+{107}{}{Cê aprende rápido -- parece que já aprendeu tudo que eu podia te ensinar.}
+{108}{}{Valeu, Jordan, isso vai ajudar bastante.}

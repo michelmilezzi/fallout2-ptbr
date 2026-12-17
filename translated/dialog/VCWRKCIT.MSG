@@ -1,0 +1,64 @@
+{100}{}{Você vê um Cidadão num macacão azul claro. Parece com o macacão do Morador do Vault, mas não tem número nas costas.}
+{101}{}{Você vê um Cidadão da Cidade do Vault.}
+{102}{}{Você vê um Cidadão num macacão azul claro. Parece com o macacão do Morador do Vault, mas não tem número nas costas.}
+{103}{}{::aplaude::}
+{104}{}{É o herói! Olha!}
+{105}{}{Minha nossa! É o herói, aqui, na Cidade do Vault!}
+{106}{}{Bom dia, Capitão.}
+{107}{}{A Cidade do Vault prevalece, Capitão.}
+{108}{}{Bom dia, Cidadão.}
+{109}{}{A Cidade do Vault prevalece, Cidadão.}
+{110}{}{Um mutante! Guardas! Guardas!}
+{111}{}{Um ghoul! Guardas! Guardas!}
+{112}{}{Como cê entrou por essas muralhas?}
+{113}{}{Com licença, cê tem um Passe Diário?}
+{114}{}{Hmmmph. Mais um Forasteiro.}
+{115}{}{Parece que cada vez mais Forasteiros tão achando um jeito de entrar por essas muralhas...}
+{116}{}{Eu realmente espero que cê tenha um Passe Diário.}
+{117}{}{Parece que ultimamente tão distribuindo Passe Diário pra *qualquer* Forasteiro...}
+{118}{}{Já ouvi falar dos seus feitos valentes. Cê prestou um grande serviço pra Cidade do Vault... e pro mundo.}
+{119}{}{Sua batalha contra o Enclave impressionou até a Primeira Cidadã.}
+{120}{}{Ouvi dizer que você viajou tão ao sul quanto San... Fran... Cisco. Isso é verdade?}
+{121}{}{Talvez a Cidade do Vault *devesse* receber bem os Forasteiros.}
+{122}{}{Era verdade? O governo do mundo antigo ainda travava a guerra?}
+{123}{}{Você deveria catalogar suas viagens no computador da Cidade do Vault pra que outros possam ler sobre elas.}
+{124}{}{Você é bem-vindo pra ficar quanto tempo quiser, herói.}
+{125}{}{Você deveria catalogar seus feitos heroicos contra o Enclave numa lista bem arrumadinha.}
+{126}{}{*Bocejo*... hrmnnn? Sim? O que é?}
+{127}{}{Tá um pouco tarde pra visitas.}
+{128}{}{A MAIORIA dos Cidadãos já estaria dormindo essa hora.}
+{129}{}{Dormindo? Não, não mais.}
+{130}{}{Por favor... volte de manhã. Tenho um longo dia de fazer listas amanhã.}
+{131}{}{Bom dia, Capitão.}
+{132}{}{A Cidade do Vault prevalece, Capitão.}
+{133}{}{Quer uma rosquinha, Capitão?}
+{134}{}{Algo errado, Capitão?}
+{135}{}{Espero que nenhum desses Forasteiros nojentos esteja causando problema pro senhor, Capitão.}
+{136}{}{Tem alguma história sobre o mundo exterior, Capitão?}
+{137}{}{Bom dia, Cidadão.}
+{138}{}{A Cidade do Vault prevalece, Cidadão.}
+{139}{}{Tô me sentindo duplamente-mais bem. E você?}
+{140}{}{Como Cidadão, faz parte do nosso dever civil fazer e manter listas.}
+{141}{}{Passei a maior parte do dia fazendo aquela lista pro Procônsul, depois revisando. Eu amo fazer listas.}
+{142}{}{Eu trabalho no Escritório de Listas. A maioria de nós trabalha. Aqui na Cidade do Vault a gente *ama* fazer listas.}
+{143}{}{Passei a maior parte do dia hoje atualizando aquela lista pro Escritório de Listas. Foi um bom e honesto trabalho produtivo.}
+{144}{}{Ouvi dizer que cê realmente viajou pelo mundo exterior. Como sobreviveu no meio daqueles Forasteiros nojentos?}
+{145}{}{Ah! Você é o novo Cidadão. Bem-vindo à Cidade do Vault.}
+{146}{}{Precisa de um lugar pra ficar enquanto estiver na cidade?}
+{147}{}{O Conselho tem nossos interesses no coração.}
+{148}{}{Devemos ter cuidado pra manter nossa bela cidade limpa.}
+{149}{}{Os servos? Ah, a gente usa eles pra tarefas mais simples.}
+{150}{}{Aquela reunião do Conselho ontem foi bem produtiva. Fizemos *muitas* listas. Aqui na Cidade do Vault a gente ama fazer listas.}
+{151}{}{Sim?}
+{152}{}{Posso ajudar em algo... Forasteiro?}
+{153}{}{Desculpe, você disse alguma coisa?}
+{154}{}{Eu? Só tô cuidando dos meus assuntos. Talvez cê devesse fazer o mesmo.}
+{155}{}{Posso ver seu Passe Diário, por favor?}
+{156}{}{Ah... desculpa. Quase confundi você com um servo.}
+{157}{}{Eu realmente não tenho tempo pra conversar com um Forasteiro agora. Por favor, siga adiante.}
+{158}{}{Podia manter distância, por favor?}
+{159}{}{Por favor, fique ali.}
+{160}{}{Os servos liberam nosso tempo pra coisas mais importantes. Principalmente fazer listas.}
+{161}{}{Os servos? Ah, a gente usa eles pra tarefas mais simples.}
+{162}{}{É, eu consigo sentir o cheiro... digo, ver, que você é um Forasteiro.}
+{163}{}{Você é um Forasteiro? Que curioso.}

@@ -1,0 +1,2 @@
+{100}{}{Tem mais moscas juntas nesse prédio do que você já viu na vida. Deve ter algo bem tentador lá dentro.}
+{101}{}{Tem menos moscas nesse prédio do que antes.}

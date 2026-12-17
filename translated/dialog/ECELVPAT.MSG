@@ -1,0 +1,17 @@
+{100}{}{Você vê um Patrulheiro do Enclave.}
+{200}{}{Você é um alienígena ilegal em território do Enclave. A Proposta 312 ordena que atiremos à vista. Foi mal, garoto!}
+{201}{}{Ele é um espião mutante! Acaba com ele, equipe!}
+{202}{}{Como soldado leal do Enclave, recebi ordens de te matar. Espero que não se importe.}
+{203}{}{Base, temos um intruso, setor 3; aguardando ordens... Matar? Entendido, base.}
+{204}{}{Agora suponho que vai me dizer que só tá procurando um chip d'água. Você acha que eu sou burro? Peguem ele!}
+{205}{}{Morra, escória do Ermo!}
+{206}{}{Você! Foi sua espécie que destruiu essa nação outrora poderosa. Vai pagar por isso!}
+{207}{}{Ei, Louie! Já viu o que uma dessas faz com tecido mole? Olha só!}
+{300}{}{Ah, eu odeio ter que matar mulher. Vamos fazer isso rápido, tá?}
+{301}{}{Alarme! Alarme!}
+{302}{}{Parece que você veio de longe pra nada, senhora.}
+{303}{}{Como soldado leal do Enclave, recebi ordens de te matar. Espero que não se importe.}
+{304}{}{Você! Foi sua espécie que destruiu essa nação outrora poderosa. Vai pagar por isso!}
+{305}{}{Relaxa, é só uma bobona do Ermo. Ela não vai dar muito trabalho.}
+{306}{}{É uma pena que não pudemos nos conhecer em outras circunstâncias.}
+{307}{}{Não fala comigo! Você não vai me corromper com suas tentações femininas! Morra!}

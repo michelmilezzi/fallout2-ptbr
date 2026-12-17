@@ -1,0 +1,20 @@
+{100}{}{Você vê um mutante de olhos vidrados.}
+{101}{}{Você vê Elmo, o mutante beberrão.}
+{102}{}{Você vê um mutante de olhos vidrados que parece ter dificuldade de focar em você.}
+{103}{}{Ai, minha cabeça doida.}
+{104}{}{Por que eu sempre acordo na cadeia?}
+{105}{}{Alguém para essa sala de girar...}
+{106}{}{Acho que vou vomitar.}
+{107}{}{Deusa de porcelana, ouça meu clamor! Ai, minha cabeça...}
+{108}{}{Shhhhhh! Por favor! Shhhhh!}
+{109}{}{Alguém tem meus óculos escuros?}
+{110}{}{O Marcus deve tá puto de eu ficar bebendo assim.}
+{111}{}{Cê tem alguma bebida? Prego com prego se tira, e tal.}
+{112}{}{Cara, tô com uma sede.}
+{113}{}{Vixe... um bourbon, um whisky e uma cerveja, e do nada eu tô na cadeia.}
+{114}{}{Não me mostra comida... não me mostra comida...}
+{115}{}{...não vai naquele canto... eu vomitei ali.}
+{116}{}{Cara... mais uma noite na cela dos bebum.}
+{117}{}{Quer briga? Tô meio bebum.}
+{118}{}{::cambaleia:: ::tropeça::}
+{119}{}{Eu te amo, estranho!}

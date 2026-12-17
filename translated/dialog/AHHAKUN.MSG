@@ -1,0 +1,192 @@
+{100}{}{Diante de você está Hakunin, o xamã da vila. Ele te avalia com seus olhos loucos, vindo de algum lugar do mundo onde só ele habita…..}
+{101}{}{Você vê Hakunin caído no chão. Ele tá gravemente ferido.}
+{102}{}{Você vê Hakunin. Ele tá bem perto da morte.}
+{103}{}{Hakunin tá gravemente queimado. Ele tem cheiro de frango assado, parece um bolo de carne carbonizado, e você não sabe como ele conseguiu ficar vivo até agora.}
+{104}{hak001}{Saudações, Escolhido. Por que a terra diante de mim se aquece ao toque da sua passagem?}
+{105}{}{Uh?}
+{106}{}{Vim me despedir. Vou partir na minha jornada sagrada.}
+{107}{}{Vou sair. Eu esperava que, só essa vez, cê falasse como uma pessoa normal.}
+{108}{}{Cê tá usando muitos chems. Eu já vou.}
+{109}{}{Eu tô machucado. Pode me curar?}
+{110}{}{Tinha umas plantas bem feias infestando seu jardim- já cuidei delas pra você.}
+{111}{hak001a}{Por favor, revele a olhos nublados o propósito da sua passagem.}
+{112}{}{Uh?}
+{113}{}{Vim me despedir. Vou partir na minha jornada sagrada.}
+{114}{}{Vou sair. Eu esperava que, só essa vez, cê falasse como uma pessoa normal.}
+{115}{}{Cê tá usando muitos chems. Eu já vou.}
+{116}{}{Tinha umas plantas bem feias infestando seu jardim- já cuidei delas pra você.}
+{117}{hak002}{A Terra canta com a notícia de um campeão sobre a terra.... Talvez, antes de partir, você conceda uma bondade?}
+{118}{}{Claro. O que cê precisa?}
+{119}{}{Depende… o que cê vai me dar?}
+{120}{hak002a}{As visões do mundo são muitas - uma lição que você aprenderá em breve... Talvez, antes de colher as experiências da vida, você conceda uma gentileza?}
+{121}{}{Você acabou de me pedir um favor? Se foi isso, claro, por que não?}
+{122}{}{Eu faço algo por você, mas já que tenho que me esforçar tanto só pra te entender, essa tarefa vai custar.}
+{123}{hak003}{Uma bênção sobre você, pois você é verdadeiramente um filho da natureza. Poderia usar seus talentos especiais e livrar meu jardim das plantas de alma sombria?}
+{124}{}{Aham.}
+{125}{}{Nuh-uh. Vocêê. Dá. Cabeça dói.}
+{126}{hak004}{Que sua aura honre minha presença quando você... Ah, venha até minha porta quando terminar e eu lhe darei algo bom.}
+{127}{}{Urgh.}
+{128}{hak005}{As plantas de alma sombria infestaram meu jardim de novo. Muitas estações tocaram meus ossos e sou frágil demais pra essa luta que é eterna por natureza. Peço que seja meu campeão.}
+{129}{}{Acho que não. Preciso começar minha missão agora mesmo.}
+{130}{}{Eu sei que você não é má pessoa, mas já tô com dor de cabeça, então acho que vou passar.}
+{131}{}{Esquece. Sou o futuro líder dessa tribo e seria indigno pra mim cuidar do seu jardim.}
+{132}{}{Seria uma honra, sagrada.}
+{133}{}{Você acabou de me pedir pra arrancar as ervas do seu jardim? Se é isso, tá bem.}
+{134}{}{Por um preço.}
+{135}{hak006}{Pedir pagamento por um presente lhe trará menos do que o próprio presente. Eu lhe darei tal coisa e acrescentarei a lição da sua própria decepção ao recebê-la.}
+{136}{}{Tá bom. Onde é o jardim?}
+{137}{}{Sabe, um belo presente seria FALAR PORTUGUÊS!}
+{138}{}{E se eu lhe der uma lição de decepção e for embora agora mesmo? Tchau.}
+{139}{}{Bom, se essa é sua atitude, acho que não tô interessado. Adeus.}
+{140}{hak006a}{Se falamos as mesmas palavras, será que queremos dizer a mesma coisa? As palavras sempre carregam o mesmo toque de uma alma?}
+{141}{}{Ah, é. Muito melhor. E a lição que aprendi foi calar a boca e só perguntar onde é o jardim.}
+{142}{}{Vamos tentar a palavra "adeus". Significa que eu tô indo.}
+{143}{hak007}{Certamente você lembra que é a nordeste, tolo.}
+{144}{}{Obrigado pela sua ajuda.}
+{145}{}{Obrigado. Eu realmente entendi isso.}
+{146}{}{Cê tá me chamando de tolo? Acho que não quero mais te ajudar, então.}
+{147}{}{Vou voltar em breve pelo meu pagamento.}
+{148}{hak008}{O fardo que você carrega agora vai ficar cada vez mais pesado.}
+{149}{hak009}{Que os deuses bendigam seus esforços, Escolhido. Que sua aura honre minha presença quando a terra respirar limpa outra vez.}
+{150}{}{Presumo que você queira me ver de novo quando eu terminar... Poderia ter dito isso direto, sabe.}
+{151}{}{Adeus.}
+{152}{hak010}{Ha! O espírito do fundador vive em você. Foque em fortalecer o eu pra expandir a grandeza a ponto de tocar o mundo. Claro, as recompensas serão mais que as do espírito.}
+{153}{}{Parece bom. Volto quando terminar.}
+{154}{}{Então, vou receber uma coisa de verdade como pagamento. Já tá bom. Até mais.}
+{155}{}{Acho que cê andou brincando demais com essas plantas. Pra evitar seu destino, vou ficar longe do jardim.}
+{156}{hak011}{O tempo não pode ser gasto nem economizado- ele sempre precisa ser agora. As ações criam o tecido da sua vida.}
+{157}{}{Uh, certo. Como eu disse, tenho que ir. Adeus.}
+{158}{}{Sabe, falar com você me faz duvidar dessa ideia de que o tempo não pode ser gasto. Eu tô fora.}
+{159}{}{Se eu tivesse sua sabedoria, sábio. Me perdoe- claro que vou cuidar disso pra você.}
+{160}{hak012}{Você pode carregar o manto do Escolhido, mas sua alma sombria grita lá de dentro.}
+{161}{}{Imploro seu perdão, santo. Como posso purificar minha alma?}
+{162}{}{Isso mesmo, Hakunin, e cê seria um homem sábio de verdade se não esquecesse disso.}
+{163}{}{Minha cabeça dói só de te escutar. Já vou indo.}
+{164}{}{Booka!}
+{165}{hak013}{Purifique sua alma como baniria demônios do meu jardim.}
+{166}{}{Assim será feito, sábio. Voltarei a buscar seu perdão depois de purificar seu jardim.}
+{167}{}{Cê tá tentando dizer que capinar seu jardim vai fazer bem pra mim, né? Tá bom, vou tentar.}
+{168}{}{Eu meio que gosto da minha alma do jeito que ela é. Tchau.}
+{169}{}{Não sou digno. Vou embora agora.}
+{170}{hak014}{Escolhido, mais uma vez a totalidade do seu ser é como uma terra abençoada.}
+{171}{}{Obrigado.}
+{172}{}{Cê quer dizer que eu tô melhor, né?}
+{173}{hak015}{Tornar-se completo instila um senso de plenitude que seria bom você entender, Escolhido.}
+{174}{}{Espera, não me conta. Eu tô melhor e você se sentiu bem fazendo isso, né? Valeu.}
+{175}{}{Você é sábio e gentil, Santo.}
+{176}{hak017}{De que forma posso tocar a alma escolhida, Semente do Morador?}
+{177}{}{Uh, onde exatamente fica seu jardim?}
+{178}{}{Eu tô machucado. Pode me curar?}
+{179}{}{Ah, nada não. Adeus.}
+{180}{hak018}{Ahh. Você devolve o espírito do Morador ao mundo e traz um sorriso à alma de um velho de passagem. Por isso, te dou pós de cura. Lembre-se, eles nublam a mente enquanto purificam o corpo.}
+{181}{}{Obrigado.}
+{182}{hak018a}{E também, vou misturar a flor broc com a raiz xander sempre que você me trouxer as duas. Que seus caminhos sejam retos e seu coração os siga.}
+{183}{}{Onde posso encontrar essas coisas?}
+{184}{}{Obrigado.}
+{185}{}{Quase sinto pena de ir. Já consigo quase te entender agora. Tchau.}
+{186}{hak019}{Ah, Escolhido, meu jardim vai bem- como está o seu?}
+{187}{}{Tô bem.}
+{188}{}{Preciso de cura.}
+{189}{}{Cadê mesmo que ficavam essas plantas?}
+{190}{}{Eu não tenho jardim nenhum- do que diabos você tá falando dessa vez?}
+{191}{}{Gostaria que você fizesse um pó de cura pra mim.}
+{192}{}{Ah, deixa pra lá. Preciso ir.}
+{193}{}{Ai?}
+{194}{}{Ooog! Bak!}
+{195}{hak020}{O prazer dessas palavras me enche. Ai, os deuses sussurram pro meu ouvido. Adeus.}
+{196}{}{Tchau.}
+{197}{}{Ainda misturando ervas, hein? Até mais.}
+{198}{hak021}{Todos nós temos jardins. Que suas jornadas sirvam de cuidado. Fique bem. Preciso buscar audiência com os deuses agora.}
+{199}{}{Até mais.}
+{200}{}{Aposto que você leva sua audiência com você aonde for. Fique bem.}
+{201}{hak022}{Olhe para o norte, Escolhido, e o caminho estará aberto.}
+{202}{}{Certo. Obrigado.}
+{203}{hak023}{É uma honra servir ao Escolhido.}
+{204}{hak024}{Assim é a vida. Dois criam um terceiro. Você vai precisar de raiz de xander e flor de broc pro pó de cura.}
+{205}{}{Ah. Obrigado}
+{206}{}{Ah, merda.}
+{207}{hak025}{Que isso nunca seja necessário.}
+{208}{}{Certo. Obrigado.}
+{209}{}{Uh!}
+{210}{hak026}{Você está bem.}
+{211}{}{Obrigado.}
+{212}{}{Nenhuma lição? Nenhum discurso incompreensível? Tem certeza que tá bem?}
+{213}{hak027}{Bem-vindo, Escolhido. Nos abençoe com a palavra de que o GECK será encontrado em breve. Nossa vila sofre, nossa necessidade é grande, nosso tempo é curto.}
+{214}{}{Nuh.}
+{215}{}{E sua capacidade de falar normalmente, inexistente. Ainda tô tentando.}
+{216}{}{Já tô nessa.}
+{217}{}{Sai das minhas costas, velho. Tô fazendo o melhor que posso.}
+{218}{}{Ainda tô procurando, santo homem. Espero ter o GECK em breve.}
+{219}{hak028a}{Que a Terra amoleça os passos que você precisa dar.}
+{220}{hak028b}{Que as Águas suavizem sua jornada.}
+{221}{hak028c}{Que o Vento te guie até seu objetivo.}
+{222}{hak028d}{Que o Fogo torre seu traseiro até você terminar isso.}
+{223}{}{Valeu.}
+{224}{}{Quê?!}
+{225}{}{Uh.}
+{226}{}{Hã?!}
+{227}{hak029}{Bem-vindo de volta, Escolhido. Vejo pelo seu rosto que a salvação do GECK ainda não é nossa. Seja incansável como a formiga antes que nossas reservas acabem. Você é nossa última esperança.}
+{228}{}{Aham.}
+{229}{}{Tô tentando. Queria ver a formiga cobrindo as milhas que eu cubro.}
+{230}{}{Tô fazendo o meu melhor.}
+{231}{}{Vou dobrar meus esforços, santo. Não vou te decepcionar.}
+{232}{}{Sei, sei. Já ouvi tudo isso antes.}
+{233}{hak030}{Escolhido - a vila chora em desespero. As crianças tão fracas de fome. Por favor, não vamos aguentar muito mais.}
+{234}{}{Aham.}
+{235}{}{Tô tentando. Tô tentando! Me dá um tempo!}
+{236}{}{Vou achar o GECK, santo. Tem minha palavra.}
+{237}{}{Vou fazer o possível pra achar o GECK.}
+{238}{hak031}{Escolhido, os grãos da ampulheta do tempo já são poucos. Por favor. Traga o GECK logo e faça o futuro da vila como a areia da praia. Rápido, antes que caia o último grão.}
+{239}{}{Aham.}
+{240}{}{Certo. Vou procurar.}
+{241}{}{A vida é uma praia, né?}
+{242}{}{Eu vou encontrar o GECK, sagrado. Não vou decepcionar nosso povo.}
+{243}{hak032}{Escolhido, os espíritos de nossos ancestrais me guiam a um mundo de sonhos onde posso tocar pensamentos. Nossa vila sofre sem o sagrado GECK. Suas mãos seguram nossas vidas como um pai segura seus filhos.}
+{244}{hak033}{Uma vez mais meu espírito te toca através do vazio, Escolhido. Nossas colheitas falham, nossas reservas são escassas. Volte pra nós com o GECK. Seu fracasso é nossa última luz.}
+{245}{hak034}{Escolhido. A vila enfraquece. Fica mais difícil tocar seus sonhos. Cê precisa se apressar ou todos nós vamos...}
+{246}{hak035}{Escolhido? Escolhido? Cê tá me ouvindo? A vila tá morrendo. Todo nosso futuro morre também. Temos pouco tempo e essência restantes... Se apresse. Se apresse...}
+{247}{hak101}{Escolhido - a sombra da escuridão chegou antes de você.}
+{248}{}{Aiii!}
+{249}{}{O que aconteceu?}
+{250}{}{Cê tá com uma cara ruim. Deixa eu te ajudar.}
+{251}{hak102}{Filho da Natureza, como podíamos pôr um fardo desses nos seus ombros? (suspira) Seu povo foi levado.}
+{252}{}{Uhh?}
+{253}{hak103}{Sim. Se foram. Muitas almas escuras vieram, montadas em pássaros de metal como um bando de chittick bugs famintos, escondendo seu mal em peles brilhantes.}
+{254}{}{Ooo! Brilhoso bonito!}
+{255}{hak104}{Não! Não é brilhoso bonito! Eles raptaram nosso povo e levaram pro sudoeste.}
+{256}{}{Ai.}
+{257}{hak105}{Sim. Grande tristeza e dor. Eu fico entre mundos pra te contar, Escolhido. Salve seu povo.}
+{258}{}{Uh?}
+{259}{hak106}{Escolhido, por favor, deixe minhas palavras te tocarem. Vá pro sudoeste. Sul e oeste. Salve nosso povo. Salve nosso povo.}
+{260}{}{Uh-huh..}
+{261}{hak107}{Agradeça aos ancestrais. Agora minha alma se juntará à canção eterna. Boa viagem, Escolhido.}
+{262}{}{Ir?}
+{263}{hak108}{Vá!...}
+{264}{}{Tchau, tchau.}
+{265}{hak109}{Almas sombrias vieram. Levaram todo mundo.}
+{266}{}{Almas sombrias? Como assim?}
+{267}{hak110}{Veio uma rajada de vento. Nela vinham grandes libélulas que cuspiam fogo. Homens maus rastejaram de dentro das barrigas das bestas e trouxeram a morte aos nossos guerreiros.}
+{268}{}{Nossos guerreiros não conseguiram detê-los?}
+{269}{hak112}{O espírito tava disposto, mas as pontas de lança eram fracas. Os malditos queimaram nossos guerreiros com as luzes do inferno.}
+{270}{}{Eles mataram todo mundo?}
+{271}{hak113}{Todos morreram ou foram levados. Meu espírito voltou à carne só pra revelar a verdade ao Escolhido.}
+{272}{}{O que aconteceu com os que foram levados?}
+{273}{hak114}{As bestas engoliram todos, depois seguiram pelos ventos.}
+{274}{}{Uh, pra que direção os ventos que eles seguiram estavam indo?}
+{275}{hak115}{Você nunca prestou atenção quando eu te ensinei a dança anual dos espíritos do vento? Sul, é claro.}
+{276}{}{Suas descrições eram tão vívidas e poderosas, grande Hakunin, que eu ficava sem sentidos durante suas lições.}
+{277}{}{Ah, aqueles ventos. Claro.}
+{278}{hak116}{Sim, eles viajaram pelo vento rumo ao sul. Eu ouvi as almas sombrias conversando. Elas planejavam descansar suas bestas num lugar chamado Navarro antes de atravessar a grande bacia das lágrimas da nossa mãe-terra.}
+{279}{}{O que devo fazer?}
+{280}{}{Bacia de lágrimas?}
+{281}{hak117}{Pra mim, nada. Escolhido, você deve buscar a dobra dos sombrios e resgatar nosso povo.}
+{282}{}{Vou tentar.}
+{283}{hak118}{Você é o Escolhido. Você deve fazer.}
+{284}{}{Hakunin?}
+{285}{}{Foi a primeira vez que entendi o que você quis dizer.}
+{286}{hak120}{Um oceano de lágrimas, chorado por uma mãe por seus filhos.}
+{287}{}{Ah, o oceano. Mas o que eu devo fazer?}
+{288}{hak121}{Uma névoa estranha roubou suas mentes e os mandou pra terra do Sono. Os malignos andavam entre os sonhadores, mas não sonhavam.}
+{289}{}{E depois?}
+{290}{hak122}{Estações demais e feridas demais, Escolhido. Ao invés disso, você deve ouvir.}
+{291}{}{Tudo bem.}

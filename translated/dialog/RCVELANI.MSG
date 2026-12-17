@@ -1,0 +1,24 @@
+{100}{}{Você vê uma espécie de vendedor de aparência engraxada.}
+{101}{}{Você vê Velani, a mercadora dos Mordino.}
+{102}{}{Você vê um homem elegante, de aparência bem cuidada.}
+{103}{}{Você é patético. Se eu tivesse mais músculo comigo, cê não viveria pra abandonar outra caravana. Agora sai daqui.}
+{104}{}{Você cometeu um grande erro ao roubar da família Mordino. Vai pagar por isso - com juros. Por enquanto, some da minha frente.}
+{105}{}{Um ladrão? Não me admira essa observação, seu ingrato desgraçado. Vou embora. Adeus.}
+{200}{}{Por que não resolvemos isso agora mesmo? Prepare-se pra morrer, seu babaca.}
+{106}{}{Um dia desses, cê vai se arrepender de ter mexido comigo. Adeus.}
+{107}{}{Aquela caravana foi uma vergonha. Ainda bem que o Savinelli não sobreviveu. Não acredito que cê acha que ia ser pago por esse fracasso. Sai daqui.}
+{108}{}{Seu miserável barato! Vai pagar por me trapacear. Adeus.}
+{109}{}{Bom, às vezes a sorte é maior pra uns do que pra outros. Essa foi uma das vezes ruins. Adeus.}
+{110}{}{Vou te pagar pelo serviço mal feito que cê fez. Aqui estão $500. Agora sai daqui.}
+{111}{}{Bom, algo é melhor que nada, eu acho. Adeus.}
+{112}{}{Seu desgraçado sem vergonha! Ninguém poderia ter feito um trabalho melhor. Vai se arrepender de me trapacear. Adeus.}
+{113}{}{Bom, a maior parte da caravana conseguiu chegar, mesmo o Savinelli não tendo conseguido. Aqui estão seus $1500. Não sei quando vamos arrumar outro pra cuidar da caravana, no entanto.}
+{114}{}{Acho que não quero mais passar tanto tempo olhando pra bunda de um brahmin de novo. Adeus.}
+{115}{}{Isso não foi nada mal. Te vejo por aí. Adeus.}
+{116}{}{Boa corrida. Cê pode ficar com a parte do Savinelli já que ele não vai precisar mais dela. $150 pra você. Não sei quando vamos achar outro pra tocar essa maldita caravana, mas se acharmos, cê tem emprego garantido se quiser.}
+{117}{}{Bom achar alguém que aprecia qualidade quando vê. Talvez te veja por aí. Adeus.}
+{118}{}{Sempre bom ganhar uma grana extra. Valeu, e adeus.}
+{119}{}{O Savinelli devia tá mesmo perdendo a cabeça antes de bater as botas. Não sei por que ele deixaria um atrasado como você junto, senão. Sai daqui.}
+{120}{}{Uk?}
+{121}{}{O Savinelli morreu. Merda, eu ainda não acredito. Eu sou o Velani. Vou acertar o que a gente deve.}
+{122}{}{Uh, obrigado.}

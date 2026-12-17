@@ -1,0 +1,8 @@
+{100}{}{Você vê um canibal.}
+{101}{}{Comidaaa!}
+{102}{}{Hora de comer!}
+{103}{}{Hmmm... carne branca.}
+{104}{}{Delícia!}
+{105}{}{Gostoso!}
+{106}{}{Parece macio.}
+{107}{}{::Slurp::}

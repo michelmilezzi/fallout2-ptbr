@@ -1,0 +1,49 @@
+{100}{}{Você vê um homem alto com uma barriga enorme e deformada.}
+{101}{}{Você vê Hakeswill, um trabalhador da Mina Morningstar.}
+{102}{}{Você vê um homem de pele amarelada, uma cicatriz em volta do pescoço e uma barriga enorme.}
+{103}{}{Ora, ora. O que cê pensa que tá fazendo?}
+{104}{}{Hakeswill vai te dar uma lição, vai sim.}
+{105}{}{Que se fodam todos vocês.}
+{106}{}{Mostre o devido respeito pelos seus superiores.}
+{107}{}{Você ama sua mãe?}
+{108}{}{Cai fora, você.}
+{109}{}{Não tem lugar aqui pra gente como você.}
+{110}{}{A gente sabe como lidar com sua espécie por aqui.}
+{111}{}{Tá olhando o quê?}
+{112}{}{Anda, você, antes que eu perca a paciência.}
+{113}{}{Um dia dessis eu te pego de surpresa.}
+{114}{}{Cê não pode me matar. Já tentaram antes.}
+{115}{}{Eu vou sair daqui. Vai ver.}
+{116}{}{Aquela cadela mereceu o que levou.}
+{117}{}{Aquela puta não vai ser nada comparado ao que eu faço com você.}
+{118}{}{Tô guardando um prego de cabeça chata pra você, chefia.}
+{119}{}{Eu sou puta invencível, eu sou. Esse lugar não vai me segurar por muito tempo.}
+{120}{}{Você fez a coisa certa.}
+{121}{}{A mãe do Obidiah adora ele.}
+{122}{}{Agora vou cuidar do Lou.}
+{123}{}{Cê é mais esperto do que parece.}
+{124}{}{Malditas putas; são todas iguais. Cadê minha navalha?}
+{125}{}{Ouvi dizer que alguém quer falar com o velho Hakeswill. Alguém se ofereceu pra levar o Obidiah à justiça. É você?}
+{126}{}{Tô procurando o mineiro que cortou a garota do Lou. Parece que você acabou de confessar pra mim.}
+{127}{}{Vou trazer a justiça até você em pessoa. Justiça calibre 10mm, digamos assim.}
+{128}{}{Pode ser. O que você sabe sobre esse caso?}
+{129}{}{Não, senhor, hã, hã. Eu não faria isso. T-tchau...senhor.}
+{130}{}{Eu cortei a cadela. Ela cometeu um erro, foi isso.}
+{131}{}{Um erro?}
+{132}{}{Não me importa o que ela fez com você. Cê é um cachorro louco, e eu sou justo quem vai te abater.}
+{133}{}{Você que cometeu o erro, seu doente. Vou te levar pra cadeia até cê ser julgado e enforcado.}
+{134}{}{Vai me levar pra cadeia? Vou junto sem fazer escândalo. Não faz sentido criar mais problema. A cadela mereceu mesmo assim. Cê não pode me matar. Sou invencível, mas com certeza pode deixar os outros mineiros putos. Cê tem olhos na nuca, por acaso?}
+{135}{}{Eu sei me cuidar. Agora eu sou o Xerife dessas bandas, e vou te levar.}
+{136}{}{Pensando bem, tenho uma ideia melhor. Por que eu não poupo tempo e problema da boa gente de Redding e simplesmente te mato aqui mesmo?}
+{137}{}{Não tenho certeza se quero deixar os outros mineiros da Morningstar de mal humor. Dessa vez vou te deixar ir com um aviso. Mas, se cê fizer isso de novo...}
+{138}{}{Ah, obrigado, senhor. Sim, senhor. Obidiah vai ter cuidado, senhor. Obrigado.}
+{139}{}{Obrigado, senhora. Sim, senhora, Obidiah vai ter cuidado, senhora. Obrigado.}
+{140}{}{Só toma cuidado, ouviu? Não quero ouvir esse tipo de coisa de novo. Adeus.}
+{141}{}{Ela zoou da minha Mãe. Ninguém zoa da Mãe do Hakeswill. Ela é a única coisa boa nesse mundo podre inteiro.}
+{142}{}{Não me importa por que cê fez isso. Cê vem pra cadeia comigo. Agora mesmo.}
+{143}{}{Sua Mãe devia ter usado um método contraceptivo mais confiável.}
+{144}{}{Ela zoou da sua mãe? Bem, isso não tá certo, não mesmo. Mas cê exagerou na reação.}
+{145}{}{Bem, eu fiz isso mesmo. Mas eu e os garotos aqui do Morningstar achamos que o que ela fez não foi certo, nem um pouco certo. Mas prometo não fazer de novo.}
+{146}{}{Bem, eu devia te levar por ter cortado metade da cara daquela garota - mas contanto que cê não faça disso um hábito... vou te deixar ir, essa vez.}
+{147}{}{Tenho certeza que o júri vai levar isso em consideração. Ainda assim vou te levar.}
+{148}{}{Se os outros mineradores têm as mesmas inclinações brutais que você tem, então eles podem se beneficiar do exemplo doloroso que vou fazer de você.}

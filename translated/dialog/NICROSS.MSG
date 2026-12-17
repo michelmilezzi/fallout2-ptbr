@@ -1,0 +1,4 @@
+{100}{}{Você vê uma cruz. Ela diz 'Lixo.'}
+{101}{}{Uh... é uma cruz.}
+{102}{}{Ei, alguém enterrou uma grana debaixo da cruz.}
+{103}{}{Não tem mais nada aqui.}

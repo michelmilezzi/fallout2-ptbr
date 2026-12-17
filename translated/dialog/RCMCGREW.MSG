@@ -1,0 +1,201 @@
+{100}{}{Você vê um homem baixo, de peito largo, com uma barba cheia e escura. Ele tá cheio de pó de pedra.}
+{101}{}{Você vê Dan McGrew, o Perigoso, dono da Mina Morningstar.}
+{102}{}{Você vê um homem musculoso com uma cicatriz no rosto. Ele parece durão e confiante.}
+{103}{}{Se cê tivesse um cérebro, acho que ele ia morrer de solidão.}
+{104}{}{Que me condenem. Acho que a evolução pode andar pra trás.}
+{105}{}{Cê não tem todos os cachorros na mesma coleira, né?}
+{106}{}{Não tenho tempo pra você. Acho que cê tá faltando uns miolos na cuca.}
+{107}{}{Só faltam uns palhaços pra fazer um circo, não é?}
+{108}{}{Olá. Meu nome é Dan McGrew, o Perigoso. Eu tomo conta da Mina Morningstar aqui. O que posso fazer por você?}
+{109}{}{O que cê precisa de mim?}
+{110}{}{O que vocês minam aqui?}
+{111}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{112}{}{Por que te chamam de *Perigoso* Dan McGrew?}
+{113}{}{O que andou acontecendo aqui na cidade ultimamente?}
+{114}{}{Eu só tava passando. Adeus.}
+{115}{}{A gente mina ouro. E todo mundo quer também. Manda pra Cidade do Vault, New Reno, até pra NCR. Pode-se dizer que Redding tem algo pra todo mundo - é isso que nos mantém independentes.}
+{116}{}{Bom ser tão querido assim. Deixa eu te perguntar outra coisa.}
+{117}{}{Eu pensaria que alguém tentaria controlar Redding.}
+{118}{}{Obrigado pela informação. Adeus.}
+{119}{}{O que te faz pensar que ainda não tentaram? Todo mundo queria ter Redding no bolso. Minha aposta é que alguém vai nos pegar bem rápido. A única coisa que podemos fazer é escolher nosso mestre, se quisermos sobreviver.}
+{120}{}{Como assim?}
+{121}{}{Acho que faz sentido. Bom, boa sorte e até mais.}
+{122}{}{Quero dizer que vamos ficar debaixo do dedo de alguém. Só um idiota pensa diferente. Nossa escolha é escolher o dedo mais leve.}
+{123}{}{O que você já fez, é claro.}
+{124}{}{Boa caça ao dedo, então. Até mais.}
+{125}{}{Pode crer que já fiz. Se a gente não se aliar a uma das famílias de New Reno, pode dar adeus a Redding. Pelo menos a Redding que eu ia querer viver.}
+{126}{}{Como assim?}
+{127}{}{Entendi. Bom, até mais.}
+{128}{}{Se a NCR assumir, Redding vai ficar debaixo do dedo, e com força. Eles não são muito fã de liberdade individual. Vão transformar Redding em só mais uma mancha no mapa da New California Republic. A Redding que eu conheço vai se acabar pra sempre.}
+{129}{}{Hmm, e a Cidade do Vault, então?}
+{130}{}{Interessante. Até mais.}
+{131}{}{Cidade do Vault? (ele ri) Aqueles fanáticos iam transformar Redding num campo de trabalho escravo. Pra eles, quem não é um dos seus preciosos Cidadãos não vale nem um balde de saliva morna. Passar minha vida rastejando pra esses fanáticos não é minha ideia de vida.}
+{132}{}{Em que New Reno é diferente?}
+{133}{}{Valeu por me atualizar sobre o que tá acontecendo aqui. Até mais.}
+{134}{}{New Reno é forte o bastante pra proteger Redding das outras duas. Já que New Reno é dividida entre várias famílias de gangues, ela é dividida o suficiente pra nos dar a melhor chance de autonomia. Em New Reno, eles não se importam como a gente administra as coisas - contanto que recebam o ouro deles.}
+{135}{}{Isso também não parece muito bom.}
+{136}{}{Que saco. Até mais.}
+{137}{}{Esse mundo não é perfeito, camarada. Às vezes cê tem que tirar o melhor de uma situação ruim. Só que acontece que gente ruim pode ser a melhor aposta pra Redding. Nem todo mundo vê as coisas assim, porém.}
+{138}{}{Então o que cê acha que vai acontecer?}
+{139}{}{Opinião é como cu, Dan - todo mundo tem uma e todas fedem. Até mais.}
+{140}{}{Nem todo mundo vê do seu jeito, hein? Nem imagino como é isso. Adeus, Dan.}
+{141}{}{Não sei ao certo, mas as coisas tão esquentando. A cidade que tiver os apoiadores mais fortes aqui em Redding vai ficar com a fatia toda do bolo. Eu tô fazendo o possível pra garantir que seja New Reno a vencedora. Do jeito que eu vejo, essa é a única chance de Redding.}
+{142}{}{Como você pode ajudar New Reno a tomar o controle?}
+{143}{}{Um ganha, outro perde. Tchau, Dan.}
+{144}{}{Melhor coisa a fazer é cuidar pra minha mina prosperar e garantir que meus mineiros saibam quem paga as contas. O fato de eles conseguirem toda a mordomia de New Reno também deixa o lugar bem mais popular.}
+{145}{}{Mordomia?}
+{146}{}{Todo mundo precisa de um pouco de alegria na vida de vez em quando. Adeus, Dan.}
+{147}{}{Bebida, drogas, todo tipo de diversão química. É só pedir que New Reno fornece. É quase a única coisa pela qual alguns dos meus mineiros trabalham. Ia dar merda feia se alguma coisa acontecesse com isso.}
+{148}{}{Como tá o estoque de Jet ultimamente?}
+{149}{}{Imagino. Deixa eu te perguntar outra coisa.}
+{150}{}{Valeu pela informação. A gente se vê por aí, Dan. Adeus.}
+{151}{}{Agora mesmo a gente mal recebe Jet suficiente na cidade pra deixar todo mundo satisfeito. Espero muito que essas próximas caravanas cheguem sem problema.}
+{152}{}{Interessante. Deixa eu te perguntar outra coisa, Dan.}
+{153}{}{Melhor eu ir andando, Dan. Adeus.}
+{154}{}{Ultimamente tá todo mundo se afogando em Jet. Parece que a maioria dos caras não consegue ter o suficiente disso. Deixa os trabalhadores felizes, então não posso reclamar. Tão na fila, dois em fila na frente da loja do Doc Johnson. Mas se tivesse muito mais, eu começaria a me preocupar.}
+{155}{}{Quem é o Doc Johnson?}
+{156}{}{Interessante. Deixa eu te perguntar outra coisa, Dan.}
+{157}{}{Melhor eu ir vazando, Dan. Adeus.}
+{158}{}{Merda, tem Jet demais nessa cidade. A gente tá se afogando nessa porra. Ninguém quer trabalhar, só querem ficar doidos. Não consigo bater minhas cotas de minério com metade dos meus mineiros chapados de Jet. Maldito seja esse Doc Johnson.}
+{159}{}{Quem é o Doc Johnson?}
+{160}{}{Parece um problema. Deixa eu te perguntar outra coisa, Dan.}
+{161}{}{Melhor eu seguir viagem, Dan. Tchau.}
+{162}{}{A maioria dos mineiros que eram Jet Jockeys de verdade se estraçalhou. Aquela última remessa que o Doc Johnson vendeu deve ter sido bem ruim, de algum jeito.}
+{163}{}{Quem é o Doc Johnson?}
+{164}{}{Interessante. Deixa eu te perguntar outra coisa, Dan.}
+{165}{}{Melhor eu ir andando, Dan. Tchau.}
+{166}{}{Não sei o que aconteceu, mas a maioria dos Jet Jocks ficou muito doente com aquela última remessa - e agora nem chegam perto de Jet sem passar mal. O Doc Johnson tá investigando, ouvi dizer.}
+{167}{}{Quem é o Doc Johnson?}
+{168}{}{Interessante. Deixa eu te perguntar outra coisa, Dan.}
+{169}{}{Melhor eu ir trilhando, Dan. Tchau.}
+{170}{}{Porque eu não sou nada menos que o mais grandão, mais durão, rastejador de minas, cascudo comedor de cobra dessas bandas. *Perigoso* Dan McGrew; esse sou eu, com certeza.}
+{171}{}{Entendi; deixa eu te perguntar outra coisa, Perigoso Dan.}
+{172}{}{Cê não parece tão durão assim pra mim.}
+{173}{}{Parece que cê é um cara e tanto. Bem, não quero tomar mais do seu tempo valioso, Sr. Perigoso. Tchau.}
+{174}{}{Essas são palavras de briga por essas bandas. Cê tá pronto pra sustentar isso?}
+{175}{}{Sim, eu tô. Cê já abriu essa boca grande vezes demais. Saca...peregrino.}
+{176}{}{Eu podia, se achasse que cê ia me dar satisfação suficiente pra pagar a munição que ia gastar pra te matar.}
+{177}{}{Eu podia, se eu quisesse. Mas tô ocupado demais pra perder tempo com cê agora.}
+{178}{}{Pois é, foi o que eu pensei. (pausa) Cê é um covarde.}
+{179}{}{Vou te mostrar covarde...quando eu arrancar seu baço. Tô te desafiando.}
+{180}{}{Um dia a gente ainda vai ver isso. Adeus, por agora.}
+{181}{}{Um Garden of Eden Creation Kit? Nunca ouvi falar de nada assim. Eu prefiro encontrar meu éden nos braços doces da Lou.}
+{182}{}{Lou não é nome de cara?}
+{183}{}{Entendi. Deixa eu te perguntar outra coisa, então.}
+{184}{}{A busca continua. Adeus.}
+{185}{}{É, quando não é abreviação de Louisa, como o da minha Lou. Ela toca o Malamute Saloon aqui na cidade. Ei, o que cê tá insinuando, afinal?}
+{186}{}{Uh... nada, Dan. Nada. Deixa eu te perguntar outra coisa.}
+{187}{}{Nada. Só tava pensando numa coisa, só isso. Adeus, docinho.}
+{188}{}{Foi engano meu. Bem, é melhor eu ir andando. Adeus.}
+{189}{}{Bom, uma coisa é certa: eu bem que precisava de um Control Chip novo pra minha Excavadora.}
+{190}{}{Um novo Chip da Excavadora? Que que é isso?}
+{191}{}{Deixa eu te perguntar outra coisa, Dan.}
+{192}{}{Entendi. Bem, eu te aviso se eu achar um. Adeus.}
+{193}{}{Engraçado você perguntar isso. Tem um monte de coisa acontecendo aqui na cidade ultimamente.}
+{194}{}{Como eu disse, se alguém sabe o que anda acontecendo aqui na cidade, é você.}
+{195}{}{Cê tá falando do Chip da Excavadora, da máquina de mineração?}
+{196}{}{Cê tá falando daquela história toda da prostituta picada em pedaços?}
+{197}{}{Cê tá falando da briga de bar que eu resolvi?}
+{198}{}{Eu sou naturalmente ativo, eu acho. Deixa eu te perguntar outra coisa.}
+{199}{}{Não sei bem o que cê quer dizer, mas não tenho tempo pra descobrir agora. Adeus.}
+{200}{}{É, falo da Excavator Chip que cê vendeu pra Marge LeBarge lá na Mina Kokoweef. Isso foi um erro e tanto... não só pra mim, mas pra Redding também.}
+{201}{}{O que cê quer dizer com isso?}
+{202}{}{É assim que a coisa é, camarada. Deixa eu te perguntar sobre outra coisa que tá acontecendo na cidade.}
+{203}{}{Merda acontece. A gente se vê, talvez.}
+{204}{}{Não acredito que cê deixou aquele bastardo do Hakeswill livre. Meus mineiros parecem contentes com isso, mas eu não sei se eu tô.}
+{205}{}{Foi uma decisão difícil, e eu fiz o melhor que pude. Deixa eu te perguntar sobre outra coisa que tá acontecendo na cidade.}
+{206}{}{É, eu não tinha certeza se ele era culpado. Mas deixa eu te perguntar sobre outra coisa.}
+{207}{}{Não me importa o que cê pensa. Adeus.}
+{208}{}{Cê fez a coisa certa em colocar aquele bastardo do Hakeswill na cadeia. Ele intimidava e oprimia meus mineiros, mas eles ainda não queriam vê-lo morto sem julgamento. Vai ser melhor vê-lo enforcado direitinho, tudo legal.}
+{209}{}{Foi uma decisão difícil, e eu fiz o melhor que pude. Deixa eu te perguntar sobre outra coisa que tá acontecendo na cidade.}
+{210}{}{A justiça deve ser feita. Deixa eu te perguntar sobre outra coisa.}
+{211}{}{As coisas nem sempre acontecem do jeito que a gente quer. Adeus.}
+{212}{}{Graças a cê ter matado aquele idiota do Hakeswill, meus mineiros tão prontos pra sair no ódio.}
+{213}{}{Foi uma decisão difícil, e eu fiz o melhor que pude. Deixa eu te perguntar sobre outra coisa que tá acontecendo na cidade.}
+{214}{}{Aquele bastardo precisava mesmo de uma boa morte. Vamos falar de outra coisa.}
+{215}{}{Fico feliz que eu tava lá pra fazer o que precisava ser feito com aquele verme. Adeus.}
+{216}{}{Cê sabe o que tá acontecendo com essa Excavator Chip. Eu quero ela, e aposto que cê é inteligente o bastante pra saber que a Marge LeBarge também quer. Mas seria melhor pra todo mundo se cê vender ela pra mim.}
+{217}{}{Quanto ela vale pra cê?}
+{218}{}{Por que é melhor eu vender pra cê do que pra ela?}
+{219}{}{Vou pensar sobre isso. Deixa eu te perguntar sobre outra coisa que tá acontecendo na cidade.}
+{220}{}{Vamos ver isso. Adeus.}
+{221}{}{Só queria te agradecer por vender o chip pra parte certa.}
+{222}{}{Não é problema. Deixa eu te perguntar sobre outras coisas rolando na cidade.}
+{223}{}{Entendido. Aqueles mil pratas fizeram a maior parte do convencimento por você. Deixa eu te perguntar uma coisa.}
+{224}{}{Sem problema. Até mais.}
+{225}{}{Valeu por acabar com aquela briga de bar sem precisar trancafiar ninguém. Os mineiros precisam soltar o gás de vez em quando, mas não fazem por mal.}
+{226}{}{Eu entendo isso. Deixa eu te perguntar sobre outra coisa rolando aqui na cidade.}
+{227}{}{Alguém precisava acabar com aquilo, só isso. Deixa eu te perguntar sobre outra coisa.}
+{228}{}{Não é problema. Adeus.}
+{229}{}{Eu bem que queria que cê não tivesse enjaulado meus mineiros desse jeito. Eles só tavam soltando o gás.}
+{230}{}{Eles começaram a briga; eu tive que acabar com ela. Deixa eu te perguntar sobre outra coisa rolando aqui na cidade.}
+{231}{}{Eles precisavam de um tempo pra esfriar a cabeça. Cê pode pegá-los daqui uns dias. Deixa eu te perguntar sobre outra coisa.}
+{232}{}{Acho que eu também preciso soltar o gás. Adeus.}
+{233}{}{Valeu por prender aqueles capangas de Kokoweef por arrumar briga com meus rapazes. Esses Kokoweefers precisam ficar presos de vez.}
+{234}{}{Não sei não. Eles só tavam soltando o gás. Deixa eu te perguntar sobre outra coisa rolando aqui na cidade.}
+{235}{}{Acho isso um pouco extremo demais. Só deixa eles esfriarem a cabeça por uns dias. Deixa eu te perguntar sobre outra coisa.}
+{236}{}{Só fica de olho nos seus próprios mineiros também de agora em diante. Adeus.}
+{237}{}{Cê precisava trancafiar cada mineiro maldito da cidade? Quem diabos vai trabalhar na minha mina agora?}
+{238}{}{Cê devia ter pensado nisso antes de deixar eles saírem do controle. Deixa eu te perguntar sobre outra coisa rolando aqui na cidade.}
+{239}{}{Dessa vez eles foram longe demais. Talvez seja melhor todo mundo ter um tempo pra pensar nas coisas. Deixa eu te perguntar sobre outra coisa.}
+{240}{}{Boa pergunta. Talvez eu deva pensar em entrar no ramo de mineração por conta própria. Adeus.}
+{241}{}{Cê deixou essa estrelinha de lata subir à cabeça. Não tinha motivo pra matar ninguém por causa de uma briga de bar.}
+{242}{}{As coisas meio que fugiram do controle. Deixa eu te perguntar sobre outra coisa que tá rolando aqui na cidade.}
+{243}{}{Merda acontece. Agora deixa eu te perguntar sobre outra coisa.}
+{244}{}{Eles deviam saber que não era pra começar briga comigo sendo Xerife. Adeus.}
+{245}{}{Vender o chip pra Marge só melhora a imagem de quem apoia ela. A NCR apoia a Marge, e se eles tomarem conta daqui de Redding, a gente se ferra. É bem melhor apoiar eu e meus parceiros de New Reno.}
+{246}{}{Se ferrar? Como assim?}
+{247}{}{Não tenho tempo pra dar aula de política. Adeus.}
+{248}{}{Todo mundo quer o que Redding tem. Só que uns vão ser mais educados na hora de tirar isso da gente. Deixa eu te explicar a situação.}
+{249}{}{Pode falar.}
+{250}{}{Já ouvi explicação suficiente. Adeus.}
+{251}{}{Eu pago $1.000 por esse Chip da Escavadeira.}
+{252}{}{Isso me parece bom. Onde eu acho ele?}
+{253}{}{Me parece bom. Aqui tá seu chip.}
+{254}{}{Acho que vou ficar com ele por enquanto. Adeus.}
+{255}{}{Se eu achar um, te aviso. Adeus.}
+{256}{}{Tá na Grande Mina Wanamingo, logo a oeste da cidade. Lá dentro da mina tem uma máquina de mineração enorme. É quase impossível não ver. O chip tá dentro dessa máquina. Só precisa arrancar ele e trazer pra mim.}
+{257}{}{Deixa eu te perguntar sobre outras coisas rolando na cidade.}
+{258}{}{Se cê precisa tanto assim, por que não foi buscar você mesmo?}
+{259}{}{Beleza. Adeus por enquanto.}
+{260}{}{Tenho uma Escavadeira pré-guerra pronta pra rodar, mas tem um problema. Sem cérebro.}
+{261}{}{Eu ia dizer que ela faz companhia a muita gente nessa cidade, mas em vez disso vou dizer: como assim?}
+{262}{}{Não sou exatamente exigente, mas não curti nada essa história de procurar *mais cérebros*. Até mais.}
+{263}{}{O chip de controle dela queimou, e não é como se eu pudesse encomendar um novo. Mas sei onde tem um. Pago $1.000 por ele também.}
+{264}{}{Onde é que tá?}
+{265}{}{Se cê precisa tanto assim, por que não foi buscar você mesmo?}
+{266}{}{Já tô cheio de missões até o pescoço. Foi mal, amigo. Até mais.}
+{267}{}{Motivos não faltam, a maioria com fome e maldade. A mina dos Wanamingo tá lotada de Wanamingos famintos.}
+{268}{}{Que diabos é um Wanna-mingo?}
+{269}{}{Ah, entendi. Bom, isso explica tudo então. Vou pensar no assunto. Até mais.}
+{270}{}{É a criatura mais ranzinza, nojenta e violenta que eu já vi na vida. Tem uns dentes de quatro polegadas. Ah, quer dizer, quatorze polegadas. Mas acho que cê dá conta.}
+{271}{}{Ah, tá bom. Vou pensar no assunto. Até mais.}
+{272}{}{Isso parece assustador. Acho que esse trampo não é pra mim. Minhas pernas já tão tremendo.}
+{273}{}{Faz isso mesmo. $1.000 não é trocado, amigo.}
+{274}{}{Deixa eu te perguntar sobre outras coisas rolando na cidade.}
+{275}{}{Vou pensar no assunto. Sempre dá pra usar uma grana extra.}
+{276}{}{Acho que me enganei quando pensei que cê tinha o que era preciso. Cai fora daqui; tá me fazendo perder tempo.}
+{277}{}{Sim, sim, senhor. Já tô indo, senhor.}
+{278}{}{Todo mundo erra, cara. Até mais.}
+{279}{}{Cacete... se eu fosse você, comprava a escritura do lugar, limpava tudo e vendia de volta pro Prefeito Ascorti. Ele é o dono da escritura agora.}
+{280}{}{Se cuida. Eu realmente preciso desse chip.}
+{281}{}{Deixa eu te perguntar sobre outras coisas rolando na cidade.}
+{282}{}{Valeu pela dica. Até mais.}
+{283}{}{"Sem Dor" Doc Johnson é o curandeiro da cidade. Ah, acho que ele sabe uma coisa ou outra de medicina, mas não creio que saiba muito. Ele fica no lado oeste do Centro. De qualquer forma, geralmente é ele quem vende todo remédio e química que chega aqui na cidade.}
+{284}{}{Ele vende tudo isso?}
+{285}{}{Te vejo depois, Dan. Até mais.}
+{286}{}{É, bom, quando o Jet chega, geralmente vem em quantidade, e aí ele enche as ampolas. O povo confia nele pra fazer isso. Faz um showzinho dizendo que é tudo bem limpinho. Remédio simples pra mente simples, eu digo.}
+{287}{}{Ahh. Deixa eu te perguntar outra coisa, então.}
+{288}{}{Valeu pela informação, Dan. Até mais.}
+{289}{}{Moço, cê só vai tirar duas coisas de mim. Nada e mais nada, e o "Jack" já saiu da cidade. Agora sai da minha frente.}
+{290}{}{Mocinha, cê só vai tirar duas coisas de mim. Nada e mais nada, e o "Jack" já saiu da cidade. Agora sai da minha frente.}
+{291}{}{Ah, qual é. Desculpa. Só me diz o que eu preciso saber.}
+{292}{}{Quer um pouco de mim? Vem buscar.}
+{293}{}{Já tô indo, e de boa vontade. Até mais.}
+{294}{}{Cê devia ter pensado nisso antes de deixar as coisas saírem do controle. Vai se foder, e sai do meu escritório.}
+{295}{}{Cê fala grosso, hein.}
+{296}{}{Já tô indo. Não precisa se estressar. Até mais.}
+{297}{}{Ninguém fala isso pro Dan McGrew e sai andando por aí.}
+{298}{}{Duvido.}
+{299}{}{É, aposto que sim... "Dan Perigoso".}
+{300}{}{Desculpa, Dan, não quis dizer nada com isso. Era s-só brincadeira. É, isso mesmo. Tchau.}

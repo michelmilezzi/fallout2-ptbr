@@ -1,0 +1,21 @@
+#############################################################
+#  Message File: ktgoo.msg                                  #
+#                                                           #
+#  Log:                                                     #
+#                                                           #
+#  Created: March 1, 1998                                   #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{Você vê Gosma Tóxica.}
+{101}{}{Você vê Gosma Tóxica.}
+{110}{}{Ai - essa gosma queima.}
+{120}{}{Essas botas de borracha velhas seguram bem essa gosma de aparência nojenta.}
+{130}{}{Suas botas acabaram de derreter.}
+{140}{}{Seus pés começam a queimar e a coçar.}
+{150}{}{Seus pés queimam e coçam por um tempo, mas depois melhoram.}

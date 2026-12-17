@@ -1,0 +1,9 @@
+{100}{}{Você vê um fabricante clandestino de bebidas.}
+{101}{}{Só vendemos a bebida da mais alta qualidade. Interessado?}
+{102}{}{Sim, vamo vê o que cê tem.}
+{103}{}{Não.}
+{104}{}{Ugh.}
+{105}{}{Então cai fora! Tamo ocupado.}
+{106}{}{Eu garanto que a mistura do álcool fica na medida certa.}
+{107}{}{Baka. BAka BAKA!}
+{108}{}{Valeu pelo negócio.}

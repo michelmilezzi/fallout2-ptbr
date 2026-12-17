@@ -1,0 +1,103 @@
+#0. Look
+{100}{}{Você vê um cliente.}
+{101}{}{Você vê um morador da cidade.}
+{150}{}{Ele parece estar indo pra algum lugar.}
+{151}{}{Ela parece estar indo pra algum lugar.}
+{152}{}{Ele tá ocupado bebendo e falando com outros clientes.}
+{153}{}{Ela parece estar ocupada conversando.}
+{154}{}{Ele tá olhando as prateleiras do Tubby.}
+{155}{}{Ela parece estar olhando a loja do Tubby.}
+{156}{}{Você não vê nada de estranho nele.}
+{157}{}{Você não vê nada de estranho nela.}
+{200}{}{Sai daqui!}
+{201}{}{Me deixa em paz!}
+{202}{}{Não me toca!}
+{203}{}{Para com isso!}
+{204}{}{O que cê tá fazendo?}
+{300}{}{Desculpa, não posso falar agora.}
+{301}{}{Pra onde eu ia mesmo?}
+{302}{}{Olá.}
+{303}{}{Com licença.}
+{304}{}{Oi.}
+{305}{}{O lugar da Becky é o melhor, e não é só pelos preços.}
+{306}{}{Cê tá aqui pelas bebidas ou pelas mesas?}
+{307}{}{Só falta uns trovadores agora.}
+{308}{}{Olá.}
+{309}{}{Cê é apostador?}
+{310}{}{Como tá o mundo lá fora?}
+{311}{}{O Frankie é um verme. Ele é mau com a Becky sem motivo nenhum.}
+{312}{}{Cê é amigo da Becky?}
+{313}{}{Pega uma bebida, amigo!}
+{314}{}{Bebe à vontade! As bebidas são baratas!}
+{315}{}{De jeito nenhum essas bebidas tão batizadas.}
+{316}{}{Essa Dyer realmente entende do assunto.}
+{317}{}{Não há nada como boas bebidas e boa companhia.}
+{318}{}{O único problema com as bebidas da Becky é que a gente acaba bebendo demais!}
+{319}{}{A Becky… quer dizer, a Rebecca, é um doce de pessoa.}
+{320}{}{Se alguém ousar tocar nela, vai se arrepender.}
+{321}{}{Isso aqui é coisa boa.}
+{340}{}{A gente devia te matar pelo que cê fez.}
+{341}{}{Não sei o que ela fez pra você, mas ela não merecia morrer.}
+{342}{}{Talvez a gente devesse ir pra New Reno, já que o bar da Becky tá fechado.}
+{343}{}{Sinto falta do sorriso da Becky.}
+{344}{}{Acabou a bebida barata.}
+{345}{}{O Den não é mais o mesmo sem o bar da Becky.}
+{360}{}{O lugar do Frankie é mesmo um buraco… na parede, literalmente.}
+{361}{}{Eu gosto mais do Buraco do que do bar da Becky.}
+{362}{}{A gente chama esse lugar de Buraco.}
+{363}{}{Senta aí. Ah, espera. Talvez não.}
+{364}{}{O Frankie's tem agito. O da Becky só suga grana.}
+{365}{}{O Frankie não gosta nada da Becky.}
+{366}{}{O Frankie diz que as bebidas da Becky são aguadas.}
+{367}{}{E aí, tudo certo?}
+{368}{}{O Frankie sabe fazer festa.}
+{369}{}{As mesas da Becky são fraudadas! Bom, é o que o Frankie diz.}
+{370}{}{Até o fundo!}
+{390}{}{Droga, eu avisei o Frankie sobre como ele tratava as pessoas.}
+{391}{}{O Frankie devia ter controlado o gênio.}
+{392}{}{E agora, aonde a gente vai pra curtir?}
+{393}{}{Que pena que o Frankie se foi. Ele sabia fazer festa.}
+{394}{}{Cê tem um gênio e tanto. O que o Frankie fez com você?}
+{395}{}{O Frankie xingou sua mãe ou algo assim?}
+{410}{}{Só tô olhando.}
+{411}{}{Não sei bem o que tô procurando.}
+{412}{}{O Gorducho gasta um Jet pra caramba.}
+{413}{}{Viu algo interessante?}
+{414}{}{Não tem muita coisa aqui.}
+{415}{}{O Gorducho precisa achar fornecedores melhores.}
+{416}{}{Precisa de químicos? O Gorducho geralmente tá bem abastecido.}
+{430}{}{Por que cê matou o Gorducho?}
+{431}{}{Não foi grande perda, mas o Gorducho era a única loja de verdade na cidade.}
+{432}{}{O que o Gorducho fez pra te deixar puto?}
+{433}{}{O Gorducho te vendeu porcaria, não foi?}
+{434}{}{Dizem por aí que cê matou o Gorducho por causa de um negócio mal feito ou coisa assim.}
+{435}{}{Não me surpreende. Muita gente andou de marimbondo com o Gorducho ultimamente.}
+{440}{}{Nada que me interesse hoje…}
+{441}{}{Ah, oi. Só tava conversando com meu bom amigo Flick.}
+{442}{}{O que cê tá fazendo aqui?}
+{443}{}{Cê também é amigo do Flick?}
+{444}{}{Eu não fiz nada.}
+{445}{}{Tá olhando o quê?}
+{446}{}{Só finge que não tá me vendo.}
+{447}{}{Não repare em mim.}
+{460}{}{Droga. Você matou o Flick.}
+{461}{}{O Flick te enrolou?}
+{462}{}{O Flick andou se metendo em trampo perigoso.}
+{463}{}{Que sacanagem essa do Flick.}
+{464}{}{Fico pensando o que essas crianças vão fazer agora que o Flick morreu.}
+{465}{}{Surpreso que o Flick durou tanto tempo.}
+{480}{}{Chamamos isso de casa.}
+{481}{}{A maioria de nós cresceu com a comida da Mom.}
+{482}{}{Eu conheço a Mom desde criança.}
+{483}{}{A Mom cuida de todo mundo na Den.}
+{484}{}{A Mom faz sanduíche de qualquer coisa.}
+{485}{}{Espero que cê conheça a Mom tão bem quanto a gente.}
+{486}{}{Ótima companhia, ótima comida. O que mais cê podia pedir?}
+{487}{}{Saúde!}
+{488}{}{Olá.}
+{500}{}{Como cê pôde machucar a pobre e velha Mom?}
+{501}{}{Eu conheço, quer dizer, conheci a Mom a vida inteira.}
+{502}{}{O que ela fez pra você?}
+{503}{}{Assassino! Pobre Mom…}
+{504}{}{Por que cê teve que fazer isso?}
+{505}{}{Seu monstro sem coração!}

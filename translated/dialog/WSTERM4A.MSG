@@ -1,0 +1,12 @@
+{100}{}{Um terminal de computador.}
+{101}{}{Parece ser um terminal de segurança.}
+{102}{}{Você não consegue ler o que tá no monitor.}
+{103}{}{Acesso Negado - Sistemas de Segurança Skynet}
+{104}{}{}
+{105}{}{Saída}
+{106}{}{Erro! Nenhum arquivo de programa presente. Reinicie o sistema}
+{107}{}{}
+{108}{}{}
+{109}{}{Saída}
+{200}{}{não consegue ler o que tá no monitor.}
+{300}{}{O computador parece ter algum tipo de mecanismo de defesa.}

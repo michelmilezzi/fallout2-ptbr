@@ -1,0 +1,12 @@
+{100}{}{Uma grande peça de maquinário.}
+{101}{}{O purificador de ar está fazendo ruídos de batidas e rangidos. Parece estar quebrado. Talvez precise de uma peça...}
+{102}{}{O purificador de ar zumbe baixinho. Parece estar funcionando normalmente.}
+{110}{}{Essa peça não tem como arrumar isso.}
+{120}{}{Você conseguiu arrumar o purificador de ar.}
+{125}{}{Você destruiu o purificador de ar.}
+{129}{}{Os conspiradores não podem mais enviar o sinal de destruição pro interruptor explosivo. Já que não serve pra nada, você joga fora.}
+{130}{}{Já tá arrumado.}
+{131}{}{Clonc}
+{132}{}{Ranc}
+{133}{}{Clanc}
+{134}{}{Zzzzzzzzzz}

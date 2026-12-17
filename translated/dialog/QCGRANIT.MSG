@@ -1,0 +1,64 @@
+{100}{}{Você vê um soldado usando Power Armor da Enclave.}
+{101}{}{Você vê o Sargento Granite.}
+{102}{}{Você vê um soldado com dragonas de sargento no ombro.}
+{103}{}{Vamo pegar esse lunático.}
+{104}{}{É, deixa eu pegar ele!}
+{105}{}{Prepara as armas. Vamo lá!}
+{106}{}{Pronto pra guerra.}
+{107}{}{Vamo derrubar esse aberração!}
+{108}{}{Fritem ele.}
+{109}{}{Tô pronto pra ir.}
+{110}{}{Vamo com tudo!}
+{111}{}{Eu vou acender esse aberração!}
+{112}{}{Eu não gosto de matar idiota.}
+{113}{}{Pode ir.}
+{114}{}{Eu não vi nada.}
+{115}{}{Esses não são os androides que a gente procura.}
+{116}{}{Circulando, circulando.}
+{117}{}{Tô cansado dessa matança.}
+{118}{}{Vai, sai daqui!}
+{119}{}{Fica tranquilo, rapaziada.}
+{120}{}{Se cuida por aí, mutante.}
+{121}{}{Boa sorte, mutante. Vai precisar.}
+{122}{}{Alto! O que cê tá fazendo aqui?}
+{123}{}{Tô tentando voltar pro meu povo.}
+{124}{}{Não é da sua conta.}
+{125}{}{Não tenho tempo pras suas perguntas.}
+{126}{}{Quem diabos é você?}
+{127}{}{Bem, cê sabe que aquele aberração, o Agente Horrigan, acabou de passar por aqui correndo. Ele tá esperando alguém tentar fugir.}
+{128}{}{Quem é esse?}
+{129}{}{Acho que cê tá errado nessa. Digamos que eu tô fazendo isso ser da minha conta. Agora, o que diabos cê tá fazendo aqui?}
+{130}{}{Tô tentando voltar pro barco pra poder escapar com minha tribo.}
+{131}{}{Bom, é melhor cê arrumar um tempinho.}
+{132}{}{Por quê? Como assim?}
+{133}{}{Eu não arrumo tempo. Eu arrumo cadáveres, e você é o próximo.}
+{134}{}{Faça do seu jeito então, mas depois não diga que a gente não avisou.}
+{135}{}{Me avisar? Sobre o quê?}
+{136}{}{Pois é, tô avisado sim. Hora de morrer, escória do Enclave.}
+{137}{}{Ele é uma aberração geneticamente modificada, isso sim. Antigamente era guarda-costas do presidente. Agente do Serviço Secreto Frank Horrigan. Agora ele é mais máquina do que gente.}
+{138}{}{Parece má notícia.}
+{139}{}{Já matei coisa pior que isso. Em poucos minutos ele vai ser só mais uma mancha no chão.}
+{140}{}{Nossa, tô tremendo de medo. Cala a boca.}
+{141}{}{Ah, isso ele é, e pior ainda. Ele vai fazer picadinho de você. É durão, rápido e simplesmente cruel. Já vi o que ele gosta de fazer com mutantes e não é bonito de ver.}
+{142}{}{Eu não sou mutante e... uh, o que ele fez?}
+{143}{}{Não gosto de falar disso. Me dá pesadelos. Digamos só que aquelas paredes não tão cobertas de *ferrugem* exatamente.}
+{144}{}{Parece que vou ter dificuldade pra passar por ele.}
+{145}{}{Essa foi a maior baixaria do ano. Tenho pena de você, cara, sério.}
+{146}{}{Pena de mim? Você devia é ter pena de si mesmo. O computador de controle da sua usina fritou e agora vocês tão caminhando pra um colapso. Todos vocês são homens mortos, a menos que…}
+{147}{}{Não preciso da sua pena. Só preciso que você morra.}
+{148}{}{Tenho coisas pra fazer. Vocês tão todos mortos de qualquer jeito. Tenta aproveitar seus últimos minutos nessa terra. Fuma um se tiver. Adeus.}
+{149}{}{A menos que o quê?!?}
+{150}{}{A menos que você me ajude a passar pelo Horrigan pra chegar na minha nave.}
+{151}{}{Deixa pra lá. Não tenho tempo pra discutir isso. Adeus.}
+{152}{}{Ah, claro. Me conta outra. Se o reator tá dançando, como que as luzes ainda tão acesas, hein, espertinho? Rá, rá, me conta outra.}
+{153}{}{Isso é só a iluminação de *emergência*. Ei, eu vi onde o computador *estava*. Não tá quebrado, ele *sumiu*. Tô te falando, vocês vão todos pro brejo, a menos que….}
+{154}{}{Não tenho mais tempo pra discutir isso. Espero que vocês sejam bons nadadores. Adeus.}
+{155}{}{Adora inventar uma história bonitinha. Você me faz rir. Sabe, acho que você até pode durar mais de um minuto com o Horrigan. Seria um novo recorde. Boa sorte, mutante.}
+{156}{}{Nossa, que generoso. É melhor eu esquentar primeiro. Em cima de você e do seu esquadrão.}
+{157}{}{É bom torcer pra essa armadura flutuar. Adeus.}
+{158}{}{Tá bom, tá bom. Não posso falar por todo mundo, mas eu e meu esquadrão vamos fazer o possível pra ajudar você a acabar com esse aberração do Horrigan de vez. Não quero morrer afogado feito rato.}
+{159}{}{Boa ideia. Vamos pegá-lo. Precisamos sair daqui.}
+{160}{}{Sargento Granite, da Companhia EC.}
+{161}{}{Companhia EC?}
+{162}{}{Companhia de Controle da Enclave. Nós somos responsáveis pela defesa do perímetro, *geralmente* isso.}
+{163}{}{Ah, entendi. Como assim *geralmente*?}

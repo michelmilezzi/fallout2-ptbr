@@ -1,0 +1,5 @@
+# 1.  SEARCH 1 (WTG)
+{200}{}{Sabendo que esse é o quarto do Richard, você revista a cômoda dele com cuidado.}
+{201}{}{Ei. Achei um pote vazio de jet embaixo da cômoda.}
+{202}{}{Nada mais aqui.}
+{250}{}{Você achou uma... pista. Atrás da cômoda. Na mansão dos Wright.}

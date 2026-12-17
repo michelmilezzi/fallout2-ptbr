@@ -1,0 +1,16 @@
+{100}{}{Falha no bio-armazenamento!}
+{101}{}{Brecha de contenção no Nível 4.}
+{102}{}{Nível 4 contaminado.}
+{103}{}{Selos de perigo biológico do Nível 3 comprometidos.}
+{104}{}{Brecha de contenção no Nível 3.}
+{105}{}{Nível 3 contaminado.}
+{106}{}{Selos de perigo biológico do Nível 2 comprometidos.}
+{107}{}{Brecha de contenção no Nível 2.}
+{108}{}{Nível 2 contaminado.}
+{109}{}{Selos de perigo biológico do Nível 1 comprometidos.}
+{110}{}{Brecha de contenção no Nível 1.}
+{111}{}{Nível 2 contaminado.}
+{112}{}{minutos e}
+{113}{}{segundos pra evacuar.}
+{114}{}{minuto e}
+{115}{}{segundo pra evacuar.}

@@ -1,0 +1,23 @@
+#############################################################
+#  Message File: obj_dude.msg                               #
+#                                                           #
+#  Log:                                                     #
+#                                                           #
+#  Created: April 14, 1998                                  #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{}
+{101}{}{}
+{110}{}{Seus pés estão com uma comichão daquelas.}
+{120}{}{Tá surgindo um calo daqueles em cada pé.}
+{130}{}{Seus sapatos tão apertando muito; esses calos tão inflamando de vez.}
+{140}{}{Aquele calo nojento em cada pé parece ter virado um dedo extra. Mas pelo menos aquela comichão ardida e persistente já passou.}
+{141}{}{Meu Deus, é a Bess!}
+{150}{}{Você ganhou}
+{151}{}{de XP por conseguir o GECK.}

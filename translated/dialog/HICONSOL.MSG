@@ -1,0 +1,11 @@
+{100}{}{Você vê um console de computador da estação de energia.}
+{101}{}{Esse console deve ser usado pra desviar e regular a energia em Broken Hills.}
+{102}{}{Você provavelmente não devia tocar nesse equipamento sem um bom motivo.}
+{103}{}{Cutucar os controles sem saber nada de ciência não vai dar ao Eric a energia extra dele.}
+{104}{}{Você já direcionou mais energia pra casa do Eric.}
+{105}{}{Você provavelmente não devia tocar nesse equipamento sem um bom motivo.}
+{106}{}{Você tenta aumentar o fluxo de energia pra casa do Eric, mas não tem sucesso.}
+{107}{}{Na sua tentativa desastrada de descobrir como regular o fluxo de energia, você leva um choque elétrico daqueles.}
+{108}{}{Você consegue descobrir como direcionar mais energia pra casa do Eric.}
+{109}{}{Você consegue direcionar mais energia pra casa do Eric. Além disso, você otimiza toda a rede elétrica de Broken Hills.}
+{110}{}{Você já direcionou mais energia pra casa do Eric.}

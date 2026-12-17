@@ -1,0 +1,53 @@
+{100}{}{Você vê uma pessoa com um traje de Vault.}
+{101}{}{Você vê um cidadão da Enclave.}
+{102}{}{Você vê um cidadão pálido, mas com aparência saudável.}
+{103}{}{Bem que eu podia descansar um pouco.}
+{104}{}{Será qual é o filme de segurança de hoje à noite?}
+{105}{}{O que é você?}
+{106}{}{O tempo aqui é sempre o mesmo.}
+{107}{}{O Projeto tá indo bem.}
+{108}{}{Uma pena o que houve com o Vice-Presidente Bird.}
+{109}{}{Meu próximo turno só daqui a umas horas.}
+{110}{}{Deus abençoe a América.}
+{111}{}{O Projeto é a nossa salvação.}
+{112}{}{Ainda bem que eu não tô no continente.}
+{113}{}{Só mais um exercício.}
+{114}{}{Que zoeira é essa?}
+{115}{}{É o alarme do reator.}
+{116}{}{Ah, não.}
+{117}{}{Melhor arrumar mais Rad-X.}
+{118}{}{Aquela coisa vive quebrando.}
+{119}{}{Tô sentindo uma queimadura de sol.}
+{120}{}{Tá esquentando aqui ou é impressão minha?}
+{121}{}{Isso não é bom.}
+{122}{}{Merda, merda, merda.}
+{123}{}{Cadê minha máscara respiratória?}
+{124}{}{Tem um cheiro estranho.}
+{125}{}{Não tô me sentindo muito bem.}
+{126}{}{O ar tá queimando minha garganta.}
+{127}{}{Cara, que azia desgraçada.}
+{128}{}{Meus pulmões tão pegando fogo.}
+{129}{}{Acho que preciso respirar um ar puro.}
+{130}{}{Tá escurecendo aqui ou é impressão minha?}
+{131}{}{Tô com tanto sono, preciso descansar.}
+{132}{}{Acho que vou sentar um pouco.}
+{133}{}{Outro treino?}
+{134}{}{Achei que ouvi tiros.}
+{135}{}{Ei, quem é você?}
+{136}{}{Alto lá! Quem vem lá?}
+{137}{}{Já tô de saco cheio desses treinos toda hora.}
+{138}{}{Ah, claro, como se eu fosse reconhecer um invasor.}
+{139}{}{Não esquenta com isso.}
+{140}{}{Os soldados vão cuidar da gente.}
+{141}{}{Cadê um soldado quando cê precisa de um?}
+{142}{}{Só preciso ficar calmo - ficar calmo.}
+{143}{}{Nunca vou terminar isso.}
+{144}{}{Eu preferia tá em outro lugar, com certeza.}
+{145}{}{Aquele operador de terminal era meio bonitinho.}
+{146}{}{Isso não faz sentido.}
+{147}{}{Eu ganho pouco pra fazer isso.}
+{148}{}{Tô fazendo o trabalho de todo mundo.}
+{149}{}{Por que as pessoas não fazem o que deveriam fazer?}
+{150}{}{Só dar um tapa no terminal se não funcionar - resolve sempre.}
+{151}{}{Esse jogo de pong é irado. Espero que ninguém me pegue.}
+{152}{}{Preciso de uma cafeína.}

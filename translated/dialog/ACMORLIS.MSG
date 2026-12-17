@@ -1,0 +1,44 @@
+{100}{}{Você vê Morlis, uma de suas tias -- a que nunca gostou de você.}
+{101}{}{Por que cê tá me incomodando, sobrinho? Não vê que eu tô ocupada?}
+{301}{}{Por que cê tá me incomodando, sobrinha? Não vê que eu tô ocupada?}
+{102}{}{Hmm, tá. Desculpa.}
+{103}{}{O que é? Você sabe que eu tenho muito o que fazer!}
+{104}{}{Hmm, o Mynoc disse...}
+{105}{}{O Mynoc disse o quê? Desembucha, criança!}
+{106}{}{Que, hmm, talvez cê tenha um pouco de sílex.}
+{107}{}{Tenho sim. Cê quer um pouco, é isso?}
+{108}{}{Bem, é.}
+{109}{}{Bem... eu quero três doses de pó de cura. Tempos ruins estão vindo e eu vou tá preparada. Traga elas pra mim e cê pode ficar com o sílex. Agora vai lá!}
+{110}{}{Sim, senhora!}
+{111}{}{Não venha perder meu tempo. Cê tem os pós?}
+{112}{}{Sim, aqui estão.}
+{113}{}{Hmm, acho que não.}
+{114}{}{Aqui está o sílex. Agora some daqui! Eu não tenho tempo pra fofoca.}
+{115}{}{Obrigado, tia Morlis.}
+{116}{}{De novo cê vem perder meu tempo, sobrinho inútil! Como cê foi virar o Escolhido?}
+{117}{}{Sim, Tia Morlis.}
+{118}{}{Ei, tia Morlis, eu tenho três aqui mesmo.}
+{150}{}{Tia Morlis, tô numa missão perigosa pela salvação da nossa aldeia. Minhas chances de sucesso vão aumentar bastante se eu ficar com os pós de cura pra mim e a senhora me der o sílex. Não concorda?}
+{151}{}{O que você pensa que tá fazendo, criança? Não é assim que o Escolhido deve agir. Agora saia da minha frente!}
+{152}{}{Se esse sílex é tão importante a ponto de você desonrar o nome do Escolhido, então tome. Pegue o sílex e saia da minha frente.}
+{153}{}{Sim, Tia Morlis.}
+{154}{}{Bem... Ah, tudo bem. Aqui está o sílex. Desejo-lhe uma viagem segura, criança.}
+{155}{}{Não, não concordo. Agora pare de perder meu tempo e saia daqui!}
+{156}{}{Sim, Tia Morlis.}
+{200}{}{Então você voltou. Encontrou o sagrado Treze?}
+{201}{}{Não, Tia Morlis, eu...}
+{202}{}{Então dê o fora daqui e vá encontrá-lo! As pessoas estão contando com você!}
+{203}{}{Sim, Tia Morlis.}
+{204}{}{Bem, aqui está você de novo. Falhou em completar sua missão outra vez?}
+{205}{}{Sim, Tia Morlis, mas...}
+{206}{}{Então dê o fora daqui e não volte até conseguir! Por que perder tempo voltando pra cá, quando podia usar esse tempo pra continuar sua busca!?}
+{207}{}{Sim, Tia Morlis.}
+{208}{}{O fato de você estar aqui parado deve significar que completou sua missão. Você não perderia tempo precioso voltando aqui de mãos vazias, não é?}
+{209}{}{Sim, Tia Morlis. Digo, não, Tia Morlis. Uh, eu tenho que ir, Tia Morlis.}
+{210}{}{Então, criança. Mais uma vez você está diante de mim. Está de mãos vazias outra vez?}
+{211}{}{Sim, Tia Morlis.}
+{212}{}{Escute,}
+{213}{}{. As pessoas tão morrendo, o gado tá morrendo, e as plantações tão fracassando. Todo mundo tá com fome, doente, ou os dois. Nosso tempo se aproxima. Se você não achar o GECK logo, estamos condenados. Entendeu?}
+{214}{}{Sim, Tia Morlis.}
+{215}{}{Então dá o fora daqui e vai achar o GECK! As pessoas dependem de você!}
+{216}{}{Sim, Tia Morlis.}

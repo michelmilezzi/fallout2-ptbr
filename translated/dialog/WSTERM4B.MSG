@@ -1,0 +1,69 @@
+{100}{}{Um terminal de computador}
+{101}{}{Controla a unidade de extração de órgãos da Vault-Tec}
+{102}{}{Você não consegue ler o que tá no monitor.}
+{103}{}{Bem-vindo ao aparelho de extração de órgãos de última geração da Vault-Tec. Pra operar, coloque o doador na sala de operação, gire o mostrador pra espécie apropriada e selecione o órgão a ser extraído.}
+{104}{}{Selecionar Espécie}
+{105}{}{Selecionar Órgão}
+{106}{}{Saída}
+{107}{}{Argh!}
+{108}{}{O mostrador lista os seguintes animais: Canino Felino Papa-léguas Roedor Humano (arranhado no console)}
+{109}{}{}
+{110}{}{}
+{111}{}{}
+{112}{}{}
+{113}{}{}
+{114}{}{Selecionar Canino}
+{115}{}{Selecionar Felino}
+{116}{}{Selecionar Papa-léguas}
+{117}{}{Selecionar Roedor}
+{118}{}{Selecionar Humano}
+{119}{}{Arranhar um novo nome no console.}
+{120}{}{Saída}
+{121}{}{[Você pega um pedaço de sucata de metal e pensa no que gravar no console.]}
+{122}{}{Gravar a palavra Mutante no console.}
+{123}{}{Gravar a palavra Garra da Morte no console.}
+{124}{}{Saída}
+{125}{}{Seleção Atual:}
+{126}{}{Espécie:}
+{127}{}{Órgão:}
+{128}{}{Selecionar Espécie}
+{129}{}{Selecionar Órgão}
+{130}{}{Prosseguir com a extração.}
+{131}{}{Saída}
+{132}{}{O mostrador lista os seguintes órgãos: Coração Cérebro Rim Fígado Pulmão Apêndice Cólon (Gravado à mão)}
+{133}{}{}
+{134}{}{}
+{135}{}{}
+{136}{}{}
+{137}{}{}
+{138}{}{}
+{139}{}{}
+{140}{}{Selecionar Coração}
+{141}{}{Selecionar Cérebro}
+{142}{}{Selecionar Rim}
+{143}{}{Selecionar Fígado}
+{144}{}{Selecionar Pulmão}
+{145}{}{Selecionar Apêndice}
+{146}{}{Selecionar Cólon}
+{147}{}{Saída}
+{148}{}{Doador não está presente na sala de extração.}
+{149}{}{Extração falhou}
+{150}{}{Extração completa}
+{151}{}{Extração completa. Obrigado por usar a Vault-Tec. Confira nosso catálogo com a linha completa de produtos Vault-Tec.}
+{152}{}{}
+{153}{}{Saída}
+{170}{}{Humano}
+{171}{}{Canino}
+{172}{}{Felino}
+{173}{}{Papa-Léguas}
+{174}{}{Roedor}
+{175}{}{Mutante}
+{176}{}{Deathclaw}
+{180}{}{Cérebro}
+{181}{}{Coração}
+{182}{}{Rim}
+{183}{}{Fígado}
+{184}{}{Pulmão}
+{185}{}{Apêndice}
+{186}{}{Cólon}
+{200}{}{não consegue ler o que tá no monitor.}

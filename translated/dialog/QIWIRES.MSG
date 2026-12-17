@@ -1,0 +1,5 @@
+{100}{}{Você fica se perguntando se esses fios estão ligados ao piso.}
+{110}{}{Você corta os fios, interrompendo a corrente que vai pro piso.}
+{111}{}{corta os fios, interrompendo a corrente que vai pro piso.}
+{120}{}{Você é muito incompetente pra cortar os fios certos.}
+{121}{}{é muito incompetente pra cortar os fios certos.}

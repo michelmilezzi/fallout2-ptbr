@@ -1,0 +1,76 @@
+{100}{}{Você vê um caçador sujo com roupas rasgadas e ensanguentadas. Ele parece estar poupando uma das pernas.}
+{101}{}{Você vê Smiley, o caçador. Ele está mancando um pouco e parece infeliz.}
+{102}{}{Você vê Smiley, o caçador. Ele parece muito melhor desde que você o resgatou das cavernas.}
+{103}{}{Você vê um homem de meia-idade vestindo as roupas ensanguentadas e rasgadas de um caçador. Ele não parece estar muito bem.}
+{104}{}{Você vê Smiley, o caçador. Ele parece ter melhorado muito de saúde desde que você o resgatou da caverna.}
+{110}{}{Olá, estranho. Me chamam de Smiley. Fico feliz em te ver. Pensei que ia morrer aqui, com certeza! Tô ferido demais pra passar por esses malditos lagartos sozinho.}
+{111}{}{Smiley, hehehe. Uk.}
+{112}{}{O que cê tá fazendo aqui?}
+{113}{}{Prazer em te conhecer, Smiley. Acho que já vou.}
+{120}{}{Ótimo. Mais um Torr. Eu (aponta pra si mesmo) preciso que você (aponta pra você) me ajude a sair daqui (faz gesto de dedos andando)?}
+{121}{}{Ir? Agora? Uk}
+{122}{}{ir. Lagartos maus! Maus!}
+{130}{}{Sim! Isso mesmo. A gente vai (dedos andando de novo) junto (junta as mãos). Agora mesmo!}
+{131}{}{Smiley vai com}
+{132}{}{agora.}
+{133}{}{Smiley não vai com}
+{134}{}{. Smiley não gosta. Tchau.}
+{140}{}{Ei! Espera! Cê não pode simplesmente me deixar aqui.}
+{141}{}{Ah, desculpa. Onde é que eu tava com a cabeça?}
+{142}{}{Bem, acho que não.}
+{143}{}{Eu posso e eu vou. Acho que é exatamente isso que vou fazer. Adeus.}
+{150}{}{Sempre peguei mais lagartos dourados ao norte e a oeste de Klamath do que em qualquer outro lugar. Então imaginei que todos os lagartos dourados moravam por aqui.}
+{151}{}{Parece que cê tava certo.}
+{160}{}{Eu adoraria bater papo com você, mas vamos sair logo daqui e conversar depois. Tá bom?}
+{161}{}{Uh, é. Acho que é uma boa ideia.}
+{162}{}{Só mais uma pergunta antes. O que cê sabe sobre essas cavernas?}
+{170}{}{Parece que eu tava certo demais. Consegui entrar aqui numa boa, mas aí um daqueles malditos lagartos veio por trás e quase arrancou minha perna. Mal consegui chegar até aqui.}
+{171}{}{Por que será que eles não acabaram com você?}
+{180}{}{Bem, acho que eles não curtem muito rastejar por essa gosma. Não posso culpá-los. Isso aí queima que dói quando encosta na pele. Mas isso não parece impedir eles de lamber essa porcaria como se fosse o Melhor de Buckner.}
+{181}{}{Interessante.}
+{190}{}{Chega de tagarelice. Agora vamos sair daqui. Acho que se eu me juntar a você, nós dois conseguimos sair dessa numa boa. Eu bem que precisava de ajuda.}
+{191}{}{Tá. Você pode se juntar a mim. Vou garantir que você saia daqui e volte pra Klamath. Acho que o Ardin vai ficar feliz em te ver de novo.}
+{192}{}{Bem, tá bom. Mas não quero você choramingando por ajuda o tempo todo.}
+{200}{}{Essas cavernas parecem uma área de armazenamento de antes da guerra. Acho que deve ter mais coisa lá embaixo, mas tem algum tipo de tranca teq-no-lógica chique na porta. De qualquer jeito, já chega. Vamos sair daqui.}
+{201}{}{Tá bom.}
+{210}{}{Ufa. Acho que gastei umas boas vidas dessa vez. Por que você não passa lá na casa dos Buckner mais tarde? Vou garantir que você receba uma boa recompensa por me salvar.}
+{211}{}{Valeu, Smiley. Foi um prazer fazer isso. Adeus.}
+{212}{}{Tá, tanto faz. Adeus.}
+{213}{}{Já era hora de mencionar uma recompensa. É bom que seja boa. Adeus.}
+{220}{}{Bem, se não é meu amigo idiota. Muito obrigado. Adeus pra você também.}
+{221}{}{Olá, amigo. De novo, obrigado por me tirar daquele aperto. Posso ajudar em algo?}
+{222}{}{Mais alguma coisa, amigo?}
+{223}{}{Bem, eu tinha umas perguntas sobre caçar geckos.}
+{224}{}{Eu tenho todo tipo de pergunta sobre essa área.}
+{225}{}{A Sra. Buckner tá feliz de te ver de volta?}
+{226}{}{Não, acho que só queria dar um oi. A gente se fala depois, Smiley. Adeus.}
+{230}{}{Eu devo muito a você por salvar minha pele. O mínimo que posso fazer é te ensinar algo em troca.}
+{231}{}{Ensinar?}
+{232}{}{Obrigado, Smiley. Eu ia adorar qualquer dica que cê puder me dar.}
+{240}{}{Já que esses geckos quase me pegaram, deixa eu te ensinar a pegar eles. É assim que cê tira a pele deles. (Smiley demonstra) ...e quando cê mata eles, cê pega as peles e vende. Entendeu?}
+{241}{}{Urgh. Bonito, hehe, heh. Vender. Hehe, heh. Tchau.}
+{242}{}{Obrigado, tenho certeza que isso vai ser útil. Mas me conta mais uma coisa.}
+{243}{}{Obrigado por me mostrar isso, Smiley. Acho que vou praticar em uns geckos. Adeus.}
+{250}{}{Acho que cê já sabe o suficiente sobre geckos agora.}
+{251}{}{Heh, heh. Acho que talvez você é que pudesse me ensinar algo sobre geckos. Não acho que eu possa te ajudar com isso.}
+{252}{}{Bom, acho que sei mais sobre geckos do que qualquer um vivo. Fui criado com leite de gecko, sabe. Mas vai levar umas horas.}
+{253}{}{Eu quero saber tudo que cê puder me ensinar sobre geckos.}
+{254}{}{Acho que não preciso saber disso agora. Mas me conta mais uma coisa.}
+{255}{}{Leite de gecko? Eu pensei que geckos eram reptis.}
+{260}{}{Tem mais coisa que cê precisa saber do que cê imagina que precisa.}
+{261}{}{Me ensina, ó grande caçador.}
+{262}{}{Uh, sim. Pode falar. Tô escutando.}
+{263}{}{Bom, tá. Manda suas histórias mirabolantes. Eu escuto.}
+{264}{}{Talvez eu não precise saber disso. Até mais.}
+{270}{}{Bom, é assim - jibóias douradas e jibóias comuns são basicamente o mesmo bicho, só que a dourada tem uma dose extra de teimosia infernal... (o tempo passa enquanto você aprende sobre os Gecko)}
+{271}{}{Isso foi ótimo. Acho que agora sei bem mais sobre gecko. Valeu. Até mais.}
+{280}{}{Maida Buckner, filha da Viúva Buckner, é quem manja de toda fofoca da cidade.}
+{281}{}{Deixa eu te perguntar outra coisa, então.}
+{282}{}{Ah, entendi. Valeu. Até mais.}
+{290}{}{A Viúva Buckner tá tão feliz de me ter de volta que logo, logo ela vira a Sra. Smiley. Ela até falou em te dar uma graninha por achar minha bunda cabeluda e trazer ela de volta.}
+{291}{}{Fico feliz por vocês dois. Deixa eu te perguntar outra coisa.}
+{292}{}{Que ótimo. Vou ter que falar com ela. Até mais.}
+{300}{}{Ei, valeu por salvar minha pele. É melhor eu dar o fora daqui de volta pra Klamath. Te vejo lá.}
+{310}{}{Não se preocupa comigo. Eu consigo voltar sozinho daqui.}
+{320}{}{Você ganha}
+{330}{}{pontos de exp. por resgatar o Smiley.}

@@ -1,0 +1,11 @@
+{100}{}{O painel de controle do refrigerante.}
+{101}{}{Você vê um painel de controle do refrigerante.}
+{102}{}{Há vários botões, manípulos e uma roda neste painel.}
+{110}{}{Você tá tendo dificuldade pra girar a roda de fechamento da válvula de refrigerante.}
+{111}{}{Com muito esforço, você consegue girar a roda de fechamento da válvula de refrigerante uma vez.}
+{112}{}{Com muito esforço, você consegue girar a roda de fechamento da válvula de refrigerante duas vezes.}
+{113}{}{Parece que você fechou a válvula.}
+{120}{}{Parece que tá faltando uma peça.}
+{121}{}{Isso não faz nada.}
+{122}{}{Você reparou o reator.}
+{123}{}{Você tá tendo dificuldade pra reparar o reator.}

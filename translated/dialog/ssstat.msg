@@ -1,0 +1,1 @@
+{100}{}{Há uma placa na base. Nela está escrito: "Ao Estranho e ao Vault 13: O que não existe, às vezes precisamos sonhar, e deixar nossos sonhos nos inspirar a voar mais alto. Assim foi com o Estranho e sua crença na legenda do Vault 13.}

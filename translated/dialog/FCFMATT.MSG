@@ -1,0 +1,123 @@
+{100}{}{Você vê um homem de armadura metálica.}
+{101}{}{Você vê Matthew.}
+{102}{}{Você vê um homem usando armadura metálica com um raio estampado nela.}
+{103}{}{Olá,}
+{104}{}{. O que posso fazer por você?}
+{105}{}{Você responde perguntas?}
+{106}{}{Nada. Mim volta depois.}
+{107}{}{Você pode começar respondendo umas perguntas.}
+{108}{}{Nada por enquanto. Eu volto depois}
+{109}{}{Acho que você merece respostas pras suas perguntas.}
+{110}{}{Com o que posso te ajudar?}
+{111}{}{Quem vocês são?}
+{112}{}{Por que ninguém fala de vocês?}
+{113}{}{Por que só tem uma pessoa aqui?}
+{114}{}{Mim vai agora.}
+{115}{}{Quem são vocês?}
+{116}{}{Por que ninguém por aqui menciona vocês?}
+{117}{}{Por que você só tem uma pessoa aqui?}
+{118}{}{Tenho que ir.}
+{119}{}{Somos uma organização paramilitar conhecida como Brotherhood of Steel.}
+{120}{}{O que Brotherhood faz?}
+{121}{}{Certo... e o que exatamente vocês fazem?}
+{122}{}{Em outros tempos, éramos os únicos bastiões de tecnologia que restavam no planeta. Nos estabelecemos como o que se poderia chamar de 'polícia da tecnologia'. Guardávamos o conhecimento antigo e só o distribuíamos em pequenas doses. Claro, apenas pra quem julgávamos merecer e ter a sabedoria pra usá-lo direito.}
+{123}{}{E agora?}
+{124}{}{Você disse 'em outros tempos'. E agora, como é?}
+{125}{}{Há alguns meses, encontramos um grupo conhecido como Enclave. Pra nossa surpresa, o nível de tecnologia deles superava até o nosso. Achamos isso bem perturbador e pensamos em contatá-los. Porém, decidimos por uma abordagem mais cautelosa até descobrirmos exatamente quem era o Enclave e qual o propósito real dessa organização.}
+{126}{}{Pra isso, reativamos pequenos postos avançados perto de áreas com atividade do Enclave, de onde podemos observá-los com segurança. Atualmente, temos postos ativos no Den, na NCR e aqui em San Francisco.}
+{127}{}{O que você aprendeu?}
+{128}{}{Parece interessante. O que vocês descobriram?}
+{129}{}{Descobrimos que o Enclave lida pesado com chems, armas e escravos. Porém, isso são só ocupações triviais que levam a um propósito maior, que ainda não conseguimos descobrir. Continuamos observando eles.}
+{130}{}{Por que você conta isso agora?}
+{131}{}{Antes de irmos mais longe, por que me contar tudo isso agora?}
+{132}{}{(suspiro) O Enclave desenvolveu a tecnologia dos vertibirds, máquinas voadoras que permitem que eles avancem profundamente pelos territórios vizinhos. Sem uma tecnologia similar pra neutralizar essa ameaça, a Brotherhood não teria como impedir uma invasão lançada pelo Enclave. Precisamos ter a tecnologia dos vertibirds, ou algo que faça frente a ela.}
+{133}{}{Recentemente, o Enclave estabeleceu uma base ao norte daqui chamada Navarro. Ela é usada como ponto de parada pra manutenção e reabastecimento dos vertibirds. Acredito que essa base talvez tenha os planos técnicos completos dos vertibirds. Tudo que preciso é de alguém pra infiltrar a base, roubar os planos e trazê-los até mim.}
+{134}{}{Uh... eu fazer?}
+{135}{}{Deixa eu adivinhar. Você quer que eu me infiltre nessa base pra você.}
+{136}{}{Deixa eu ser sincero com você,}
+{137}{}{. A Brotherhood of Steel não é mais o poder que fomos um dia. Achávamos que éramos a única fonte de tecnologia que restava pra humanidade. Seguros nessa crença, deixamos nossa ordem declinar com os anos. Agora não temos os recursos pra lidar com o Enclave. Precisamos da sua ajuda.}
+{138}{}{Estou disposto a fazer essa proposta. Cumpra essa missão pra mim e eu te darei acesso à nossa instalação aqui. O melhor da tecnologia da Brotherhood vai ficar disponível pra você, exclusivamente. O que me diz?}
+{139}{}{Mim pensar sobre.}
+{140}{}{Nem pensar. Mim vai embora.}
+{141}{}{Que se dane. Mim vai.}
+{142}{}{Vou pensar sobre isso.}
+{143}{}{De jeito nenhum. Vai procurar outro otário.}
+{144}{}{Ah, que se dane. Devo tá louco, mas eu faço.}
+{145}{}{Justo. Volta quando decidir.}
+{146}{}{Certo. Tchau.}
+{147}{}{Certo, mas eu pergunto mais.}
+{148}{}{Tá bem. Até mais.}
+{149}{}{Tá bem, mas eu queria perguntar mais umas coisas.}
+{150}{}{Entendo sua hesitação em aceitar essa missão. Se mudar de ideia, me avisa.}
+{151}{}{Certo. Tchau.}
+{152}{}{Certo, mas eu pergunto mais.}
+{153}{}{Tá bem. Até mais.}
+{154}{}{Tá bem, mas eu queria perguntar mais umas coisas.}
+{155}{}{Excelente. Aqui está o que preciso que você faça. Vá até Navarro, infiltre-se na base e recupere os planos técnicos dos vertibirds. Traga os planos até mim.}
+{156}{}{Certo. Uh... Como você acha que eu faço isso? É base militar.}
+{157}{}{Certo. Eu vou agora.}
+{158}{}{Tá bem, mas... Como você acha que eu devo fazer isso? Afinal, é uma base militar.}
+{159}{}{Tudo bem. Eu vou cuidar disso.}
+{160}{}{Ao completar sua missão com sucesso, vou lhe dar acesso à nossa instalação aqui. Enquanto isso, seria melhor que começasse imediatamente. Obrigado,}
+{161}{}{.}
+{162}{}{Certo. Tchau.}
+{163}{}{Claro, mas eu perguntar mais.}
+{164}{}{É, até mais.}
+{165}{}{Claro, mas eu gostaria de te perguntar mais umas coisas.}
+{166}{}{Temos essa base há anos. Mantendo ela discreta, com pessoal mínimo, sem nunca chamar atenção pra gente, conseguimos o anonimato. A gente deixa os Shi em paz, e eles deixam a gente em paz.}
+{167}{}{Eu acho...}
+{168}{}{É, acho que entendi o que cê quis dizer.}
+{169}{}{Gente demais num só lugar pode chamar atenção. Um homem numa cidade cheia de homens chama menos atenção.}
+{170}{}{Certo.}
+{171}{}{Olá de novo. Tem algo em que eu possa ajudar?}
+{172}{}{Não, só vim dar um oi.}
+{173}{}{Sim. Cê responder pergunta?}
+{174}{}{Não, só passando por aqui.}
+{175}{}{É, responde umas perguntas pra mim.}
+{176}{}{Olá. Já pensou na minha oferta?}
+{177}{}{Não. Eu não pensar ainda.}
+{178}{}{Sim. Eu aceitar trabalho.}
+{179}{}{Não, ainda não.}
+{180}{}{É, acho que vou aceitar o trabalho.}
+{181}{}{Olá. Já mudou de ideia sobre a minha oferta?}
+{182}{}{Não.}
+{183}{}{Sim. Eu aceita.}
+{184}{}{Não, ainda não.}
+{185}{}{Sim, vou aceitar o trabalho.}
+{186}{}{Já completou sua missão?}
+{187}{}{Não, eu ainda tá trabalhando nisso.}
+{188}{}{Eu conseguir plantas.}
+{189}{}{Não, ainda tô trabalhando nisso.}
+{190}{}{Consegui as plantas do vertibird pra você.}
+{191}{}{Bom, continue trabalhando nisso. Sei que é uma missão difícil, mas acho que você consegue.}
+{192}{}{Certo.}
+{193}{}{Excelente trabalho! Me dê as plantas, e eu vou fazer uma cópia delas. Como prometido, vou te dar acesso total às nossas instalações. Obrigado.}
+{194}{}{De nada.}
+{195}{}{De nada.}
+{196}{}{Navarro é relativamente nova e ainda não tá totalmente preenchida de pessoal. Minhas fontes me dizem que eles recebem novos recrutas de vez em quando. Talvez você pudesse se passar por um recém-chegado. Eu sugeriria isso.}
+{197}{}{Navarro é relativamente nova e ainda não tá totalmente preenchida de pessoal. Minhas fontes me dizem que eles recebem novos recrutas de vez em quando. Talvez, se você fosse sozinho, pudesse se passar por um recém-chegado. Eu sugeriria isso. Seus amigos podiam esperar aqui.}
+{198}{}{Certo.}
+{199}{}{Cê diz que tem 'fontes'. O que elas ser?}
+{200}{}{Certo.}
+{201}{}{Cê falou nas suas 'fontes.' Quem seriam elas?}
+{202}{}{Mandei uma agente pra vigiar a base. Os relatórios dela pararam de repente; só posso imaginar o pior. Por favor, tenha cuidado}
+{203}{}{. Não gosto de mandar gente pra morte.}
+{204}{}{Mim ter cuidado, obrigado.}
+{205}{}{Vou ter cuidado. Obrigado.}
+{206}{}{Obrigado de novo por toda ajuda. Cê tem acesso total às nossas instalações agora.}
+{207}{}{Isso é um escritório privado.}
+{208}{}{Não tem nada pra você aí.}
+{209}{}{Isso é propriedade privada, então segue o baile.}
+{210}{}{Como cê sabe quem eu sou?}
+{211}{}{Como sabe mim?}
+{212}{}{Nós sabemos muitas coisas.}
+{213}{}{Após a conclusão bem-sucedida da sua missão, vou preparar o tanque pra você e conceder acesso às nossas instalações aqui. Enquanto isso, seria melhor que começasse imediatamente. Obrigado,}
+{214}{}{De nada'ta.}
+{215}{}{Excelente trabalho! Me dê os planos, vou fazer uma cópia deles. Como prometido, vou garantir que o tanque esteja pronto pra você levar até a plataforma de petróleo - só ir até o computador no nível de cima e apertar o botão de Ir. Também vou dar acesso total às nossas instalações. Obrigado.}
+{216}{}{De nada'ta!}
+{217}{}{Só ir em frente pela porta ali, se quiser, ou subir até o tanque. Tá pronto pra ir. Boa sorte!}
+{218}{}{Então tô preparado pra fazer essa oferta. Cumpra essa missão pra mim e vou preparar o tanque pra sua jornada até o Enclave. O que cê diz?}
+{219}{}{Mim pensar sobre.}
+{220}{}{Nem pensar. Mim vai embora.}
+{221}{}{Que se dane. Mim vai.}
+{222}{}{Tá bom. Vai agora.}

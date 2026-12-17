@@ -1,0 +1,143 @@
+#############################################################
+#  Message File: Door.msg                                   #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the information      #
+#           concerning doors in a locked state, trapped     #
+#           state, locked and trapped state.                #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: September 26, 1997                              #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for description of the door. The #
+#  first lines, line 100-1, are for the look_at_proc. The   #
+#  remainder until the next block are for description_proc  #
+#  based one skill and perception success.                  #
+#############################################################
+
+# look_at_proc
+{100}{}{Você vê um caixote de madeira.}
+{101}{}{Você vê um armário de metal.}
+{212}{}{Você vê uma geladeira.}
+{102}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha altamente explosiva na moldura, que talvez você consiga forçar pra abrir.}
+{103}{}{Você vê um contêiner resistente com uma fechadura e uma armadilha altamente explosiva na moldura, que talvez você consiga forçar pra abrir.}
+{104}{}{Você vê um contêiner resistente sem nenhum dispositivo de tranca aparente e uma armadilha altamente explosiva na moldura, que talvez você consiga forçar pra abrir.}
+{105}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada e uma armadilha altamente explosiva na moldura, que talvez você consiga forçar pra abrir.}
+{106}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha na moldura, que talvez você consiga forçar pra abrir.}
+{107}{}{Você vê um contêiner resistente com uma fechadura e uma armadilha na moldura, que talvez você consiga forçar pra abrir.}
+{108}{}{Você vê um contêiner resistente sem nenhum dispositivo de tranca aparente e uma armadilha na moldura, que talvez você consiga forçar pra abrir.}
+{109}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada e uma armadilha na moldura, que talvez você consiga forçar pra abrir.}
+{110}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas) e um fio cortado na moldura, que talvez você consiga forçar pra abrir.}
+{111}{}{Você vê um contêiner resistente com uma fechadura e um fio rompido na moldura, que talvez você consiga forçar pra abrir.}
+{112}{}{Você vê um contêiner resistente sem nenhum dispositivo de tranca aparente e um fio rompido na moldura, que talvez você consiga forçar pra abrir.}
+{113}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada e um fio cortado na moldura, que talvez você consiga forçar pra abrir.}
+{114}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas), que talvez você consiga forçar pra abrir.}
+{115}{}{Você vê um contêiner resistente com uma fechadura, que talvez você consiga forçar pra abrir.}
+{116}{}{Você vê um contêiner resistente sem nenhum dispositivo de tranca aparente, que talvez você consiga forçar pra abrir.}
+{117}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada, que talvez você consiga forçar pra abrir.}
+{118}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha altamente explosiva na moldura.}
+{119}{}{Você vê um contêiner resistente com uma fechadura e uma armadilha altamente explosiva no batente.}
+{120}{}{Você vê um contêiner resistente sem nenhum dispositivo de trava aparente e uma armadilha altamente explosiva no batente.}
+{121}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+{122}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha no batente.}
+{123}{}{Você vê um contêiner resistente com uma fechadura e uma armadilha no batente.}
+{124}{}{Você vê um contêiner resistente sem nenhum dispositivo de trava aparente e uma armadilha no batente.}
+{125}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada e uma armadilha no batente.}
+{126}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas) e um fio cortado no batente.}
+{127}{}{Você vê um contêiner resistente com uma fechadura e um fio rompido no batente.}
+{128}{}{Você vê um contêiner resistente sem nenhum dispositivo de trava aparente e um fio rompido no batente.}
+{129}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada e um fio cortado no batente.}
+{130}{}{Você vê um contêiner resistente com uma fechadura (que pode ser arrombada com gazuas).}
+{131}{}{Você vê um contêiner resistente com uma fechadura.}
+{132}{}{Você vê um contêiner resistente sem nenhum dispositivo de trava aparente.}
+{133}{}{Você vê um contêiner resistente com uma fechadura velha e enferrujada.}
+{134}{}{Você vê um contêiner danificado com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha altamente explosiva no batente.}
+{135}{}{Você vê um contêiner danificado com uma fechadura e uma armadilha altamente explosiva no batente.}
+{136}{}{Você vê um contêiner danificado sem nenhum dispositivo de trava aparente e uma armadilha altamente explosiva no batente.}
+{137}{}{Você vê um contêiner danificado com uma fechadura velha e enferrujada e uma armadilha altamente explosiva no batente.}
+{138}{}{Você vê um contêiner danificado com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha no batente.}
+{139}{}{Você vê um contêiner danificado com uma fechadura e uma armadilha na estrutura.}
+{140}{}{Você vê um contêiner danificado sem nenhum dispositivo de trava aparente e uma armadilha na estrutura.}
+{141}{}{Você vê um contêiner danificado com uma fechadura velha e enferrujada e uma armadilha na estrutura.}
+{142}{}{Você vê um contêiner danificado com uma fechadura (que pode ser arrombada com gazuas) e um fio cortado na estrutura.}
+{143}{}{Você vê um contêiner danificado com uma fechadura e um fio cortado na estrutura.}
+{144}{}{Você vê um contêiner danificado sem nenhum dispositivo de trava aparente e um fio cortado na estrutura.}
+{145}{}{Você vê um contêiner danificado com uma fechadura velha e enferrujada e um fio cortado na estrutura.}
+{146}{}{Você vê um contêiner danificado com uma fechadura (que pode ser arrombada com gazuas).}
+{147}{}{Você vê um contêiner danificado com uma fechadura.}
+{148}{}{Você vê um contêiner danificado sem nenhum dispositivo de trava aparente.}
+{149}{}{Você vê um contêiner danificado com uma fechadura velha e enferrujada.}
+{150}{}{Você vê um contêiner velho com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha altamente explosiva na estrutura.}
+{151}{}{Você vê um contêiner velho com uma fechadura e uma armadilha altamente explosiva na estrutura.}
+{152}{}{Você vê um contêiner velho sem nenhum dispositivo de trava aparente e uma armadilha altamente explosiva na estrutura.}
+{153}{}{Você vê um contêiner velho com uma fechadura velha e enferrujada e uma armadilha altamente explosiva na estrutura.}
+{154}{}{Você vê um contêiner velho com uma fechadura (que pode ser arrombada com gazuas) e uma armadilha na estrutura.}
+{155}{}{Você vê um contêiner velho com uma fechadura e uma armadilha na estrutura.}
+{156}{}{Você vê um contêiner velho sem nenhum dispositivo de trava aparente e uma armadilha na estrutura.}
+{157}{}{Você vê um contêiner velho com uma fechadura velha e enferrujada e uma armadilha na estrutura.}
+{158}{}{Você vê um contêiner velho com uma fechadura (que pode ser arrombada com gazuas) e um fio cortado na estrutura.}
+{159}{}{Você vê um contêiner velho com uma tranca e um fio cortado na estrutura.}
+{160}{}{Você vê um contêiner velho sem nenhum sistema de trava aparente e um fio cortado na estrutura.}
+{161}{}{Você vê um contêiner velho com uma tranca velha e enferrujada e um fio cortado na estrutura.}
+{162}{}{Você vê um contêiner velho com uma tranca (que pode ser aberta com uma gazua).}
+{163}{}{Você vê um contêiner velho com uma tranca.}
+{164}{}{Você vê um contêiner velho sem nenhum sistema de trava aparente.}
+{165}{}{Você vê um contêiner velho com uma tranca velha e enferrujada.}
+{166}{}{Você ativou a armadilha e sofreu}
+{167}{}{pontos de dano.}
+{168}{}{ativou a armadilha e sofreu}
+{169}{}{pontos de dano.}
+{170}{}{Você abre a tranca do contêiner com destreza.}
+{171}{}{Sua falta de habilidade travou a tranca desse contêiner.}
+{172}{}{Você não consegue abrir a tranca desse contêiner.}
+{189}{}{Você tranca o contêiner com destreza.}
+{190}{}{Você não consegue trancar o contêiner.}
+{194}{}{Você encontra uma armadilha no contêiner.}
+{195}{}{Você não encontra nenhuma armadilha no contêiner.}
+{196}{}{Você desarma a armadilha com habilidade.}
+{198}{}{Você não consegue desarmar a armadilha.}
+{173}{}{arromba a fechadura do container com destreza.}
+{174}{}{ -- a falta de habilidade dele encravou a fechadura deste container.}
+{175}{}{falhou em arrombar a fechadura deste container.}
+{191}{}{tranca o container com destreza.}
+{192}{}{falhou em trancar o container.}
+{199}{}{encontra uma armadilha no container.}
+{200}{}{não consegue achar nenhuma armadilha no container.}
+{201}{}{desarma a armadilha com habilidade.}
+{202}{}{falha ao tentar desarmar a armadilha.}
+{400}{}{Você destranca o container.}
+{176}{}{Você arromba a fechadura do container.}
+{177}{}{Você força as costas tentando arrombar a fechadura e sofre um ponto de dano.}
+{178}{}{Você força as costas tentando arrombar a fechadura e sofre}
+{179}{}{pontos de dano.}
+{180}{}{Você tá fraco demais pra arrombar a fechadura.}
+{181}{}{arromba a fechadura do container.}
+{182}{}{força as costas tentando arrombar a fechadura e sofre um ponto de dano.}
+{183}{}{força as costas tentando arrombar a fechadura e sofre}
+{184}{}{pontos de dano.}
+{185}{}{tá fraco demais pra arrombar a fechadura.}
+{186}{}{força as costas tentando arrombar a fechadura e sofre um ponto de dano.}
+{187}{}{força as costas tentando arrombar a fechadura e sofre}
+{188}{}{pontos de dano.}
+{193}{}{Os explosivos não deixam nem um arranhão no recipiente.}
+{203}{}{O recipiente parece estar trancado.}
+{204}{}{Você percebe uma armadilha no recipiente.}
+{205}{}{percebe uma armadilha no recipiente e ela engasga.}
+{206}{}{Você não pode colocar uma armadilha nesse recipiente, porque ele está aberto.}
+{207}{}{não consegue colocar uma armadilha nesse recipiente, porque ele está aberto.}
+{208}{}{Você arma a armadilha no recipiente com habilidade.}
+{209}{}{Você falha ao tentar armar a armadilha no recipiente.}
+{210}{}{arma a armadilha no recipiente com habilidade.}
+{211}{}{falha ao tentar armar a armadilha no recipiente.}

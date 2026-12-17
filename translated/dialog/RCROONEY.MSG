@@ -1,0 +1,54 @@
+{100}{}{Você vê uma velha magricela que já viu dias melhores.}
+{101}{}{Você vê a Viúva Rooney.}
+{102}{}{Você vê uma velha magricela com verrugas e um bigodinho bem peludo.}
+{103}{}{Sai de perto de mim.}
+{104}{}{Você já não me fez mal o suficiente pra uma vida inteira?}
+{105}{}{Por que cê não me mata logo dessa vez?}
+{106}{}{Adora se divertir despejando velhinhas, né?}
+{107}{}{Veio ver o resultado do seu trabalhinho?}
+{108}{}{Obrigada por me ajudar a manter minha casa. Eu não teria conseguido sem você. Agora, que tal deixar a Viúva Rooney te dar um beijão bem grande.}
+{109}{}{Voltou pra mais um beijo de agradecimento da Viúva Rooney? Eu nunca me canso de te agradecer.}
+{110}{}{Uh, bem, se cê insiste. Eu tava curioso sobre aquele poço que cê tem lá fora.}
+{111}{}{Uh, tudo bem. Foi um prazer ajudar. Adeus.}
+{112}{}{O poço? Poço, poço... heh, heh. Não tem muito o que contar sobre ele, na verdade. Já tá seco há muito tempo. Eu juro que às vezes ouço uns barulhos vindo de lá tarde da noite, mas minha audição já não é mais a mesma.}
+{113}{}{Barulhos? Que tipo de barulhos?}
+{114}{}{Bom, obrigado pela informação. Adeus.}
+{115}{}{Provavelmente é só coisa da minha cabeça, mas parece meio que um raspar ou um cavar. Deve ser só cachorro ou algo assim.}
+{116}{}{Hmm, pode ser. Bom, obrigado. Adeus.}
+{117}{}{Olá aí, meu rapaz. O que a velha Viúva Rooney pode fazer por você?}
+{118}{}{Olá aí, mocinha. O que a velha Viúva Rooney pode fazer por você?}
+{119}{}{Você é a minha mamãe?}
+{120}{}{Bom, tenho más notícias pra você, Viúva Rooney.}
+{121}{}{Só tava dando uma olhada e fiquei curioso sobre quem morava aqui. Prazer em conhecê-la, Viúva Rooney.}
+{123}{}{Ah, nada de mais. Só tava dando uma olhada. Até mais.}
+{124}{}{Eu não sou sua mãe, caramba. Já tenho um brahmin pra cuidar e não preciso de outro, com certeza absoluta. Sai daqui, xô!}
+{125}{}{Tchau, tchau. Mamãe.}
+{126}{}{Entendi. Então você é quem tá fazendo o trabalho sujo do Ascorti agora. O que vai fazer? Me matar? Me jogar no frio lá fora?}
+{127}{}{Espero que isso alivie o que sobrou de consciência em você.}
+{128}{}{Ascorti? Quem é esse?}
+{129}{}{O ar lá fora vai fazer bem pra senhora. Se mexa, vovó, se sabe o que é bom pra você.}
+{130}{}{Não suporto a ideia de alguém jogar uma velhinha como a senhora na rua. Quanto a senhora deve de aluguel atrasado?}
+{131}{}{Prazer em conhecê-lo também. Não é sempre que tenho visitas educadas. Geralmente só vêm ameaçar uma velha frágil.}
+{132}{}{As pessoas andam te ameaçando? Por quê?}
+{133}{}{Bem, algumas pessoas se divertem de jeitos misteriosos, eu acho. Foi bom conversar com você.}
+{134}{}{Bem, eu devo seis meses de aluguel atrasado pro Ascorti. $120 por esse hospedeiro de pulgas. Simplesmente não tenho o dinheiro. Alguns dos meus brahmins ficaram doentes e morreram, e eu não consegui pagar. Se eu não conseguir o dinheiro logo, ele vai mandar o Xerife me despejar.}
+{135}{}{Bem, na verdade... eu deveria fazer o trabalho do Xerife pra ele. Sou eu quem deveria expulsar a senhora agora.}
+{136}{}{Despejar uma velha inofensiva como eu? Isso não é legal. Quem faria isso?}
+{137}{}{Eu odiaria ver a senhora expulsa. Por que não deixa eu pagar seu aluguel atrasado? Eu não tenho muito uso pra dinheiro. Sou o Escolhido.}
+{138}{}{Isso é terrível. Eu adoraria ajudar, mas não tenho nenhum bem líquido. Uh, é melhor eu ir andando agora. Adeus.}
+{139}{}{Ameaçar uma velha frágil com Dano Corporal Grave? Você e o Ascorti são farinha do mesmo saco. Tudo bem. Eu vou embora, mas vou deixar um presentinho extra dos meus ancestrais ciganos. (ela faz um sinal com as mãos) Pronto; agora você tem o mau-olhado em cima de você. Espero que goste.}
+{140}{}{Eu também tenho uns gestos que você vai adorar. Aqui estão! (você faz alguns bem escolhidos) Agora cai fora!}
+{141}{}{Cigana, é? Bem, se você é algum tipo de bruxa, talvez a gente devesse só te queimar, então. Sai daqui.}
+{142}{}{Só tô fazendo meu trabalho, senhora. Cê não vai querer que eu tenha que ser mais duro com você. Agora sai daqui. Por favor?}
+{143}{}{Ascorti... Ascorti não é nada além do mais ganancioso, mais trapaceiro, mais escorregadio, mais reles, verme covarde e escória dessa cidade. Ele é o Prefeito e também meu senhorio.}
+{144}{}{Ah, *esse* Ascorti. Bem, por que cê não disse antes?}
+{145}{}{Eu ia odiar tirar dinheiro de alguém tocado da cabeça. Uh, Sr. Escolhido.}
+{146}{}{Eu ia odiar tirar dinheiro de alguém tocada da cabeça. Uh, Srta. Escolhida.}
+{147}{}{Não é nada. Fico feliz em ajudar. Aqui estão os $120 que cê precisa.}
+{148}{}{Sabe, eu tô meio zonzo depois daquela última luta. Talvez eu deva pensar melhor nisso. Adeus.}
+{149}{}{Muito obrigado. Você É o Escolhido! Obrigado. Nem posso esperar pra ver a cara desse Ascorti quando eu entregar o dinheiro.}
+{150}{}{Fiquei feliz em te ajudar. Adeus.}
+{151}{}{Coisas materiais significam pouco pra mim. Fico feliz de ter usado o dinheiro pra uma boa causa.}
+{152}{}{Parece que seu coração é maior que seus recursos. Bem, agradeço pela intenção, de qualquer jeito.}
+{153}{}{Vou tentar voltar depois com mais dinheiro. Adeus.}
+{154}{}{Desculpa. Eu queria poder ajudar. Boa sorte.}

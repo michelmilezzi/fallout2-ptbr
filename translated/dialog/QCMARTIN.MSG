@@ -1,0 +1,85 @@
+{100}{}{Você vê um homem de aparência esgotada usando um traje azul.}
+{101}{}{Você vê Martin Frobisher, porta-voz dos prisioneiros do Vault 13.}
+{102}{}{Você vê um homem esgotado usando um traje de vault azul igual ao seu.}
+{103}{}{Nos tira daqui!}
+{104}{}{Desliga a energia das portas.}
+{105}{}{Energia desligada, a gente fica livre!}
+{106}{}{Nos tira DAQUI!}
+{107}{}{Energia desligada! Porta aberta!}
+{108}{}{Tamos ferrados.}
+{109}{}{Tira a gente daqui antes que façam mais testes.}
+{110}{}{Quem é essa gente?}
+{111}{}{Por que eu? Por que a gente?}
+{112}{}{A gente tem que sair desse lugar.}
+{113}{}{Ei, você, aqui!}
+{114}{}{Tá procurando por mim?}
+{115}{}{Quer saber o que aconteceu?}
+{116}{}{Socorro!}
+{117}{}{Eu sou o Martin, aqui.}
+{118}{}{Ei, você, eu sou o Frobisher. Aqui!}
+{119}{}{Aquiiii!}
+{120}{}{Olaaaaaa!}
+{121}{}{Venha aqui!}
+{122}{}{Posso te dizer o que você quer saber.}
+{123}{}{Meu nome é Martin.}
+{124}{}{Posso te contar o que aconteceu.}
+{125}{}{Olá, sou Martin Frobisher. Eu falo por essa gente. Graças a Deus você chegou.}
+{126}{}{O que você gostaria de saber?}
+{127}{}{Belas roupas, iguais as minhas. Quem são vocês?}
+{128}{}{O que vocês estão fazendo aqui?}
+{129}{}{Você é o Supervisor?}
+{130}{}{Como vocês chegaram até aqui?}
+{131}{}{Prazer em te conhecer, Martin, mas tenho gente pra libertar. Adeus.}
+{132}{}{Sim, eu esperava que fosse por isso que você tá aqui. Você tem que nos libertar.}
+{133}{}{Libertar vocês? Eu só ia libertar minha tribo.}
+{134}{}{Claro, eu não deixaria ninguém preso nesse lugar.}
+{135}{}{O que vocês estão fazendo aqui, afinal?}
+{136}{}{Eles estão nos usando pra testar algum tipo de antídoto pra um vírus fatal.}
+{137}{}{Que tipo de vírus?}
+{138}{}{Isso não parece nada bom. Deixa eu te perguntar outra coisa.}
+{139}{}{Sortudo. Talvez agora você entenda a dor que meu ancestral, o Morador do Vault, sentiu. Espero que todos vocês queimem no inferno. Adeus.}
+{140}{}{Chamam de toxina F.E.V. Faz coisas horríveis com as pessoas antes de matá-las. A única coisa *boa* é que mata rápido. Mas parece bem doloroso.}
+{141}{}{Isso parece feio. Por que tão usando o seu povo pra fazer teste?}
+{142}{}{Eles tiraram todos nós do nosso vault porque queriam cobaias pro antídoto. Precisavam de gente de fora da Enclave, que ainda fosse humano de cepa pura. Aí nos pegaram.}
+{143}{}{Pegaram vocês? Como, de onde?}
+{144}{}{Eles chegaram na porta da frente do vault. De alguma forma já sabiam o código de segurança. Só abriram a porta e os soldados armados nos levaram pros vertibirds e voaram pra cá. Depois começaram os experimentos. (Ele estremece.)}
+{145}{}{Isso parece ruim. Deixa eu te perguntar outra coisa.}
+{146}{}{O vault? De qual vault cê é?}
+{147}{}{Ora, do Vault 13, é claro.}
+{148}{}{Eu fui lá procurando um GECK.}
+{149}{}{Eu fui lá pra pedir o GECK de vocês pra salvar meu povo. Mas vocês já tinham ido embora. Só sobrou o GECK.}
+{150}{}{Era isso que eu tava procurando. Ei, cê é o Supervisor?}
+{151}{}{Um GECK? Devemos ter uns dois. Fica à vontade pra pegar um. Acho que vi uns soldados carregando um dos nossos GECKs pra um vertibird.}
+{152}{}{Cê viu eles carregando um GECK? Sabe pra onde levaram?}
+{153}{}{Tá tudo bem. Já peguei um GECK do nosso próprio vault. Deixa eu te perguntar outra coisa.}
+{154}{}{Não sei exatamente onde puseram, mas ouvi eles dizendo que iam deixar no nível da barreira, logo abaixo deste, eu acho.}
+{155}{}{Ótimo. Valeu. É melhor eu ir indo.}
+{156}{}{Ah, entendi. Deixa eu te perguntar outra coisa.}
+{157}{}{Espera! Cê precisa tirar a gente daqui.}
+{158}{}{É esse o plano. Vou descer até a usina de energia pra cortar a força e libertar vocês. Quando os campos caírem, corram pro topo, pra nave que eu tenho lá.}
+{159}{}{Como eu faço isso?}
+{160}{}{Cê devia ter pensado nisso *antes* de expulsar meu ancestral do vault. Espero que todos apodreçam aqui. Adeus.}
+{161}{}{Obrigado. Boa sorte e vá com Deus, amigo.}
+{162}{}{Adeus e boa sorte pra você.}
+{163}{}{Obrigado, mas deixa eu perguntar outra coisa primeiro.}
+{164}{}{Tenho a sensação que vou precisar dela. Adeus.}
+{165}{}{Pra desligar esses campos de força, acho que cê vai ter que desligar o fornecimento principal de energia.}
+{166}{}{Como diabos eu vou conseguir fazer isso?}
+{167}{}{Eu tava escutando e acho que o reator de energia é controlado por um computador grande três níveis abaixo da gente. Se cê conseguir explodir isso, deve desligar a energia e a gente fica livre.}
+{168}{}{Ótima ideia. Posso usar meus explosivos pra explodir o computador. Depois cê corre pra cima, até minha nave. Vou bem atrás de você.}
+{169}{}{Ótima ideia, mas não sei como vou explodir o reator. Não tenho nenhum explosivo.}
+{170}{}{Tenho certeza que onde os guardas têm o quartel deles, deve ter um arsenal. Vão ter explosivos lá, tenho certeza disso.}
+{171}{}{Boa ideia. Posso pegar os explosivos e usar pra explodir o computador. Depois cê corre pra cima, até minha nave. Vou bem atrás de você.}
+{172}{}{A gente não usa mais esse termo. Teve um supervisor, muitos anos atrás, mas ele fez uma coisa ruim e muita gente nossa saiu do vault - só pra morrer no ermo, tenho certeza. Ele foi julgado e condenado à morte pelo crime dele. Não usamos mais esse título desde então.}
+{173}{}{Não te culpo. Sei que um supervisor expulsou meu ancestral, o Morador do Vault, pro ermo.}
+{174}{}{O Morador do Vault? Quanto tempo faz isso? Uns oitenta anos, talvez?}
+{175}{}{Sim, foram oitenta anos. Como cê sabia disso?}
+{176}{}{Oitenta anos atrás, um herói salvou nosso vault e depois o Supervisor o exilou. Outros o seguiram no exílio e nunca mais se ouviu falar deles. A gente lembra desse evento com vergonha.}
+{177}{}{Ei! Cê tá falando do *meu* ancestral e do povo que fundou minha vila. Todos vieram do Vault do Santo 13.}
+{178}{}{Como deveria ser mesmo. Deixa eu te perguntar outra coisa.}
+{179}{}{Acho que cê ainda não sofreu o suficiente por isso. Adeus.}
+{180}{}{Incrível, esse é o nosso vault! Mais uma vez, o povo do vault precisa contar - uh, dessa vez - com o bisneto do Morador do Vault pra nos salvar.}
+{181}{}{Incrível, esse é o nosso vault! Mais uma vez, o povo do Vault precisa contar - uh, dessa vez - com a bisneta do Morador do Vault pra nos salvar.}
+{182}{}{Eu queria saber como te salvar.}
+{183}{}{Vou pensar sobre isso.}
+{184}{}{Que coincidência bizarra! Deixa eu te perguntar outra coisa.}

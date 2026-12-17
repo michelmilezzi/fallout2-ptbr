@@ -1,0 +1,11 @@
+{100}{}{Você vê uma criança gritando slogans de feira.}
+{101}{}{Essa criança encardida parece ser paga pra anunciar alguma atração turística.}
+{500}{}{Veja a Múmia Misteriosa!}
+{501}{}{Veja a Maravilha Ancestral!}
+{502}{}{Uma múmia jan-u-tica, aqui, agora!}
+{503}{}{Veja o Príncipe Egípcio!}
+{504}{}{Veja a Rainha do Nilo!}
+{505}{}{Entre na casa mal-assombrada jan-u-tica!}
+{506}{}{Mistérios do Além revelados!}
+{507}{}{Venham um, venham todos!}
+{508}{}{A chance educativa de uma vida inteira!}

@@ -1,0 +1,8 @@
+{150}{}{Saia da nossa terra.}
+{151}{}{Você tá invadindo.}
+{152}{}{Esta terra é nossa.}
+{153}{}{Que os espíritos do céu mijem em você.}
+{154}{}{Que o espírito da terra te engula.}
+{155}{}{Que os espíritos do vento soprem um fedor na sua direção.}
+{156}{}{Que os espíritos da água te abandonem.}
+{157}{}{Grandes espíritos do fogo te amaldiçoem.}

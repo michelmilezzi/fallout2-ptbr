@@ -1,0 +1,36 @@
+{100}{}{Você vê um ghoul velho e ressecado.}
+{101}{}{Você vê um dos vários ghouls velhos que moram nessa casa.}
+{102}{}{Tô tão cansado.}
+{103}{}{Tão cansado, cansado de esperar, cansado de esperar por vo-cê-ê.}
+{104}{}{Que horas que é a hora de dormir?}
+{105}{}{Que cheiro horrível é esse? Ah, sou eu.}
+{106}{}{Já são 4 horas? Eu quero jantar!}
+{107}{}{Nossa, faz quase uma hora que eu não quebro o quadril!}
+{108}{}{Alguém viu meus dentes?}
+{109}{}{Cadê minha comida?}
+{110}{}{Morte! É você que eu quero! Vem aqui!}
+{111}{}{Olá, Billy! Que bom que você veio me ver.}
+{112}{}{Envelhecer não é pra fracos.}
+{113}{}{Opa! Meus intestinos!}
+{114}{}{Alguém tem uma fralda aí?}
+{115}{}{Eu tenho um monte de sabedoria pra passar, mas não tô a fim.}
+{116}{}{Ghouls de hoje em dia... bah!}
+{117}{}{Sem respeito... ninguém tem mais respeito.}
+{118}{}{Eu lembro daquele velho Set...}
+{119}{}{Fico pensando como anda o velho Jed lá em Gecko.}
+{120}{}{Cê gosta de mutantes? Eu gosto de mutantes.}
+{121}{}{Eu gosto de batata! Gosto amassada! Gosto frita!}
+{122}{}{Tô com fome!}
+{123}{}{Queria que tivesse umas plantas por aqui.}
+{124}{}{Não gosto de ficar do lado de fora.}
+{125}{}{Essa mina de urânio velha já tá quase acabando.}
+{126}{}{Cê não é da Cidade do Vault, é?}
+{127}{}{Lembro de lutar contra os Brilhantes lá embaixo de Necropolis... aquilo sim eram tempos...}
+{128}{}{Deixa eu te contar de quando a gente abriu o Vault...}
+{129}{}{...o que eu tava falando mesmo?}
+{130}{}{::bocejo::}
+{131}{}{::pfffft::}
+{132}{}{Eu não tenho nada pra falar pra ninguém!}
+{133}{}{Preciso tirar uma soneca.}
+{134}{}{Tá frio e tem lobo atrás de mim.}
+{135}{}{Os cachorros ficam abanando o rabo por HORAS depois que morrem!}

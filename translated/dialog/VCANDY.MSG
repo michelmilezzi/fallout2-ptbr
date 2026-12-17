@@ -1,0 +1,250 @@
+{100}{}{Você vê um homem de aparência desgrenhada com uma camisa marrom suja. Seus braços estão cobertos por uma erupção vermelho vivo, que ele coça com frequência.}
+{101}{}{Você vê o "Doutor" Andrew.}
+{102}{}{Você vê um homem de aparência desgrenhada com uma camisa marrom suja. Seus braços estão cobertos por uma erupção vermelho vivo, que ele coça com frequência.}
+{103}{}{Parece que cê andou brigando, amigo.}
+{104}{}{Uau... parece que cê andou numa treta séria, amigo.}
+{105}{}{Uau... parece que cê andou numa briga pesada, amigo.}
+{106}{}{Santo...! Cê tá sangrando por todo o chão!}
+{107}{}{Veio pra ser remendado?}
+{108}{}{Patssshh.}
+{109}{}{Nup.}
+{110}{}{É, eu podia usar uns cuidados médicos.}
+{111}{}{Hum, eu preciso tirar um troço. Meu sexto dedo do pé.}
+{112}{}{Na real, meu amigo aqui podia usar uns cuidados médicos.}
+{113}{}{Na real, meus amigos aqui podiam usar uns cuidados médicos.}
+{114}{}{Que lugar é esse?}
+{115}{}{Uh, que lugar é esse mesmo?}
+{116}{}{Eu achei uns esquemas de implantes de combate no banco de dados médico da Cidade do Vault. Você conseguiria fazer a operação?}
+{117}{}{Agora não. Parece pior do que é.}
+{118}{}{Não, tô bem. Só de passagem.}
+{119}{}{Certo...pelo jeito, vai custar}
+{120}{}{pratas. Se cê tiver a grana, tá tudo certo pra ir.}
+{121}{}{Sem garantias com o velho Doutor lá nos fundos, claro...}
+{122}{}{Consshhh? Consshh! Pega dinheiro, consheeerta vazamento.}
+{123}{}{Tchau-tchau.}
+{124}{}{Não tem dinheeero suficiente. Tchau-tchau.}
+{125}{}{Tá bom.}
+{126}{}{Isso é bem salgado. Que tal}
+{127}{}{?}
+{128}{}{Deixa. Que tal o meu amigo no meu lugar?}
+{129}{}{Deixa. Que tal os meus amigos no meu lugar?}
+{130}{}{Que lugar é esse?}
+{131}{}{Eu achei uns esquemas de implantes de combate no banco de dados médico da Cidade do Vault. Você conseguiria fazer a operação?}
+{132}{}{Não tenho o suficiente. Volto quando tiver mais grana.}
+{133}{}{Não, obrigado. Talvez outra hora.}
+{134}{}{Bem... tá bom. Parece justo.}
+{135}{}{Então vamos lá. Vou só te conectar aqui no velho Doutor...enfia os braços nesses encaixes aí, e eu vou apertar as travas e fixar os grampos...}
+{136}{}{Escurece por 3 segundos}
+{137}{}{Isso aí! Sabia que o velho Doutor não ia me deixar na mão.}
+{138}{}{Eu quer andar de novo! De novo!}
+{139}{}{Tchauzinho.}
+{140}{}{Cê pode curar meu amigo aqui?}
+{141}{}{Cê pode curar meus amigos aqui?}
+{142}{}{Que lugar é esse?}
+{143}{}{Eu achei uns esquemas de implantes de combate no banco de dados médico da Cidade do Vault. Você conseguiria fazer a operação?}
+{144}{}{Tô me sentindo bem melhor, valeu.}
+{145}{}{Uh, bem, isso talvez não seja muito seguro pra você, amigo. Parece que cê já deu umas voltinhas no véio Doutor, pelo jeito que fala. Mas se cê quiser...}
+{146}{}{Escurece por 3 segundos}
+{147}{}{Uh...cê tá se sentindo como? Melhor? Pior?}
+{148}{}{De novo! De novo! De novo!}
+{149}{}{Eu sinto tipo maxxx pontus vida aumentá então eu fico bem agora. Tchauzinho.}
+{150}{}{Uh, bem, eu avisei...}
+{151}{}{Escurece por 3 segundos}
+{152}{}{Ui. Parece que o véio Doutor cobrou um pedaço de carne dessa vez.}
+{153}{}{Urrrhkkk...doeu...por dentro...num quero mais andar nessa coisa ruim de novo...}
+{154}{}{Bom, eu não sou mecânico, então não posso ajudar com esse trem de cérebro que cê tem aí. Desculpa, amigo.}
+{155}{}{Cê pode me curar então?}
+{156}{}{Entendi. Ei, eu tinha umas perguntas que queria te fazer...}
+{157}{}{Ah, tá. Valeu mesmo assim.}
+{158}{}{Certo...pelo jeito, vai custar}
+{159}{}{pratas. Se cê tiver a grana, tá tudo certo pra ir.}
+{160}{}{Nenhuma garantia com o velho Doutor lá nos fundos, é claro...}
+{161}{}{Tá bom.}
+{162}{}{Isso é bem salgado. Que tal}
+{163}{}{?}
+{164}{}{Deixa. Que tal eu no lugar deles?}
+{165}{}{Que lugar é esse?}
+{166}{}{Eu achei uns esquemas de implantes de combate no banco de dados médico da Cidade do Vault. Você conseguiria fazer a operação?}
+{167}{}{Não tenho o suficiente. Volto quando tiver mais grana.}
+{168}{}{Mudei de ideia. Quem sabe outra hora.}
+{169}{}{Bom, agora... deixa eu te dizer uma coisa.}
+{170}{}{pratas por todos vocês, e ficamos quites. O que me diz?}
+{171}{}{Tá bom.}
+{172}{}{Não sei não. Tá meio salgado. Que tal}
+{173}{}{pratas?}
+{174}{}{Cê pode curar só eu no lugar deles?}
+{175}{}{Que lugar é esse?}
+{176}{}{Eu achei uns esquemas de implantes de combate no banco de dados médico da Cidade do Vault. Você conseguiria fazer a operação?}
+{177}{}{Não tenho o suficiente. Volto quando tiver mais grana.}
+{178}{}{Mudei de ideia. Quem sabe outra hora.}
+{179}{}{Bem... tá bom. Parece justo.}
+{180}{}{Então vamos nessa. Vou só conectar o velho Doutor aqui... deita aí, que eu vou apertar as cintas e fixar os grampos...}
+{181}{}{Escurece por 3 segundos}
+{182}{}{Prontinho, tudo costurado! Sabia que o velho Doutor ainda tinha um gás.}
+{183}{}{Obrigado. Ei, tinha outra coisa que eu precisava...}
+{184}{}{Muito agradecido. A gente pode voltar.}
+{185}{}{Aqui é a oficina de corpos comum da Cidade do Vault. Eu e o velho Doutor lá atrás remendamos quem precisar de atenção.}
+{186}{}{"Velho Doutor?"}
+{187}{}{Entendi. Ei, eu tinha mais umas perguntas pra você...}
+{188}{}{Hmmm. Talvez eu volte quando precisar dos seus serviços.}
+{189}{}{Isso, o "Auto-Doutor" ali na sala dos fundos. É um empréstimo da cidade.}
+{190}{}{Ele pode ficar meio ranzinza de vez em quando, mas na maioria das vezes faz o trabalho. Na maioria.}
+{191}{}{Tem funcionado bem mais suave ultimamente, o que é bom. Diminui as visitas repetidas.}
+{192}{}{Sim, troquei uns cabos e limpei o interior. Não deve mais te dar problema.}
+{193}{}{Entendi. Ei, eu tinha mais umas perguntas pra você...}
+{194}{}{Ranzinza, é? Talvez eu vá dar uma olhada nele...}
+{195}{}{Bom ouvir isso. Falo com você depois, Andrew.}
+{196}{}{Eh... bom... muito obrigado. Foi decente de sua parte se voluntariar pra arrumar assim.}
+{197}{}{Ah, não foi trabalho voluntário. Eu espero uma grana pelos meus serviços.}
+{198}{}{Tem alguma chance de eu conseguir um desconto?}
+{199}{}{Sem problema. Feliz em ajudar.}
+{200}{}{Pra que, porra! Eu não pedi pra você consertar, então não ganha nada. Eu não abusaria da sorte enquanto os guardas tão por perto.}
+{201}{}{Vai lá. Chama eles. Não vão chegar a tempo de salvar sua bunda.}
+{202}{}{Bom, então. De nada.}
+{203}{}{Então... tinha mais alguma coisa que eu podia te ajudar?}
+{204}{}{Com o que eu posso te ajudar?}
+{205}{}{Eu precisava de atendimento médico.}
+{206}{}{Hum, eu preciso tirar um troço. Meu sexto dedo do pé.}
+{207}{}{Meu amigo aqui precisava de atendimento médico.}
+{208}{}{Meus amigos aqui precisavam de atendimento médico.}
+{209}{}{Que lugar é esse?}
+{210}{}{Que lugar era esse mesmo?}
+{211}{}{Eu achei uns esquemas de implantes de combate no banco de dados médico da Cidade do Vault. Você conseguiria fazer a operação?}
+{212}{}{Nada mais por hoje, na verdade.}
+{213}{}{Implantes de combate? Como assim?}
+{214}{}{Bom, de acordo com os esquemas que eu vi, dá pra enxertar placas dérmicas e dissipadores térmicos no esqueleto de uma pessoa usando o seguinte procedimento...}
+{215}{}{Hmmm. Bom, eu acho que com a ajuda do bom e velho Doutor eu conseguiria fazer essa operação. Claro, eu ia precisar de umas placas de impacto e dissipadores primeiro... talvez dê pra arrancar umas de uma armadura de combate, se você achar uma.}
+{216}{}{Você pode me dar informação sobre alguns dos implantes?}
+{217}{}{Eu tenho uma armadura de combate bem aqui. Você pode me dar informação sobre alguns dos implantes?}
+{218}{}{Hmmm. Tudo bem então. Ah, eu precisava de mais uma coisa...}
+{219}{}{Valeu. Eu posso voltar.}
+{220}{}{Heh! Então você tá falando sério, hein. Bom, essa é uma jogada arriscada. Se os Cidadãos descobrirem que eu tô usando o velho Doutor pra isso, vão tomar tudo de volta na hora.}
+{221}{}{Entendi. Quanto custam os implantes?}
+{222}{}{Deixa pra lá, então. Mas eu precisava de outra coisa.}
+{223}{}{Esquece, então. Talvez outra hora.}
+{224}{}{Depende do que cê quer. Quer baixo impacto, alto impacto, baixo térmico, ou alto térmico? Cada um tem seu preço.}
+{225}{}{Qual deles? Baixo impacto, alto impacto, baixo térmico, ou alto térmico?}
+{226}{}{Baixo impacto.}
+{227}{}{Alto impacto.}
+{228}{}{Baixo térmico.}
+{229}{}{Alto térmico.}
+{230}{}{Deixa pra lá. Eu tinha outras perguntas...}
+{231}{}{Esquece. Preciso ir andando.}
+{232}{}{A Armadura Dérmica de Impacto Padrão absorve o baque da maioria das explosões, socos, chutes, esse tipo de coisa. Uns 5%. Vou precisar tirar as placas de uma Armadura de Combate, e vai levar dois dias pra fazer os enxertos. 7 mil deve cobrir.}
+{233}{}{Beleza. Aqui tá a Armadura de Combate e a grana.}
+{234}{}{7000? Uh, só tenho 5000 pratas.}
+{235}{}{Hmmm. Me fala sobre os outros implantes.}
+{236}{}{Deixa pra lá. Eu tinha outras perguntas...}
+{237}{}{Eu volto quando tiver mais grana.}
+{238}{}{Eu volto quando conseguir uma Armadura de Combate.}
+{239}{}{Entendi. Quem sabe outra hora.}
+{240}{}{Bem, tecnicamente, "alto impacto" é a Armadura Dérmica de Impacto padrão com placas extras de impacto militar enfiadas debaixo da sua pele.}
+{241}{}{Então cê vai precisar do enxerto dérmico básico primeiro.}
+{242}{}{Certo, o que envolve isso?}
+{243}{}{Me fala sobre os outros implantes.}
+{244}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{245}{}{Entendi. Quem sabe outra hora.}
+{246}{}{Bem, eu vou precisar de outro conjunto de armadura de combate pra tirar as placas extras de assalto. A boa notícia é que as placas vão dobrar a força dos enxertos originais, então elas vão absorver 10% do coice. Só que...}
+{247}{}{Sim?}
+{248}{}{Me fala sobre os outros implantes.}
+{249}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{250}{}{Entendi. Quem sabe outra hora.}
+{251}{}{Vai levar um tempo, uns dias pelo menos, assumindo que o velho Doutor não estrague tudo. E é caro. 40 mil, do jeito que eu vejo. Além disso... bem, isso não vai ajudar em nada na sua aparência.}
+{252}{}{Quanto isso vai prejudicar minha aparência?}
+{253}{}{Me fala sobre os outros implantes.}
+{254}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{255}{}{Entendi. Quem sabe outra hora.}
+{256}{}{Todas as curvas que cê tem vão virar ângulos retos, pelo que eu percebo.}
+{257}{}{Cê vai ficar todo quadradão quando eu terminar.}
+{258}{}{Enfiar todas essas placas no seu corpo significa que seu carisma vai levar um baque. Ainda tá dentro?}
+{259}{}{Ah, que se dane. Aqui tá a grana e a armadura de combate.}
+{260}{}{Não sei não. 40 mil é bem salgado. Mas eu tenho uns $30.000 comigo.}
+{261}{}{Me fala sobre os outros implantes.}
+{262}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{263}{}{Eu volto quando tiver mais grana.}
+{264}{}{Eu volto quando eu arrumar uma Armadura de Combate.}
+{265}{}{Entendi. Quem sabe outra hora.}
+{266}{}{Os Implantes Phoenix tiram uma boa mordida de fogo, laser e queimadura de plasma...uns 5%. Vou precisar tirar as membranas térmicas de uma armadura de combate, e a operação leva dois dias. 10 mil deve cobrir.}
+{267}{}{Combinado. Aqui tá a armadura e a grana.}
+{268}{}{$10.000 tá um pouco fora do meu alcance. Que tal $8.000?}
+{269}{}{Me fala sobre os outros implantes.}
+{270}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{271}{}{Eu volto quando tiver mais grana.}
+{272}{}{Eu volto quando eu arrumar uma armadura de combate.}
+{273}{}{Entendi. Quem sabe outra hora.}
+{274}{}{Bom, tecnicamente, "alta térmica" é uma Armadura Phoenix padrão com uns dissipadores térmicos em camada sobre as membranas.}
+{275}{}{Então cê vai precisar do enxerto básico de implante Phoenix primeiro.}
+{276}{}{Certo, o que envolve isso?}
+{277}{}{Me fala sobre os outros implantes.}
+{278}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{279}{}{Entendi. Quem sabe outra hora.}
+{280}{}{Bom, vou precisar catar dissipadores térmicos de outro conjunto de combat armor. A boa notícia é que os dissipadores vão dobrar a resistência térmica, absorvendo 10% do impacto. Mas...}
+{281}{}{Sim?}
+{282}{}{Me fala sobre os outros implantes.}
+{283}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{284}{}{Entendi. Quem sabe outra hora.}
+{285}{}{Isso vai deixar sua pele toda bolhada. Feio pra caramba. Cê vai ficar parecido com aquele plástico bolha de antes da guerra, então nem espera arrumar muitos encontros depois disso. E vai te custar caro. 50 mil. Adiantado.}
+{286}{}{Que se dane. Aqui tá o dinheiro... e outro conjunto de combat armor.}
+{287}{}{40 mil e fechamos negócio.}
+{288}{}{Me fala sobre os outros implantes.}
+{289}{}{Deixa pra lá. Eu tinha outras perguntas.}
+{290}{}{Eu volto quando tiver mais grana.}
+{291}{}{Eu volto quando tiver outro conjunto de combat armor.}
+{292}{}{Entendi. Quem sabe outra hora.}
+{293}{}{Bem... isso parece justo.}
+{294}{}{Certo, deixa eu só te parafusar aqui no velho Doutor... espero que o reservatório de anestesia não tenha entupido de novo... talvez seja melhor cê morder esse pedaço de couro de brahmin, só por precaução.}
+{295}{}{Uh... tá bom. Quer dizer, o Auto-Doc tem manutenção programada regularmente, né? Hehe. Quão ruim pode ser?}
+{296}{}{Sabe de uma coisa? Esquece. Não quero correr o risco do "bom e velho Doutor" não tar em condições.}
+{297}{}{Aaaaaaaah!}
+{298}{}{Espere 2 Segundos.}
+{299}{}{Ui-oh.}
+{300}{}{Jogador explode em uma animação de morte grotesca.}
+{301}{}{Espere 2 Segundos.}
+{302}{}{Parece que o velho Doutor não deu conta do recado, no fim das contas...}
+{303}{}{Espere 2 Segundos}
+{304}{}{Belas botas nesse aí, porém. Talvez eu consiga vendê-las...}
+{305}{}{Ir para Tela de Morte}
+{306}{}{Bem... isso parece justo.}
+{307}{}{Certo, deixa eu só te parafusar aqui no velho Doutor... espero que o reservatório de anestesia não tenha entupido de novo... talvez seja melhor cê morder esse pedaço de couro de brahmin, só por precaução.}
+{308}{}{Escurece por 3 segundos}
+{309}{}{Bom, elas entraram, eu acho. Uh, sobre o inchaço e a dor, tenho quase certeza que são só efeitos colaterais temporários. Ah, aquela sensação de facada que cê sente quando move os braços e as pernas deve passar em algumas semanas.}
+{310}{}{Cê tá me ouvindo? Ufa. Eu não achei que sobrasse espaço pras placas de impacto, mas consegui arrancar um bocado de tecido muscular e cartilagem do caminho. Elas tão num pote lá, se cê quiser uma lembrancinha.}
+{311}{}{Misericórdia... isso foi cirurgia por tentativa e erro, se é que já vi uma. Acabei tendo que amputar algumas das suas terminações nervosas... é essa sensação de queimação e coceira que cê tá sentindo agora. Provavelmente passa em algumas semanas.}
+{312}{}{Espero, pelo céu, que cê esteja me ouvindo agora. Olha, quando a sensibilidade voltar nas suas extremidades, cê vai sentir uma coceira incrível pelo corpo todo. Não se coce! Se fizer isso, essas crostas de pus por cima das incisões de drenagem vão estourar e deixar cicatrizes. Dê umas semanas pra curar, tá bom?}
+{313}{}{ Obigado. Poffo te faze mai uma pegunta?}
+{314}{}{Obigado, André. Tchau.}
+{315}{}{Bem... tá bom. Parece justo.}
+{316}{}{Então vamos nessa. Vou só conectar o velho Doutor aqui... deixa eu apertar as travas e fixar os grampos...}
+{317}{}{Escurece por 3 segundos}
+{318}{}{Hmmph. Parece que o velho Doutor tá teimoso de novo. Porcaria de máquina... ainda assim, fiquei feliz de conseguir soltar os grampos antes que ele começasse a rotina de cirurgia exploratória. Talvez funcione melhor da próxima vez.}
+{319}{}{Quê...? Eu quero meu dinheiro de volta!}
+{320}{}{Ah, bem, espero que sim. Olha, eu precisava de outra coisa...}
+{321}{}{É, talvez. Vou embora.}
+{322}{}{Desculpa, sem garantias, sem reembolso. Cê corre o risco. Se tiver problema com isso, resolve com os guardas.}
+{323}{}{Me devolve meu dinheiro agora, ou eu vou te meter no "velho Doutor".}
+{324}{}{Esquece então. Eu precisava de outra coisa...}
+{325}{}{Tanto faz. Vou embora.}
+{326}{}{Bem, eu posso tentar. Sem garantias com o velho Doutor lá nos fundos, claro. Vai te custar caro... e não tem como saber se a operação vai dar certo. Pode crescer de novo.}
+{327}{}{Não me importa. Eu quero isso fora antes que cresça e vire um novo eu.}
+{328}{}{Deixa então. Eu tinha outras perguntas...}
+{329}{}{Esquece, então. Talvez eu volte.}
+{330}{}{Hmmmmm. Quinhentos, e fechamos negócio. Não sou autorizado a fazer amputações com o Auto-Doc, e vai custar meu emprego se descobrirem.}
+{331}{}{Tá bom. Quinhentos. Agora tira essa porcaria de mim.}
+{332}{}{Isso é um pouco salgado. Que tal $300?}
+{333}{}{Deixa então. Eu tinha outras perguntas...}
+{334}{}{Esquece, então. Talvez eu volte.}
+{335}{}{Esquece. Não tenho essa grana agora. Posso voltar.}
+{336}{}{Bem... tá bom. Parece justo.}
+{337}{}{Então vamos nessa. Vou só conectar o velho Doutor aqui... deita aí, que eu vou apertar as cintas e fixar os grampos...}
+{338}{}{Escurece por 3 segundos}
+{339}{}{Aquele seu amiguinho já deve ter ido embora. Espero. É difícil espremer todo aquele pus mutante pra fora da medula óssea. Enfim, aqui está.}
+{340}{}{Que bom que isso já foi resolvido. Aliás, tinha mais uma coisa que eu precisava...}
+{341}{}{É melhor não crescer de novo dessa vez. Falo sério.}
+{342}{}{Muito obrigado. Talvez eu volte.}
+{343}{}{Você ganhou +2 de HP Máximo.}
+{344}{}{Você ganhou +4 de HP Máximo.}
+{345}{}{Você perdeu -2 de HP Máximo.}
+{346}{}{Uh, bom, tá... mas já avisei da última vez que pode não ser seguro.}
+{347}{}{pratas por todos vocês, e ficamos quites. O procedimento não vai funcionar no seu cérebro de robô, amigão. O que cê me diz?}
+{348}{}{Massa! Sempre quis parecer com o Kryten! Aqui tá o dinheiro e a armadura de combate.}
+{349}{}{Certo. Vamos nessa.}

@@ -1,0 +1,105 @@
+{100}{}{Você vê outro ghoul. Ele parece estar distraído.}
+{101}{}{Você vê Gordon de Gecko.}
+{102}{}{Você vê um ghoul muito bem vestido, com o cabelo penteado pra trás.}
+{110}{}{Não tenho tempo pra gente burra.}
+{111}{}{Tenho trabalho importante a fazer. Sai daqui.}
+{112}{}{Você é tão burro quanto o resto deles.}
+{113}{}{Essa sala não é pra aula de reforço de leitura.}
+{114}{}{Deve ser tanta endogamia entre os pele-lisa, eu acho.}
+{120}{}{Olá. Meu nome é Gordon. Gordon de Gecko.}
+{121}{}{Olá de novo}
+{122}{}{Olá, Gordon. Eu sou}
+{123}{}{Prazer em te conhecer. Eu sou}
+{124}{}{Gordon, o que mesmo você faz aqui?}
+{125}{}{Só tô dando uma olhada em todos os meus amigos. Bom te ver de novo. Até mais.}
+{130}{}{Eu procuro oportunidades.}
+{131}{}{Oportunidades? Tipo o quê?}
+{135}{}{Eu procuro formas de maximizar meu potencial de valor.}
+{136}{}{Hmm, isso me soa como ganância.}
+{140}{}{Eu sou ganancioso. Mas a maioria das pessoas entende mal a ganância. Ganância é uma força motriz poderosa. Ao longo da história, as maiores conquistas da humanidade foram impulsionadas por homens que queriam melhorar suas posições. Movidos pela ganância. Ganância, na falta de palavra melhor, é boa.}
+{141}{}{Vou confiar na sua palavra, Gordon. Mas o que a ganância tem a ver com Gecko?}
+{150}{}{Até agora, não muito. Mas na ganância mora a salvação de Gecko. Eu tenho informações importantes sobre a sobrevivência de Gecko, mas não consigo que ninguém me escute.}
+{151}{}{Que tipo de informação?}
+{160}{}{Bom, eu calculei que se nosso reator estivesse funcionando direito, a gente poderia gerar uma quantidade enorme de energia excedente -- muito mais do que Gecko precisa.}
+{161}{}{É, e daí?}
+{170}{}{Bem, agora que você ajudou a consertar nossa usina atômica, tenho uma chance bem melhor de conseguir o que quero. Maximizar meu potencial.}
+{171}{}{Maximizar seu potencial? Como assim?}
+{180}{}{Também descobri, de uma fonte bem confiável, que a Cidade do Vault não consegue se expandir sem energia extra.}
+{181}{}{A Cidade do Vault não consegue se expandir?}
+{182}{}{Uma fonte bem confiável? Quem?}
+{190}{}{A Cidade do Vault, veja bem, tem energia suficiente pras necessidades atuais deles -- desde que tomem cuidado. Mas a usina do Vault que eles usam nunca foi projetada pra carga extra que a cidade tá colocando nela. Já tá no limite da capacidade agora. Sem mais energia, eles não conseguem se expandir.}
+{191}{}{Não vejo como isso ajuda você.}
+{200}{}{Bem, se nossa usina tiver funcionando melhor, a gente pode trocar nosso excedente de energia e nossa expertise técnica com a Cidade do Vault em troca de tecnologia médica.}
+{201}{}{E daí?}
+{210}{}{Sem mais energia, a Cidade do Vault vai fritar o reator deles em uns 15 anos. Se o reator de Gecko não for consertado, a gente não dura nem a metade disso. Sem tecnologia médica, todos nós Ghouls vamos morrer nos próximos 20 anos de qualquer jeito. Todo mundo perde se a Cidade do Vault e Gecko não cooperarem.}
+{211}{}{Então você é só um bom samaritano, é? De alguma forma, eu não acredito nisso.}
+{220}{}{De jeito nenhum. Eu já garanti minha parte. Eu seria a escolha natural pra administrar esse projeto. Ganância é minha força motriz, mas milhares de vidas são salvas por causa dela. Ganância é bom. Pelo menos seria, se eu conseguisse que alguém na Cidade do Vault lesse meus dados econômicos.}
+{221}{}{Acho que eu não ia querer ver você administrando nada.}
+{222}{}{Hmm, talvez eu possa mostrar esses dados pra alguém na Cidade do Vault.}
+{223}{}{Aposto que o Conselheiro McClure na Cidade do Vault ia adorar botar as mãos nesses dados. Ele parece ser alguém guiado mais pela razão do que pelo preconceito.}
+{224}{}{Que história ótima, Gordon. Você é o melhor. (risada) Vou lembrar dessa. Até mais.}
+{230}{}{Eu apuro os dados econômicos da economia de Gecko e reporto pro Harold. Mas ele geralmente não me escuta.}
+{231}{}{Sinto muito ouvir isso. Dados econômicos sobre o quê?}
+{232}{}{Bem, tenho certeza que o Harold tá bem ocupado. Até mais.}
+{240}{}{Uma noite, ouvi uma voz me chamando lá do poço do reator. Uma voz saindo das sombras. Não sabia o que pensar a princípio, mas o que a voz disse fazia muito sentido. Os números dela também batem certinho. Não sei quem ou o que é essa voz, mas os fatos conferem exatamente como ela disse.}
+{241}{}{O que a voz disse?}
+{250}{}{Principalmente sobre formas de maximizar o valor potencial. Meu valor potencial.}
+{251}{}{Seu valor potencial? Pra mim parece só ganância mesmo.}
+{260}{}{Principalmente sobre formas de maximizar o valor potencial. Meu valor potencial.}
+{261}{}{Seu valor potencial? Pra mim parece só ganância mesmo.}
+{270}{}{Por que não?}
+{271}{}{Eu simplesmente não compro essa sua ideia de que ganância é bom. Aposto que cê venderia parte de tudo que fosse administrar e sumiria com o dinheiro. Adeus.}
+{272}{}{Porque cê esqueceu a parte mais importante do seu plano. Um parceiro -— ou seja, eu.}
+{280}{}{Bem, eu tenho todos os dados econômicos relevantes num disco. Cê pode levar, se prometer mostrar os dados pra alguém na Cidade do Vault que entenda e saiba usar o que tem aí. Mas seja discreto... nem todo mundo lá vai ficar feliz que cê falou com nós, ghouls.}
+{281}{}{Acho que não quero ficar com esse seu disco. Obrigado assim mesmo. Adeus.}
+{282}{}{Certo, vou levar o disco. Tenho certeza que consigo colocar nas mãos certas. Adeus.}
+{290}{}{Hmpf, não preciso da sua ajuda. Cê é só um tribal.}
+{291}{}{Bom, acho que nem todos os intolerantes moram na Cidade do Vault, né, Gordie meu velho? Adeus.}
+{300}{}{Nossa usina atômica ainda tá quase inoperante. Cê deve não ter levado a informação pra Cidade do Vault ainda.}
+{301}{}{Não acho que eles seriam muito receptivos a dados de ghoul na Cidade do Vault.}
+{302}{}{Não, ainda não... mas vou levar. Adeus.}
+{310}{}{Obrigado por arrumar nossa usina de energia atômica. O próximo passo no plano do velho Gordon de Gecko tá indo às mil maravilhas. Ganância é uma coisa maravilhosa. Você devia se orgulhar de fazer parte disso.}
+{311}{}{Ganância é bom; né, Gordon? Bem, eu tenho planos meus pra cuidar. Adeus.}
+{320}{}{Estamos condenados. Todos nós estamos condenados. Nada pode nos salvar agora. Só vá embora.}
+{321}{}{Só se afasta de mim.}
+{322}{}{Certo, adeus.}
+{330}{}{Eu tô mesmo em dívida com você. Agora posso conseguir tudo que sempre quis. Tudo às custas de Gecko e da Cidade do Vault. Assim que eu for confirmado como o novo capataz. Pois é, senhor, aquele Harold já era.}
+{331}{}{Uh, é. Tanto faz, Gordon. (você rola os olhos). Bem, acho que já vou indo.}
+{332}{}{É melhor você se cuidar, Gordon. A queda costuma ser bem mais rápida que a subida. Adeus.}
+{340}{}{Vejo que você tem o símbolo. Tá aqui pela informação?}
+{341}{}{O símbolo?}
+{342}{}{A informação?}
+{343}{}{Claro. Eu uso o símbolo com orgulho, e preciso da informação agora mesmo.}
+{344}{}{Psiu. Não agora, irmão. Estamos sendo vigiados. Adeus.}
+{350}{}{Você usa o símbolo da Renovação. Você é um de nós. Renove, camarada! Renove!}
+{351}{}{Sim, eu sou um de nós. Reno, uh, Renove!}
+{352}{}{Acabei de achar isso. O que é?}
+{353}{}{Peguei isso de um corpo. Que diabos é isso?}
+{360}{}{Ele te enviou pelo disco de dados?}
+{361}{}{Sim, claro que vim pelo disco. Me entrega agora mesmo.}
+{362}{}{Que disco?}
+{370}{}{Ah, bom, nunca tem gente demais na nossa causa. Mais camaradas significa mais chance do velho Gordon aqui conseguir o que quer. Cê veio pelo disco?}
+{371}{}{Que disco?}
+{372}{}{Acho que a radiação fritou seu cérebro. Vou nessa. Até mais.}
+{380}{}{Aqui está, mas não deixa a pessoa errada saber que cê tem isso. Entrega só pro Conselheiro McClure na Cidade do Vault.}
+{381}{}{Sim, claro. Uh, Renove, irmão.}
+{382}{}{Não vou levar disco de ghoul nenhum pra Cidade do Vault -- iam pôr minha cabeça numa estaca por isso. Até mais.}
+{390}{}{É o disco de dados econômicos que prova que Gecko e a Cidade do Vault precisam trabalhar juntas pra que a gente sobreviva. Vocês, pele-lisa, são todos tapados assim?}
+{391}{}{Ah, sim, esse disco; claro, eu levo.}
+{392}{}{Isso parece bem complicado, viu. Coisa demais pra um cabeça-oca como eu entender. Até mais.}
+{400}{}{Ah, claro. (pisca, pisca) Todos nós já "achamos" o símbolo. Renove, camarada! Cê veio pelo disco?}
+{401}{}{Sim, vim. Onde tá?}
+{402}{}{Que disco?}
+{403}{}{Não, não é bem isso. Acho melhor eu ir embora agora. Até mais.}
+{410}{}{Um cadáver? Qual de nós morreu?}
+{411}{}{Uh, quer dizer que me deram ele.}
+{412}{}{Qual de vocês morreu? Vocês já são todos mortos. São ghouls dedéu, não são? Um dos seus amigos ghoul me deu isso.}
+{413}{}{Bom, cê devia perguntar é qual de vocês eu ainda não matei. Aliás -- cê é o próximo.}
+{414}{}{Não, cê entendeu errado. Eu disse que entrei pro corpo. Renove, irmão!}
+{420}{}{Os fatos falam por si só. Se cê mostrar pra alguém com a mente aberta o bastante, os dados vão convencer sozinhos.}
+{421}{}{Bom, tá. Vou tentar. Até mais.}
+{422}{}{Vou pensar no assunto. Até mais.}
+{500}{}{. O que cê faz aqui?}
+{501}{}{. Até mais, Gordon. Até mais.}
+{502}{}{.}
+{600}{}{Valeu pela informação, Gordon. Até mais.}

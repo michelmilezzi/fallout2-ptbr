@@ -1,0 +1,8 @@
+{100}{}{Você vê um caçador.}
+{101}{}{Você é bem-vindo aqui, Escolhido.}
+{102}{}{Já encontrou o sagrado GECK?}
+{103}{}{Volte logo com o GECK.}
+{104}{}{Que suas viagens sejam sem dor.}
+{105}{}{Nos devolva aquilo que nos é devido.}
+{106}{}{Você precisa se apressar, Escolhido.}
+{107}{}{Nossas preces estão com você, Escolhido.}

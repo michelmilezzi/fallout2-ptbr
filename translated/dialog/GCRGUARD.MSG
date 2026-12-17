@@ -1,0 +1,61 @@
+{100}{}{Você vê alguém com a pele muito gravemente queimada. Parece estar montando guarda aqui.}
+{101}{}{Você vê um ghoul fazendo o papel de guarda.}
+{102}{}{Você vê alguém cuja pele parece ter sido queimada por radiação. Uma dose dessas devia ter matado, mas ele parece bem o suficiente. Parece estar montando guarda aqui.}
+{110}{}{É melhor você não tentar roubar de novo.}
+{111}{}{Vocês, pele-lisa, são todos iguais. É melhor você não tentar roubar de novo.}
+{112}{}{Achou que tinha deixado alguma coisa no meu bolso?}
+{113}{}{Para com isso, ou eu paro você.}
+{114}{}{Eu não faria isso de novo, se fosse você.}
+{115}{}{Cortar suas mãos seria só o começo.}
+{116}{}{Nossa, que simpático você é, hein?}
+{117}{}{Eu só tô procurando um motivo. Vai me dar um?}
+{120}{}{Que porra cê tá fazendo se esgueirando por aí?}
+{121}{}{Se vai se esgueirar, precisa ser bem mais silencioso que isso.}
+{122}{}{Ah, que discreto você é.}
+{123}{}{Cê é bom no que faz. Uhum.}
+{124}{}{Idiota, anda normal.}
+{125}{}{Mais um fugitivo do Ministério das Caminhadas Bizarras.}
+{126}{}{Eu tô te vendo. Aliás, tô esmagando sua cabeça.}
+{127}{}{Isso quer dizer que cê também não consegue me ver?}
+{128}{}{O que foi isso? Isso não é brincadeira. Isso exige concentração total.}
+{129}{}{Uh, cê tá tentando ficar quieto mesmo?}
+{130}{}{Essa porta leva a uma área restrita. Cê precisa de um Cartão-chave Amarelo pra passar.}
+{131}{}{Cê precisa de Autorização Amarela pra passar por aqui.}
+{132}{}{Cê devia falar com o Harold se quiser um Cartão-chave Amarelo.}
+{133}{}{Sem chave, sem entrada.}
+{134}{}{Não pode passar por essa porta sem um Cartão-chave Amarelo, cara.}
+{140}{}{Que bom ver que cê tem autorização.}
+{141}{}{Olá, pele-lisa.}
+{142}{}{Se algo der errado, a gente vai saber de quem é a culpa.}
+{143}{}{Melhor ter cuidado lá dentro. Tá um pouco quente pra sua espécie.}
+{144}{}{Bom, essa chave parece ser a certa.}
+{150}{}{Sem chave, sem entrada.}
+{151}{}{Essa é uma área restrita.}
+{152}{}{Melhor não tentar nenhuma gracinha aqui dentro.}
+{153}{}{Cê precisa de um Cartão-chave Vermelho pra entrar por essa porta.}
+{154}{}{Melhor pedir um Cartão-chave Vermelho pro Harold se cê quiser entrar aqui.}
+{160}{}{É bom cê ter cuidado aqui dentro.}
+{161}{}{Bem-vindo à área de controle.}
+{162}{}{Não toque em nada aí dentro.}
+{163}{}{Se algo der errado aí, a gente vem te procurar.}
+{164}{}{Se der qualquer problema, a culpa vai ser sua.}
+{170}{}{Surpreso de ver uma pele-lisa como você por aqui.}
+{171}{}{Parece que cê tá começando a bronzear um pouco aí.}
+{172}{}{Mmm, adora esse vazamento de fundo, não adora?}
+{173}{}{Não toque em nada aqui dentro.}
+{174}{}{Mantenha as mãos quietas e vai dar tudo certo.}
+{180}{}{Nada de pegar suprimentos sem autorização.}
+{181}{}{Você não pode tirar nada daqui sem uma requisição.}
+{182}{}{Fale com o Jeremy ou o Harold se quiser alguma coisa.}
+{183}{}{Nada sai daqui sem uma requisição.}
+{184}{}{Sem requisição, sem peça.}
+{190}{}{Cuidado onde pisa, pele-lisa.}
+{191}{}{Não tá preocupado com a radiação aqui?}
+{192}{}{Só tome cuidado onde pisa.}
+{193}{}{Se algo der errado, vamos atrás de você primeiro.}
+{194}{}{Sorria pras câmeras de segurança.}
+{200}{}{Que diabos cê tá fazendo com essa porta?}
+{201}{}{Para com isso e dá o fora daqui.}
+{202}{}{Nossa, isso definitivamente não parece um cartão de acesso.}
+{203}{}{Se tentar isso de novo, vamos ter que te matar.}
+{204}{}{Cê tem que ser ainda mais burro do que parece pra tentar isso bem na nossa frente.}

@@ -1,0 +1,21 @@
+{100}{}{Você vê uma criatura estranha.}
+{101}{}{Você vê um super-mutante que parece meio perturbado.}
+{102}{}{Pare!}
+{103}{}{Não se aproxime mais! Melchior, o Magnífico, ordena!}
+{104}{}{Contemplem, eu sou o maior mágico do mundo!}
+{105}{}{Tremam perante o poder de Melchior, o Magnífico!}
+{106}{}{Meus bichinhos vão banquetear com seus ossos!}
+{107}{}{Eu avisei! Ataquem, meus bichinhos!}
+{1000}{}{SHAHOOEY!}
+{1001}{}{Meus bicho-garra cuida de cê.}
+{1002}{}{Coisa-garra ataca!}
+{1010}{}{ABADABRA!}
+{1011}{}{Melchior faz bicho de fogo pra queimar humano.}
+{1012}{}{Queima o HU - MANO!}
+{1020}{}{ZIMZOWY!}
+{1021}{}{Bicho-mandíbula rasga cê!}
+{1022}{}{Morde ele, meu precioso.}
+{1030}{}{KALIMAJIGGER!}
+{1031}{}{Merda! Só sobrou rato gordo pra mim.}
+{1032}{}{Mim tá ficando sem bicho.}
+{1050}{}{Aí, aí. Fiquei sem pêludo pra mutá.}

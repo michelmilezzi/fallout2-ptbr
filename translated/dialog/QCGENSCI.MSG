@@ -1,0 +1,59 @@
+{100}{}{Você vê um pesquisador.}
+{101}{}{Você vê um membro da equipe científica da Enclave.}
+{102}{}{Você vê um membro do Corpo Químico dos Estados Unidos.}
+{103}{}{Eu bem que queria que esses resultados fizessem sentido.}
+{104}{}{Isso é uma merda!}
+{105}{}{Esses dados são consistentes.}
+{106}{}{Esses pontos formam uma boa curva.}
+{107}{}{Qual é o desvio padrão?}
+{108}{}{Tô esperando esses compostos entrarem em equilíbrio.}
+{109}{}{Esse espectrômetro tá fodido.}
+{110}{}{Cadê a equipe de manutenção quando a gente precisa?}
+{111}{}{Acabei de calibrar o espectrômetro de infravermelho.}
+{112}{}{Como foi a recristalização?}
+{113}{}{A síntese tá completa, doutor.}
+{114}{}{Excelente trabalho.}
+{115}{}{O Projeto tá indo conforme o planejado.}
+{116}{}{Resultados excelentes aqui.}
+{117}{}{E agora?}
+{118}{}{A radiação vai foder com meu trabalho, com certeza.}
+{119}{}{Só mais um exercício.}
+{120}{}{Não posso deixar meu trabalho agora.}
+{121}{}{Nunca vou conseguir chegar num abrigo.}
+{122}{}{Tô meio enjoado.}
+{123}{}{Como esperam que eu trabalhe sem energia?}
+{124}{}{Isso vai foder o meu experimento.}
+{125}{}{Isso é demais.}
+{126}{}{Eles deviam avisar antes de testar os sistemas de emergência.}
+{127}{}{Meus pulmões estão em brasa.}
+{128}{}{Não consigo ver! Quem apagou as luzes?}
+{129}{}{(Tosse, tosse, tosse)}
+{130}{}{(Engasga, tosse)}
+{131}{}{Minha garganta está sangrando!}
+{132}{}{Meus olhos estão em fogo!}
+{133}{}{Tô me sentindo mal.}
+{134}{}{Tô ficando fraco demais pra ficar de pé.}
+{135}{}{Ah nãããão.}
+{136}{}{Posso ver a luz... tô indo, mãe.}
+{137}{}{Não vejo ninguém.}
+{138}{}{Deve ser outro exercício de segurança.}
+{139}{}{Esses soldados nunca se cansam desses exercícios?}
+{140}{}{De novo não - já é a segunda vez esse mês.}
+{141}{}{Já enchi o saco desses cabeça-de-lata.}
+{142}{}{Eles *precisam* se sentir importantes.}
+{143}{}{Que perda de tempo.}
+{144}{}{Como se fosse ter um intruso aqui.}
+{145}{}{É, de onde ia sair um intruso, afinal?}
+{146}{}{Como se a gente não visse um intruso chegando.}
+{147}{}{Outro alarme com defeito. Ótimo.}
+{148}{}{Não tenho tempo pra essa merda.}
+{149}{}{O que cê quer?}
+{150}{}{Não vê que eu tô trabalhando aqui?}
+{151}{}{Sai daqui. Tô ocupado.}
+{152}{}{Cê não tem nada melhor pra fazer?}
+{153}{}{Não lembro de ter pedido cobaias.}
+{154}{}{Que diabos cê quer?}
+{155}{}{Vaza.}
+{156}{}{Vai incomodar outro.}
+{157}{}{Sim?}
+{158}{}{Esse trabalho é bem delicado, sai daqui.}

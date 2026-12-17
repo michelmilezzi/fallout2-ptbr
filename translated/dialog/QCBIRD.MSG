@@ -1,0 +1,97 @@
+{100}{}{Você vê um homenzinho de aparência nervosa.}
+{101}{}{Você vê o Vice-Presidente Bird.}
+{102}{}{Você vê um homenzinho de aparência nervosa, vestindo um terno manchado de comida.}
+{103}{}{Aqui estão alguns dos nossos bravos soldados. O que cê tá fazendo no gabinete do Vice-Presidente?}
+{104}{}{Olá, soldado. O que cê tá fazendo no gabinete do Vice-Presidente?}
+{105}{}{Cê me parece familiar. Já falei com você antes? Bem, não importa. O que cê tá fazendo no gabinete do Vice-Presidente?}
+{106}{}{O quê?}
+{107}{}{Uh, só tô numa patrulha de rotina, uh, Senhor.}
+{108}{}{Tô procurando invasores.}
+{109}{}{Só vim confirmar nossos planos secretos.}
+{110}{}{Vim aqui pra te matar.}
+{111}{}{Continue então, soldado. Continue. Vocês estão prestando um grande serviço. Estamos prontos pra qualquer evento imprevisto que possa ou não acontecer.}
+{112}{}{Hã?}
+{113}{}{Uh, sim. Bem, é melhor eu terminar minha patrulha. Adeus.}
+{114}{}{Hmm, me diga, como se escreve batata? Com 'E' no meio, ou sem?}
+{115}{}{Hmm, me diga, como se escreve sutil? Com 'B,' ou sem?}
+{116}{}{Hmm, me diga, como se escreve California? Com 'K,' ou sem?}
+{117}{}{Hmm, me diga, como se escreve tomate? Com 'E' no meio, ou sem?}
+{118}{}{Hmm, me diga, como se escreve psicopata? Com 'P,' ou sem?}
+{119}{}{Uh, com.}
+{120}{}{Sem, é claro.}
+{121}{}{Claro que sim, claro. Qualquer cidadão leal desses grandiosos Estados Unidos faria o mesmo.}
+{122}{}{Por que isso?}
+{123}{}{Tenho trabalho a fazer. Adeus.}
+{124}{}{Continue, soldado. O futuro vai ser melhor amanhã.}
+{125}{}{O que cê quer dizer com isso?}
+{126}{}{Não pra você, não vai ser. Tô exterminando todas as lesmas pomposas do Enclave e você é o próximo.}
+{127}{}{Uh, é. Tanto faz. Adeus.}
+{128}{}{A gente tem que trabalhar junto porque, se não der certo, corremos o risco de fracassar.}
+{129}{}{Talvez seu fracasso não fosse uma coisa tão ruim assim.}
+{130}{}{Bem, é melhor eu ir indo agora.}
+{131}{}{Você não vai se safar dessa.}
+{132}{}{Isso a gente vai ver.}
+{133}{}{Por que não?}
+{134}{}{Uma palavra resume provavelmente a responsabilidade de qualquer Vice-Presidente, e essa palavra é 'estar preparado'.}
+{135}{}{Preparado pra quê, exatamente?}
+{136}{}{Isso não são três palavras? 'Preparação' é uma palavra só. Não era isso que cê quis dizer?}
+{137}{}{Talvez seja melhor assim. Seja breve. Afinal, verborragia leva a coisas confusas e desarticuladas.}
+{138}{}{Imagina só.}
+{139}{}{Preciso ir agora. Adeus.}
+{140}{}{Quer dizer que a gente não quer voltar pro amanhã, a gente quer ir em frente.}
+{141}{}{Esse não é o único jeito de ir?}
+{142}{}{Bom, nunca se é cuidadoso demais, afinal, gente muito esquisita pode chegar a cargos importantes e causar um impacto tremendo na história.}
+{143}{}{Sim, eu percebo isso.}
+{144}{}{Que impacto o senhor pretende causar na história?}
+{145}{}{Sim, eu gosto dessa direção. Eu tomei boas decisões no passado. Eu tomei boas decisões no futuro. Então, com certeza, vamos nessa direção.}
+{146}{}{Uh, sim.}
+{147}{}{Eu acredito que estamos numa tendência irreversível rumo a mais liberdade e democracia - mas isso pode mudar.}
+{148}{}{O ambiente poluído do Ermo bem que podia usar um pouco de liberdade, pra variar.}
+{149}{}{Eu não aguento mais. Cê só pode é morrer.}
+{150}{}{Não seja bobo. Não é a poluição que tá prejudicando o ambiente. São as impurezas no nosso ar e na nossa água que fazem isso.}
+{151}{}{Eu realmente preciso ir.}
+{152}{}{Cê não ia tratar isso com tanto descaso se tivesse no continente.}
+{153}{}{Bom, é exatamente isso. A Enclave é uma ilha artificial cercada de água.}
+{154}{}{Cê acha que é imune ao que acontece aqui. Cê tá preso no mesmo planeta que a gente.}
+{155}{}{Cê esqueceu de acrescentar algo a essa afirmação? Tipo um sentido.}
+{156}{}{Eu sou o Vice-Presidente Daniel Bird. Um prazer danado te conhecer.}
+{157}{}{Cê é só mais uma parte do problema todo aqui.}
+{158}{}{Cê é um maluco.}
+{159}{}{Eu não sou parte do problema. Eu sou Republicano.}
+{160}{}{Como eu disse, parte do problema.}
+{161}{}{Ah, entendo. Bem, como você deve saber, há tempos eu penso que é hora da raça humana entrar no sistema solar.}
+{162}{}{A gente já não tá tudo no... Uh, ir *pra onde*?}
+{163}{}{Como a gente faria isso?}
+{164}{}{Eu acho que talvez Marte seria bom porque Marte tá essencialmente na mesma órbita... Marte tá mais ou menos na mesma distância do Sol, o que é muito importante. Nós vimos fotos onde tem canais, acreditamos, e água. Se tem água, isso quer dizer que tem oxigênio. Se tem oxigênio, isso quer dizer que a gente pode respirar.}
+{165}{}{Eu não esperava uma resposta tão, uh, *completa* assim.}
+{166}{}{Você perdeu o juízo.}
+{167}{}{Que desperdício é perder o juízo. Ou não ter juízo é ser muito desperdiçado. Que verdade isso é.}
+{168}{}{Eu diria que *normalmente* é um desperdício. Mas, no seu caso, tô dispost a fazer uma exceção.}
+{169}{}{Que diabos você acabou de dizer?}
+{170}{}{É isso. Já perdi tempo demais. Adeus.}
+{171}{}{Pra NASA, o espaço ainda é prioridade máxima.}
+{172}{}{Entendo, e pra onde a gente estaria indo então?}
+{173}{}{Isso não é verdade, os Republicanos entendem a importância do vínculo entre mãe e filho. Essa é a chave pra solução de todos os nossos problemas - precisamos voltar aos valores familiares.}
+{174}{}{O que você e o Enclave estão fazendo não tem nada a ver com valores familiares.}
+{175}{}{Eu assumo todas as declarações erradas que eu fiz.}
+{176}{}{Você não entende, vai criar outro holocausto se continuar.}
+{177}{}{Você é bem louco. Cê percebe isso, não é?}
+{178}{}{O Holocausto foi um período obsceno na história da nossa nação. Quer dizer, na história deste século. Mas todos nós vivemos neste século. Eu não vivi neste século.}
+{179}{}{Você é um retardado de marca maior.}
+{180}{}{Alguém tem que acabar com meu sofrimento por sua causa. Reze suas preces, Bird.}
+{181}{}{Eu preciso sair daqui.}
+{182}{}{B-A-T-A-T-E-A}
+{183}{}{B-A-T-A-T-A}
+{184}{}{T-O-M-A-T-E}
+{185}{}{T-O-M-A-T-E}
+{186}{}{Cadê meus dois litros de sorvete de morango?}
+{187}{}{O Caine é meu navio. Meu, tá ouvindo?}
+{188}{}{Vocês tão todos contra mim, não tão? Não tão?}
+{189}{}{Rápido, o mais rápido que der, eles não vão me pegar.}
+{190}{}{Bonitinho, bonitinho.}
+{191}{}{Brilhante.}
+{192}{}{Não, mamãe, eu não fiz isso. Não bate em mim de novo!}
+{193}{}{Mãe! Cadê você, mãe?}
+{194}{}{Eu não quero ser o paciente dessa vez.}
+{195}{}{Não, não as agulhas, qualquer coisa menos as agulhas.}
+{196}{}{Não, não, uh-uh, não. Nãããão!}

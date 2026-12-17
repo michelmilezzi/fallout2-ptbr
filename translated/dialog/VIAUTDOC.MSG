@@ -1,0 +1,11 @@
+{100}{}{Você vê um Auto-Doc}
+{101}{}{Você vê um Auto-Doc de aparência antiga. Apesar da idade, você conseguiu fazer ele voltar a funcionar.}
+{102}{}{Você vê um Auto-Doc.}
+{103}{}{Você vê um Auto-Doc de aparência antiga. Apesar da idade, você conseguiu fazer ele voltar a funcionar.}
+{104}{}{Você vê um Auto-Doc de aparência antiga. Ele tá clicando e zunindo de um jeito estranho, e uma baita quantidade de calor tá saindo dele.}
+{105}{}{Você vê um Auto-Doc.}
+{106}{}{Você vê um Auto-Doc de aparência antiga. Ele tá clicando e zunindo de um jeito estranho, e uma baita quantidade de calor tá saindo dele.}
+{107}{}{Esse Auto-Doc antigo parece precisar muito de reparo. Parece que já passou várias décadas da manutenção programada.}
+{108}{}{O dano não era tão grave quanto parecia. Alguns cabos internos precisavam ser trocados e a placa de diagnóstico limpa. Sem problema.}
+{109}{}{Você examina o Auto-Doc, mas não consegue descobrir qual é o problema.}
+{110}{}{Você já arrumou o Auto-Doc. Ele tá funcionando direitinho. Você acha.}

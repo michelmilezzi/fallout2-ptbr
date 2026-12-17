@@ -1,0 +1,7 @@
+# 0. LOOK HEADSTONE
+{100}{}{A lápide diz: "Aqui repousa nosso amado filho, Richard Wright. Você nunca será esquecido."}
+{200}{}{Você vê o corpo de um adolescente no caixão.}
+{201}{}{Você examina o túmulo de Richard Wright. Um fedor horrível emana do corpo.}
+{202}{}{Esse fedor que vem do corpo é veneno de radscorpion... esse garoto não morreu de overdose de Jet. Ele foi envenenado.}
+{203}{}{Tem algo nesse cheiro do corpo do garoto que parece familiar, mas não consigo identificar...}
+{300}{}{Você descobriu que Richard Wright foi envenenado.}

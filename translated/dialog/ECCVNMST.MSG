@@ -1,0 +1,60 @@
+{100}{}{Você vê um mestre de caravana.}
+{101}{}{Graças ao Criador que cê chegou bem. Parece que tá cada vez mais difícil ir de um lugar pro outro sem ser atacado por alguém ou alguma coisa.}
+{102}{}{O que posso fazer por você agora?}
+{103}{}{Pra onde você tá indo?}
+{104}{}{Qual é a sua carga?}
+{105}{}{Tchau.}
+{106}{}{Ugh.}
+{107}{}{Acabei de pegar uma carga de}
+{108}{}{e agora tô indo pra}
+{109}{}{.}
+{198}{}{New Reno}
+{199}{}{The Den}
+{200}{}{Arroyo}
+{201}{}{Redding}
+{202}{}{Cidade do Vault}
+{203}{}{NCR}
+{204}{}{Broken Hills}
+{205}{}{Gecko}
+{206}{}{San Francisco}
+{207}{}{Modoc}
+{208}{}{Klamath}
+{209}{}{Vault 15}
+{110}{}{Qual é a sua carga?}
+{111}{}{Tchau.}
+{112}{}{Estamos carregando}
+{150}{}{remédios.}
+{151}{}{minério de ouro.}
+{152}{}{minério de urânio.}
+{153}{}{produtos agrícolas.}
+{154}{}{chems.}
+{155}{}{escravos.}
+{156}{}{umas coisas.}
+{113}{}{Cê acha que dá pra eu trocar uns itens com você?}
+{114}{}{Pra onde você tá indo?}
+{115}{}{Tchau.}
+{116}{}{Bom, não vejo por que não, já que você nos ajudou naquela hora difícil e tudo mais. Claro, por que não. Aqui tá o que eu tenho.}
+{117}{}{[Barganhar]}
+{118}{}{Mudei de ideia.}
+{119}{}{Sei que já te vi em algum lugar. Puta merda! Você é aquele cara de todos aqueles cartazes de procurado! Olha, a gente não quer arrumar problema. Você segue seu caminho e a gente segue o nosso. Nem vou contar pra ninguém que te vimos. Agora vaza!}
+{120}{}{Ei! Você é aquele cara de todos aqueles cartazes de procurado. Não se preocupa, não vou te entregar; se bem me lembro, eu mesmo sou procurado em uns lugares. Agora, você queria negociar…}
+{121}{}{[Barganhar]}
+{122}{}{Bom o bastante, então. Temos que ir. Não se preocupa, não vou contar pra lei que te vi.}
+{123}{}{Espera um pouco! Já ouvi falar de você. É aquele bonzinho que anda por aí salvando e ajudando gente. A gente não gosta do seu tipo, então cai fora!}
+{124}{}{Já ouvi coisas boas sobre alguém com a sua descrição. Acho que não tem problema trocar parte da nossa carga com você. Aqui está o que eu tenho.}
+{125}{}{[Barganhar]}
+{126}{}{Tchau.}
+{127}{}{Já ouvi falar de você. É aquele bad-ass que anda causando confusão por todo lugar. Já tava querendo te conhecer pra apertar sua mão. Só de pensar em todos os rumores grosseiros e vulgares sobre você já me dá até um nó na garganta. Seria uma honra negociar com você.}
+{128}{}{[Barganhar]}
+{129}{}{Tchau}
+{130}{}{Correu por aí que você, ou alguém parecido com você, andou causando problema. Não faço negócio com o seu tipo. Desculpa.}
+{131}{}{Não sei pelo que você é procurado e nem quero saber. A gente não faz negócio com esse tipo de gente.}
+{132}{}{Por que você não vai... 'fazer o bem' em outro lugar?}
+{133}{}{Tenho certeza que alguém com a sua reputação consegue achar suprimentos em outro lugar.}
+{134}{}{Diga o que você quer.}
+{135}{}{Pra onde você tá indo?}
+{136}{}{Qual é a sua carga?}
+{137}{}{Tchau.}
+{138}{}{Ugh.}
+{139}{}{Isso é... legal. Tenha um bom dia.}
+{300}{}{Obrigado pelo seu negócio.}

@@ -1,0 +1,6 @@
+{100}{}{Uma pedra.}
+{101}{}{Um duto de ventilação camuflado.}
+{102}{}{}
+{110}{}{Isso não faz nada.}
+{120}{}{Você não pode voltar pelo duto de ventilação.}
+{200}{}{Um duto de ventilação.}

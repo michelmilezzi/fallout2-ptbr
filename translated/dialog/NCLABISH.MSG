@@ -1,0 +1,325 @@
+# 0. QUICK LOOK
+{100}{}{Você vê a Sra. Bishop.}
+{101}{}{Você vê a Sra. Bishop gritando.}
+{150}{}{Você vê uma mulher de meia-idade atraente. Ela parece entediada.}
+{151}{}{Você vê a Sra. Bishop. Ela parece distraída, olhando pro vazio.}
+{200}{}{(A mulher se vira pra encarar você. Ela é bem atraente, com um vestido decotado feito de pele de Gold Gecko. Ela te estuda por um instante, então franze a testa.) Sim, o que é?}
+{201}{}{(Franze levemente a testa.) Sim? O que é dessa vez?}
+{203}{}{Toc-toc}
+{204}{}{(Fica olhando pros peitos dela e babando.)}
+{205}{}{Ir embora}
+{206}{}{Quem é você?}
+{207}{}{Eu queria te fazer umas perguntas, Sra. Bishop.}
+{208}{}{Desculpa, pensei que fosse outra pessoa. Adeus.}
+{210}{}{*O quê?*}
+{211}{}{Toc-TOC!}
+{212}{}{(Fica olhando pros peitos dela e babando.)}
+{215}{}{(Pisca os olhos.) Quem é?}
+{216}{}{Bu}
+{217}{}{Eu esqueci}
+{218}{}{Quem onde?}
+{220}{}{(Ela parece confusa.) Bu quem?}
+{221}{}{Buá buá? Não chora, mocinha bonita! HA HA HA HA HA HA HA Rá rárr…huuu…entendeu?}
+{225}{}{(Ela te encara com um olhar mortal.) Suma da minha frente antes que eu mande atirar em você, seu inseto insípido.}
+{226}{}{Buá…UÁ…rá-rá-rá-rá…Buá quem? Buá ÁÁÁ! HA HA HA HA HA...}
+{227}{}{Eu não sê inceto retardadu…*snfff*…eu engraçadu…MAMÃE fala issu…*snfff*…}
+{230}{}{(Ela segue seu olhar até os seios dela. Fica vermelha de raiva, abre a boca... então para.) Você não é lá muito brilhante… (Estuda seu porte.) Mas você é bem… forte. Vem comigo um instante.}
+{231}{}{(Ela segue seu olhar até os seios dela. Fica vermelha de raiva, abre a boca... então para.) Você não é lá muito brilhante… (Estuda seu rosto.) Mas você tem um certo… charme. Vem comigo um instante.}
+{232}{}{(Ela segue seu olhar até a curva dos seios dela. O tom dela fica glacial.) Sutileza não é seu forte, né? (Ela olha pra você com nojo.) Suma daqui antes que eu mande atirar em você.}
+{233}{}{(Seguir ela.)}
+{234}{}{Nóis vai lugar bão?}
+{235}{}{Cê vai. Eu fico}
+{236}{}{Se arrastar pra longe}
+{240}{}{(Ela sorri de leve.) Sim. Lugar *muito* bom. Agora venha comigo.}
+{245}{}{(Ela franze a testa, e o rosto fica vermelho.) Saia daqui antes que eu mande atirar em você.}
+{246}{}{Discurpa... eu vai}
+{250}{}{(Ela ergue uma sobrancelha.) Acho que *eu* deveria ser quem pergunta isso. (Ela cruza os braços.) Eu sou Leslie Anne Bishop.}
+{251}{}{Meu marido é o chefe da família Bishop aqui em New Reno. E VOCÊ é…?}
+{252}{}{Meu falecido marido era o chefe da família Bishop aqui em New Reno. E VOCÊ é…?}
+{253}{}{Meu nome é}
+{1253}{}{.}
+{254}{}{Sou apenas um viajante simples.}
+{255}{}{Sou um viajante, procurando pelo Vault 13. Já ouviu falar dele?}
+{256}{}{Sou um viajante… sabe onde eu poderia achar uma coisa chamada 'Garden of Eden Creation Kit?'}
+{257}{}{Olha, acho melhor eu ir andando. Até mais.}
+{260}{}{Sim?}
+{261}{}{Pode me falar sobre o Sr. Bishop?}
+{262}{}{Pode me falar sobre a Família Bishop?}
+{263}{}{Já ouviu falar de um lugar chamado Vault 13?}
+{264}{}{Sabe onde eu poderia achar uma coisa chamada 'Garden of Eden Creation Kit?'}
+{265}{}{Deixa pra lá. Acho melhor eu ir andando.}
+{270}{}{Meu marido? Isso é simples. Ele tá morto. UMA tragédia. Ainda tô me recuperando de todo o champanhe que bebi quando soube.}
+{271}{}{Meu marido? Ele é o chefe da família Bishop. Em questões de diplomacia, negócios e atividades criminosas, ele possui uma certa astúcia animal que a gente não pode deixar de admirar, por mais desprezíveis que sejam suas outras qualidades.}
+{272}{}{Sim, a tática dele de contratar esses 'saqueadores' pra pressionar a Cidade do Vault parece bem eficaz.}
+{273}{}{Outras qualidades?}
+{275}{}{Foi mal ter perguntado. Acho melhor eu ir andando.}
+{276}{}{Desculpe, Sra. Bishop. Não quis me intrometer. Já vou.}
+{280}{}{(Ela franze a testa.) Vou deixar isso pra sua imaginação. (Parece irritada.) É *só* isso?}
+{281}{}{Na verdade, eu tinha mais algumas perguntas…}
+{285}{}{Não há realmente nada a dizer sobre a 'Família' Bishop. Ah… tem a família extensa de capangas contratados, mercenários, prostitutas, traficantes e escravos, mas é só isso que a 'família' Bishop representa.}
+{286}{}{Parece que a sua vida de casada não é tão saudável quanto poderia ser.}
+{287}{}{Bem, também tem aquela 'família' de mercenários que ele contratou pra saquear a Cidade do Vault.}
+{288}{}{Ah. Eu tinha mais umas perguntas…}
+{295}{}{(Ela lança um olhar divertido pro seu cônjuge.) E o seu é? (Ela franze a testa de novo.)}
+{296}{}{Não... meu falecido marido vivia era acumulando poder. Isso quase nunca deixa espaço pra… mais nada.}
+{297}{}{Não... meu marido vive é acumulando poder. Isso quase nunca deixa espaço pra… mais nada.}
+{298}{}{Além disso, minha preciosa filha aprendeu rapidinho o que significa ser mulher em New Reno.}
+{299}{}{Sua filha?}
+{300}{}{Sua filha Angela?}
+{301}{}{Eu tinha mais umas perguntas…}
+{305}{}{Sim, a Angela com quem você *dormiu*. Com certeza se lembra, né? (Ela te lança um olhar de desprezo.) *Espero* que tenha usado camisinha. Os hormônios dela estão tão fora de controle que até só de falar em esperma ela engravida.}
+{306}{}{Sim, minha filha, Angela. Ela virou uma bela vagabundinha. (Sorri com pesar.) Tal mãe, tal filha… (Suspira, irritada.) Bom, é só isso?}
+{308}{}{Uh, prof... profi-lá-ti-co...? Uh, bom, acho que a gente usou um... seja lá o que for isso. Sabe de uma coisa? Acho que vou lá conferir agora mesmo.}
+{309}{}{Uh, camisinha? Claro que usamos. Acho eu. Quer dizer, tenho quase certeza. Talvez seja melhor eu ir conferir agora.}
+{315}{}{'}
+{1315}{}{…' Então…'}
+{2315}{}{'…o que, me diga, acha que posso fazer por você?}
+{316}{}{(Franze a testa.) Um simples viajante. Que admiravelmente aberto e confiante da sua parte. E o que, me diga, acha que posso fazer por você, "simples viajante?"}
+{321}{}{Nada, valeu. Eu realmente preciso ir andando.}
+{325}{}{Eu sei onde você pode achar *um* Creation Kit… mas não vai te adiantar muito. Ele já foi usado.}
+{326}{}{Onde fica esse Garden of Eden Creation Kit?}
+{328}{}{Então não me serve pra nada... valeu assim mesmo.}
+{330}{}{(Sorri de leve, como se lembrasse de algo agradável.) Você já esteve na Cidade do Vault? Fica a nordeste de New Reno. Eles tinham um kit desses... uma vez, há muito tempo, mas usaram quando saíram do Vault deles pra superfície.}
+{331}{}{Pode me falar sobre a Cidade do Vault?}
+{332}{}{Posso te fazer outras perguntas?}
+{333}{}{Vou dar uma olhada na Cidade do Vault então. Valeu pela informação.}
+{335}{}{(O sorriso dela desaparece, e sua expressão fica dura e distante.) Não tem muito o que contar. Acho que você vai achar o clima lá... diferente. Agora, é só isso?}
+{336}{}{Não, na verdade, eu tinha mais umas perguntas...}
+{337}{}{Sim, é isso. Desculpa incomodar.}
+{340}{}{Como eu disse, tem a Cidade do Vault a nordeste. É esse o lugar que você tá falando?}
+{341}{}{Eu conheço a Cidade do Vault a nordeste. É esse o lugar que você tá falando?}
+{342}{}{Não. Lugar errado.}
+{343}{}{Pode ser.}
+{345}{}{Pode ser... Vou dar uma olhada. Valeu.}
+{350}{}{Hmnnn. Bom, então receio que não posso te ajudar.}
+{352}{}{Você conhece alguém que possa saber?}
+{353}{}{É, bom... valeu de qualquer jeito.}
+{354}{}{Bom, obrigado pelo seu tempo, Sra. Bishop. Agradeço.}
+{360}{}{Então talvez você devesse ir pra lá.}
+{362}{}{Tá bom então, vou dar uma olhada.}
+{363}{}{Muito bem, obrigado pelo seu tempo. Agradeço.}
+{370}{}{Querido rapaz...}
+{371}{}{Querida...}
+{372}{}{o povo de Reno já tem dificuldade suficiente pra lembrar em qual puta enfiou o pau quando acorda de manhã, muito menos vai saber onde achar algo do tipo que cê tá descrevendo.}
+{374}{}{Tá bom... eu só tava perguntando. Até mais, então.}
+{375}{}{Muito bem. Obrigado pelo seu tempo.}
+{380}{}{Espera um pouco. (Ela te estuda.) Cê parece ser... novo na cidade. Que tal se juntar a mim pra uma bebida nos meus aposentos? Podemos discutir sobre New Reno; é um lugar perigoso pra quem não conhece os costumes daqui.}
+{381}{}{Um momento antes de você ir. (Ela te estuda de novo.) Cê tem tempo pra aquela bebida agora? Ou tem que sair correndo outra vez?}
+{382}{}{Só se as bebidas forem apenas o começo.}
+{383}{}{Claro. Uma bebida seria bem-vinda.}
+{384}{}{Sinto muito, Sra. Bishop, mas eu sou casado.}
+{385}{}{Não, obrigado. Eu realmente tenho que ir.}
+{386}{}{De jeito nenhum. Não quero deixar seu marido... chateado.}
+{387}{}{Eu trabalho pro seu marido, Sra. Bishop. Não seria certo.}
+{390}{}{(Ela levanta uma sobrancelha.) Nós vamos ver.}
+{391}{}{Bem, é tudo que eu precisava ouvir. Vamos.}
+{392}{}{Sra. Bishop, sinto muito, mas tenho que recusar... dessa vez.}
+{393}{}{Sinto muito, mas não posso, Sra. Bishop. Eu realmente preciso ir.}
+{394}{}{De jeito nenhum. Não tenho desejo de contrariar seu marido.}
+{400}{}{(Ela ri.) Cê tá se achando demais. É só uma bebida.}
+{401}{}{E SE algo fosse acontecer, eu te garanto, meu marido tá BEM morto.}
+{402}{}{E SE algo fosse acontecer, eu te garanto, meu marido NÃO é do tipo ciumento.}
+{404}{}{Sra. Bishop, sinto muito, mas ainda vou ter que recusar…dessa vez.}
+{410}{}{(Ela ergue uma sobrancelha.) Meu marido pode estar morto, mas os homens dele estão à minha disposição. Eles ficam meio…irritadiços…quando um convite da Sra. Bishop é recusado. Tem *certeza mesmo* que não quer se juntar a mim?}
+{411}{}{(Ela ergue uma sobrancelha.) Meu marido não é do tipo ciumento, mas ele fica meio…irritadiço…quando um gentil convite de um membro da família Bishop é recusado. Tem *certeza mesmo* que não quer se juntar a mim?}
+{412}{}{Ainda assim, tenho que dizer não.}
+{413}{}{Tá bom. Só uma bebida, então.}
+{414}{}{Olha, eu tenho que ir, Sra. Bishop.}
+{415}{}{(Ela franze a testa.) Então vá. Se cruzarmos caminhos de novo, pode ter certeza que eu não terei o menor interesse em falar com você.}
+{416}{}{Tudo bem então... adeus.}
+{420}{}{(Ela acena com a cabeça e sorri.) Muito bem. Me siga.}
+{425}{}{Volte outra hora, então. A oferta é um convite permanente.}
+{426}{}{Uh... tá bom. Adeus.}
+{430}{}{Não temos nada a dizer um ao outro. Vá embora antes que eu chame os guardas.}
+{435}{}{(A Sra. Bishop sorri de leve ao ver você.) Ora, olá de novo. Tem algo que eu possa fazer por você?}
+{436}{}{Eu gostaria de aceitar aquela bebida agora, se a senhora tiver tempo, Sra. Bishop.}
+{437}{}{Eu gostaria de tomar mais uma…bebida com a senhora, se tiver tempo, Sra. Bishop.}
+{438}{}{Eu tinha umas perguntas…}
+{439}{}{Não no momento, obrigado. Tenho que ir.}
+{440}{}{E daí? Eu também estou. O que cê tá insinuando, que meu convite é uma espécie de prelúdio pro adultério? Ora, não seja tolo. Agora, vem ou não vem?}
+{441}{}{Tá bom, então. Só uma bebida.}
+{443}{}{Sinto muito, mas não posso, Sra. Bishop. Eu realmente preciso ir.}
+{445}{}{Ah, sim... a tentativa bem calculada do meu marido de forçar os outros a aceitar seu gesto de boa vontade. Eu preferia que aqueles saqueadores tivessem sido incinerados pelos canhões a laser da Cidade do Vault.}
+{446}{}{"Gesto de boa vontade?"}
+{447}{}{Entendi. Eu tinha mais umas perguntas...}
+{448}{}{Interessante... bom, valeu pela informação. Até mais.}
+{449}{}{Hmmm... interessante. Obrigado pelo seu tempo, Sra. Bishop.}
+{450}{}{Sim. A proposta inicial dele de aliança foi recusada, então ele reafirmou suas intenções pacíficas usando violência pra forçar a Cidade do Vault à submissão... por meio de um intermediário, claro.}
+{451}{}{Bem, eu tava pensando nisso. A Cidade do Vault não recorreria a mais alguém em vez de se aliar ao Bishop?}
+{452}{}{Bem, eu tava pensando nisso. A Cidade do Vault não recorreria a mais alguém... tipo a NCR... em vez de se aliar ao Bishop?}
+{453}{}{Você tem alguma prova disso?}
+{460}{}{(Ela sorri de canto.) Nossa, *você* é esperto mesmo...}
+{461}{}{E então? Sabe o que o Bishop tá planejando?}
+{462}{}{Bom, às vezes... depende de quem você pergunta. Eu tinha mais umas perguntas...}
+{470}{}{(Franze a testa.) Não. Deveria? (Estuda você com cuidado, então sorri de canto.)}
+{471}{}{(Franze a testa.) Não. Deveria? (Estuda você com cuidado, então sorri de canto de novo.)}
+{472}{}{Você com certeza faz um monte de perguntas perigosas sobre os negócios do meu marido. Eu seria *bem* cuidadoso no seu lugar.}
+{473}{}{Uh, valeu pelo conselho. Eu tinha mais umas perguntas, mais seguras...}
+{474}{}{Vou ser. Até mais.}
+{475}{}{Obrigado pelo seu tempo... e pelo conselho, Sra. Bishop.}
+{480}{}{*Suspiro*}
+{481}{}{Mais um dia LINDO em Reno. O diabo deve tá dançando de tanta alegria.}
+{482}{}{Julgando pela multidão no cassino, parece que mais esgoto humano foi despejado em Reno...}
+{483}{}{Reno... "a maior fossa pequena do mundo." Hmmmph.}
+{490}{}{Você vê a Sra. Bishop, que está dormindo. Ela sorri satisfeita.}
+{491}{}{Você vê a Sra. Bishop, que está dormindo. Enquanto observa, ela suspira satisfeita e se vira no sono.}
+{500}{}{Você vê a Sra. Bishop. É difícil se concentrar na aparência dela enquanto grita chamando os guardas.}
+{510}{}{Mmmmm… ah,}
+{1510}{}{, mmm-mmmm…mmmzmzrrm}
+{511}{}{Mmmzrrmnmn…de novo,}
+{1511}{}{… ooooh…}
+{2511}{}{… mmm}
+{512}{}{Combinnnação t'segura…}
+{1512}{}{… mmm…}
+{515}{}{Intruso! Socorro!}
+{516}{}{Ladrão! Ladrão!}
+{517}{}{Intruso! Guardas! Guardas!}
+{520}{}{(Ela te leva pro andar de cima, pra um quarto estranho que cheira bem. Lá, ela começa a te dar instruções estranhas que fazem cê se sentir feliz e incomodado ao mesmo tempo.) Cê não quer me tocar?}
+{521}{}{Uh-huh}
+{522}{}{Nuh-uh}
+{525}{}{Hmmmm. Muito bem. Só deita na cama então que eu cuido do resto.}
+{526}{}{Eu recuso eu não QUERO eu quero ir pra CASA em Arroyo-yo}
+{527}{}{Faça o que ela mandar.}
+{530}{}{(Ela toma um fôlego bem grande e começa a gritar tão alto que dói nos seus ouvidos! Alguma coisa sobre 'giarda' e 'ladãozin' que você não consegue entender porque ela tá gritando muito alto.)}
+{531}{}{Psiu! Se você não ficar quieto, o George não vai deixar eu brincar com os coelinhu! Psiu!}
+{532}{}{Que que tem os seus dentz? Pra que cê qué guarda?}
+{533}{}{Não gritá! Não gritá!}
+{535}{}{Sim, eu sei; fofoca corre rápido em Reno. (Suspira.) Não importa... acho que você vai perceber que eu sou bem mais experiente nas artes de dar prazer a um homem do que ela. (Pausa.) Você USOU um preservativo, não usou?}
+{536}{}{Um pro... prof-o... uma camisinha?}
+{537}{}{Camisinha?}
+{538}{}{É, ela foi usada do meu inventário. No começo eu não sabia o que tinha acontecido com ela, mas depois eu sacei.}
+{539}{}{Um... eu REALMENTE preciso ir, Sra. Bishop.}
+{540}{}{Sim, uma *camisinha.* (Encara você.) Ótimo. Simplesmente ótimo. (Dá de ombros.) Ah, bom. Talvez eu tenha um neto. Ah, bom. Pare de falar e venha cá.}
+{541}{}{É, não é tão óbvio quanto você pensa. Humor de designer, aposto. (Dá de ombros.) Ah, bom. Pare de falar e venha cá.}
+{542}{}{Mais experiente que a Angela, você disse? Isso eu TENHO que ver.}
+{543}{}{Eu tenho que ir.}
+{545}{}{(Você se junta à Sra. Bishop pra um drinque nos aposentos dela. Vocês dois conversam por um tempo, aí ela se aproxima e começa a acariciar você.)}
+{546}{}{Vai lá.}
+{547}{}{Abraçar ela…}
+{548}{}{Uh, Sra. Bishop, eu dormi com sua filha. Talvez a gente não devesse…}
+{549}{}{Antes da gente "fazer" isso, você não vai abrir seu cofre de parede como sua filh... er, como é de costume?}
+{550}{}{Olha, eu realmente preciso ir, Sra. Bishop.}
+{555}{}{Não. Agora vem aqui.}
+{556}{}{Vai lá.}
+{557}{}{Olha, eu REALMENTE preciso ir, Sra. Bishop.}
+{560}{}{Ah, é?! Pra onde cê precisa ir agora?}
+{561}{}{Pra qualquer lugar.}
+{562}{}{Eu tenho que encontrar o Jules na frente pra uma…transação especial.}
+{563}{}{Eu tenho que ir encontrar um amigo e não posso me atrasar.}
+{564}{}{Meus motivos são só meus. Adeus, Sra. Bishop.}
+{565}{}{Se cê tentar sair desse quarto, eu grito pelos guardas.}
+{566}{}{Pensando bem, eu tô mais seguro com os guardas. Adeus.}
+{567}{}{Eu tenho que encontrar o Jules na frente da cidade pra uma…transação especial…bem em breve.}
+{569}{}{Tá bom, tá bom. Só queria que cê não fizesse tanto jogo de difícil. Vem aqui.}
+{570}{}{Só quero que saiba que isso é errado, e se eu tivesse mais moral, te daria um belo sermão. Agora vem aqui.}
+{575}{}{Guardas! Um intruso! Ladrão! Guardas! Intruso na cobertura!}
+{576}{}{Onde? Do que cê tá falando, Sra. Bishop?}
+{577}{}{Merda! Odeio esse joguinho!}
+{580}{}{Tá bom. Se cê não vai dormir comigo dessa vez, quero que saiba que pode vir me ver quando quiser, e a gente dá um jeito. Entendeu o que eu disse?}
+{581}{}{Sim. Agora me deixa saír.}
+{582}{}{Sim, eu entendi.}
+{585}{}{(Vocês dois saem do quarto, e a Sra. Bishop te acompanha até a saída. Ambos descem de volta pro segundo andar.)}
+{586}{}{Ufa.}
+{590}{}{(Vocês fazem amor. Não é o melhor. Não é o máximo. Mas, por um breve momento em suas vidas turbulentas, você e a Sra. Bishop esquecem as crueldades do mundo e se perdem um no outro...)}
+{591}{}{(Uma sessão de sexo apaixonado começa. No final da sua maratona sexual, a Sra. Bishop se enrosca em você, sorrindo satisfeita.) Mmmmm,}
+{1591}{}{.}
+{592}{}{Você é o *homem.* (Arrepios.) Aquela coisa que cê fez com a língua foi --}
+{593}{}{Você é a *mulher.* (Arrepios.) Aquela coisa que cê fez com a língua foi --}
+{594}{}{Então... o que cê quer fazer agora?}
+{595}{}{Mmmmm, Leslie.}
+{596}{}{Uh, olha, só por via das dúvidas, caso alguém esteja nos observando lá de cima agora e ouvindo tudo que a gente diz e faz, vamos guardar alguns segredos pra nós mesmos. Em vez disso, vamos curtir uma conversinha de travesseiro pra distrair.}
+{600}{}{(A Sra. Bishop suspira satisfeita e se espreguiça.)}
+{601}{}{Me conta sobre seu marido.}
+{602}{}{Me conta sobre sua filha.}
+{603}{}{Me conta sobre sua família.}
+{604}{}{Cê não é de New Reno, é, Sra. Bishop? Cê fala diferente da maioria das pessoas por aqui.}
+{605}{}{Cê é da Cidade do Vault?}
+{606}{}{Olha, é melhor eu ir, Sra. Bishop.}
+{610}{}{(A Sra. Bishop franze levemente a testa e puxa os lençóis mais apertados ao redor do corpo.) PRECISAMOS falar dele? Vamos não estragar o clima.}
+{611}{}{Eu realmente quero saber. Me conta sobre ele.}
+{612}{}{Tá bom, então, que tal…}
+{615}{}{(Ela ri.) Quem se importa? John tá morto. Vida longa ao John! O desgraçado…}
+{616}{}{Ha! Garanto que John e eu não sentimos nenhum carinho um pelo outro. A pouca coisa que existia degenerou numa boa dose de rancor. Ele tem as mulheres dele, e eu tenho os meus... prazeres.}
+{617}{}{Com certeza vocês dois ainda se amam, nem que seja um pouquinho.}
+{618}{}{Qual é a dele com a NCR?}
+{619}{}{Qual é a dele com esses 'raiders' que eu andei ouvindo falar?}
+{620}{}{Você sabe qual é a combinação do cofre do Bishop?}
+{621}{}{Que tal falarmos de outra coisa…}
+{625}{}{(Franze a testa.) Vou deixar isso pra sua imaginação. Dá pra *por favor* deixar isso de lado? Vamos falar de outra coisa.}
+{630}{}{Quer que eu mate ele?}
+{635}{}{Ah…isso. Bem…*bocejo*…acho que o John quer ficar bem com elesss... (se espreguiça) ...e depois conseguir a ajuda deles pra acabar com as outras famílias.}
+{636}{}{É só isso que o Bishop quer da NCR?}
+{637}{}{Tá bom, então, vamos falar de outra coisa…}
+{638}{}{Eu queria saber mais umas coisas sobre o que o John andou aprontando…}
+{645}{}{(Vira de lado.) John mandou uns mercenários pro Leste, perto da Cidade do Vault, pra 'pressionar' a cidade. Quer tentar apertar eles, fazer eles implorarem ajuda da NCR.}
+{646}{}{Implorar ajuda da *NCR*? Por quê?}
+{650}{}{Mmmmm…ah…bem… (Se vira.) John prometeu pra NCR que ia entregar a Cidade do Vault pra eles. Aí mandou uns homens dele, disse pra agirem como raiders até a Cidade do Vault ceder.}
+{651}{}{Você sabe onde esses raiders estão?}
+{652}{}{Uh... tem alguma PROVA disso em algum lugar?}
+{655}{}{Não…o John provavelmente tem um mapa da localização deles em algum lugar por aqui... (Fareja de leve, esfrega o nariz.) Mmmmm….}
+{657}{}{Vamos falar de outra coisa…}
+{660}{}{, eu acho…algo assim...}
+{663}{}{Excelente… hora de arrombar um cofre… durma bem, Sra. Bishop.}
+{665}{}{Ah,}
+{1665}{}{… (Sra. Bishop… Leslie… se vira e se apoia nos cotovelos.) O cofre dele tem armadilha. Então tenha cuidado, tá bom? Você não me serve pra nada sem os dedos. (Sorri, se vira de volta.)}
+{666}{}{Ah. Obrigado.}
+{670}{}{(Franze a testa.) O que tem *ela*?}
+{671}{}{Se você vai falar sobre os dois fornicando, eu *não* quero ouvir. Pelo seu bem, espero que tenha usado camisinha.}
+{672}{}{Vagabundinha dorme com qualquer tribal que sacode o cachimbo da paz pra ela…}
+{673}{}{Uh... bem... vamos falar de outra coisa…}
+{675}{}{(Dá de ombros levemente.) Nada a dizer. Um bando de capangas contratados, mercenários, putas, traficantes e escravos… (Se vira.) …essa é a 'família' Bishop. Queria nunca ter me metido com o John…}
+{677}{}{Hmmmm. Eu tinha outras perguntas…}
+{680}{}{E o seu é? Hmmmph.}
+{681}{}{Não, meu 'casamento' não era saudável. Meu falecido marido tava no ramo de acumular poder, e isso raramente deixa espaço pra… mais nada.}
+{682}{}{Não, meu 'casamento' não é saudável. Meu marido tá no ramo do poder, e isso raramente deixa espaço pra… mais nada.}
+{683}{}{Você parece infeliz. Devia sair daqui, ir pra outro lugar.}
+{684}{}{Hmmm. Eu tinha outras perguntas…}
+{690}{}{Ora, que ideia BRILHANTE! E pra onde eu iria? Pro Ermo viver entre os selvagens? Pro sul, pra NCR? Noroeste, pra Redding, alugar meu corpo pra mineiros?}
+{691}{}{Por que sair de Reno é tão impossível? Você não é uma mulher burra. Eu acho que você conseguiria aprender qualquer ofício que quisesse.}
+{692}{}{Deixa então. Olha, eu tinha outras perguntas…}
+{700}{}{Eu vou embora, e meu marido vai me trazer de volta. A Família cuida dos seus, quer eles queiram ser cuidados ou não.}
+{701}{}{Hmmm. Talvez eu vá… agora que o John teve seu acidente tão merecido. (Sorri com pesar.) Talvez eu vá mesmo. Reno ficou… cansativa. (Pensa.) Ou talvez só precise de uma nova administração…}
+{702}{}{Olha, eu tinha mais umas perguntas…}
+{705}{}{Não. (Ela se vira, murmura enquanto dorme.) Não seja idiota. Assim que as pessoas descobrirem, cê vai passar o resto da sua curta vida fugindo.}
+{706}{}{Mas e se ninguém soubesse que fui eu?}
+{710}{}{(Ela se agita, pisca os olhos.) Do que você tá FALANDO? Não fala bobagem.}
+{711}{}{Não sei, talvez uma armadilha? Ou algo que pareça um acidente?}
+{712}{}{Tá bom. Olha, eu tinha mais umas perguntas…}
+{715}{}{(Os olhos dela se abrem de repente.) O cofre dele… tem explosivos armados caso alguém mexa nele. Só é seguro se você digitar uma combinação certa. Claro, se essa combinação fosse mudada... "ajustada"... sem ele saber…}
+{716}{}{Hmmmm. Talvez se eu "consertasse" a fechadura do cofre dele... É algo pra ter em mente. Olha, eu tinha mais umas perguntas…}
+{720}{}{Não, eu *não* falo como todo mundo aqui. Isso se chama 'educação'. (Ela se vira.) Vai dormir.}
+{721}{}{Onde eu poderia conseguir uma educação?}
+{725}{}{*Bocejo*… Cê já é tão inteligente quanto eu quero que seja… agora vai dormir. Se cê tá me enchendo de perguntas, tá criando um déficit.}
+{726}{}{Déficit? Aqui na cama? Eu não fiz nada!}
+{730}{}{(Abre um olho.) Quem te contou isso?}
+{731}{}{Eu adivinhei depois de te ouvir falar sobre a Cidade do Vault. Cê ficou com esse olhar nostálgico.}
+{735}{}{(A expressão dela desmorona por um instante, depois ela se vira pra você não ver.) Não fala desse lugar.}
+{736}{}{O que aconteceu?}
+{740}{}{O JOHN aconteceu. Eu morava lá. Ele visitou uma vez, e eu fiquei encantada porque ele era... rude, eu acho. Diferente da maioria dos Cidadãos do Vault. (Suspira.) Claro, ele me deixou experimentar uma coisinha chamada 'Jet'...}
+{741}{}{Ai, ai...}
+{745}{}{Eles tinham potencializadores de memória pros Pip Boys lá. Tinham dicionários e enciclopédias guardados neles. Peguei um dos potencializadores linguísticos quando saí, mesmo sem saber por quê.}
+{746}{}{Onde tá esse potencializador?}
+{750}{}{*Boceja*... (Se enrola.) Tá no meu cofre. Mas não serve pra muita coisa sem um Pip Boy. Nem sei por que ainda guardo essa coisa.}
+{751}{}{Posso ficar com ele?}
+{752}{}{Hmmmnn. Eu tinha mais umas perguntas…}
+{760}{}{(Dá de ombros.) Claro, se cê quiser. A combinação é}
+{1760}{}{. O ampliador tá num compartimento no fundo do cofre… um ladrão só vai achar se souber exatamente o que procurar.}
+{761}{}{Como eu uso isso?}
+{762}{}{Obrigado. Ah, eu tinha mais umas perguntas…}
+{770}{}{(A Sra. Bishop se vira e fecha os olhos. Em poucos segundos, ela já tá dormindo.)}
+{771}{}{Sair da cama em silêncio e se vestir.}
+{780}{}{O único 'amor' que temos é ele forçando entrada no meu quarto e me montando como um brahmin bêbado. E talvez essa seja a característica menos desprezível dele, considerando os outros interesses.}
+{781}{}{Outros interesses?}
+{790}{}{Ele também provavelmente quer ter voz em quem controla o comércio de chems na New California Republic… ele mesmo. Andou pensando em fraudar eleições lá no suuuul… *boceja*}
+{791}{}{Então ele tá mesmo planejando fazer Reno ENTRAR pra República... hmmmm. Certo, então vamos falar de outra coisa…}
+{792}{}{Interessante. Eu queria saber mais umas coisas sobre o que o John andou fazendo…}
+{800}{}{Jet é ilegal na Cidade do Vault, claro. Os outros Cidadãos descobriram e revogaram minha Cidadania. John foi a única pessoa a quem pude recorrer... ele já sabia disso, claro. Ele tinha planejado tudo.}
+{801}{}{Então cê estudou na Cidade do Vault? É por isso que fala diferente de todo mundo aqui em New Reno?}
+{810}{}{Só encaixa o capacete, coloca o sensor óptico sobre o olho direito, depois conecta a outra ponta... hmpphh… (Se vira.) ...no Pip Boy. Cê vai sentir uma leve euforia, um pouco de náusea, e depois sua cabeça vai ficar... mais clara.}
+{815}{}{Mmmmmnnn...? Não sei. Talvez o cofre do John esteja no quarto dele... ele prefere manter registros minuciosos pra fins de chantagem.}
+{820}{}{(Sua pergunta é respondida com silêncio... A Sra. Bishop caiu no sono. Ela tem um largo sorriso no rosto e aperta o travesseiro com força, murmurando seu nome.)}
+{821}{}{(Sua pergunta é respondida com silêncio... A Sra. Bishop caiu no sono. Cê não consegue deixar de se perguntar se ela teria ficado acordada mais tempo se cê fosse mais... habilidoso, mas rapidamente reprime esse pensamento antes que machuque seu ego.)}
+{822}{}{(Sair da cama sem fazer barulho.)}
+{825}{}{(Alguns minutos depois de começarem a fazer amor, a Sra. Bishop de repente cai no sono. Um ronco suave começa a sair do corpo dela.)}
+{826}{}{(Terminar e ir embora.)}
+{900}{}{Você convenceu a Sra. Bishop de que ela pode mudar de vida... pra melhor.}

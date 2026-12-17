@@ -1,0 +1,8 @@
+{100}{}{Você vê um obus tipo SIAD-BG.}
+{101}{}{Apesar de parecer meio dilapidado, você acha que ainda pode disparar. Se ao menos você achasse um projétil.}
+{102}{}{O mecanismo de disparo tá fundido. Agora isso aqui é só um peso de papel de 2 toneladas.}
+{200}{}{O obus já tá carregado.}
+{201}{}{Você carrega o projétil no obus.}
+{210}{}{Você dispara o obus contra a porta, explodindo ela.}
+{211}{}{O obus não tem nada pra disparar.}
+{212}{}{Você dispara o obus.}

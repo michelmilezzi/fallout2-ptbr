@@ -1,0 +1,47 @@
+{100}{}{Você vê um ghoul de cabeça raspada.}
+{101}{}{Você vê Jeremy, o ghoul responsável pelos suprimentos.}
+{102}{}{Você vê um ghoul alto e magro que parece estar muito ocupado.}
+{110}{}{Olá. Meu nome é Jeremy. Eu tomo conta do todo-poderoso armário de suprimentos aqui. Controlo tudo que a gente guarda.}
+{111}{}{Olá de novo. Veio visitar o todo-poderoso armário de suprimentos, ou só precisa de alguma coisa do estoque?}
+{112}{}{Todo-poderoso?}
+{113}{}{Preciso de uma coisa do estoque.}
+{114}{}{Não preciso de nada. Só tava dando uma olhada por aqui. Adeus.}
+{120}{}{Bom, se cê quer algo do estoque, precisa de um Formulário de Autorização de Requisição. Você tem um Formulário de Autorização de Requisição?}
+{121}{}{Sim, tenho. Aqui está.}
+{122}{}{Uh, não, não tenho. Onde eu consigo esse Formulário de Requisição?}
+{130}{}{Bom, parece que é isso mesmo, tá certo. O que cê precisa?}
+{131}{}{Preciso de um transformador de plasma de 3 estágios.}
+{132}{}{Preciso de um transformador de plasma de 3 estágios. Quer saber pra que eu preciso disso?}
+{133}{}{Preciso de um gredunza de três cabos coberto de musgo.}
+{140}{}{Acho que tenho um bem aqui neste armário. Ah, sim. Aqui está.}
+{141}{}{Hmm, não é o modelo mais novo, mas vai servir. Obrigado. Adeus.}
+{150}{}{Nem quero saber. Acho que tenho um bem aqui neste armário. Ah, sim. Aqui está.}
+{151}{}{Hmm, não é o modelo mais novo, mas vai servir. Obrigado. Adeus.}
+{160}{}{Não posso te ajudar agora. Tô muito ocupado.}
+{161}{}{Sabe, é tudo uma questão de coisas.}
+{162}{}{Sabe, é tudo uma questão de ideias.}
+{163}{}{Sabe, é tudo uma questão de palavras.}
+{164}{}{Sabe, é tudo uma questão de Natas.}
+{165}{}{Sabe, é tudo uma questão de macacos carecas.}
+{166}{}{Sabe, é tudo uma questão de segredos.}
+{167}{}{Sabe, é tudo uma questão de marketing.}
+{170}{}{Certo, talvez não todo-poderoso. Mas é bem importante, pode crer. O que cê quer?}
+{171}{}{Preciso de uma coisa do Depósito.}
+{172}{}{Uh, nada não. Só tava dando uma olhada. Adeus.}
+{180}{}{Nem acredito no que deixam entrar aqui hoje em dia.}
+{181}{}{Burro que só, né?}
+{182}{}{Não entra na fossa do reator.}
+{183}{}{Uh, tô muito ocupado pra te ler uma história agora.}
+{184}{}{Continua andando... vai. Isso, bom smoothskin.}
+{190}{}{Cê precisa de um quê? Bem, tem uma lista de espera pra isso. Mais alguma coisa?}
+{191}{}{Uh, acho que vou ter que me contentar com um transformador de plasma de 3 estágios.}
+{192}{}{Droga. Não, nada mais vai servir. Vou ter que voltar. Adeus.}
+{200}{}{Hmm, cê não é amigo do Skeeter, é? Ele sempre tenta me fazer dar suprimentos valiosos pra ele. Depois é só desmontar tudo e quebrar. Eu não confiaria nele nem pra arrumar uma torradeira.}
+{201}{}{Uh, bem, na verdade eu tava pegando isso pro Skeeter.}
+{202}{}{Skeeter quem? Só preciso levar essa peça pra sala de controle do reator pra consertar... Ei, olha! Aquilo ali não é um rato?}
+{203}{}{Não sei o que vão fazer com a coisa. Eu só tô pegando ela.}
+{210}{}{Eu devia ter esperado por isso. Mas como diabos o Skeeter conseguiu alguém pra autorizar ele a pegar uma peça? Só espero que ele não exploda nada dessa vez. Ah, tanto faz. Não é da minha conta, eu acho.}
+{211}{}{Uh, a peça? Preciso pegar ela agora.}
+{220}{}{Bem, cê pode conseguir uma com o Harold lá no assentamento, ou pode conseguir uma com o Festus aqui mesmo na sala de controle do reator principal. Não me importa com quem cê vai conseguir, contanto que consiga. Sem Autorização de Requisição, sem peças -— é assim que funciona.}
+{221}{}{Já conseguiu seu formulário de Autorização de Requisição? Preciso do formulário antes de te dar qualquer peça.}
+{222}{}{Ah, tá bom. Bem, é melhor eu ir buscar um, então. Até mais.}

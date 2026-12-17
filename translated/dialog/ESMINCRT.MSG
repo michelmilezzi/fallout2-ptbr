@@ -1,0 +1,13 @@
+{100}{}{Talvez cê não devesse ativar o temporizador. Pode ser perigoso.}
+{101}{}{Esse explosivo não parece ser forte o suficiente pra abrir a passagem.}
+{102}{}{O vagão de mineração parece funcional. Cê provavelmente consegue empurrar ele.}
+{103}{}{Prender dinamite na barra de metal pode dar força suficiente pra arrombar a entrada.}
+{104}{}{A dinamite tá presa numa barra de metal no vagão.}
+{105}{}{Um bom empurrão devia fazer essa coisa rolar.}
+{106}{}{Você se esforça empurrando o vagão.}
+{107}{}{Você empurra o vagão pelos trilhos.}
+{108}{}{O vagão por si só não vai ser suficiente pra abrir a mina.}
+{109}{}{Cê não tem nada pra prender nisso.}
+{110}{}{Se cê tivesse uma barra de metal pra prender na frente do vagão de mineração...}
+{111}{}{Você prende a barra de metal no vagão.}
+{112}{}{Você prende a dinamite na barra de metal.}

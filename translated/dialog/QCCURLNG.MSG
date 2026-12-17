@@ -1,0 +1,164 @@
+{100}{}{Você vê um homem de aparência muito cansada usando um casaco branco.}
+{101}{}{Você vê o Dr. Curling, chefe do Corpo Químico dos Estados Unidos.}
+{102}{}{Você vê um homem de jaleco manchado de produtos químicos.}
+{103}{}{O que cê tá fazendo aqui fora?}
+{104}{}{Acho melhor eu te levar de volta pra sua cela.}
+{105}{}{Guardas! Temos mais um solto por aqui.}
+{106}{}{Espera aqui, vou chamar alguém pra cuidar de você.}
+{107}{}{Interessante. Eu não sabia que a toxina os deixava mais burros.}
+{108}{}{Alô? Alô. Tem alguém aí dentro?}
+{109}{}{Como cê entrou aqui, afinal?}
+{110}{}{Sai do meu laboratório, soldado.}
+{111}{}{Isso não faz parte da sua rota de patrulha.}
+{112}{}{Sai daqui, ou vou chamar seu sargento.}
+{113}{}{Continua andando, soldado.}
+{114}{}{Eu não relatei nenhum problema aqui.}
+{115}{}{Bem-vindo à seção do Corpo Químico, soldado. Eu sou o Ten. Cel. Dr. Charles Curling. Agora que já nos apresentamos - sai do meu laboratório, caramba.}
+{116}{}{Eu não sou quem cê pensa que eu sou. Eu sou}
+{117}{}{de Arroyo e a gente tem um assunto pra conversar.}
+{118}{}{Desculpa, senhor. Foi um erro meu. Adeus.}
+{119}{}{Todos pros postos de alarme.}
+{120}{}{Sai da minha frente!}
+{121}{}{Preparar para ação!}
+{122}{}{Sai daqui, tô muito ocupado pra lidar com você.}
+{123}{}{Não ouviu o alarme?}
+{124}{}{Corram pro abrigo! O alarme disparou!}
+{125}{}{Espero que tenha bote salva-vidas suficiente.}
+{126}{}{Todo mundo pra fora!}
+{127}{}{Bem,}
+{128}{}{, não sei como você escapou da sua cela, mas acho que não temos nada pra conversar.}
+{129}{}{É aí que você tá errado. Umas duas vezes.}
+{130}{}{Você tá certo. Só vim aqui pra te matar.}
+{131}{}{Talvez você tenha razão. Adeus.}
+{132}{}{Sou o Ten. Cel. Dr. Charles Curling, do Corpo Químico dos Estados Unidos. E quem diabos é você?}
+{133}{}{Sou seu pior pesadelo - um mutante com uma arma e muita atitude.}
+{134}{}{Eu sou}
+{135}{}{de Arroyo, e a gente tem um assunto pra tratar.}
+{136}{}{Sou alguém que precisa falar com você.}
+{137}{}{Precisa falar comigo? Quem é você e por que eu perderia meu tempo te ouvindo?}
+{138}{}{Sou de Arroyo e preciso falar com você sobre como salvar milhares de vidas.}
+{139}{}{Eu sou}
+{140}{}{e é melhor cê falar comigo porque eu tô com todas as cartas na mão aqui.}
+{141}{}{Você tem razão. Não temos nada pra conversar. Você já é um homem morto de qualquer jeito.}
+{142}{}{Continue, doutor. Vou deixá-lo agora. Adeus.}
+{143}{}{O último recurso de todo primitivo de mente pequena. É tão fácil ver o que separa vocês de humanos de verdade como nós.}
+{144}{}{Você é tão convencido de si mesmo, não é?}
+{145}{}{Seu fanático desgraçado. Você precisa ser trancafiado, agora mesmo.}
+{146}{}{Não vejo o que eu precisaria conversar com um mutante. Em breve, quando humanos de verdade retomarem o planeta pra eles, você vai ser só mais uma lembrança infeliz da guerra.}
+{147}{}{Humanos de verdade? Do que cê tá falando? Eu sou tão humano quanto você.}
+{148}{}{Eu tenho uma lembrança infeliz pra você, bem aqui no meu coldre.}
+{149}{}{Guardas! Socorro! Guardas!}
+{150}{}{Guardas! Soooocorroooo!}
+{151}{}{Precisamos de ajuda na seção Química! Urgente!}
+{152}{}{Guardas! Alarme! Guardas!}
+{153}{}{Por que não estaria? Nossa pesquisa sobre os vilarejos mostra claramente mudanças no DNA deles. É um resultado natural de toda a radiação de fundo.}
+{154}{}{E daí se nosso DNA é um pouco diferente?}
+{155}{}{Não sei exatamente o que isso significa, mas e daí se a gente é um pouco diferente?}
+{156}{}{Não, não muito. Na verdade vocês são bem diferentes, pelo menos o DNA de vocês é. Um efeito bem infeliz de gerações de radiação de fundo, eu imagino.}
+{157}{}{E daí se nosso DNA é um pouco diferente?}
+{158}{}{Não sei o que isso significa, mas e daí se a gente é um pouco diferente?}
+{159}{}{Ah, o DNA de vocês é mais que só *um pouco* diferente. É bem diferente. Se eu não estivesse tão apertado com o tempo por causa do Projeto, eu teria interesse em fazer mais testes com o povo de vocês, além do estudo toxicológico do F.E.V., claro. Um trabalho fascinante, na real.}
+{160}{}{O que você queria saber?}
+{161}{}{Como nosso DNA é diferente?}
+{162}{}{Vocês tão fazendo testes na minha tribo?}
+{163}{}{Que diabos é "o Projeto"?}
+{164}{}{Já ouvi o suficiente. Você precisa ser abatido como um gecko raivoso. Adeus, seu merda.}
+{165}{}{Existem várias mudanças, principalmente, bem sutis. Ainda não tive tempo de analisar as ramificações dessas mudanças. Além disso, eu teria que voltar atrás pra isolar seu material genético inicial antes de arriscar qualquer ideia sobre a direção que as mudanças estão tomando. Mas, de modo geral, a informação é clara o suficiente.}
+{166}{}{O que é claro o suficiente? Que informação?}
+{167}{}{É, talvez. Deixa eu te perguntar outra coisa, doutor.}
+{168}{}{Ora, a informação de que você e sua tribo não são mais humanos, é claro. Já que sua tribo só saiu de um vault (deixa eu ver, era o Vault 13, não era?) há uns oitenta e poucos anos, qualquer um que esteja fora há mais tempo com certeza foi ainda mais comprometido. Sim, temo que essa conclusão seja inevitável.}
+{169}{}{Conclusão? Que conclusão?}
+{170}{}{Ora, achei que tinha sido bem claro. A conclusão de que você, e todos da sua espécie, não são mais humanos. Pra retomar a Terra e manter a integridade da raça humana, todos vocês, mutantes, terão que ser destruídos.}
+{171}{}{Destruídos? Como assim?}
+{172}{}{O Projeto ao qual a Enclave se dedicou nessas últimas décadas foi o reestabelecimento da raça humana no território continental dos Estados Unidos. Deus abençoe a América.}
+{173}{}{Isso não parece que levaria décadas pra ser feito.}
+{174}{}{Já ouvi o suficiente disso. Deixa eu te perguntar outra coisa.}
+{175}{}{Ah, só estabelecer um posto avançado não levaria muito tempo. Já fizemos isso em Navarro. Mas levou bastante tempo pra desenvolver o método certo pro procedimento de erradicação.}
+{176}{}{Procedimento de erradicação?}
+{177}{}{Ora sim, não podemos voltar pro continente só pra arriscar contaminação por todos esses quase-humanos mutados por lá. Pra tornar os Estados Unidos seguros pra humanidade, todos os mutantes precisam ser exterminados primeiro.}
+{178}{}{O QUÊ?!? Você é louco? Isso é monstruoso!}
+{179}{}{Exterminados? Como vocês vão fazer isso?}
+{180}{}{Acho que não. Prefiro ver isso como o darwinismo social em sua melhor forma. A sobrevivência dos mais aptos a garantir sua própria reprodução. O sucesso das gerações futuras, de toda a raça humana, depende de nós.}
+{181}{}{A mudança é provavelmente a única constante universal. Só porque somos diferentes não nos torna ruins. Pelo contrário, somos prova viva da resiliência da humanidade. Por isso, merecemos sobreviver até *mais* que o seu povo.}
+{182}{}{Já parou pra pensar que, mesmo sendo diferentes, somos tão humanos quanto você?}
+{183}{}{Cê não vai ter gerações futuras nenhuma, doutor. Porque cê vai tá morto.}
+{184}{}{Eu nunca tinha parado pra pensar dessa forma... Por favor, me dê um minuto pra refletir sobre isso com cuidado.}
+{185}{}{Tudo bem. Pode ficar à vontade, doutor. É um conceito difícil de engolir.}
+{186}{}{Cê não tem um minuto. Seu tempo já acabou faz tempo. Adeus, seu babaca.}
+{187}{}{Isso é um absurdo. Cê não se parece mais comigo do que uma vaca mutante de duas cabeças se parece com uma novilha normal.}
+{188}{}{Se um dia existiram vacas de uma cabeça só, elas já morreram faz tempo. Mas a vaca, como espécie, sobreviveu e ficou mais forte. A mudança é parte essencial da ordem natural.}
+{189}{}{Matar todo mundo do continente é simplesmente errado.}
+{190}{}{Tô cansado dessa sua conversa fiada. Hora de conhecer seu criador, Dr. Morte.}
+{191}{}{A sua espécie claramente não é capaz de entender o que tô tentando te dizer. Não tem jeito. É melhor cê ir embora agora.}
+{192}{}{Bom, eu tentei. Hora de morrer, seu intolerante.}
+{193}{}{Tá bom, já vou. Um de nós não tem jeito mesmo, e acho que não sou eu. Adeus.}
+{194}{}{Estudos toxicológicos sobre a eficácia da toxina do F.E.V., sim.}
+{195}{}{A toxina do F.E.V.? O que é isso?}
+{196}{}{Deixa eu te perguntar outra coisa.}
+{197}{}{A toxina do F.E.V. É a solução perfeita pra esse problema tão difícil.}
+{198}{}{O que é a toxina do F.E.V.?}
+{199}{}{Espera um pouco. Deixa eu te perguntar outra coisa.}
+{200}{}{Uma de nossas patrulhas encontrou os dados da pesquisa, e várias amostras, sobre o vírus F.E.V. numa antiga base militar de pesquisa que tinha sido quase completamente destruída.}
+{201}{}{Certo, agora eu sei onde cê achou, mas o que isso faz?}
+{202}{}{O F.E.V. foi inicialmente projetado como um vírus que deveria transformar humanos em super-soldados. Esse experimento parece ter sido um fracasso total, embora eu tenha testado uma modificação do vírus num dos nossos agentes do Serviço Secreto com algum sucesso.}
+{203}{}{Que ótimo pra você, mas o que isso tem a ver com exterminar todo mundo?}
+{204}{}{Ah, sim, bem, eu ia chegar lá... A ligação do vírus F.E.V. é específica por espécie, ele só se liga a glicoproteínas humanas. Levou só uns anos pra ajustar o vírus F.E.V. e torná-lo ainda mais letal do que já era. O resultado foi exatamente o que o médico pediu, perfeito em todos os sentidos.}
+{205}{}{Perfeito? Como assim?}
+{206}{}{Não é óbvio, meu amigo mutante? O F.E.V. é, graças a mim, uma toxina letal, e graças a algum gênio misterioso chamado, de forma bem dramática, o Master, ele só funciona em humanos, mutados ou não.}
+{207}{}{E daí?}
+{208}{}{Isso significa que temos o dispositivo perfeito de eliminação pra todos os quase-humanos mutantes que infestam o globo.}
+{209}{}{Eu ainda não entendo como isso é *perfeito.*}
+{210}{}{Eu preciso te perguntar sobre algumas das suas outras ideias malucas.}
+{211}{}{A toxina F.E.V. só vai atacar humanos, deixando tudo mais vivo, e melhor ainda, dentro de um mês todos os mutantes vão estar mortos e a toxina F.E.V. vai se extinguir assim que acabarem os hospedeiros.}
+{212}{}{Não pode ter vertibirds suficientes aqui pra espalhar a toxina pelo globo todo.}
+{213}{}{Vou fazer de você um hospedeiro de uns projéteis de alta energia. Reze suas orações.}
+{214}{}{Cê tem razão, não tem. Mas a gente não precisa deles. Temos um sistema de liberação que vai pulverizar a toxina F.E.V. direto dos tanques pra atmosfera. A corrente de jato vai cuidar do resto. Saturação global em duas semanas.}
+{215}{}{Duas semanas?}
+{216}{}{Sim, duas semanas pro vírus se espalhar, mais um mês ou mais pra ele fazer seu trabalho e então os Estados Unidos vão estar prontos pra recolonização por humanos de verdade. Nossa espécie vai ter sido salva.}
+{217}{}{Você realmente acha que tá fazendo a coisa certa, não é?}
+{218}{}{Cê não é o grande humanitário. Eu preciso sair daqui antes que eu tenha que te matar. Adeus.}
+{219}{}{Sua espécie até pode sobreviver, mas você com certeza não vai.}
+{220}{}{Sim, é isso mesmo. Não existe preço alto demais pela sobrevivência da própria espécie.}
+{221}{}{Eu concordo com você nisso. Já te ocorreu que os *mutantes*, como você os chama, são só mais um tipo de humano?}
+{222}{}{Tenho que concordar com você, doutor. Acho que vou desferir um golpe por nós, mutantes. Começando por você!}
+{223}{}{Já disse que preciso de um momento pra pensar nisso.}
+{224}{}{Eu realmente preciso de um tempo pra pensar.}
+{225}{}{Essa não é uma decisão da hora.}
+{226}{}{Tenho que pensar sobre isso.}
+{227}{}{Me dá um instante, tá?}
+{228}{}{Odeio admitir, mas talvez você tenha razão. O que planejamos esse tempo todo simplesmente não é certo. Fiquei tão cego tentando superar os obstáculos que nem parei pra pensar na moralidade da minha missão.}
+{229}{}{Bem, agora que você já pensou sobre isso, devia destruir a toxina.}
+{230}{}{Isso poderia... Não, não ia funcionar.}
+{231}{}{Por que não?}
+{232}{}{Porque eles simplesmente recomeçariam do zero. Mesmo com minha morte, existem dados suficientes entre aqui e Navarro pra garantir que consigam replicar meu trabalho. Só algo mais drástico vai resolver.}
+{233}{}{Mais drástico? Como assim?}
+{234}{}{A Enclave precisa ser destruída. Completamente destruída. Se não formos, eles vão só recolher os pedaços e recomeçar em outro lugar.}
+{235}{}{Sinto muito ouvir isso. Uh, Doutor, como o senhor sugere que a Enclave seja destruída?}
+{236}{}{Acho que a melhor forma é simplesmente liberar a toxina do F.E.V. no sistema de filtragem de ar. Já que a Enclave é um sistema selado, isso deve dar conta de todo mundo.}
+{237}{}{E o meu pessoal? Ou eu? Ou você, aliás?}
+{238}{}{Posso liberar o antídoto no sistema de ar de todas as celas. O nível de detenção é servido por um sistema de ar separado do resto da Enclave. Todo mundo vai achar que eu só estou fazendo mais um teste. Você, posso inocular diretamente, aqui e agora. (ele estende a seringa em sua direção)}
+{239}{}{Ai, valeu, Doutor. O que acontece quando a toxina do F.E.V. for liberada?}
+{240}{}{Ei, espera aí, cê não vai me furar com essa coisa!}
+{241}{}{Não é bonito. Você devia sair daqui o quanto antes. Mas prefiro carregar o peso de mil na consciência do que várias centenas de milhares. Nosso tempo aqui acabou. Tivemos nossa chance.}
+{242}{}{Como posso libertar meu povo da área de detenção?}
+{243}{}{Você devia desligar a energia. Sei que o reator é controlado por um computador grande perto da baía do reator, mas não sei exatamente o que precisa fazer pra desligar o reator.}
+{244}{}{Obrigado pelas informações que me deu. Seu sacrifício será lembrado por todos os povos da terra.}
+{245}{}{Já era hora de cair na real, seu velho maluco. Agora vai andando.}
+{246}{}{Quando as estrelas lançaram suas lanças,}
+{247}{}{E regaram o céu com suas lágrimas,}
+{248}{}{Ele sorriu ao ver sua obra?}
+{249}{}{Aquele que fez o Cordeiro te fez também?}
+{250}{}{Hã?}
+{251}{}{Ah, só uma coisa que lembrei de um poeta há muito morto. Fiquei pensando se ainda existe lugar pra quem trabalhou tanto tempo por um fim tão sombrio. Nosso tempo acabou, o seu tá só começando. Vai andando!}
+{252}{}{Ah, tá, obrigado por toda ajuda, doutor. Você é um homem corajoso.}
+{253}{}{Você é um doido - mas um doido útil. Adeus.}
+{254}{}{Vai andando!}
+{255}{}{Sai daqui.}
+{256}{}{Anda logo!}
+{257}{}{Você não tem tempo pra isso!}
+{258}{}{Vai, enquanto ainda pode!}
+{259}{}{Não entende? Sem isso, você vai morrer em questão de horas.}
+{260}{}{Ah, bom, se é assim. Pode furar, doutor. O que acontece quando a toxina do F.E.V. é liberada?}
+{261}{}{Agulha não, de jeito nenhum, de forma alguma. Vou arriscar sem ela.}
+{262}{}{Cê nunca vai conseguir libertar seu povo se não for inoculado. Qual é o problema? Medo de uma picadinha?}
+{263}{}{Não, acho que não. Desde que eu não veja cê fazer isso. Ai! Então, o que acontece quando cê libera a toxina do F.E.V.?}

@@ -1,0 +1,96 @@
+{100}{}{Grande surpresa -- parece ser um cara de power armor.}
+{101}{}{É, ainda é um cara de power armor.}
+{102}{}{Ele tem um tipo de insígnia no peito, diferente de todas as outras que cê já viu por aqui.}
+{103}{}{<Zzzt-zoink> -a armaria!}
+{104}{}{Mas que- <zzzzaaark!>>}
+{105}{}{(Então, o Sargento te mandou. Falou algo sobre precisar de power armor. Bom, só tenho uma em manutenção. Pode ainda ter uns problemas, então vai com calma. Só assina aqui.)}
+{106}{}{Uh... Cê pode repetir isso?}
+{107}{}{Acho que tem algo errado com sua armadura.}
+{108}{}{Claro, vou fazer isso.}
+{109}{}{Nem pensar. Esquece.}
+{110}{}{Cê é o cara que o Arch chamou pelo rádio?}
+{111}{}{Tem certeza que não é você o cara?}
+{112}{}{Hã?}
+{113}{}{Sim.}
+{114}{}{Não.}
+{115}{}{Quem é você? O que tá fazendo aqui?}
+{116}{}{O quê?}
+{117}{}{Uh… sou novo aqui?}
+{118}{}{Achou!}
+{119}{}{Quem é você? O que tá fazendo aqui?}
+{120}{}{O quê?}
+{121}{}{Uh… sou novo aqui?}
+{122}{}{Achou!}
+{123}{}{Como assim? Esse traje tá funcionando bem! Vai assinar os papéis ou não?}
+{124}{}{Não tô entendendo nada disso.}
+{125}{}{Seu alto-falante tá quebrado.}
+{126}{}{Claro, seja o que for.}
+{127}{}{Que se dane isso!}
+{128}{}{(O quê, cê é surdo? Eu disse que tenho um traje; só assina aqui.)}
+{129}{}{Palhaço, é você? Bom, não preciso disso. Cê explica pro Sargento por que não tem uniforme!}
+{130}{}{Hã?}
+{131}{}{Tá bom, tudo bem. Eu faço.}
+{132}{}{Esquece isso, tá?}
+{133}{}{Seu alto-falante não tá quebrado. Eu consigo te ouvir direitinho. Só assina os papéis e a gente resolve isso.}
+{134}{}{Hã?}
+{135}{}{Tá bom, eu desisto!}
+{136}{}{Cê quer que eu faça o quê? Eu não sou esse tipo de pessoa!}
+{137}{}{Certo, qual é seu nome?}
+{138}{}{[Player name]}
+{139}{}{Peixes?}
+{140}{}{Eu quero a power armor.}
+{141}{}{Peixe-espada.}
+{142}{}{Certo. Unidade?}
+{143}{}{Arroyo.}
+{144}{}{Não.}
+{145}{}{Já tive melhores.}
+{146}{}{42.}
+{147}{}{Isso é com S ou C?}
+{148}{}{Sim.}
+{149}{}{Não.}
+{150}{}{Eu não sei.}
+{151}{}{Cê vai pegar a maldita armadura quando eu quiser e puder! Agora, responde a pergunta.}
+{152}{}{[Player name]}
+{153}{}{Peixes?}
+{154}{}{Peixe-espada.}
+{155}{}{Arroy— Espera um pouco! A gente acabou de atacar aquele lugar. Cê é um maldito tribal! Guardas!}
+{156}{}{Olha, palhaço, não vem arrumar confusão ou eu boto seu traseiro insubordinado no relatório. Só responde a pergunta.}
+{157}{}{Arroyo.}
+{158}{}{42.}
+{159}{}{É isso! Vai logo pro seu sargento. Vou mandar abrir um processo contra cê. Dispensado.}
+{160}{}{42ª, é? Boa unidade. Certo. Aqui tá seu equipamento. Dispensado, soldado.}
+{161}{}{O que você é, surdo? Você é o cara ou não?}
+{162}{}{Sim.}
+{163}{}{Como peixe na água.}
+{164}{}{Não.}
+{165}{}{Certo, vamos ser rápidos. Tira isso e eu te dou uma roupa nova.}
+{166}{}{Você não é nada além de estática.}
+{167}{}{Hã?}
+{168}{}{Certo.}
+{169}{}{Cê vai me eliminar? Acho que não!}
+{170}{}{Ah, deixa quieto então.}
+{171}{}{A power armor. Me dá a power armor, seu idiota.}
+{172}{}{Certo.}
+{173}{}{Já fiz o acordo. Não vou te dar mais nada.}
+{174}{}{Pode crer que eu tenho algo pra você, seu bastardo.}
+{175}{}{Certo, aqui tá a roupa. Agora cai fora daqui.}
+{176}{}{Seu idiota, cê não tem a roupa. Cai fora daqui!}
+{177}{}{Que diabos cê tá falando? Me dá a roupa.}
+{178}{}{Tá bom, já entendi!}
+{179}{}{Que se dane isso!}
+{180}{}{Certo, J. Okay, Unidade?}
+{181}{}{Arroyo.}
+{182}{}{Não.}
+{183}{}{Já tive melhores.}
+{184}{}{42.}
+{185}{}{Cê é surdo? Quem é você?}
+{186}{}{Eu sou o cara novo?}
+{187}{}{Não, nunca ouvi falar deles.}
+{188}{}{Cara novo, hã? Suponho que quer seu equipamento. Por que ninguém nunca me avisa dessas coisas? Qual é seu nome?}
+{189}{}{Hã? Cê não é nada além de estática.}
+{190}{}{[Player name]}
+{191}{}{Não se eu atirar primeiro!}
+{192}{}{Espera um pouco -— cê não é um de nós! GUARDAS!}
+{193}{}{Olha, soldado, eu já te dei seu equipamento, então cai fora daqui.}
+{194}{}{O que você quer?}
+{195}{}{Camarada?}

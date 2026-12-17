@@ -1,0 +1,6 @@
+{100}{}{Você vê um Hubologista.}
+{101}{}{Acha que pode escapar do olho vingativo do Hub?}
+{102}{}{Vocês são carne fresca. São recrutas. Rezem pra não se tornarem inimigos.}
+{103}{}{Talvez você queira se juntar aos Hubologistas?}
+{104}{}{Ande com cuidado por aqui. Temos Shi na cidade. Não causem dano à nossa cidade.}
+{105}{}{Talvez lhe seja permitido contemplar nosso projeto.}

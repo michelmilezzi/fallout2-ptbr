@@ -1,0 +1,23 @@
+{100}{}{Você vê um sujeito de aparência nervosa usando um macacão.}
+{101}{}{Você vê Ferndown, o agente comercial da Cidade do Vault.}
+{102}{}{Você vê um sujeito frágil e de aparência nervosa usando um vaultsuit sujo.}
+{103}{}{Receio que não podemos te pagar por abandonar a caravana. Tenho certeza que foi isso que matou o Ben.}
+{104}{}{Achou mesmo que eu ia recompensar um ladrão? Cê teve sorte de não ser linchado na estrada. Não vou te pagar nada. Agora cai fora.}
+{105}{}{Ladrão? Vou fingir que não ouvi isso, seu ingrato desgraçado! Já vou. Adeus.}
+{106}{}{Um dia dessses cê vai se arrepender de ter cruzado meu caminho. Adeus.}
+{107}{}{Sua caravana teve tantas perdas que não acredito que cê fez seu trabalho direito. A gente não pode recompensar esse tipo de fracasso.}
+{108}{}{Seu avarento de merda! Cê vai pagar por me passar a perna. Adeus.}
+{109}{}{Bom, às vezes cê tem sorte, às vezes não. Essa foi uma das vezes sem sorte. Adeus.}
+{110}{}{A gente não perdeu tudo na caravana, mas perdemos mais do que podemos aguentar. Se cê tivesse feito seu trabalho direito, ia receber mais do que esses $500.}
+{111}{}{Bom, alguma coisa é melhor que nada, eu acho. Adeus.}
+{112}{}{Seu desgraçado imundo. Nenhum outro poderia ter feito melhor. Cê vai se arrepender de me trapacear. Adeus.}
+{113}{}{Isso não foi nada mal. Aqui estão seus $1000. Vai demorar um tempinho até a gente achar outro mestre de caravana, então nem sei quando vamos viajar de novo.}
+{114}{}{Acho que nunca mais vou querer passar tanto tempo olhando pra bunda de uma brahmin. Adeus.}
+{115}{}{Isso não foi nada mal. Até mais. Adeus.}
+{116}{}{Foi uma boa viagem. Talvez não tivesse dado certo assim se cê não tivesse vindo. Aqui estão seus $100, mais um bônus de $50 pelo ótimo trabalho. Obrigado de novo. Se o Ben tivesse vivido pra ver isso...}
+{117}{}{Bom encontrar alguém que reconhece qualidade quando vê uma. Vejo você por aí, talvez. Adeus.}
+{118}{}{Sempre bom ganhar um dinheiro extra. Obrigado, e adeus.}
+{119}{}{Não acredito que o Ben acolheu um idiota como você. Bom, suponho que foi o último ato de caridade dele. Cê teve sorte de sobreviver. Adeus.}
+{120}{}{Ook?}
+{121}{}{Sinto muito pela perda de Ben Wade. Ele era um bom homem e vai ser difícil de substituir. Meu nome é Ferndown, e vou cuidar do que devemos a você.}
+{122}{}{É, valeu.}

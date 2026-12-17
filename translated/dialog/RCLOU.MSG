@@ -1,0 +1,129 @@
+{100}{}{Você vê uma mulher cansada que talvez tenha sido bem bonita quando mais jovem.}
+{101}{}{Você vê Lou, a proprietária do Saloon Malamute.}
+{102}{}{Você vê uma mulher mais velha usando bastante ruge.}
+{103}{}{Só queria que você soubesse que sou grata pelo que você fez. Como posso te ajudar?}
+{104}{}{Cadeia é bom demais pro que aquele desgraçado fez.}
+{105}{}{Nem acredito que cê deixou o desgraçado que cortou minha garota andar por aí livre. Cê tem uma cara de pau de voltar aqui. Que diabos cê quer?}
+{106}{}{Cê continua um idiota dos infernos. Mas a vida segue, pro resto de nós. Agora, que diabos cê quer?}
+{107}{}{Lembra do que eu disse. Dinheiro demais não faz bem pra aquela garota. Agora, o que cê precisa?}
+{108}{}{Olá. Eu sou Lou. Proprietária do Saloon Malamute, a melhor casa ao norte de San Fran.}
+{109}{}{E agora?}
+{110}{}{Ooo?}
+{111}{}{Olá, Lou. Tô interessado em conseguir uma coisa aqui.}
+{112}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{113}{}{Olá, Lou. O que tá acontecendo nessa cidade?}
+{114}{}{O que é um Malamute?}
+{115}{}{Onde fica San Fran a partir daqui?}
+{116}{}{Tô ajudando o Xerife. Ele me disse que uma das suas garotas foi toda cortada?}
+{117}{}{Desculpa, não tenho muito tempo nem paciência pra gente burra. O que cê quer?}
+{118}{}{Bebida?}
+{119}{}{Quarto?}
+{120}{}{Tchau tchau.}
+{121}{}{Uma bebida, hein? Bom, vai custar $25 por uma cerveja bem geladinha. Tô te dando um desconto especial, porque tenho um cantinho no coração pros simplórios.}
+{122}{}{Bebida? (você estende sua bolsa na mão)}
+{123}{}{Quarto?}
+{124}{}{Sem bebida. Tchau tchau.}
+{125}{}{Quer um quarto, hein? Bom, posso ter um cantinho por aí pra você. Vai custar $50 por um lugarzinho aconchegante.}
+{126}{}{Quarto. (você estende sua bolsa na mão)}
+{127}{}{Bebida?}
+{128}{}{Sem quarto. Tchau tchau.}
+{129}{}{Cê pode entrar aqui, mas seu circo de aberrações ambulante fica lá fora.}
+{130}{}{Não me ouviu? Nada de aberrações no meu saloon.}
+{131}{}{Essas *coisas* não vão entrar no meu saloon. Deixa elas lá fora.}
+{132}{}{Num posso dizer que já ouvi falar de uma dessas antes. O que é isso?}
+{133}{}{Bom, é um aparelho usado pra... uh, hmm. É só uma coisa que eu tô procurando. Me conta outra coisa.}
+{134}{}{Nada importante. Bom, é melhor eu ir indo.}
+{135}{}{Bom, principalmente a gente extrai minério de ouro aqui e troca com outras áreas.}
+{136}{}{Vocês extraem minério de ouro aqui?}
+{137}{}{Onde vocês trocam o minério?}
+{138}{}{Interessante. Mas me conta outra coisa.}
+{139}{}{Isso aí. Só na parte norte da cidade já tem duas minas de ouro em funcionamento.}
+{140}{}{Cê disse que vocês trocam o minério?}
+{141}{}{Interessante. Mas deixa eu te perguntar outra coisa.}
+{142}{}{Bem, a gente troca minério de ouro com a Cidade do Vault por suprimentos médicos. Trocamos minério com a New California Republic por brahmin fresco e outros mantimentos, e trocamos ouro com New Reno por chems e bebida.}
+{143}{}{Vocês minam o ouro aqui?}
+{144}{}{Interessante. Mas deixa eu te perguntar outra coisa.}
+{145}{}{Só um cachorro grande.}
+{146}{}{Ah, entendo. Hmm, deixa eu te perguntar outra coisa.}
+{147}{}{Claro. Isso é tudo que eu queria saber. Obrigado. Adeus.}
+{148}{}{San Francisco é bem longe, ao sul daqui. Cê tá bem longe de lá. Sul e um pouquinho a oeste. É bem na beira do oceano, sabe como é. Não sei por que alguém em sã consciência ia querer ir lá.}
+{149}{}{Por quê? É perigoso?}
+{150}{}{Interessante. Mas deixa eu te perguntar outra coisa.}
+{151}{}{Obrigado pela informação. Adeus.}
+{152}{}{Bem, eu ouço todo tipo de coisa sobre essa cidade ser tomada só por seguidores loucos de algum tipo de religião esquisita.}
+{153}{}{Seguidores enlouquecidos?}
+{154}{}{Algumas coisas não mudaram tanto assim. Obrigado. Adeus.}
+{155}{}{Isso mesmo. Ouvi dizer que tão construindo um aparelho enorme pra entrar em contato com os deuses deles. Ou coisa assim. Não sei bem ao certo. É bem longe daqui.}
+{156}{}{Parece que monumentos a deuses sempre têm algum problema no fundo. Me conta outra coisa.}
+{157}{}{É tudo que eu precisava saber por agora. Obrigado. Adeus.}
+{158}{}{Isso mesmo. Ela tá numa situação ruim. Era uma coisinha tão bonita, também. Espero que cê resolva isso rápido. É mau pro negócio deixar esses mineiros pensarem que podem sair impunes de uma coisa dessas.}
+{159}{}{Posso ver a garota?}
+{160}{}{Você sabe quem fez isso?}
+{161}{}{Você sabe o que aconteceu?}
+{162}{}{Parece um baita problema, sim. Deixa eu te perguntar outra coisa, então.}
+{163}{}{Eu mandei ela embora. Ela não ia mais servir pra esse negócio. Nem que alguém quisesse ficar com ela depois do que aquele desgraçado fez. Dei uma grana pra ela e deixei ir.}
+{164}{}{Você sabe quem fez isso?}
+{165}{}{Você sabe o que aconteceu?}
+{166}{}{Deixa eu te perguntar outra coisa.}
+{167}{}{Vou resolver isso pra você. Pode contar comigo. Até mais.}
+{168}{}{Não sei exatamente quem fez, mas ela tava com um vale de pagamento da Mina Morningstar na mão quando a achamos, e foi um mineiro que ficou com ela por último.}
+{169}{}{Posso ver a garota?}
+{170}{}{Você sabe o que aconteceu?}
+{171}{}{Um vale de pagamento da Mina Morningstar? O que é isso?}
+{172}{}{Deixa eu te perguntar outra coisa.}
+{173}{}{Vou resolver isso pra você. Pode contar comigo. Até mais.}
+{174}{}{Bom, teve uns gritos e uma confusão, aí eu fui até o quarto. Quando cheguei, o desgraçado que fez aquilo já tinha ido embora e minha garota tava numa situação ruim. Aí chamei o doutor e depois o Xerife. Você já sabe o resto.}
+{175}{}{Você sabe quem fez isso?}
+{176}{}{Posso ver a garota?}
+{177}{}{Deixa eu te perguntar outra coisa.}
+{178}{}{Vou resolver isso pra você. Pode contar comigo. Até mais.}
+{179}{}{Na parte norte da cidade, o Dan McGrew toca a mina Morningstar. Geralmente os mineiros recebem em conta ou com fichas de cada mina... sabe, vale. Bom, minha garota foi encontrada com uma dessas fichas na mão. Tá aqui. Olha você mesmo. (Ela te entrega o vale)}
+{180}{}{Ah, entendi. Posso ver a garota?}
+{181}{}{Ah, entendi. Você sabe o que aconteceu?}
+{182}{}{Deixa eu te perguntar outra coisa.}
+{183}{}{Vou resolver isso pra você. Pode contar comigo. Até mais.}
+{184}{}{Bom, fico feliz que alguém tá cuidando disso. Esse tipo de coisa é ruim de qualquer jeito que se olhe. Espero que faça o desgraçado pagar pelo que fez com minha garota. Garanta que ele nunca mais vai poder fazer isso com ninguém.}
+{185}{}{Bom, vou fazer o que eu puder. Mas deixa eu te perguntar outra coisa.}
+{186}{}{Vou ver o que posso fazer. Até mais.}
+{187}{}{O que posso fazer por você? Quer uma cama vazia, ou ocupada? Talvez umas bebidas ou outras mercadorias?}
+{188}{}{Eu queria um quarto com uma cama vazia, Lou.}
+{189}{}{Uma cama ocupada? Isso parece bom. Me conta mais sobre isso.}
+{190}{}{Bebida e outras mercadorias. É, é isso aí. Vamos negociar.}
+{191}{}{Hmm, deixa eu te perguntar outra coisa.}
+{192}{}{Isso resolve pra você, ou queria comprar mais alguma coisa?}
+{193}{}{Parece que cê tá com um pouco de dificuldade pra decidir. É isso, ou quer dar outra olhada?}
+{194}{}{Não. Já tenho tudo que preciso por agora. Valeu. Mas me conta outra coisa.}
+{195}{}{Hmm, deixa eu dar uma outra olhada no seu estoque.}
+{196}{}{Valeu, Lou. É só isso por agora. Até mais.}
+{197}{}{Quer dormir um pouco, hein? Bom, isso vai custar $40. Inclui lençóis fresquinhos e mais ou menos limpos também. Ainda tá interessado?}
+{198}{}{Eu quero, Lou.}
+{199}{}{Hmm, acho que não tô tão cansado assim. Deixa eu te perguntar outra coisa.}
+{200}{}{Não tenho dinheiro suficiente pra isso agora. Mas deixa eu te perguntar uma coisa.}
+{201}{}{Você é um dos clientes fiéis da Fannie, não é? Por que não vai falar com ela? Ela tá lá nos fundos, em algum lugar.}
+{202}{}{Escuta aqui. Você é um pé-frio nessa casa. Depois do que aconteceu com a Fannie Mae, nenhuma das minhas outras garotas quer ficar com você...e eu não posso dizer que eu as culpo.}
+{203}{}{Procurando alguém pra esquentar essa cama grande e solitária, hein? Deixa eu ver quem tá disponível. Hmm, por que não tenta a Fannie Mae? Ela deve estar por aqui em algum lugar. Você pode acertar os detalhes direto com ela.}
+{204}{}{Parece uma boa ideia. Vou fazer isso. Adeus.}
+{205}{}{Mas eu não... tá, ok. Adeus.}
+{206}{}{Você e a Fannie já resolveram as coisas. Por que não vai vê-la? Ela tá lá nos fundos, em algum lugar.}
+{207}{}{Escuta aqui. Você é um pé-frio nessa casa. Depois do que aconteceu com a Fannie Mae, nenhuma das minhas outras garotas quer ficar com você...e eu não posso dizer que eu as culpo.}
+{208}{}{Só temos garotas trabalhando aqui, docinho. Se isso não for problema pra você, um trocado é um trocado. Você podia tentar falar com a Fannie Mae. Ela tá nos fundos, em algum lugar por aqui. Pode acertar os detalhes com ela.}
+{209}{}{Parece uma boa ideia. Vou fazer isso. Adeus.}
+{210}{}{Mas eu não... tá, ok. Adeus.}
+{211}{}{Não acredito que você foi burro o bastante pra dar tanto dinheiro pra Fannie de uma vez, a ponto dela se matar de overdose. Você é mesmo um idiota, não é?}
+{212}{}{Eu não sabia. De verdade. Vamos lá, Lou... eu preciso te perguntar uma coisa.}
+{213}{}{O que ela fez com a vida dela era problema dela. Adeus.}
+{214}{}{Eu dei a ela o único alívio dessa existência de merda que ela podia ter. Você também não é nenhum santo, Lou. Adeus.}
+{215}{}{Então você é o otário que tava dando todo esse dinheiro pra minha Fannie. Eu não faria isso se fosse você. Você não tá ajudando ela como pensa que tá.}
+{216}{}{Como assim?}
+{217}{}{Eu tô ajudando ela a começar uma vida nova.}
+{218}{}{Sei, tanto faz. Vamos falar de outra coisa.}
+{219}{}{O que eu quero dizer é que a Fannie tem um problema, e dinheiro não resolve isso. Odeio partir seu coração, mas a Fannie só tá te enrolando como um otário. Ela só quer dinheiro pra comprar Jet. Jet demais, aliás.}
+{220}{}{Acho que cê só tá com medo de perder uma das suas melhores garotas de programa. Só quer manter suas garotas na miséria mesmo.}
+{221}{}{É, claro. Já ouvi o suficiente. Até mais.}
+{222}{}{Ajudar ela a ir pra vida após a morte é o que essa grana extra tá fazendo. Ela só usa esse dinheiro pra comprar Jet demais. Vai ter uma overdose um dia desses se cê continuar dando grana a ela.}
+{223}{}{Hmm, vou ter que pensar nisso.}
+{224}{}{Vou pensar melhor sobre isso. Até mais.}
+{225}{}{Pode pensar o que quiser. Só achei que devia te contar como as coisas realmente são. A escolha de ouvir ou não é sua.}
+{226}{}{Já ouvi isso tudo antes. Vamos tratar de outros assuntos.}
+{227}{}{Valeu, vou pensar no que cê me disse. Deixa eu te perguntar outra coisa, então.}
+{228}{}{Vou ter que pensar melhor nisso. Até mais.}

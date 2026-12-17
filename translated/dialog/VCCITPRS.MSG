@@ -1,0 +1,8 @@
+{100}{}{Você vê um prisioneiro.}
+{101}{}{Você vê um prisioneiro Cidadão.}
+{102}{}{Não foi uma boa ideia responder pra Lynette.}
+{103}{}{Só dormindo pra passar a bebedeira.}
+{104}{}{Não fiz o suficiente pra perder minha Cidadania.}
+{105}{}{A Moore *disse* que eu ia ser pego...}
+{106}{}{Tô aqui pro meu próprio bem.}
+{107}{}{Eu precisava aprender essa lição.}

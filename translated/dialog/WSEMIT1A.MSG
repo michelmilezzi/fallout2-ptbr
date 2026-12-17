@@ -1,0 +1,14 @@
+{100}{}{Você não vê nenhuma forma de usar o emissor.}
+{101}{}{Você não vê nenhuma forma de usar o campo de força.}
+{102}{}{Você é chocado pelo campo de força enfraquecido.}
+{103}{}{é chocado pelo campo de força enfraquecido.}
+{107}{}{Você é chocado pelo campo de força.}
+{108}{}{é chocado pelo campo de força.}
+{109}{}{Você falha em abaixar o campo de força.}
+{110}{}{falha em abaixar o campo de força.}
+{111}{}{Você ouve pelo alto-falante: Atenção! Alerta de invasor! Ativar sistemas de segurança.}
+{112}{}{Você desativa o campo de força.}
+{113}{}{desativa o campo de força.}
+{114}{}{Você ativa o campo de força.}
+{115}{}{ativa o campo de força.}
+{116}{}{Você destrói o emissor do campo de força.}

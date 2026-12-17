@@ -1,0 +1,23 @@
+{100}{}{Você vê um homem gorducho, com jeito de escriturário.}
+{101}{}{Você vê Nording, o pagador.}
+{102}{}{Você vê um homenzinho nervoso, gorducho, parecendo um pombo.}
+{103}{}{Cê não pode ser pago por abandonar a caravana.}
+{104}{}{Uh, faltaram algumas coisas na caravana. As normas da NCR não me permitem pagar um ladrão. Foi mal.}
+{105}{}{Um ladrão? Eu me pareço com essa descrição, seu ingrato desgraçado! Vou embora. Adeus.}
+{106}{}{Um dia dessa cê vai se arrepender de ter cruzado meu caminho. Adeus.}
+{107}{}{Não posso recompensar uma caravana tão catastrófica. Você não vai receber nada de mim.}
+{108}{}{Seu avarento de merda! Vai pagar por me passar a perna. Adeus.}
+{109}{}{Bem, às vezes cê tem mais sorte que em outras. Essa foi uma das vezes sem sorte. Adeus.}
+{110}{}{Essa foi uma caravana bem pouco lucrativa. Não posso te dar mais que $500 como sua parte.}
+{111}{}{Bem, algo é melhor que nada, eu acho. Adeus.}
+{112}{}{Seu miserável desgraçado! Ninguém podia ter feito um trabalho melhor. Cê vai se arrepender de me passar a perna. Adeus.}
+{113}{}{Isso não foi nada mal. Aqui tá seu $1500. Não sei quando vamos achar outro pra tocar a caravana, mas se acharmos, cê pode trabalhar pra nós de novo.}
+{114}{}{Acho que não quero passar tanto tempo olhando pra bunda de um brahmin de novo. Adeus.}
+{115}{}{Isso não foi nada mal. Te vejo por aí. Adeus.}
+{116}{}{Foi uma boa jornada, mesmo tendo perdido o Stanwell. Na vida, sempre chove um pouco. Aqui tá seu $100, mais $50 da parte do Stanwell.}
+{117}{}{Bom achar alguém que reconhece qualidade quando vê uma. Talvez te veja por aí. Adeus.}
+{118}{}{Sempre bom ganhar uma grana extra. Obrigado, e adeus.}
+{119}{}{Se cê estivesse na NCR, seria mantido numa ala confortável e não forçado a se virar sozinho no mundo. Pelo menos deixamos cê viajar em segurança. Adeus.}
+{120}{}{Ook?}
+{121}{}{Que pena que o Stanwell se ferrou e morreu. Meu nome é Nording. Eu vou acertar a dívida.}
+{122}{}{Uh, obrigado.}

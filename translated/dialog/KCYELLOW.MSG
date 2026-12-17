@@ -1,0 +1,26 @@
+{100}{}{Você vê um cachorro grande, sarnento, de pelagem baça e um olhar selvagem.}
+{101}{}{Você vê um cachorro empoeirado, de pelagem amarelo-baça.}
+{110}{}{Grrrrrr. Au! Au! Grrrrrr….}
+{111}{}{Au, Arf, Arf?}
+{112}{}{(Encarando os olhos do cachorro) Grrrr! Arrrrrgh! Grrrrrrrr!}
+{113}{}{Hmm, aposto que cê tá bravo porque quer alguma coisa.}
+{114}{}{Cê tá só com fome, né, garoto? Deixa eu ver se tenho uma carne seca deliciosa pra te dar.}
+{120}{}{Au! (O cachorro salta pra frente com os dentes à mostra -— arranca a carne seca da sua mão estendida -— come fazendo barulho)}
+{121}{}{Au! (O vira-lata pega feliz a saborosa carne seca, deixando cair uma chave que devia estar na boca dele -— você pega a chave)}
+{122}{}{Mmm, carne seca}
+{123}{}{Ah, coitado, cê devia tá com fome mesmo. (Fazendo carinho na cabeça do cachorro)}
+{130}{}{Grrr. Au! Au!}
+{131}{}{Au-au, cachorrinho. Heh, heh.}
+{132}{}{Tchau, cachorrinho.}
+{133}{}{Desculpa, sem petiscos pra você hoje.}
+{134}{}{Xô! Sai daqui, seu vira-lata sarnento.}
+{140}{}{Au, au. Au-au!}
+{141}{}{Au, au? Eru?}
+{142}{}{Bom cachorro, bom garoto.}
+{143}{}{Cê tá com fome, né, garoto? Aposto que ia gostar de uma carne seca gostosa, não é? Vamo ver se eu tenho.}
+{200}{}{Au! (respira, respira, respira -- Lambe!)}
+{201}{}{Au-au}
+{202}{}{Guau}
+{203}{}{Guau, guau, guau}
+{204}{}{(Encara você com adoração)}
+{205}{}{Au!}

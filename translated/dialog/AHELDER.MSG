@@ -1,0 +1,119 @@
+{100}{}{Você vê o Ancião da sua vila.}
+{101}{}{É a Ancião.}
+{102}{}{A Ancião é isso mesmo - velha, mais velha do que você consegue lembrar. Ainda assim, ela tem a força e o fogo pra guiar a vila por esses tempos difíceis.}
+{103}{aeld1}{Parabéns, Escolhido, você sobreviveu ao Templo das Provações. Tá pronto pra sua missão?}
+{104}{}{O que era isso - tentando me matar no templo?}
+{105}{}{Claro.}
+{106}{}{Eu gostaria de pensar um pouco mais sobre isso.}
+{107}{aeld2a}{Tenho orgulho de você, Escolhido. Você superou muita coisa. Agora. Precisa ir encontrar o Vault 13. Vault 13. Traga o GECK pra casa. GECK. Aqui está uma garrafa brilhante. O Vic nos deu isso. Vic. Ele é um comerciante em Klamath. Klamath. Vá até o Vic. Encontre o Vault 13. Encontre o GECK. Volte pra casa. Faça o seu melhor, criança.}
+{112}{aeld2b}{Você não encontrar vault. Encontre vault! Vault 13.}
+{113}{}{Uh.}
+{114}{aeld3}{Escolhido, você quer todos nós mortos? Precisa encontrar o Vault!}
+{115}{}{Desculpa, Ancião. Eu não vou falhar.}
+{116}{}{Sei, sei. Para de gritar.}
+{117}{aeld4}{Escolhido, por que cê tá aqui?}
+{118}{}{Eu sei onde fica o Vault 13!}
+{119}{}{Tô pronto pra missão sagrada.}
+{120}{}{Preciso de mais informações.}
+{121}{}{Eu não vou me matar por isso!}
+{122}{}{O que era mesmo que eu tinha que fazer?}
+{123}{}{Já vou indo.}
+{124}{aeld5}{Isso é uma boa notícia, mas não basta pra nos salvar. Você precisa voltar em breve com o GECK ou nosso povo vai morrer!}
+{125}{}{Preciso de mais informações.}
+{126}{}{Certo, já vou indo.}
+{127}{aeld6}{Você sobreviveu. O Escolhido não pode ser fraco ou estamos todos condenados. Está preparado pra sua missão?}
+{128}{}{Passei no teste. Claro que estou pronto.}
+{129}{}{Preciso pensar sobre isso.}
+{130}{}{Eu não vou me matar por isso!}
+{131}{aeld7}{Preste atenção. Encontre o sagrado Vault 13 e traga o GECK de volta. Vic, o mercador de Klamath, nos trouxe o frasco do sagrado Treze. Comece sua busca com ele. O disco vai te lembrar da sua missão. Que os deuses do Vault velem por você.}
+{133}{}{Antes de ir, tenho algumas perguntas.}
+{134}{}{Adeus. Não vou falhar com a tribo.}
+{135}{aeld8}{Muito bem. Me procure quando decidir - mas não espere demais.}
+{136}{}{Adeus.}
+{137}{aeld9}{Não posso ajudar muito. Tanta coisa se perdeu desde os Tempos Antigos. Que sabedoria você busca?}
+{138}{aeld9b}{O que você precisa?}
+{139}{}{Me conte mais sobre o GECK.}
+{140}{}{Como eu chego em Klamath?}
+{141}{}{Onde fica o Vault 13?}
+{142}{}{Pensando bem, não preciso de ajuda agora. Adeus.}
+{143}{aeld10}{É um artefato sagrado - o Garden of Eden Creation Kit. Os discos prometem que ele vai deixar nossas terras verdes e nossa vila próspera. Ele vai nos salvar. Além disso, eu não sei nada.}
+{144}{}{Ainda quero saber mais.}
+{145}{}{Adeus.}
+{146}{aeld11}{Klamath fica ao leste.}
+{147}{}{Há outras coisas que eu gostaria de aprender.}
+{148}{}{Estou pronto. Adeus.}
+{149}{aeld12}{O sagrado Treze? Não posso te ajudar. Só o Morador do Vault sabia. Os relatos dele têm o tom de uma jornada perigosa.}
+{150}{}{Entendo. Há muito que preciso saber.}
+{151}{}{Adeus, Anciã.}
+{152}{aeld13}{Ser covarde vai matar todos nós! Incluindo você. Você passou pelas Provações do Templo. Temos fé em você. Precisamos de você.}
+{153}{}{Não tão rápido, velha. Preciso de tempo pra pensar nisso!}
+{154}{}{Como desejar, Anciã.}
+{155}{aeld14a}{Você nos traiu. Você vai perecer.}
+{156}{aeld14b}{Você é um traidor!}
+{157}{aeld14c}{Por que faz isso?}
+{158}{aeld14d}{Eu sabia que você tinha a alma das trevas!}
+{159}{aeld15}{Então leve este frasco. É do sagrado Vault 13. Vic, um mercador em Klamath, trouxe pra nós. Ele pode saber onde fica o vault. Você também vai precisar do que chamam de dinheiro. Aqui.}
+{160}{}{Uh… Qual era minha missão mesmo?}
+{161}{}{Tem mais alguma coisa que possa me contar?}
+{162}{}{Me dê sorte, Anciã, e eu não vou te decepcionar.}
+{163}{aeld16}{Encontre o Vic em Klamath. Estamos contando com você.}
+{164}{aeld17}{É bom te ver de novo, Criança. Não quero ser brusca, mas vejo que você ainda não completou sua missão de encontrar o sagrado Treze. Por favor, não vamos perder tempo conversando. A necessidade do nosso povo é grande. Vá encontrar o Vault!}
+{165}{}{Eu ir agora.}
+{166}{}{Tá bom, já vou.}
+{167}{}{Eu não vou falhar com você, anciã.}
+{168}{}{Tô trabalhando nisso, tá?}
+{169}{aeld18}{Mais uma vez você volta sem o GECK. Nossas plantações começam a nos falhar, Escolhido. Nossa necessidade cresce com a passagem do tempo. Vá encontrar os sagrados Treze!}
+{170}{}{Tá, eu ir agora.}
+{171}{}{Sim, anciã.}
+{172}{}{Eu não vou falhar com você nem com nosso povo, anciã.}
+{173}{}{Olha. Se você acha que pode fazer melhor...}
+{174}{aeld19}{Escolhido, as coisas não vão bem por aqui. Precisamos do GECK pra nossa vila sobreviver. Nosso povo enfraquece com a fome e nossas reservas de comida não vão durar muito mais. Por favor, encontre os sagrados Treze e volte pra nós. Vá agora.}
+{175}{}{Eu ir.}
+{176}{}{Muito bem. Já estou indo.}
+{177}{}{Vou fazer o possível pra encontrar o GECK e salvar nossa vila.}
+{178}{}{Não me apresse, velha. Tô fazendo o meu melhor.}
+{179}{aeld20}{Criança, nossa necessidade é maior que nunca. Nosso povo adoece, os brahmins estão morrendo, e nossa comida praticamente acabou. A praga da terra só pode ser curada com o GECK. Vá, encontre o GECK e salve nosso povo.}
+{180}{}{Eu entender.}
+{181}{}{Já estou a caminho.}
+{182}{}{Me perdoe, anciã. Vou encontrar o GECK sem demora.}
+{183}{}{Sei, sei. Cê tá começando a soar como um disco arranhado...}
+{200}{eeld1}{Escolhido! Como você chegou aqui?}
+{201}{}{Uh... ué?}
+{202}{}{Vim resgatar você.}
+{203}{}{Que diabos tá acontecendo aqui?}
+{204}{eeld2}{Seu monstro! Veio me matar também?}
+{205}{}{Uhhh?}
+{206}{}{Não, sou eu, o Escolhido!}
+{207}{}{Ah, cala a boca, sua velha desgraçada! Sou eu, seu Escolhido.}
+{208}{eeld3}{Ah, deuses... Escute - desça. Ache máquina que faz energia. Mate máquina. Mate homens maus. Mate todos! Você mata, nós vamos pra casa. Também, se você não tem GECK, procure GECK aqui. Precisa GECK pra salvar vilarejo! Liberdade não é nada sem casa pra voltar. Entende? Ah, deuses.}
+{209}{}{Uh-huh!}
+{210}{eeld4}{Cuidado, não toque na parede brilhante. Acho que a máquina que a alimenta tá abaixo de nós. Destrua-a pra podermos escapar. Como cê chegou aqui?}
+{211}{}{Eu tenho uma nave.}
+{212}{eeld5}{Homens vieram à nossa vila em máquinas voadoras e nos levaram. Tinha outros também - do sagrado Treze! Pensei que fôssemos salvos. Pensei que iríamos pro céu. (suspiro)}
+{213}{}{E depois?}
+{214}{eeld5a}{Daí nos trouxeram pra aqui, pro inferno. Eles mataram a maioria de nós com uma coisa que chamam de efevê. Vão matar todos nós antes de terminar! Você sabe o que precisa ser feito, Escolhido?}
+{215}{}{Efevê?}
+{216}{}{Sim.}
+{217}{}{Não.}
+{218}{eeld6}{Se destruir a máquina, vamos achar a nave. Rápido, não sobrou muita gente.}
+{219}{}{O que aconteceu?}
+{220}{}{Eu entendo.}
+{221}{eeld7}{Você precisa destruir a máquina e matar os demônios nesse lugar. Nos encontraremos lá fora! E Escolhido, se ainda não achou o GECK, procure aqui. Nossa liberdade não vale nada se não pudermos salvar nossa vila. Agora vá!}
+{222}{}{Adeus.}
+{223}{eeld8}{Eu ainda sou o Ancião. Lembre-se do seu lugar! Peça desculpas ou não te ajudo mais.}
+{224}{}{Desculpa, você não é uma velha vadia. O que tá havendo?}
+{225}{}{Como se você pudesse me ajudar aí dentro? Vá se foder e morra.}
+{226}{eeld9}{Vá embora. Você não é melhor que esses demônios. Choro por terem te chamado de Escolhido.}
+{227}{eeld10}{Por que ainda está aqui? A cada minuto perdido, mais um dos nossos pode morrer. E não esqueça do GECK! Precisamos dele.}
+{228}{}{Hã??}
+{229}{}{Pra onde eu deveria ter ido?}
+{230}{}{Só queria te encher o saco. Já tô cuidando disso. Relaxa.}
+{231}{eeld11}{(suspira) Desça. Mate. Destrua as máquinas. Vá agora!}
+{232}{eeld12}{Escute dessa vez! Vá até os níveis abaixo de nós. Encontre a máquina que gera energia. Pare-a e poderemos escapar. Os homens daqui não são fiéis ao sonho do Vault. Eles são maus. Além disso, se ainda não achou o GECK, procure aqui. Nossa liberdade não vale nada se nossa vila não puder ser salva. Agora vá!}
+{233}{}{Entendido.}
+{234}{eeld13}{É assim que chamam. Enfiam agulhas na nossa pele, tipo stimpacks, mas depois coisas terríveis acontecem. Aí... (engasga)}
+{235}{}{Aí o quê?}
+{236}{}{Isso vai me deixar enjoado, não vai?}
+{237}{eeld13a}{Aí a pele borbulha como se tivesse larvas por baixo. Furúnculos crescem e estouram. Sangue escorre dos ouvidos e a língua incha. Os sortudos morrem sufocados. Os que não têm sorte…}
+{238}{}{Vão pagar por isso.}
+{239}{}{Isso foi nojento mesmo. O que eu devo fazer?}

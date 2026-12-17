@@ -1,0 +1,8 @@
+{100}{}{Você vê um Cidadão.}
+{101}{}{Você vê o assistente de Comodidades.}
+{102}{}{Fale com Randal se precisar de ajuda.}
+{103}{}{É aqui que compartilhamos os bens pro uso dos Cidadãos.}
+{104}{}{Mantenha as mãos longe das coisas se você não tem aprovação.}
+{105}{}{É um trampo.}
+{106}{}{Randal pode te ajudar com o que você precisar.}
+{107}{}{As máquinas do Vault fazem um bocado dessas coisas.}

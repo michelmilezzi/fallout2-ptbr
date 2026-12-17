@@ -1,0 +1,9 @@
+{100}{}{Você vê Jordan, girando sua lança como sempre.}
+{101}{}{Você vê Jordan, girando sua lança como sempre.}
+{102}{}{Boa sorte! Preciso voltar pro meu treino.}
+{103}{}{Olá, Escolhido. Vejo que precisa de um pouco de treino. Posso ajudar?}
+{104}{}{Claro.}
+{105}{}{Não, valeu.}
+{106}{}{Isso vai levar um tempinho.}
+{107}{}{Pronto, você aprendeu tudo que eu podia ensinar sobre lanças.}
+{108}{}{Valeu, Jordan, isso vai ajudar bastante.}

@@ -1,0 +1,229 @@
+{100}{}{Você vê um homem magro, de aparência nervosa.}
+{101}{}{Você vê Doc Johnson, o Sem Dor, médico residente de Redding.}
+{102}{}{Você vê um sujeito cadavérico e nervoso, com olhos esbugalhados.}
+{103}{}{Sua cabeça é maior do que eu imaginava.}
+{104}{}{Sua testa saliente confirma minhas suspeitas.}
+{105}{}{Você tem uma crista sagital muito bem desenvolvida.}
+{106}{}{Fico pensando se foi a exposição prolongada à radiação que reduziu tanto sua capacidade craniana.}
+{107}{}{Não tem comida aqui. Vaza!}
+{108}{}{Xô, xô!}
+{109}{}{Volta pro mato, seu selvagem.}
+{110}{}{Se os tribais fossem tão dóceis quanto brahmin, seriam igualmente úteis.}
+{111}{}{Parece que cê veio na pessoa certa. Sou o Doc Johnson e posso te remendar.}
+{112}{}{Olá aí. Trouxe seu amigo pra ser remendado? Sou Doc Johnson, o Sem Dor, e vou cuidar dele.}
+{113}{}{Parece que vocês levaram a piorada, hein. Sou o Doc Johnson, e posso te remendar se quiser.}
+{114}{}{Olá, sou o Doc Johnson, e na minha opinião profissional cê tá com uma cara meio ruim. Precisa que eu te conserte?}
+{115}{}{Olá, sou o Doc Johnson. Vou ter que dar uma olhada mais de perto no seu amigo se quiser que eu conserte ele. Não tá com boa cara não.}
+{116}{}{O que quer que vocês tenham pego, tenho certeza que consigo curar. Sou o Doc Johnson.}
+{117}{}{Se arranhou todo, hein? Bom, deixa o Doc Johnson dar uma olhada nisso. Calma aí, sou um profissional.}
+{118}{}{No que vocês foram se meter dessa vez? Deixa o velho Doc Johnson dar uma olhada em vocês.}
+{119}{}{Obrigado, Doc. Quanto vai custar isso?}
+{120}{}{Eu só queria tentar comprar uns suprimentos.}
+{121}{}{Não preciso tanto de cura agora quanto de respostas pras minhas perguntas.}
+{122}{}{Prazer em te conhecer, mas acho que não preciso de cura agora. Valeu mesmo assim, Doutor. Até mais.}
+{123}{}{Vai custar $50 pra te deixar novinho em folha.}
+{124}{}{Vai te custar $50 pra deixar seu amigo todo remendado. Novinho em folha, eu garanto.}
+{125}{}{Aqui tá seu dinheiro, Doutor.}
+{126}{}{Acho que não posso pagar isso agora. Desculpa, Doutor; talvez outra hora.}
+{127}{}{$50, é? Talvez eu faça isso depois. Até mais, Doutor.}
+{128}{}{Vou te falar uma coisa; vou te dar um preço de grupo já que vocês tão todos quebrados. $100 pra remendar todo mundo.}
+{129}{}{Aqui tá seu dinheiro, Doutor. Nos conserta.}
+{130}{}{Acho que não podemos pagar isso agora. Desculpa, Doutor; talvez outra hora.}
+{131}{}{$100, é? Talvez a gente faça isso depois. Até mais, Doutor.}
+{132}{}{Parece que cê não tá muito bem não. Posso curar o que te aflige por $100. Quer que eu tente?}
+{133}{}{Seu amigo não tá muito bem não. Acho que posso curar o que aflige ele por $100. Quer que eu tente?}
+{134}{}{Espero que cê consiga mais que tentar, Doutor. Aqui tá seu dinheiro.}
+{135}{}{Acho que não posso pagar isso agora. Desculpa, Doutor; talvez outra hora.}
+{136}{}{$100, é? Talvez eu faça isso depois. Até mais, Doutor.}
+{137}{}{Que bando de doentinhos. Bem, posso tentar consertar vocês e curar o que os aflige, mas vai custar $150. Quer que eu comece?}
+{138}{}{Sim, por favor. Aqui tá seu dinheiro, Doutor.}
+{139}{}{Não podemos pagar isso agora. Desculpa, Doutor; talvez outra hora.}
+{140}{}{$150, hein? Talvez eu resolva isso depois. Tchau, Doutor.}
+{141}{}{Eu adoraria te ajudar, mas cê não tem o suficiente pra cobrir sua conta. Suprimentos médicos custam dinheiro.}
+{142}{}{Ah, qual é, Doutor. A gente realmente precisa da sua ajuda.}
+{143}{}{Eu volto quando tiver mais dinheiro. Tchau.}
+{144}{}{Bom, tá. Vou fazer dessa vez - mas é bom que cê tenha o dinheiro pra me pagar da próxima.}
+{145}{}{Isso funcionou... uma vez. Foi o que eu disse. Dessa vez eu preciso do dinheiro. Cê não vai conseguir nada de graça nesse mundo - meus serviços incluídos.}
+{146}{}{Valeu, Doutor. Eu realmente agradeço. Da próxima eu vou ter dinheiro. Prometo.}
+{147}{}{Eu me sinto meio culpado de abusar assim da sua boa vontade. Melhor eu voltar quando tiver dinheiro pra te pagar.}
+{148}{}{Tá bom, desculpa. Mas antes de eu ir, deixa eu te perguntar uma coisa.}
+{149}{}{Tá bom, tá bom. Vou indo, então. Tchau, Doutor.}
+{150}{}{Desculpa. Sem dinheiro, sem serviço. Eu não posso dar remédio de graça pra todo mundo que pedir. Eu quebraria em uma semana. Cê vai ter que voltar quando tiver dinheiro pra pagar minha taxa.}
+{151}{}{Eu não tenho dinheiro, mas tenho coisas pra trocar. Posso te dar algo em troca dos seus serviços?}
+{152}{}{Antes de eu ir, deixa eu te perguntar uma coisa.}
+{153}{}{Tá, vou tentar arrumar uma grana. Tchau.}
+{154}{}{O que cê gostaria de saber?}
+{155}{}{O que foi agora?}
+{156}{}{Acho que tenho uma solução pro problema de Jet que vocês têm aqui.}
+{157}{}{Ouvi dizer que Redding tem tido problema com as exportações ultimamente.}
+{158}{}{Eu bem que precisava de uma curada.}
+{159}{}{Só tô curioso sobre o que tá rolando aqui na cidade.}
+{160}{}{Por que te chamam de Doutor Johnson, o Sem Dor?}
+{161}{}{Tem algum suprimento médico pra trocar?}
+{162}{}{Só tava dando uma olhada. Até mais, Doc.}
+{163}{}{Isso aqui parece o quê pra você? Um armazém? Não, eu não faço troca por serviços médicos. Eu só quero pagamento em bons e honestos dólares de ouro, muito obrigado. Volte quando tiver uns trocados.}
+{164}{}{Tá bom. Entendi o recado. Até mais.}
+{165}{}{Talvez eu consiga te arrumar uns suprimentos; vamos ver o que cê tem pra trocar.}
+{166}{}{Certo, Doc.}
+{167}{}{Não quis dizer agora mesmo. Só tava curioso se cê tinha coisas pra troca. Tenho umas perguntas também.}
+{168}{}{Ah, não preciso de nada agora. Até mais, Doc.}
+{169}{}{Conseguiu tudo que precisava?}
+{170}{}{E então? Resolveu o problema?}
+{171}{}{Na verdade, deixa eu dar mais uma olhada nas suas coisas.}
+{172}{}{Obrigado, Doc. Deixa eu te perguntar uma coisa.}
+{173}{}{Consegui sim, Doc. Obrigado. Até mais.}
+{174}{}{Aí está. Tudo melhor. Resolveu o problema?}
+{175}{}{Na verdade, eu tinha umas perguntas pra te fazer.}
+{176}{}{Isso resolve. Obrigado, Doc.}
+{177}{}{Eu não deixaria isso demorar muito. Algumas feridas apodrecem e começam a escorrer pus. Sem contar a gangrena. Claro que, ultimamente, eu não uso minhas facas tanto quanto gostaria. Tô ficando meio enferrujado. Vou te dizer uma coisa: pode deixar isso aí o quanto cê quiser. Talvez eu consiga praticar um pouco mais tarde.}
+{178}{}{Entendi. Enquanto eu apodreço, deixa eu te perguntar uma coisa.}
+{179}{}{Ah, é, bom, vou pensar nisso. Até mais, Doc.}
+{180}{}{Ultimamente, parece que mais mineiros tão gastando tempo chapados de Jet do que minerando. Se continuar assim, a produção de ouro de Redding vai parar. New Reno não parece se importar, porém.}
+{181}{}{Todos os mineiros aqui só tão trabalhando o suficiente pra conseguir a próxima dose de Jet. A produção aqui caiu muito. Se continuar assim, New Reno vai dominar Redding.}
+{182}{}{Tudo que os mineiros fazem aqui ultimamente é ficar chapados. Quase ninguém tá minerando ouro mais. Tô preocupado que New Reno vai dominar essa cidade. Eu bem queria que tivesse um jeito de parar essa dependência de Jet.}
+{183}{}{O que New Reno tem a ver com isso?}
+{184}{}{De onde vem o Jet?}
+{185}{}{Entendi. Deixa eu te perguntar outra coisa.}
+{186}{}{Obrigado pela informação. Te vejo por aí, Doc. Adeus.}
+{187}{}{Olá. Eu sou o Doc Johnson, o Sem Dor. O que posso fazer por você?}
+{188}{}{O que o velho Doc Johnson pode fazer por você dessa vez?}
+{189}{}{Ei, Doc. Eu só tinha algumas perguntas pra te fazer.}
+{190}{}{Fiquei pensando se cê tem alguns remédios pra trocar comigo.}
+{191}{}{Doc, eu ouvi falar de uns implantes especiais de armadura. Cê sabe algo sobre isso?}
+{192}{}{Eu só tava olhando por aí, Doc. Prazer em te conhecer. Adeus.}
+{193}{}{Graças a você, tô revertendo esse problema de Jet. Aquele antídoto seu que eu coloquei escondido no estoque de Jet tá fazendo um ótimo trabalho derrubando todos esses Viciados em Jet.}
+{194}{}{Fico feliz que tá funcionando. Deixa eu te perguntar outra coisa.}
+{195}{}{As pessoas não ficam desconfiadas de passar mal com o Jet que você vendeu pra elas?}
+{196}{}{Fico feliz que tá funcionando, Doc. Acho que vou seguir meu caminho. Adeus.}
+{197}{}{Graças ao antídoto que você me trouxe, os problemas de Redding com Jet chegaram ao fim. Parece que New Reno vai ter que achar outro jeito de tentar tomar conta daqui.}
+{198}{}{Fico feliz de ter conseguido ajudar. Deixa eu te perguntar outra coisa.}
+{199}{}{As pessoas não ficavam desconfiadas de passar mal com o Jet que você vendia pra elas?}
+{200}{}{O que a New Reno tem a ver com isso?}
+{201}{}{Fico feliz que funcionou, Doutor. Até mais.}
+{202}{}{Uma solução? Como assim?}
+{203}{}{Quero dizer que eu tenho um antídoto pra Jet. O Dr. Troy, na Cidade do Vault, fez ele, e deve resolver esse problema de dependência de Jet que vocês têm aqui.}
+{204}{}{Ah, nada não. Deixa eu te perguntar outra coisa, Doutor.}
+{205}{}{Temos sim. Jet demais, trabalho de menos... mas onde cê ouviu falar disso?}
+{206}{}{O McClure, na Cidade do Vault, me contou.}
+{207}{}{Só ouvi um rumor, só isso.}
+{208}{}{Não é tão importante. Deixa eu te perguntar outra coisa.}
+{209}{}{A New Reno vende Jet bem baratinho. Jet vicia rápido, como nada que cê já viu. Eles acham que se conseguirem viciar gente suficiente numa área, essas pessoas vão fazer qualquer coisa pra conseguir mais. Isso dá pra eles o controle de fato de uma área - como Redding.}
+{210}{}{Entendi. Deixa eu te perguntar outra coisa, Doutor.}
+{211}{}{Então se cê não quer que a New Reno controle Redding, quem cê quer no comando por aqui?}
+{212}{}{Obrigado por me explicar isso, Doutor. Tchau.}
+{213}{}{Todo o Jet aqui na cidade vem enviado da família Mordino, na New Reno. Chega em pacotes grandes, e eu processo em ampolas pra uso... aí acabo vendendo tudo bem aqui mesmo.}
+{214}{}{Cê deve tirar um belo lucro com isso.}
+{215}{}{Então cê deve ser bem chapa da New Reno.}
+{216}{}{Entendi. Deixa eu te perguntar outra coisa.}
+{217}{}{Tem algum Jet aí que eu podia ficar?}
+{218}{}{Não muito. Acho que já ficaram tão acostumados comigo processando os lotes de Jet em ampolas que nem pensam duas vezes nisso. Faço isso já tem um bom tempo, e sou o médico daqui há muito tempo.}
+{219}{}{Fico feliz que cê não tá em problema. Deixa eu te perguntar outra coisa, Doutor.}
+{220}{}{Bom. Aposto que ia dar merda se eles suspeitassem. Bem, adeus, Doutor.}
+{221}{}{Bem, todo mundo quer sua parte do ouro aqui em Redding, então a gente vai acabar sendo controlado por alguém de qualquer jeito. Só quero que a gente tenha o mestre que vai fazer o melhor por Redding.}
+{222}{}{E quem cê acha que é esse alguém?}
+{223}{}{Do jeito que eu vejo, a melhor chance de Redding é com a Cidade do Vault controlando as coisas aqui. É de onde eu vim - então posso tá enviesado - mas eu realmente acho que a Cidade do Vault pode fazer um trabalho melhor ajudando os cidadãos de Redding.}
+{224}{}{Por que isso?}
+{225}{}{Porque eles cuidam da Cidade do Vault de um jeito justo e humano. Fariam o mesmo por Redding. Tenho certeza disso.}
+{226}{}{A Cidade do Vault cuida bem dos seus cidadãos, mas trata os não-cidadãos como lixo.}
+{227}{}{Entendo, Doutor. Isso faz um certo sentido.}
+{228}{}{Eles vão perceber os benefícios em breve. Tenho certeza que vão receber a administração da Cidade do Vault de braços abertos, uh, eventualmente.}
+{229}{}{Entendo. Bem, deixa eu te perguntar sobre outra coisa além de política.}
+{230}{}{Hmm, não sei não. Adeus.}
+{231}{}{Isso é bobagem. A Cidade do Vault estende privilégios especiais aos cidadãos, mas só porque eles são mais qualificados pra aproveitar essas coisas do que os brutos não-cidadãos. Além disso, qualquer um pode se qualificar pra cidadania da Cidade do Vault se passar nos testes.}
+{232}{}{Não tenho certeza de como o povo aqui de Redding reagiria a ser governado pela Cidade do Vault.}
+{233}{}{É, sem dúvida. Adeus, Doutor.}
+{234}{}{Eu encho as ampolas com Jet e depois distribuo isso puramente como um serviço pro povo de Redding. Eu não lucro com isso. Se eu não fizesse, algum outro charlatão ia preparar o químico com equipamento enferrujado e cheio de germe. Eu nunca conseguiria manter essa população livre de doenças depois disso.}
+{235}{}{Que cara legal cê é, Doutor. Que ótimo. Deixa eu te perguntar outra coisa, então.}
+{236}{}{Que *nobre* de sua parte, Doutor.}
+{237}{}{Interessante. Te vejo depois, Doutor. Adeus.}
+{238}{}{Eu agradeceria se cê não usasse tanto sarcasmo quando diz isso. Chame de nobreza se quiser; eu prefiro chamar de praticidade. Os donos da mina me pagam um estipêndio pra manter os mineiros relativamente saudáveis e capazes de trabalhar. Se eu deixasse outra pessoa trabalhar com o Jet, eu nunca conseguiria fazer o trabalho pelo qual sou pago.}
+{239}{}{Entendo. Bem, deixa eu te perguntar sobre outra coisa, então.}
+{240}{}{Hmm, valeu por me contar isso. Até mais, Doutor.}
+{241}{}{Dr. Troy? Eu o conheço. Um médico maravilhosamente talentoso. A gente trabalhou junto quando eu tava na Cidade do Vault. Me fala sobre esse antídoto.}
+{242}{}{Cê trabalhou na Cidade do Vault?}
+{243}{}{O Dr. Troy disse que eu devia trazer o antídoto pro senhor, e que o senhor saberia o que fazer com ele.}
+{244}{}{Sim, foi lá que recebi meu treinamento médico. Sou cidadã da Cidade do Vault. Descobri que existem muitos lugares no mundo que precisavam mais da minha experiência médica do que a Cidade do Vault. Então aqui estou. Agora, sobre esse antídoto...}
+{245}{}{O Dr. Troy disse que eu devia trazer o antídoto pro senhor, e que o senhor saberia o que fazer com ele.}
+{246}{}{É claro que sei. Então me dê logo.}
+{247}{}{Aqui está, Doutor.}
+{248}{}{Não tão rápido, Doutor. Quanto isso vale pro senhor?}
+{249}{}{Acho que ainda não tô pronto pra entregar isso. Até mais, Doutor. Tchau.}
+{250}{}{Quanto isso vale pra mim? Ora, seu vermezinho! Eu devia...}
+{251}{}{Calma aí, Doutor; esse tipo de conversa me deixa tão mal que fico todo trêmulo. Eu podia deixar cair coisas... tipo esse frasco de antídoto.}
+{252}{}{Tá bom, tá bom. Ei, era só brincadeira. Aqui está.}
+{253}{}{Obrigado. Vou garantir que os mineradores recebam um *extra* na próxima remessa de Jet que eles pegarem.}
+{254}{}{Eles não vão desconfiar do senhor, Doutor?}
+{255}{}{Fico feliz em ter ajudado. Deixa eu te perguntar outra coisa, Doutor.}
+{256}{}{Ótimo. Odeio ver todos esses malditos Pilotos de Jet voando por aí o tempo todo. Até mais, Doutor, e boa sorte pra você.}
+{257}{}{Tá bom, cê me pegou. Vou te dar $2.000 por isso. É tudo que eu tenho.}
+{258}{}{Acho que vai ter que servir. Tá bom, aqui está, Doutor.}
+{259}{}{Acho que vou ficar com isso mais um pouco. Até mais, Doutor.}
+{260}{}{Cê pode fazer isso, mas não vai conseguir um preço melhor comigo. Isso é realmente tudo que eu tenho.}
+{261}{}{Bom, tá, acho que vou aceitar os $2.000. Aqui tá o antídoto, Doutor.}
+{262}{}{Veremos. Adeus, Doutor.}
+{263}{}{Eu conheço o McClure. Ele é do conselho da Cidade do Vault. O que ele te contou?}
+{264}{}{Que a produção da mina caiu muito e os preços do ouro subiram muito.}
+{265}{}{Não sei se devia te contar isso.}
+{266}{}{Ah, é? E o que esse rumor dizia?}
+{267}{}{Que a produção da mina caiu muito e os preços do ouro subiram muito.}
+{268}{}{Ah, só a besteira de sempre. Ei, me deixa te perguntar outra coisa, Doutor.}
+{269}{}{É verdade. Os mineiros aqui tão todos chapados de Jet em vez de trabalhar. Então as exportações caem e os preços sobem. Essa situação não pode durar.}
+{270}{}{Isso não é bom. Hmm, me deixa te perguntar outra coisa.}
+{271}{}{Isso não parece bom, Doutor. Adeus.}
+{272}{}{É porque meus pacientes geralmente desmaiam antes de gritar demais. É meio que uma piada.}
+{273}{}{Entendo. Bem, isso é, uh, reconfortante. Acho eu. Me deixa te perguntar outra coisa, então.}
+{274}{}{Acho que preciso ir. Acabei de lembrar de um compromisso importante que eu tenho, uh, em algum lugar. Uh, adeus, Doutor.}
+{275}{}{Pode me contar. Eu sou médico.}
+{276}{}{Ah, é. Bom, tá. Ele me contou que a produção de ouro aqui em Redding caiu muito e os preços subiram muito.}
+{277}{}{Eu li algo sobre isso também. Não é tão difícil se cê tiver o treinamento. E o equipamento.}
+{278}{}{Cê tem o que precisa pra fazer as operações?}
+{279}{}{Quase tudo. Eu tenho a habilidade e o treinamento, mas não tenho o material de implante.}
+{280}{}{Então, o que isso quer dizer?}
+{281}{}{Isso quer dizer que a gente vai ter que improvisar. Acho que consigo tirar o que preciso de uma armadura de combate padrão. Posso pegar as placas de proteção contra impacto e também as células térmicas da armadura.}
+{282}{}{Que ótimo. Então cê consegue fazer isso?}
+{283}{}{Bom, sim - mas se eu enfiar armadura demais aí dentro, o paciente com certeza não vai ganhar nenhum prêmio de beleza.}
+{284}{}{Não ligo pra isso; só quero a proteção. O que exatamente cê pode fazer?}
+{285}{}{Na verdade existem quatro operações diferentes que podem ser feitas. Tem a Armadura de Impacto Dérmico, que protege contra impacto, e tem os Implantes de Armadura Fênix, que protege contra calor. Aí cada uma tem também um Aprimoramento de Ataque. Cê tem que fazer a armadura básica antes de poder fazer o Aprimoramento de Ataque.}
+{286}{}{Sobre qual operação cê queria saber?}
+{287}{}{Acho que não quero fazer nada disso. Deixa eu te perguntar outra coisa.}
+{288}{}{Me conta mais sobre os implantes. Acho que talvez eu queira que cê opere em mim.}
+{289}{}{Acho que já sei o suficiente por agora. Vou pensar no assunto. Até mais.}
+{290}{}{Qual operação te interessou?}
+{291}{}{A Armadura de Impacto Dérmico.}
+{292}{}{O Implante de Armadura Fênix.}
+{293}{}{O Aprimoramento de Ataque pra Armadura de Impacto Dérmico.}
+{294}{}{O Aprimoramento de Ataque pros Implantes de Armadura Fênix.}
+{295}{}{Doutor, acho melhor eu perguntar sobre algo menos... uh, invasivo.}
+{296}{}{Acho que não quero ouvir sobre nenhuma operação agora. Até mais.}
+{297}{}{Segundo o que eu li, a Armadura de Impacto Dérmico te dá 5% de resistência a dano normal e explosivo - além de qualquer outra armadura que cê esteja usando. A operação leva uns dois dias, uma armadura de combate (pras peças), e vai custar $5.000. Esse procedimento deve ser bem simples... eu acho. Hmm, talvez nem fique tão marcado assim.}
+{298}{}{Isso parece ótimo, Doutor. Vamo fazer isso. Eu odeio levar tiro, facada e explosão o tempo todo.}
+{299}{}{Deixa eu te perguntar sobre uma das outras operações, Doc.}
+{300}{}{Vou ter que voltar quando eu tiver mais grana, Doutor. Até mais.}
+{301}{}{Vou ter que voltar quando eu conseguir uma Armadura de Combate, Doutor. Até mais.}
+{302}{}{Acho que não quero fazer isso agora, afinal. Até mais, Doutor.}
+{303}{}{Você precisa ter a Armadura de Impacto Dérmico instalada antes que eu possa te dar o Reforço de Assalto. Mas vou te contar o que ele deve fazer. O Reforço de Assalto deve te dar um total de 10% de resistência a dano normal e explosivo - além de qualquer outra armadura que você estiver usando. A operação leva uns dias e vai custar $30,000. Além disso, cê não vai ficar muito Carismático depois que eu terminar. Enfiar todas essas placas de impacto debaixo da sua pele vai deixar cê com uma cara bem angulosa, mas de um jeito bem aerodinâmico. Mas quem não gosta do visual de um carro novo - vou tentar não te dar rabo de aleta.}
+{304}{}{O Reforço de Assalto da Armadura de Impacto Dérmico deve te dar um total de 10% de resistência a dano normal e explosivo - além de qualquer outra armadura que você estiver usando. A operação leva uns dias e vai custar $30,000. Além disso, cê não vai ficar muito Carismático depois que eu terminar. Enfiar todas essas placas de impacto debaixo da sua pele vai deixar cê com uma cara bem angulosa, mas de um jeito bem aerodinâmico. Mas quem não gosta do visual de um carro novo - vou tentar não te dar rabo de aleta. Pronto pra começar?}
+{305}{}{Isso parece ótimo, Doc. Vamos fazer isso. Eu sou todo assalto, o tempo todo, e não me importo de parecer com um.}
+{306}{}{Deixa eu te perguntar sobre uma das outras operações, Doc.}
+{307}{}{Vou ter que voltar quando eu tiver mais grana, Doutor. Até mais.}
+{308}{}{Vou ter que voltar quando eu conseguir uma Armadura de Combate, Doutor. Até mais.}
+{309}{}{Acho que não quero fazer isso agora, afinal. Até mais, Doutor.}
+{310}{}{Segundo os relatórios, os Implantes de Armadura Fênix te dão 5% de resistência a dano térmico (fogo, laser e plasma) - além de qualquer outra armadura que você estiver usando. A operação leva uns dias, um traje de Armadura de Combate (pras membranas termo-dissipativas), e vai custar $8,000. Mas não se preocupa; essa operação *deveria* causar só cicatrizes mínimas - pelo menos foi o que eu li.}
+{311}{}{Isso parece ótimo, Doc. Com certeza não vou precisar me preocupar com protetor solar depois disso.}
+{312}{}{Deixa eu te perguntar sobre uma das outras operações, Doc.}
+{313}{}{Vou ter que voltar quando eu tiver mais grana, Doutor. Até mais.}
+{314}{}{Vou ter que voltar quando eu conseguir uma Armadura de Combate, Doutor. Até mais.}
+{315}{}{Acho que não quero fazer isso agora, afinal. Até mais, Doutor.}
+{316}{}{Você precisa ter os Implantes de Armadura Fênix antes que eu possa te dar o Reforço de Assalto. Mas vou te contar o que ele deve fazer. O Reforço de Assalto deve te dar um total de 10% de resistência a dano térmico (fogo, laser e plasma) - além de qualquer outra armadura que você estiver usando. A operação leva uns dias e vai custar $48,000. Além disso, cê não vai ficar muito Carismático depois que eu terminar. Empilhar todos esses dissipadores térmicos debaixo da sua pele vai deixar cê com uma cara meio bulbosa, tipo um burrito recheado demais.}
+{317}{}{O Reforço de Assalto dos Implantes de Armadura Fênix deve te dar um total de 10% de resistência a dano térmico (fogo, laser e plasma) - além de qualquer outra armadura que você estiver usando. A operação leva uns dias e vai custar $48,000. Além disso, cê não vai ficar muito Carismático depois que eu terminar. Enfiar todas essas placas de impacto debaixo da sua pele vai deixar cê com uma cara meio bulbosa, tipo um burrito recheado demais. Pronto pra começar?}
+{318}{}{Isso parece ótimo, Doc. Vamos fazer isso.}
+{319}{}{Deixa eu te perguntar sobre uma das outras operações, Doc.}
+{320}{}{Vou ter que voltar quando eu tiver mais grana, Doutor. Até mais.}
+{321}{}{Vou ter que voltar quando eu conseguir uma Armadura de Combate, Doutor. Até mais.}
+{322}{}{Acho que não quero fazer isso agora, afinal. Até mais, Doutor.}
+{323}{}{Pronto, isso deve resolver. A operação foi um sucesso. Cê não vai precisar mais se preocupar tanto com pancadas e hematomas. Esse inchaço e essa sensibilidade vão passar em alguns dias.}
+{324}{}{Eu não imaginava que sua pele fosse aguentar tantas dessas placas de impacto, mas agora cê tá pronto pra ação. Cê não só se parece um pouco com o Frankenstein, como também deve ficar durão que nem ele. Uh, tenta ficar longe do sol até a maioria das crostas cair.}
+{325}{}{Isso saiu bem melhor do que eu esperava, acho eu. A Armadura Fênix se implantou muito mais direitinho do que eu pensava. Essa queimação e coceira provavelmente vão sumir em algumas semanas... assim que suas entranhas se acostumarem com as fibras.}
+{326}{}{Voltando a si, hein? Cê tá recheado de dissipadores térmicos e membranas dissipativas. Cê não vai ficar tão cheio de calombos daqui a umas semanas, mas também não vai ganhar nenhum concurso de beleza tão cedo. Tenta não cutucar as crostas de pus perto das incisões de drenagem até elas pararem de supurar.}
+{327}{}{Valeu pelo conselho, Doutor. Isso é ótimo. Ei, deixa eu te perguntar outra coisa.}
+{328}{}{Valeu pelo trabalho, Doutor. É melhor eu ir andando agora. Até mais.}

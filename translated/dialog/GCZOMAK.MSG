@@ -1,0 +1,57 @@
+{100}{}{Você vê um ghoul maior que a média.}
+{101}{}{Você vê Zomak, conhecido por alguns como o Destruidor.}
+{102}{}{Você vê um ghoul grandalhão e robusto, cujo rosto, sob uma testa fortemente inclinada, reflete vastas reservas de superioridade simplória.}
+{110}{}{Renove, camarada! Eu sou Zomak. Alguns me chamam de Zomak, o Destruidor. Qual é seu assunto aqui?}
+{111}{}{Renove, camarada! O que cê tá fazendo aqui? Declare seu assunto a Zomak, o Destruidor.}
+{112}{}{Renu!}
+{113}{}{Uk?}
+{114}{}{Só tô dando uma olhada.}
+{115}{}{Eu desejo Renovar.}
+{116}{}{Peguei o caminho errado.}
+{120}{}{É melhor cê procurar em outro lugar, ou Zomak vai te mostrar as estrelas.}
+{130}{}{Então você deve vê-lo.}
+{131}{}{Ele? Onde tá ele, quer dizer, cadê ele?}
+{132}{}{Não sou digno de vê-lo. Adeus.}
+{140}{}{Ele é o concedente do esclarecimento. É ele quem promete a Renovação a todos que o seguem.}
+{141}{}{Bom, eu já tô quase precisando de Renovação. Onde ele tá?}
+{142}{}{Parece mais um maluco pra mim. Eu já vou indo.}
+{150}{}{Bem, ele já volta… Ei! Quem diabos é você, afinal?}
+{151}{}{Sou só um andarilho.}
+{152}{}{Eu sou o Escolhido.}
+{153}{}{Só vim aqui pra minha renovação anual.}
+{154}{}{Vai ficar tudo bem. Só preciso fazer umas perguntas pra ele.}
+{160}{}{Bom, então cai fora daqui.}
+{161}{}{Uh, tá. Tchau.}
+{170}{}{Bom, nesse caso... Pode entrar. Ele tá bem na sala ao lado. Não deixa ele esperando.}
+{171}{}{Eu não. Vou entrar direto. Tchau.}
+{172}{}{Posso voltar depois. Tchau.}
+{180}{}{Bom, cê devia escolher ir embora. Sai daqui.}
+{181}{}{Tá.}
+{200}{}{Sim, todos vocês podem Renovar lá dentro.}
+{201}{}{Tá.}
+{210}{}{Uk? Que isso quer dizer? Cê é burro?}
+{211}{}{Blergh?}
+{220}{}{Sai daqui. O Cérebro não tem tempo pra gente como você.}
+{221}{}{Tá. Já vou indo.}
+{230}{}{Não tem mais nada aqui além do covil do Cérebro. Cara, cê é burro mesmo.}
+{231}{}{O Cérebro?}
+{232}{}{Eu só tava te testando. Cê passou. Agora me deixa entrar.}
+{233}{}{Acho que fiquei confuso. Deve ser essa radiação toda. Tchau.}
+{240}{}{Ops. Uh, não tem nada aqui. Nada mesmo. Agora vaza.}
+{241}{}{Você tem certeza que não tem nada aqui?}
+{242}{}{Certo. Adeus.}
+{250}{}{Isso. Tenho certeza. Agora vaza.}
+{251}{}{Bem, se cê diz. Adeus.}
+{260}{}{Ah, rá, rá... é. Eu sabia disso. Hmm, bem, err, eu passei?}
+{261}{}{Passou sim. Agora me deixa entrar.}
+{262}{}{Não, você falhou, e agora eu tenho que te denunciar.}
+{270}{}{Certo, então. Pode entrar.}
+{271}{}{Certo. Adeus.}
+{280}{}{Você tem o sinal. Entre.}
+{281}{}{Vaaai.}
+{282}{}{O sinal?}
+{283}{}{Tema o sinal. Adeus.}
+{290}{}{Sim, o talismã sagrado da Renovação. Renove, camarada! Renove!}
+{291}{}{Sim... Reno pra você também. Adeus.}
+{300}{}{Renove, irmão. Pode passar.}
+{301}{}{Renove, irmã. Pode passar.}

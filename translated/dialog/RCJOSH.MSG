@@ -1,0 +1,92 @@
+{100}{}{Você vê um homem alto e magro que te olha de cima a baixo, avaliando.}
+{101}{}{Você vê Josh Laurance, dono do Last Gasp Saloon.}
+{102}{}{Você vê um homem te encarando, como se estivesse tirando suas medidas.}
+{103}{}{Cai fora daqui.}
+{104}{}{Que diabos cê tá fazendo aqui, idiota?}
+{105}{}{Esse lugar não é pra você.}
+{106}{}{Vai andando. Cai fora, seu idiota!}
+{107}{}{Sai daqui antes que suje o chão.}
+{108}{}{Olá, amigo. Meu nome é Josh Laurance. Esse lugar é meu.}
+{109}{}{O que posso fazer por você?}
+{110}{}{O que é esse lugar, exatamente?}
+{111}{}{Eu gostaria de comprar uma bebida.}
+{112}{}{Eu gostaria de pagar uma rodada pra todo mundo aqui.}
+{113}{}{Eu gostaria de pagar uma rodada de bebidas pros meus amigos chegados aqui.}
+{114}{}{O que anda acontecendo na cidade ultimamente?}
+{115}{}{Nada, no momento. Eu só tava de passagem. Adeus.}
+{116}{}{Isso aí eu não sirvo.}
+{117}{}{Leva seu *amigo* pra fora.}
+{118}{}{Isso aqui não é nenhum show de aberração. Tira isso daqui.}
+{119}{}{Isso não vai entrar no meu estabelecimento.}
+{120}{}{Não servimos esse tipo aqui. Cai fora.}
+{121}{}{Este é o Last Gasp Saloon e Casa Funerária. Um estabelecimento completo. "Da Garrafa à Cova" é nosso lema.}
+{122}{}{Essa parece uma combinação bizarra, Josh.}
+{123}{}{Você deixaria Lucrécia Bórgia orgulhosa, Josh.}
+{124}{}{O que eu preciso fazer pra comprar um caixão?}
+{125}{}{Como faço pra contratar serviços funerários?}
+{126}{}{Vou me garantir de ficar longe da sua gim de banheira.}
+{127}{}{Certamente. Vai ficar $5.}
+{128}{}{Aqui está seu dinheiro.}
+{129}{}{Acho que no fim das contas eu não quero mais uma cerveja agora. Deixa eu te perguntar uma coisa, então.}
+{130}{}{Isso é generoso de sua parte. Vai ficar $50 por uma rodada de cerveja pra todo mundo aqui. Ei, eu sou poeta e nem sabia.}
+{131}{}{Ai. Trocadilho mata, Josh. Só um aviso amigável. Aqui está seu dinheiro.}
+{132}{}{Hmm, esse trocadilho parece ter tirado toda a graça da ideia. Deixa eu te perguntar outra coisa.}
+{133}{}{Cê é o tipo de amigo que um cara precisa. Vai ficar}
+{134}{}{Vale a pena. Aqui está.}
+{135}{}{Pensando bem, é melhor eu manter todo mundo sóbrio. Deixa eu te perguntar outra coisa.}
+{136}{}{As coisas tão melhorando pra mim com você trazendo negócio. Continua com o bom trabalho. Me dá outra coisa pra fazer, de qualquer forma.}
+{137}{}{Bem, não muita coisa que eu preste atenção. Meu negócio é bem quieto, na maioria das vezes. Quieto como um túmulo, cê pode dizer. Embora, ultimamente, isso não signifique tanto assim.}
+{138}{}{Hã? Como assim?}
+{139}{}{Pois é. Mas eu não conseguia me sustentar só enterrando gente - cê pode dizer que o negócio tava morto. Ah, era um assunto grave. Então resolvi arrumar meu lugar pra vender bebida também.}
+{140}{}{Uh-huh. Agora até tô com medo de te perguntar mais alguma coisa. Mas acho que vou perguntar assim mesmo.}
+{141}{}{Uh, os defuntos aqui não tiram o apetite da galera não?}
+{142}{}{Acho que não aguento mais um trocadilho. Vou embora. Adeus.}
+{143}{}{Bem, ia tirar, se fossem todos de verdade. Mas não são. Não todos, pelo menos. Além disso, os mineiros até gostam. Faz eles se sentirem sortudos por tá vivo.}
+{144}{}{Eu acho isso arrepiante. Você é um indivíduo bem perturbado.}
+{145}{}{Entendi. Bom, deixa eu te perguntar outra coisa.}
+{146}{}{Acho que tem gente que pensa assim. Mas eu não sou uma dessas pessoas. Só me dá uma sensação de náusea. Adeus.}
+{147}{}{Cê me chama de arrepiante? Ora, eu soube que os tribais comem os próprios mortos.}
+{148}{}{Como mais a gente ia absorver a essência deles?}
+{149}{}{Ei, se afasta. A gente cozinha eles primeiro. Não somos selvagens, sabe.}
+{150}{}{Isso é ridículo. Onde cê ouviu isso?}
+{151}{}{Não sei exatamente. Mas é fato, tão certo quanto violino. Por que mais cês afiariam os dentes em ponta? Hein? Me responde essa!}
+{152}{}{Eu não afio meus dentes em... Ah, deixa quieto. Deixa eu te perguntar outra coisa.}
+{153}{}{Muito obrigado. Mais alguma coisa pra você?}
+{154}{}{Na verdade, tinha mais uma coisa.}
+{155}{}{Não, por agora é só isso. Obrigado, Josh.}
+{156}{}{O que cê quer dizer com isso?}
+{157}{}{Só quis dizer que parece ser uma combinação, hmm, meio *incomum*.}
+{158}{}{Nada, nada mesmo. Deixa eu te perguntar outra coisa, Josh.}
+{159}{}{Só quero dizer que vou beber em algum lugar um pouco menos formal. Digo, menos rígido, claro. Adeus.}
+{160}{}{Tenho passado o tempo enterrando gente de novo no cemitério ali do lado. Alguém - ou alguma coisa - fica desenterrando eles. Não sei por quê. Digo, não é como se tivesse algo de valor com eles.}
+{161}{}{As covas estão sendo escavadas?}
+{162}{}{Como você sabe que eles não têm nada de valor com eles?}
+{163}{}{Deve ser só rato. Deixa eu te perguntar outra coisa.}
+{164}{}{Bom, eu não sei ao certo... Uh, hum. Tava só chutando. É, isso mesmo. Ei, toma uma cerveja de graça.}
+{165}{}{Não sei o que 'cê tá insinuando, mas não tô gostando.}
+{166}{}{Valeu pela cerveja. Como assim, tem algo desenterrando eles?}
+{167}{}{Bom, me diz o que 'cê quer dizer com isso de algo desenterrando eles.}
+{168}{}{Bom, eu nunca vi nada, mas toda semana mais ou menos, uma cova ou outra fica toda remexida, meio desenterrada. Não sei bem o que faria isso.}
+{169}{}{Isso é estranho.}
+{170}{}{Perturbador é o que é. Agora os mineiros tão me dizendo que preferem passar os últimos dias aqui dentro do que ser enterrados só pra serem puxados de volta como um nabo passado. Diabos, eu não me importaria de guardar os bonitinhos aqui dentro, mas não todo mundo. Não sei mais o que fazer com isso.}
+{171}{}{Que imagem agradável essa. Aposto que vou acordar suado só de pensar nisso. Deixa eu te perguntar outra coisa.}
+{172}{}{É um mistério, com certeza. Bom, te vejo por aí, Josh. Até mais.}
+{173}{}{Bom, acho que contanto que você cozinhe... Espera um minuto do capeta. Isso ainda é canibalismo! Você é uma unidade bem doentia, até pra um tribal.}
+{174}{}{Relaxa, Josh. Tava só brincando. Rá, rá. Poxa, a gente só cozinha partes deles.}
+{175}{}{Partes, é? Quais partes exatamente?}
+{176}{}{Quem se importa? (você dá de ombros) Parte é parte.}
+{177}{}{Tava só te zoando, Josh. Deixa eu te perguntar outra coisa.}
+{178}{}{É, bom, acho que isso faz um certo sentido.}
+{179}{}{Claro que faz. Ei, deixa eu te perguntar outra coisa.}
+{180}{}{Falando nisso, tô ficando com fome. Te vejo depois, Josh. Tchau.}
+{181}{}{Malditos marcianos. E eu que pensei que cê era um tribal. Bom, que idiota me sinto. Bom, canibal é canibal no meu livro.}
+{182}{}{Ei, a gente cozinha eles primeiro. Não somos selvagens, sabe.}
+{183}{}{Solta minha perna, canibal! Ainda preciso dela por um bom tempo. Vai achar outro petisco.}
+{184}{}{Relaxa, cê parece meio duro e fibroso do mesmo jeito. Rá, rá. Brincadeira...quase. Deixa eu te perguntar outra coisa, Josh.}
+{185}{}{Bom, vou dar uma olhada por aí. Mas se eu não achar nada melhor, eu volto. Tchau...por agora.}
+{186}{}{Precisa comprar o rancho primeiro. Pensando em comprar algum imóvel em breve?}
+{187}{}{Uh, nenhum rancho, pelo menos. Deixa eu te perguntar outra coisa.}
+{188}{}{Pode ajudar mais alguém, ou dois, a comprar o rancho por aqui. Te vejo depois, Josh.}
+{189}{}{Bom, acho que cê começaria estrebuchando alguém. Mas eu recomendo não fazer isso. O Xerife Marion não é muito chegado a esse tipo de comportamento.}
+{190}{}{Vou tentar me comportar. Deixa eu te perguntar outra coisa, Josh.}
+{191}{}{Entendo...bom, pelo menos sei com quem falar se acontecer algum *acidente* infeliz. Tchau, Josh.}

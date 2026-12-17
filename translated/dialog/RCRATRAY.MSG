@@ -1,0 +1,52 @@
+{100}{}{Você vê um desgraçado maltrapilho.}
+{101}{}{Você vê Rattray, o assistente corcunda do Doutor Johnson.}
+{102}{}{Você vê um desgraçado maltrapilho, corcunda e aleijado - com uma bela caspa.}
+{103}{}{Ratt limpa bem bem, Doutor.}
+{104}{}{Seu pedaço de carne inútil.}
+{105}{}{Ratt tenta bem duro ajudar.}
+{106}{}{Não sei por que eu aturo sua incompetência.}
+{107}{}{Ratt sente muito, Ratt agir melhor.}
+{108}{}{É bom você melhorar, ou vai acabar na rua de novo - eu sou bom demais.}
+{109}{}{Não, Doutor, não põe Ratt na rua! Ratt vai ser bom. Ratt promete.}
+{110}{}{Bem, é melhor você dar um jeito nesse comportamento então. Tô avisando.}
+{111}{}{Ratt vai ser bem bom. Ratt não dá problema.}
+{112}{}{Sim, bem, cuide pra que suas tarefas sejam feitas.}
+{113}{}{Ratt limpa e limpa. Come todos os bichos ruins. Mantém a casa limpa.}
+{114}{}{E outra coisa, eu não quero ver você comendo esses besouros, baratas, ou seja o que for o tempo todo.}
+{115}{}{Doutor não quer que Ratt se livre dos bichos? Tá bom, Ratt guarda bichos gostosos pro Doutor comer.}
+{116}{}{Eu não quero comer eles, seu idiota! Só não quero ver você comendo.}
+{117}{}{Ratt não come bichos?}
+{118}{}{Isso mesmo, NÃO COME BICHOS NA MINHA FRENTE. Eu não gosto desse som nojento de crocante.}
+{119}{}{Então Ratt só chupa as casquinhas crocantes?}
+{120}{}{NÃO! Eu não quero você mastigando bichos, chupando eles, lambendo eles, ou qualquer outra coisa.}
+{121}{}{Ratt não come bicho. Ratt cuida bem dos bichos do Doutor.}
+{122}{}{Bem, agora que resolvemos isso. Você limpou as estantes?}
+{123}{}{Sim, Doutor, Ratt limpou tudo bonito, bonito estante do Doutor. Estante bonita tudo limpa.}
+{124}{}{Muito bem então. E o chão? Parece sujo.}
+{125}{}{Ratt esfrega chão de novo pro Doutor bonzinho. Não quer chão sujo pro Doutor limpinho.}
+{126}{}{Hmm, suponho que você pensa que pode ficar de bobeira agora. É isso?}
+{127}{}{Não Doutor, não. Ratt não faz de novo. Ratt lembra.}
+{128}{}{Só cuida pra se manter ocupado, ou eu vou te açoitar de novo.}
+{129}{}{NÃO! Doutor, não açoita Ratt. Ratt vai ser bom agora.}
+{130}{}{Fica sabendo, eu não gosto disso. Mas você precisa de disciplina, Rattray. Precisa mesmo.}
+{131}{}{Sim, Doutor. Doutor sempre sabe o que é melhor pra Ratt.}
+{132}{}{Contanto que você lembre disso, Rattray. Só Deus sabe por que eu me dou ao trabalho com você.}
+{133}{}{Doutor homem bom, homem muito bom.}
+{134}{}{Sim, bem, suponho que eu seja, de fato.}
+{135}{}{Eu trabaio aqui pro Doutor.}
+{136}{}{Eu limpo tudo. Tá bom?}
+{137}{}{Héh, héh, héh. Eu achei uma coisa pra comer.}
+{138}{}{Eu achei uma barata. Gostosa.}
+{139}{}{Cê quer barata gostosa pra comer também? Ratt divide.}
+{140}{}{Doutor cuida bem do Ratt.}
+{141}{}{Ratt ruim mas Doutor bonzinho cuida dele mesmo assim.}
+{142}{}{Ratt sempre tão burro. Por que eu tão burro?}
+{143}{}{Ratt desculpa. Eu não entende o que cê quer.}
+{144}{}{Doutor falou pro Ratt não falar com visitante.}
+{145}{}{Ratt não fala nada.}
+{146}{}{Ratt não atrapalha. Ratt quer ajudar.}
+{147}{}{Cê sabe onde Doutor foi?}
+{148}{}{Ratt não vê Doutor faz tempão.}
+{149}{}{Doutor sumiu, Ratt triste.}
+{150}{}{Quem cuida do Ratt agora?}
+{151}{}{Ratt cuida da casa direitinho até Doutor voltar.}

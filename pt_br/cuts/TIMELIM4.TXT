@@ -1,8 +1,0 @@
-1:Escolhido?
-2:Escolhido?
-3:Você me ouve?
-4:[A] aldeia [morre].
-5:[Todos os nossos] futuros também morrem.
-6:Nós temos pouco [tempo sobrando e] essência.
-7:Rápido.
-8:Ráp-...

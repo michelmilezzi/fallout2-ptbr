@@ -1,0 +1,5 @@
+{100}{}{Você vê um robô.}
+{101}{}{Você vê o Robô de Manutenção e Reparo do Reator.}
+{102}{}{Você vê um robô. Ele parece estar funcional.}
+{200}{}{O robô reparou a usina de energia.}
+{300}{}{Você programou o robô pra iniciar um derretimento.}

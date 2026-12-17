@@ -1,0 +1,10 @@
+{100}{}{Você vê um caixa de aparência suspeita.}
+{101}{}{Ele parece que compraria qualquer coisa pra fazer as pessoas apostarem aqui.}
+{102}{}{Que qué?}
+{103}{}{Quero trocar umas coisas.}
+{104}{}{Nada.}
+{105}{}{quer coisa brilhosa.}
+{106}{}{tchau tchau.}
+{107}{}{Mais alguma coisa?}
+{108}{}{Tenho mais umas coisas pra trocar.}
+{109}{}{quer mais coisa brilhosa.}

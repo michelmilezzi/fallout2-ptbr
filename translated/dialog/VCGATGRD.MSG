@@ -1,0 +1,116 @@
+{100}{}{Você vê um dos guardas do portão da Cidade do Vault.}
+{101}{}{Você vê um guarda de aparência diligente. O guarda veste armadura de metal e carrega uma escopeta de aparência poderosa.}
+{102}{}{Ei! Sai daí!}
+{103}{}{A gente já avisou uma vez...}
+{104}{}{Ei! É aquele que derrotou o Enclave. Abram o portão.}
+{105}{}{Bom dia, Capitão.}
+{106}{}{Senhor. É bom te ver, senhor.}
+{107}{}{Sim, senhor!}
+{108}{}{A Cidade do Vault prevalece, Capitão.}
+{109}{}{Minhas desculpas, Cidadão, mas ghouls não são permitidos dentro da Cidade do Vault.}
+{110}{}{Minhas desculpas, Cidadão, mas mutantes não são permitidos dentro da Cidade do Vault.}
+{111}{}{É melhor esse ghoul se afastar do portão. Agora.}
+{112}{}{É melhor esse mutante se afastar do portão. Agora.}
+{113}{}{Bom dia, Cidadão.}
+{114}{}{Bom te ver, Cidadão.}
+{115}{}{A Cidade do Vault prevalece, Cidadão.}
+{116}{}{Sai daqui.}
+{117}{}{Se manda.}
+{118}{}{Tá com problema? Ou tá procurando um?}
+{119}{}{Eu não quero ter que te machucar.}
+{120}{}{Você tá liberado pra entrar. Vá em frente.}
+{121}{}{Bom dia, viajante.}
+{122}{}{Bem-vindo de volta.}
+{123}{}{Sua batalha contra o Enclave impressionou até o Primeiro Cidadão.}
+{124}{}{Ouvi dizer que você viajou até San Francisco, lá no sul. É verdade?}
+{125}{}{É verdade que os EUA ainda tavam em guerra?}
+{126}{}{Você devia catalogar suas viagens no computador da Cidade do Vault.}
+{127}{}{Você é bem-vindo pra ficar na Cidade do Vault o tempo que quiser.}
+{128}{}{Você devia catalogar seus feitos contra o Enclave e colocar no List Server.}
+{129}{}{Nenhum ghoul é permitido na Cidade do Vault. Tira essa... coisa daqui. Agora.}
+{130}{}{Nenhum mutante é permitido na Cidade do Vault. Tira essa... coisa daqui. Agora.}
+{131}{}{Pare bem aí, amigo. Ninguém passa desse ponto sem autorização apropriada.}
+{132}{}{Propa au-to-ri-zaçon?}
+{133}{}{Se arrastar pra fora}
+{134}{}{Autorização apropriada?}
+{135}{}{Deixa então, não importa.}
+{136}{}{Parece que temos aqui mais uma vítima da endogamia dos Forasteiros... olha, retardado, sai daqui antes que se machuque, tá bom?}
+{137}{}{MIM NÃO VAI!}
+{138}{}{Se arrastar pra fora}
+{139}{}{Sim, "autorização apropriada."}
+{140}{}{Se você quer entrar na Cidade do Vault, precisa falar com Wallace, Chefe da Alfândega. Ele pode te dar um Passe Diário.}
+{141}{}{Onde eu acho o Wallace?}
+{142}{}{Um Passe Diário? O que é isso?}
+{143}{}{Certo, valeu.}
+{144}{}{Wallace tá no prédio da Alfândega, bem ali.}
+{145}{}{Agora circula. Não tenho tempo pra ficar de papo com Forasteiro.}
+{146}{}{O que é um Passe Diário?}
+{147}{}{Valeu pelo seu tempo. Falou.}
+{148}{}{Um Passe Diário te deixa entrar na nossa cidade... se você tiver assunto aqui.}
+{149}{}{Agora circula. Não tenho tempo pra ficar de papo com Forasteiro.}
+{150}{}{Onde eu acho o Wallace?}
+{151}{}{Valeu pelo seu tempo. Falou.}
+{152}{}{Você precisa de um Passe Diário pra entrar na cidade.}
+{153}{}{Consegue um Passe Diário e eu te deixo entrar.}
+{154}{}{Fica longe do Portão.}
+{155}{}{Proibido ficar parado aí.}
+{156}{}{Você tem um Passe Diário?}
+{157}{}{Não, não tenho.}
+{158}{}{Não, mas sou Cidadão.}
+{159}{}{Como você *ousa* questionar a mim?! Eu sou Cidadão! Aqui estão meus documentos!}
+{160}{}{Cidadão, é? Deixe eu ver seus documentos.}
+{161}{}{É... não tô com eles aqui.}
+{162}{}{Certo, aqui estão.}
+{163}{}{Uh, o que eu quis dizer foi, como faço pra conseguir a Cidadania?}
+{164}{}{Minhas desculpas, Cidadão. Não foi minha intenção ofendê-lo. Você tem permissão pra entrar.}
+{165}{}{Muito bem.}
+{166}{}{Olha, "Cidadão", cê precisa de um Passe de Dia pra entrar aqui, saca? Não tenta me enganar de novo.}
+{167}{}{(Sair.)}
+{168}{}{Hmmmnn... isso parece legítimo. Estranho, não lembro de ter visto você por aqui antes.}
+{169}{}{Bem, talvez você devesse ser mais observador. Tenho um compromisso com o Primeiro Cidadão, e ele tá me esperando.}
+{170}{}{Espero que se lembre de mim na próxima vez.}
+{171}{}{Ora, sim, eu tenho Cidadania em todos os vaults.}
+{172}{}{Devemos ter nos desencontrado. É um prazer conhecê-lo.}
+{173}{}{Ah, é isso? Olha, não sei quem você é, mas não é Cidadão nenhum. Me dá esses papéis e sai daqui. Se quer entrar, vai ter que pegar um Passe de Dia com o Wallace, como todo mundo.}
+{174}{}{Quer esses papéis? Vem buscar!}
+{175}{}{Onde eu acho o Wallace?}
+{176}{}{Certo. Até mais.}
+{177}{}{Bem, tudo bem, você tá liberado pra entrar. Cidade do Vault prevalece, Cidadão.}
+{178}{}{Uh, sim... Cidade do Vault prevalece, Cidadão.}
+{179}{}{Obrigado.}
+{180}{}{Passe Diário, por favor.}
+{181}{}{Aqui está.}
+{182}{}{Não preciso de Passe Diário. Sou Cidadão.}
+{183}{}{Só tava passando pra ver como cê tava.}
+{184}{}{Não tenho tempo pra conversa fiada, tá? Agora cai fora daqui.}
+{185}{}{Tá bom, tá bom. Só tava tentando ser simpático...}
+{186}{}{(Sair.)}
+{187}{}{Tudo bem. Antes de entrar, temos que revistar suas coisas primeiro.}
+{188}{}{Uh, tá bom.}
+{189}{}{Pra quê?}
+{190}{}{Esquece, então.}
+{191}{}{Pare aí mesmo. Nenhum Forasteiro tem permissão de ficar na Cidade do Vault depois do anoitecer.}
+{192}{}{Mas eu tenho um Passe.}
+{193}{}{Mas eu sou Cidadão.}
+{194}{}{Desculpe. Já vou seguindo meu caminho.}
+{195}{}{Ah, então AGORA cê é Cidadão, hã? Igualzinho da outra vez? Me dá esses "papéis de Cidadania" e cai fora daqui.}
+{196}{}{Quer esses papéis? Vem buscar!}
+{197}{}{Tá bom, tá bom.}
+{198}{}{Vai falar com o Wallace, Chefe da Alfândega. Agora me deixa em paz.}
+{199}{}{Certo. Até logo.}
+{200}{}{Sim, cê tem um Passe de DIA. Parece dia pra você? Circulando.}
+{201}{}{Tá, tá bom.}
+{202}{}{Às vezes os Forasteiros tentam contrabandear álcool ou química que causa dependência pra dentro da Cidade do Vault: Buffout, Jet, Psycho, Mentats... esse tipo de coisa.}
+{203}{}{Ah, tá certo. Pode me revistar sem problema.}
+{204}{}{Esquece então. Não preciso tanto assim entrar na Cidade do Vault.}
+{205}{}{Desculpa, não posso deixar você entrar com esses itens. Química e álcool não são permitidos na Cidade do Vault. Se desfaz deles e volta depois, pode ser?}
+{206}{}{Tá bom.}
+{207}{}{Certo, parece que cê tá limpo. Pode entrar.}
+{208}{}{Obrigado.}
+{209}{}{É. Óio}
+{210}{}{Tchauzinho}
+{211}{}{Uh… (Estuda você por um momento, depois dá de ombros.)}
+{212}{}{Táa-bom.}
+{213}{}{Não. Tchauzinho}
+{214}{}{Tá-béem}
+{215}{}{É.}

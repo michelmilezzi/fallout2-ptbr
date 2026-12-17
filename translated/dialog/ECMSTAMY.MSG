@@ -1,0 +1,5 @@
+{100}{}{Um soldado ferrenho do exército do Master.}
+{101}{}{Master manda trazer todos os normies pra ele.}
+{102}{}{Todos os normies devem ser mergulhados.}
+{103}{}{Esmaga o normie!}
+{104}{}{Mim quer ouvir você fazer ruído de esmagar.}

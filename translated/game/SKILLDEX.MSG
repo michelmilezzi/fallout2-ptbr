@@ -1,0 +1,14 @@
+#
+#   Messages from skilldex.c
+#
+{100}{}{SKILLDEX}
+{101}{}{CANCELAR}
+{102}{}{FURTIVIDADE}
+{103}{}{ARROMBAR}
+{104}{}{ROUBAR}
+{105}{}{ARMADILHAS}
+{106}{}{PRIMEIROS SOCORROS}
+{107}{}{MEDICINA}
+{108}{}{CIÊNCIA}
+{109}{}{REPARO}
+

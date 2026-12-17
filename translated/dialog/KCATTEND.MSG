@@ -1,0 +1,59 @@
+{100}{}{Você vê uma mulher jovem e atraente.}
+{101}{}{Você vê uma atendente de banhos.}
+{102}{}{Você vê uma das garotas da Sally Nariz Grande.}
+{103}{}{Você vê uma mulher com cara de entediada.}
+{104}{}{Você vê uma mulher te olhando de cima a baixo.}
+{105}{}{Essa mulher tá te despindo mentalmente.}
+{106}{}{Você vê uma mulher jovem.}
+{110}{}{Isso foi rápido.}
+{111}{}{Já faz tempo, querido?}
+{112}{}{Talvez dure mais na próxima vez.}
+{113}{}{Não é uma corrida, sabe.}
+{114}{}{Seus amigos te chamam de 'Rapidinho'?}
+{115}{}{Se todos os meus clientes fossem assim rápidos, eu podia ir pra casa mais cedo.}
+{116}{}{É mais divertido se cê esperar eu te ajudar.}
+{117}{}{Se cê esperasse eu me despir, aposto que ia gostar mais.}
+{120}{}{Isso foi muito bom. Cê é um homem de verdade, com certeza.}
+{121}{}{Isso foi especial. Cê é maravilhoso. Próximo!}
+{122}{}{Ah sim, gato, nunca foi assim antes. (bocejo)}
+{123}{}{Cê é o melhor. Volta em breve.}
+{124}{}{Tenho certeza que vai fazer alguma garota tribal muito feliz.}
+{125}{}{Não, querido, tamanho não importa nada. Foi bom.}
+{126}{}{Você não é um pedaço de amor ardente, não?}
+{127}{}{Que coisinha fofa você tem aí.}
+{130}{}{Tamanho importa sim! Doce mistério da vida...}
+{131}{}{Vou pedir hora extra da próxima vez que você aparecer.}
+{132}{}{Você sabe aproveitar cada centavo, hein.}
+{133}{}{Vou tirar o resto do dia de folga.}
+{134}{}{Nossa! A terra tremeu pra você também?}
+{135}{}{Agora eu sei o que Catarina, a Grande sentia.}
+{140}{}{Bom, um trocado é um trocado, eu acho.}
+{141}{}{Foi, uh, diferente, eu acho.}
+{142}{}{Foi bem especial. Próximo!}
+{143}{}{Não, você não pode usar meu perfume.}
+{144}{}{Bom, pelo menos seu bigode é menor que o da maioria dos meus clientes.}
+{145}{}{Tem certeza que você é uma mulher?}
+{150}{}{Foi meio que bom.}
+{151}{}{Foi diferente, mas diferente bom.}
+{152}{}{Acho que eu gostaria de tentar de novo algum dia.}
+{153}{}{A gente devia fazer isso fora do horário algum dia.}
+{154}{}{Isso foi bem doce, docinho.}
+{155}{}{Uau! Minha vida vai ser bem diferente daqui pra frente.}
+{156}{}{Eu não sabia que podia ser assim.}
+{160}{}{Cê devia ir falar com a Sally Nariz Grande.}
+{161}{}{Não é um gracinha, você?}
+{162}{}{Te amo por um bom tempo!}
+{163}{}{Vem me ver qualquer hora dessas.}
+{164}{}{Cê sabe assobiar, né?}
+{165}{}{Eu era pura como a neve, mas aí me perdi.}
+{166}{}{(Assobio de cantada)}
+{167}{}{Ei, gatão.}
+{168}{}{Ei, gataaaaa...}
+{169}{}{Vai falar com a Sally se cê quer curtição.}
+{170}{}{Esfrega esfrega esfrega...}
+{171}{}{Parece que cê precisa de um banho.}
+{172}{}{Ah, um tribal; eu adoro exóticos.}
+{173}{}{Eu geralmente não atendo tribais.}
+{174}{}{Gostou do que viu, baby?}
+{175}{}{Cê me quer?}
+{176}{}{Tem que pagar pra jogar, docinho.}

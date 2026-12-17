@@ -1,0 +1,94 @@
+{100}{}{Você vê o Bibliotecário-Chefe Kohl.}
+{101}{}{Você vê um homem de aparência gentil vestindo o uniforme da Cidade do Vault.}
+{102}{}{Você vê o Bibliotecário-Chefe Kohl.}
+{103}{}{Você vê um homem de aparência gentil vestindo o uniforme da Cidade do Vault.}
+{104}{}{Vou garantir que seus feitos heroicos sejam registrados nos arquivos da Cidade do Vault,}
+{105}{}{Minha nossa! Um intruso! Socorro! Guardas!}
+{106}{}{Minha nossa! Um mutante na Cidade do Vault! Guardas! Guardas!}
+{107}{}{Minha nossa! Um ghoul na Cidade do Vault! Guardas! Guardas!}
+{108}{}{O Escritório de Informações está fechado por hoje. Volte pela manhã.}
+{109}{}{O Escritório de Informações está fechado por hoje. Vou pra casa assim que terminar de tabular essas listas.}
+{110}{}{Shhhhh.}
+{111}{}{Pise com cuidado, por favor.}
+{112}{}{Shhhhh.}
+{113}{}{Silêncio É uma virtude.}
+{114}{}{Ah... olá! Havia algo em que eu pudesse ajudar?}
+{115}{}{Frazz-urb-luuw!}
+{116}{}{Sai arrastando}
+{117}{}{Que lugar é este?}
+{118}{}{Nada não. Desculpa incomodar.}
+{119}{}{Uh... como disse?}
+{120}{}{Aleijado-aleijado rastejante}
+{121}{}{Sai arrastando}
+{122}{}{Ai, meu Deus, você deve ser um dos Servos. Você REALMENTE deveria voltar pro Mestre Barkus agora mesmo, ou ele vai ficar bem irritado!}
+{123}{}{Tá bom!}
+{124}{}{Este é o Centro de Informações da Cidade do Vault. É este o lugar que você procurava?}
+{125}{}{Sim, na verdade é. Eu tenho umas perguntas que talvez você possa responder.}
+{126}{}{Centro de Informações? Você tem livros ou manuais?}
+{127}{}{Não exatamente. Desculpe incomodar você.}
+{128}{}{Infelizmente, nossos livros estão sendo transcritos pro formato eletrônico. Os extras estão sendo enviados pro Escritório de Serviços mais adiante na rua. Você pode tentar lá.}
+{129}{}{Onde ficam guardados esses livros em formato eletrônico?}
+{130}{}{Todos os livros já foram levados?}
+{131}{}{Ah. Eu tenho umas perguntas...}
+{132}{}{Então talvez eu vá dar uma olhada lá.}
+{133}{}{Olá, de novo. Precisa de ajuda pra encontrar alguma coisa?}
+{134}{}{Claro. Quais perguntas você tinha?}
+{135}{}{Que lugar é este?}
+{136}{}{Você sabe onde eu posso encontrar um GECK?}
+{137}{}{Você sabe onde eu poderia encontrar o Vault?}
+{138}{}{Nada hoje, obrigado.}
+{139}{}{Um GECK? Esse nome me é familiar. O que ele faz?}
+{140}{}{Sabe, eu mesmo não sei. Pelo que o Ancião da minha vila conta, era pra ser uma espécie de panaceia pra minha vila. Eu sou um pouco mais cético.}
+{141}{}{Eu não sei mesmo.}
+{142}{}{Posso te fazer outras perguntas?}
+{143}{}{Deixa pra lá. Talvez a gente converse outra hora.}
+{144}{}{O Vault? Ora, a entrada é logo na rua... é aquele buraco grande na lateral da montanha.}
+{145}{}{Você conhece algum outro Vault?}
+{146}{}{Posso te fazer outras perguntas?}
+{147}{}{Obrigado pelas direções.}
+{148}{}{Outros Vaults? Hmmm. Não, na verdade não. Sei que outros Vaults foram construídos, mas nunca topamos com nenhum deles. Pode ter alguma menção sobre eles no Computador Central do Vault.}
+{149}{}{Como eu faço pra descer até o Vault?}
+{150}{}{Posso te fazer outras perguntas?}
+{151}{}{Valeu pela informação.}
+{152}{}{Hmmmm. Bem, sabe, o Computador Central lá no Vault deve ter alguma informação sobre isso. A gente guarda a maioria dos arquivos mais antigos lá.}
+{153}{}{Como eu faço pra descer até o Vault?}
+{154}{}{Posso te fazer outras perguntas?}
+{155}{}{Valeu pela informação.}
+{156}{}{Bem, você é um Cidadão da comunidade, não é? Você tem permissão pra descer até lá.}
+{157}{}{Ah, é mesmo? Perdão, perdão... bem, então, você tem permissão pra simplesmente descer até lá e usar o computador.}
+{158}{}{Bem, você precisaria ser Cidadão da Cidade do Vault primeiro. Se quiser, pode fazer o teste de Cidadania... ou melhor ainda, fale com a Primeira Cidadã Lynette. Tenho certeza que ela pode abrir uma exceção no seu caso.}
+{159}{}{Uh, mas eu sou Cidadão.}
+{160}{}{Posso te fazer outras perguntas?}
+{161}{}{Valeu pela informação.}
+{162}{}{Sim, bem, tudo tá sendo transcrito porque... hmmm. Essa é uma questão meio delicada, mas acho que meu posto aqui na Cidade do Vault ficou obsoleto.}
+{163}{}{Ob-so-leto? Como assim?}
+{164}{}{Obsoleto?}
+{165}{}{Ah. Eu tinha mais umas perguntas...}
+{166}{}{Sinto muito por isso. Tenho que ir.}
+{167}{}{Significa que meu posto aqui não é mais necessário. É melhor assim.}
+{168}{}{Tão discutindo colocar terminais de informação em cada residência. Esses novos terminais vão tá todos ligados ao Servidor de Listas e aos Arquivos de Informação. Assim que isso acontecer, o centro de informações... e eu... vamos ser desnecessários. É melhor assim, sério.}
+{169}{}{Tem certeza?}
+{170}{}{Ah. Eu tinha mais umas perguntas...}
+{171}{}{Sinto muito por isso. Tenho que ir.}
+{172}{}{Ah, sim, com certeza. A Primeira Cidadã raramente erra nessas coisas. Mesmo assim, vou sentir falta desse lugar. Ouvi dizer que têm um cargo me esperando no Escritório de Listas.}
+{173}{}{Ah. Bem, sinto muito que todos os livros tenham sido transcritos. Eu preferia muito mais ler um livro do que ficar olhando pra tela de um computador.}
+{174}{}{Ah. Bem, sinto muito que todos os livros tenham sido transcritos. Eu preferia muito mais ler um livro do que ficar olhando pra tela de um computador.}
+{175}{}{Ah. Eu tinha mais umas perguntas...}
+{176}{}{Sinto muito por isso. Tenho que ir.}
+{177}{}{É assim que eu me sinto também! Não tenho nada contra o formato eletrônico, viu, mas existe uma certa... solidez... em ter um livro nas mãos e virar as páginas uma por uma. Hmmm. Sabe...}
+{178}{}{Sim?}
+{179}{}{Ah. Eu tinha mais umas perguntas...}
+{180}{}{Sinto muito por isso. Tenho que ir.}
+{181}{}{Ainda não mandaram todos os livros pro Escritório de Comodidades. Sei que o Randal não vai sentir falta se eu der pra alguém que saiba valorizar... alguém como você.}
+{182}{}{Adoraria ficar com eles. Valeu.}
+{183}{}{Vou buscá-los...}
+{184}{}{Tá certo.}
+{185}{}{Aqui estão. Espero que goste da leitura. São alguns dos meus favoritos... meio técnicos, mas ainda assim muito bons.}
+{186}{}{Valeu. Cê se importa se eu fizer mais umas perguntas?}
+{187}{}{Ótimo. Vou dar uma olhada nisso.}
+{188}{}{Os livros estão sendo digitados em um dos terminais da biblioteca no terceiro nível do Vault. Não me lembro qual... mas não é nenhum dos que ficam no núcleo central.}
+{189}{}{Por que tudo tá sendo transcrito?}
+{190}{}{Como eu faço pra descer até o Vault?}
+{191}{}{Entendi. Cê se importa se eu fizer mais umas perguntas?}
+{192}{}{Talvez eu vá ver se consigo achar.}
+{193}{}{! Muito bem! Bravo!}

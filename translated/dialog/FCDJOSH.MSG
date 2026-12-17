@@ -1,0 +1,38 @@
+{100}{}{Você vê um homem com armadura de metal.}
+{101}{}{Você vê Joshua.}
+{102}{}{Você vê um homem usando armadura de metal com uma insígnia de raio nela.}
+{103}{}{Olá,}
+{104}{}{. Eu sou Joshua. O que posso fazer por você?}
+{105}{}{Como sabe nome?}
+{106}{}{Como você sabe meu nome?}
+{107}{}{Suas atividades recentes chamaram atenção pra você. As pessoas falam e as pessoas escutam, e as notícias se espalham. Você precisa lembrar que é só um peixinho num oceano de tubarões,}
+{108}{}{.}
+{109}{}{O que isso significa?}
+{110}{}{O que você quer dizer com isso?}
+{111}{}{Vamos só dizer que você é o novato do pedaço e não sabe o que tá acontecendo na vizinhança. Tem muito mais coisa acontecendo do que sua simples missão...}
+{112}{}{Continue.}
+{113}{}{Continue, eu tô escutando.}
+{114}{}{Já falei o suficiente por agora. Acho que você devia ir cuidar dos seus assuntos.}
+{115}{}{Espera, eu preciso perguntar.}
+{116}{}{Espera, eu preciso te fazer umas perguntas.}
+{117}{}{Tudo bem, você pode fazer uma pergunta. Qual vai ser?}
+{118}{}{Você sabe onde eu acho GECK?}
+{119}{}{Você sabe onde eu acho Vault 13?}
+{120}{}{Eu procurar comerciante nome Vic. Onde eu achar?}
+{121}{}{Você sabe onde eu posso encontrar um GECK?}
+{122}{}{Você sabe onde eu posso encontrar o Vault 13?}
+{123}{}{Tô procurando um comerciante chamado Vic. Você sabe onde eu posso achar ele?}
+{124}{}{Os GECKs eram item padrão em todos os Vaults. Se minha memória não falha, eles deviam ser usados depois que o Vault abrisse, pra reconstruir a civilização. Só posso imaginar que um deles esteja em algum Vault ainda fechado. Boa sorte,}
+{125}{}{Valeu.}
+{126}{}{Já ouvi um monte de histórias sobre o Vault 13, mas nenhuma delas fala onde ele fica. Boa sorte,}
+{127}{}{Valeu.}
+{128}{}{O Vic se meteu com a guilda dos escravagistas. Você pode achar ele lá. Boa sorte,}
+{129}{}{Espera! Onde eu achar guilda?}
+{130}{}{Espera, você pode me dizer onde fica a guilda dos escravagistas?}
+{131}{}{Olá de novo. Não tenho mais nada pra te dizer.}
+{132}{}{. Bem... Você com certeza percorreu um longo caminho desde os tempos de simples tribal. Devia visitar nosso escritório da New California Republic algum dia. Pode ser que valha a pena. Agora, se me dá licença...}
+{133}{}{Olá de novo. Não tenho mais nada pra te dizer.}
+{134}{}{Espera...}
+{135}{}{Isso é um escritório particular.}
+{136}{}{Não tem nada aí pra você.}
+{137}{}{Isso é propriedade privada, então siga em frente.}

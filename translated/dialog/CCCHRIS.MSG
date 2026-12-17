@@ -1,0 +1,135 @@
+{100}{}{Você vê um homem velho.}
+{101}{}{Você vê Chris, o frentista do posto de gasolina.}
+{102}{}{Você vê um velho de aparência desgrenhada vestindo um robe roxo.}
+{103}{}{Ô da casa, forasteiro. Uau! Olha só essas rodas. Não via uma dessas há anos. O que o velho Chris pode fazer por você?}
+{104}{}{Ô da casa, forasteiro. Nunca te vi por essas bandas antes. O que o velho Chris pode fazer por você?}
+{105}{}{Que lugar isso?}
+{106}{}{Mim procura Navarro. Aqui é?}
+{107}{}{Você viu pássaro de metal voar aqui?}
+{108}{}{Você ouviu falar do Enclave? Eles tá aqui?}
+{109}{}{Mim só olhando.}
+{110}{}{Que lugar é esse?}
+{111}{}{Tô procurando Navarro. É aqui?}
+{112}{}{Já viu algum vertibird voando por aqui?}
+{113}{}{Já ouviu falar do Enclave? Eles tão por aqui?}
+{114}{}{Só estou dando uma olhada.}
+{115}{}{Esse aqui é meu lugar, o do Chris. É um posto de serviço - cê nunca viu um desses, nas revistas antigas e tal? É isso que eu tenho aqui - um posto de serviço.}
+{116}{}{Mim procura Navarro. Aqui é?}
+{117}{}{Você viu pássaro de metal voar aqui?}
+{118}{}{Você ouviu falar do Enclave? Eles tá aqui?}
+{119}{}{Uh... mim tem que ir.}
+{120}{}{Tô procurando Navarro. É aqui?}
+{121}{}{Já viu algum vertibird voando por aqui?}
+{122}{}{Já ouviu falar do Enclave? Eles tão por aqui?}
+{123}{}{Desculpa, tenho que ir.}
+{124}{}{Navarro? Não ouço esse nome há uma eternidade. Base militar velha ao sudeste de San Fran, e isso é um pouco ao sul daqui.}
+{125}{}{Mim já foi lá. Não é Navarro.}
+{126}{}{Certo. Mim agradece. Mim vai olhar lá.}
+{127}{}{Cê mente mim. Mim sabe Navarro é aqui. Cê fala verdade ou mim faz cê se arrepender!}
+{128}{}{Eu já estive lá e aquilo não é Navarro.}
+{129}{}{Certo. Vou dar uma olhada lá. Obrigado.}
+{130}{}{Você tá mentindo. Eu sei que Navarro é aqui. Me diz a verdade ou vai se arrepender!}
+{131}{}{Hã? Uh... Bom, claro que é. Ouvi falar disso há um tempo! Base militar de Navarro, sudeste de San Francisco.}
+{132}{}{Cê mente mim. Mim não tem paciência. Cê fala verdade ou mim faz cê se arrepender!}
+{133}{}{Você tá mentindo. Não tenho paciência pra isso. Me diz a verdade ou vai se arrepender.}
+{134}{}{Vai se foder! (tira um rádio do manto) Quer ver arrependimento? Tenho uns rapazes que vão te mostrar um significado totalmente novo pra essa palavra! (começa a ligar o rádio)}
+{135}{}{Eu te mato agora!}
+{136}{}{O que você faz agora?}
+{137}{}{Eu vou.}
+{138}{}{Essa foi uma jogada muito ruim, parceiro.}
+{139}{}{O que você pensa que está fazendo?}
+{140}{}{Ei, eu já vou.}
+{141}{}{(falando no rádio) Alerta! Temos um intruso na estação! Alerta!}
+{142}{}{Feito.}
+{143}{}{Bom, foi bom falar com você. Mas aceita um conselho - não tem nada por aqui além de ermo e radiação. Civilização é mais pro sul. Se eu fosse você, ia pra lá.}
+{144}{}{Obrigado.}
+{145}{}{Pássaros de metal? Ah, você deve tá falando dos vertibirds. Por que 'cê tá perguntando sobre isso aqui?}
+{146}{}{Vertibirds? Assunto interessante. Por que 'cê tá perguntando sobre isso aqui?}
+{147}{}{Shaman diz pássaro de metal levar vilarejo, voar pra Navarro. Eu tento achar.}
+{148}{}{Pessoas interessadas. Eu tento achar pra elas.}
+{149}{}{Cê sabe sobre? O que cê sabe?}
+{150}{}{O shaman da minha tribo me disse que esses vertibirds roubaram nosso povo. Vim aqui pra encontrá-los.}
+{151}{}{Conheço umas pessoas interessadas em vertibirds. Tô tentando localizá-los pra elas.}
+{152}{}{Então cê sabe sobre os vertibirds. Me conta o que sabe.}
+{153}{}{Shaman? Olha aqui; se seu shaman diz que vê coisas voando por aí e pegando gente, é porque ele andou fumando muita erva. Entendeu?}
+{154}{}{Hakunin grande shaman. Se ele diz que viu, então ele viu.}
+{155}{}{Hakunin era um grande shaman. Se ele disse que viu vertibirds, então ele viu!}
+{156}{}{Bom, isso não significa nada pra mim, mas caso eu veja um desses vertibirds, pra quem eu devo avisar?}
+{157}{}{Cê me diz. Eu tô por aí.}
+{158}{}{Diz pra Shi.}
+{159}{}{Diz pra Brotherhood of Steel.}
+{160}{}{Fale com os Hubologistas.}
+{161}{}{Escolhe aí. Cê fala com os Shi, ou com a Brotherhood of Steel, ou com os Hubologistas. Todo mundo tá interessado.}
+{162}{}{Cê me avisa. Vou tá por aqui.}
+{163}{}{Cê pode falar com os Shi.}
+{164}{}{Cê pode falar com a Brotherhood of Steel.}
+{165}{}{Cê pode falar com os Hubologistas.}
+{166}{}{Escolhe aí. Cê pode falar com os Shi, ou com a Brotherhood of Steel, ou com os Hubologistas. Parece que todo mundo tá interessado em vertibirds.}
+{167}{}{Os Shi, hein? Bom, se cê diz. Vou mandar recado pra eles lá na Chiny Town. Enquanto isso, tenho coisas pra fazer.}
+{168}{}{Espera. Eu ter amigos fortes. Eles dizer Navarro aqui. Cê fala onde ou coisas ficam feias!}
+{169}{}{Espera um pouco, amigo. Obviamente, eu tenho amigos poderosos e eles me disseram que Navarro tá aqui. Agora cê me diz onde ou as coisas vão ficar feias!}
+{170}{}{A Brotherhood... Uh, é, tá bom, vou fazer isso mesmo. Enquanto isso, tenho coisas pra fazer.}
+{171}{}{Espera. Eu ter amigos fortes. Eles dizer Navarro aqui. Cê fala onde ou coisas ficam feias!}
+{172}{}{Espera um pouco, amigo. Obviamente, eu tenho amigos poderosos e eles me disseram que Navarro tá aqui. Agora cê me diz onde ou as coisas vão ficar feias!}
+{173}{}{Os Hubs? É, claro, mando recado se surgir algo. Enquanto isso, tenho coisas pra fazer.}
+{174}{}{Espera. Eu ter amigos fortes. Eles dizer Navarro aqui. Cê fala onde ou coisas ficam feias!}
+{175}{}{Espera um pouco, amigo. Obviamente, eu tenho amigos poderosos e eles me disseram que Navarro tá aqui. Agora cê me diz onde ou as coisas vão ficar feias!}
+{176}{}{Caramba, que lista dos infernos... Uh, bom, se surgir algo eu vou... É, tá, tenho umas coisas pra fazer.}
+{177}{}{Espera. Eu ter amigos fortes. Eles dizer Navarro aqui. Cê fala onde ou coisas ficam feias!}
+{178}{}{Espera um pouco, amigo. Obviamente, eu tenho amigos poderosos e eles me disseram que Navarro tá aqui. Agora cê me diz onde ou as coisas vão ficar feias!}
+{179}{}{Uh... Ei, só me disseram pra evitar visitantes e esse tipo de coisa. Não quero esse tipo de problema que cê tá falando.}
+{180}{}{Então diz melhor jeito de entrar na base... agora!}
+{181}{}{Então eu sugiro que você me diga o melhor jeito de entrar na base... agora!}
+{182}{}{Suponho que seja pelo alçapão no piso do meu quarto. Agora vá e me deixe em paz.}
+{183}{}{Certo, eu vou.}
+{184}{}{Certo. Vou fazer isso.}
+{185}{}{Eu sei que eles voam por aqui de vez em quando. Geralmente vão pro sul, rumo a San Fran. Se cê tá interessado em vertibirds, eu iria pra lá.}
+{186}{}{Certo, eu vou tentar lá.}
+{187}{}{Mim ter amigos que quer mim achar vertibirds. Amigos diz vertibirds vem daqui.}
+{188}{}{Certo, vou pra esse lado.}
+{189}{}{Olha, eu tenho uns amigos que querem que eu ache vertibirds. Eles dizem que vêm daqui.}
+{190}{}{Enclave? Isso é um grupo ou algo assim? Não me lembra nada. O que cê quer com eles?}
+{191}{}{Mim querer entrar.}
+{192}{}{Eu quero entrar.}
+{193}{}{Entrar? Cê é um tribal! Por que acha que eles iam querer um tribal?}
+{194}{}{Entrar? Cê é um tribal! Por que acha que eles iam querer um tribal, e a trupe dele ainda por cima?}
+{195}{}{Mim falar sério. Mim entrar Enclave.}
+{196}{}{Mim falar sério. Mim Entrar Enclave.}
+{197}{}{Eu tô falando sério. Eu quero entrar pra Enclave.}
+{198}{}{Eu tô falando sério. Eu quero entrar pra Enclave}
+{199}{}{Espera um instante, seu tolo. Cê tá tentando dizer que é um dos substitutos da Enclave?}
+{200}{}{Espera um pouco. Cê tá tentando dizer que é um dos substitutos da Enclave?}
+{201}{}{Uh... é.}
+{202}{}{Isso mesmo.}
+{203}{}{Droga. Desculpa o incômodo. Eu tenho que liberar um bando de novatos que vem passando por aqui, mas preciso separar o lixo. De qualquer jeito, vai até o portão, atravessa o bosque lá, e diz a senha pra eles. É 'sheepshead'. Ah, e fica no caminho!}
+{204}{}{Obrigado!}
+{205}{}{Espera um pouco, idiota. Cê tá tentando dizer que é um dos substitutos da Enclave? Se for isso, por que cê não tá sozinho?}
+{206}{}{Espera um pouco. Cê tá tentando dizer que é um dos substitutos da Enclave? Se for isso, por que cê não tá sozinho?}
+{207}{}{Uh... escolta?}
+{208}{}{Eu contratei uma escolta!}
+{209}{}{Bem, não quero ser rude nem nada, mas aqui é propriedade privada. Se cê vai ficar bisbilhotando algum lugar, não faz isso aqui.}
+{210}{}{Feito.}
+{211}{}{Cê voltou. No que o velho Chris pode te ajudar?}
+{212}{}{Você me diz Navarro é sul. Você mente! Eu quero verdade aqui.}
+{213}{}{Cê me disse que Navarro era pro sul, velhote. Agora eu quero saber a verdade.}
+{214}{}{Cê parece familiar. O velho Chris acha que já te viu antes... Não, não pode ser.}
+{215}{}{Intruso na estação! Mandem ajuda!}
+{216}{}{Toquem o alarme!}
+{217}{}{Alerta de intruso! Alerta de intruso!}
+{218}{}{Morre, escória!}
+{219}{}{A Enclave vai me promover por te matar!}
+{220}{}{Morra, forasteiro!}
+{221}{}{Mas que...?!}
+{222}{}{Você usa rádio e eu faço você se arrepender!}
+{223}{}{Use esse rádio e eu vou fazer você se arrepender!}
+{224}{}{Vai se foder! Quer ver arrependimento? Tenho uns rapazes que vão te mostrar um novo sentido pra essa palavra! (começa a ligar o rádio)}
+{225}{}{Eu te mato agora!}
+{226}{}{O que você faz agora?}
+{227}{}{Eu vou.}
+{228}{}{Essa foi uma jogada muito ruim, parceiro.}
+{229}{}{O que você pensa que está fazendo?}
+{230}{}{Ei, eu já vou.}
+{231}{}{Ah, claro.}
+{232}{}{Ele tá puxando um rádio. Ele vai alertar a base inteira! Preciso lidar com ele rápido.}
+{800}{}{Você enganou o Chris pra ele te dar a senha.}
+{810}{}{Você matou o Chris antes que ele avisasse a base.}

@@ -1,0 +1,5 @@
+{100}{}{Você vê uma pilha de pedras nada chamativa.}
+{101}{}{Você vê uma pequena pilha de pedras. Parecem quase empilhadas de propósito.}
+{102}{}{É só uma pilha de pedras.}
+{103}{}{Ei! Achei uma chave inglesa enterrada sob as pedras.}
+{104}{}{Não tem mais nada aqui.}

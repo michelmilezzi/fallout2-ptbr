@@ -1,0 +1,215 @@
+{100}{}{Você vê um ghoul mais velho, particularmente baixinho.}
+{101}{}{Você vê Lenny, o assistente do Harold.}
+{102}{}{Você vê um ghoul baixinho e mais velho. Ele parece estar preocupado com algo.}
+{110}{}{Olá, m’meu nome é Lenny. C’como posso aj’judar?}
+{111}{}{Olá d’de novo. C’como posso ajudar?}
+{112}{}{Ouvi dizer que cê é o Descendente do Morador do Vault. Sabe, eu já conheci o Morador do Vault uma vez.}
+{113}{}{Olá. Eu s’simplesmente não consigo acreditar o qu’quanto cê se parece com o Morador do Vault. O qu’que posso fazer p’por você?}
+{114}{}{Grenny? Oi.}
+{115}{}{O que você faz aqui?}
+{116}{}{Estou ferido. Pode me ajudar?}
+{117}{}{Um amigo meu está ferido. Pode ajudá-lo?}
+{118}{}{Meus amigos tão machucados. Pode ajudá-los?}
+{119}{}{Lenny, cê já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{120}{}{Você conheceu meu ancestral?}
+{121}{}{Só tô dando uma olhada. Tchau.}
+{122}{}{Você pode curar ferimentos?}
+{125}{}{Sim. Do que você precisa?}
+{126}{}{Acho que não preciso de nada agora.}
+{130}{}{V-Você n’não devia ter deixado sua vila. V-vá pra casa agora.}
+{131}{}{Casa? Tchau.}
+{140}{}{V-você d-devia ir pra casa.}
+{141}{}{N-não p-posso perder tempo com você.}
+{142}{}{S-sai! Vai embora!}
+{150}{}{Um K-kit de C-criação J-jardim do Éden? Ouvi falar que a Cidade do Vault tinha um desses. Mas é o único de que já ouvi falar.}
+{151}{}{Estou ferido. Pode me ajudar?}
+{152}{}{Um amigo meu está ferido. Pode ajudá-lo?}
+{153}{}{Bem, meu ancestral, o Morador do Vault, disse que o Vault 13 nos deve essa. Preciso encontrá-lo.}
+{154}{}{Acho que é só isso que eu precisava saber. Adeus.}
+{160}{}{B-bem, eu a-ajudo o H-harold principalmente. Q-quando alguém se machuca, eu a-ajudo.}
+{161}{}{Ajudar o Harold a fazer o quê?}
+{162}{}{Deixa eu perguntar outra coisa.}
+{163}{}{Você consegue curar pessoas?}
+{164}{}{Estou ferido. Pode me ajudar?}
+{165}{}{Um amigo meu está ferido. Pode ajudá-lo?}
+{166}{}{Vou guardar isso em mente, se eu me machucar. Valeu. Adeus.}
+{170}{}{D-deixa eu d-dar uma olhada nisso. A-acho que p-posso te ajudar.}
+{171}{}{Isso não vai me custar nada?}
+{172}{}{Valeu, Lenny. Deixa eu perguntar outra coisa.}
+{173}{}{Valeu, Lenny. Adeus.}
+{174}{}{P-posso te a-ajudar. M-mas vai t-te custar $30. P-pros suprimentos.}
+{175}{}{Acho que não preciso da sua ajuda agora. Adeus.}
+{180}{}{Bem, seu am'amigo pod'poderia usar uma aj'ajudinha. Eu p'posso ajudá-los, no entanto.}
+{181}{}{P'parece que cê achou algum tipo de problema pra se meter. Eu p'posso curá-los, no entanto.}
+{182}{}{Isso não vai me custar nada?}
+{183}{}{Obrigado, Lenny. Deixa eu te perguntar outra coisa.}
+{184}{}{Obrigado, Lenny. Adeus.}
+{185}{}{Seu am'amigo tá machucado. Eu p'posso curá-lo p'por $30. Eu p'preciso do d'dinheiro pros suprimentos.}
+{186}{}{O que vocês tão f'fazendo? P'parece que vocês precisam mesmo de uma curada. Eu p'preciso cobrar $60 pra curar todo mundo.}
+{187}{}{Seu am'amigo me parece bem.}
+{190}{}{B'bem. Eu não ch'cheguei a conhecer o M'morador do V'vault. Mas eu o vi. Uma vez.}
+{191}{}{Você viu o Morador do Vault? Onde?}
+{192}{}{Ah, entendo. Bem, eu tenho lugares pra ir, coisas pra matar. Adeus.}
+{200}{}{Bem, ant'antes da G'guerra eu era m'médico.}
+{201}{}{Antes da guerra? Mas isso deve ter sido quase 160 anos atrás.}
+{202}{}{Ah, bem, isso explica tudo. Obrigado. Adeus.}
+{210}{}{Isso é v'verdade. M'mas a radiação parece ter n'nos dado, ghouls, uma vida mais longa. C'claro, ela tirou quase tudo o resto.}
+{211}{}{Tirou coisas?}
+{212}{}{Tudo parece ter o bom e o mau misturados. Adeus.}
+{220}{}{B'bem, s'sim. A gente parece um monte de ab'aberrações desgraçadas. A gente nem t'tem pele, pelo amor de Deus.}
+{221}{}{Bem, acho que cê já teve dias melhores.}
+{222}{}{Como grupo, vocês não são o bando mais bonito do planeta. Adeus.}
+{230}{}{V-você p-poderia dizer isso. Eu trocaria todos esses anos pra v-voltar a ser uma pessoa n-normal.}
+{231}{}{Bom, acho que não há muita esperança nisso.}
+{232}{}{Aposto que sim. Adeus.}
+{240}{}{Se aqueles t-tolos da Cidade do Vault c-compartilhassem a tecnologia médica deles, tenho certeza que poderíamos l-limpar o excesso de r-radiação e nos curar.}
+{241}{}{Eles não vão te ajudar?}
+{242}{}{Acho que já ouvi o suficiente. Adeus.}
+{250}{}{V-você já esteve na Cidade do Vault? Então m-me diga qual é a chance de c-conseguir ajuda daqueles fanáticos. É t-tipo ver um cachorro de papel caçando um gato de amianto no inferno.}
+{251}{}{Lamento ouvir isso, mas acho que você tem razão. Deixa eu te perguntar outra coisa.}
+{252}{}{Lamento ouvir isso. Adeus.}
+{260}{}{N-não. A v-vida é curta demais -- heh, heh -- bem, pra m-maioria das pessoas -- pra se preocupar com coisa pequena. Sabe? Tudo é coisa pequena. Essa é d-de graça.}
+{261}{}{Obrigado, Lenny.}
+{270}{}{F-foi há muito tempo. Num lugar chamado N-necropolis. Muitos de nós, ghouls, vivíamos lá. Um dia eu vi alguém correndo pela cidade.}
+{271}{}{Correndo?}
+{272}{}{Bom, acho que já tive o suficiente das suas memórias nebulosas por hoje. Adeus.}
+{280}{}{Sim, correndo. Veja bem, nós ghouls não c-conseguimos mais correr muito. Então, eu sabia que era um forasteiro quando o vi. Ele passou correndo tão perto que eu podia ter tocado nele. Eu queria ter me juntado ao Morador do Vault...}
+{281}{}{Você queria se juntar ao meu ancestral?}
+{282}{}{Sim, como se meu ancestral fosse deixar um aberrengo sem carne como você fazer qualquer coisa com eles. Adeus.}
+{283}{}{Uh, bem, eu adoraria ouvir a história toda mas tenho coisas pra fazer. Adeus.}
+{290}{}{Sim. Eu t-tive a chance de uma vida e desperdicei.}
+{291}{}{O que cê quer dizer?}
+{292}{}{Bem, é assim que a vida é. Adeus.}
+{300}{}{M'mais tarde, eu s'soube que o Morador do Vault tinha consertado nosso sistema de água. O M'morador do Vault salvou a gente -- todos nós. Cê entende? Não importava que a gente fosse ghoul. Pela primeira vez isso não importou. A gente v'voltou a ser gente. D'digno de ser salvo.}
+{301}{}{Meu ancestral foi o fundador da nossa tribo. Essa memória é reverenciada entre meu povo.}
+{302}{}{Bem, só me interessa salvar minha tribo. O resto do mundo que se vire sozinho. Adeus.}
+{310}{}{M'mais tarde, eu soube que o Morador do Vault destruiu a fonte do exército m'mutante. O Morador do V'vault salvou todos nós. Humano e ghoul, tanto faz... Eu podia ter feito parte disso, mas me faltou c'coragem. Nunca me perdoei por isso.}
+{311}{}{Tô seguindo os passos do meu ancestral. Cê quer outra chance? Vai se juntar a mim?}
+{312}{}{Tenho certeza que o trabalho que cê faz aqui entre os ghouls tem valor e significado. Foi bom ouvir sobre meu ancestral. Deixa eu te perguntar uma coisa.}
+{313}{}{Bem, muita gente é covarde lá no fundo. Não é algo pra se envergonhar demais. Cê é só fraco mesmo. Adeus.}
+{314}{}{Muitas vezes o caminho certo não é óbvio. Todos nós temos um propósito especial aqui. Valeu por me contar sobre meu ancestral. Adeus.}
+{320}{}{Tô m'mais feliz que um touro b'brahmin num pasto cheio de vaca! S'seria uma honra m'me juntar a cê. P'posso ser velho e não consigo m'me mexer m'muito rápido, pelo menos não por m'muito tempo, m'mas eu sei bem como te remendar quando p'precisar.}
+{321}{}{Fico feliz que cê possa se juntar a mim. Tenho certeza que suas habilidades de cura vão ser bem úteis.}
+{322}{}{Hmm, isso pode ser árduo demais pra alguém da sua idade avançada. Acho que cê deveria ficar aqui. Sinto muito. Adeus.}
+{330}{}{Tenho trabalho a fazer aqui. N'não posso me juntar a cê.}
+{331}{}{Cê n'não é nada parecido com seu ancestral. Cê desonra a m'memória dele.}
+{332}{}{Cê t'tem muito a aprender sobre a vida. Eu n'não gosto do que cê aprendeu até agora.}
+{333}{}{Fico triste em saber que cê não pode se juntar a mim.}
+{334}{}{Nossa, cê pensaria que um pedaço de carne podre feito cê ia pular de alegria pra sair dessa cidade fossa brilhante. Adeus.}
+{340}{}{Eu a'ajudo o H'harold a administrar a cidade. S'sempre tem mais p'papelada pra fazer.}
+{341}{}{O que mais cê disse que faz aqui?}
+{342}{}{Acho que é tudo o que eu preciso saber por enquanto. Adeus.}
+{350}{}{Você n’num tinha d’dinheiro s’suficiente... m’mas eu te ajudei do m’mesmo jeito. É q’que eu não c’consigo ver g’gente sofrendo.}
+{351}{}{Não sei nem como te agradecer, Lenny. Mas ainda preciso de mais umas informações suas.}
+{352}{}{Valeu, Lenny. Fico te devendo essa. Adeus.}
+{360}{}{Tem g’gente demais aqui. Você não p’precisa mais da minha a’ajuda. B’boa sorte pra você.}
+{370}{}{N’nunca pensei que ia v’viver pra ver o d’dia em que ia ter v’vergonha de fazer p’parte do que cê tá fazendo. Você é uma v’vergonha pra memória do Morador do Vault. B’dii-á, b’dii-á, adeus.}
+{371}{}{S’sabe, eu ach’chei que ia ser legal v’viajar com você. M’mas cê é t’teimoso e r’rabugento que nem um brahmin c’com cacto enfiado no rabo. E cê também não c’cheira muito m’melhor. B’dii-á, b’dii-á, adeus.}
+{372}{}{É uma pena te ver ir embora, Lenny.}
+{373}{}{Não tá aguentando, hein? Bom, é melhor arrastar essa sua carcaça meio-podre pra longe antes que eu decida se vale a pena gastar um cartucho pra te calar de vez.}
+{374}{}{*Arroto* É, tanto faz. Acho que cê tem coisa melhor pra fazer, tipo passar todo seu tempo livre tentando lembrar como era ter pele que não parecesse um bicho atropelado há três meses em pleno julho. Cai fora daqui, aberração do caralho.}
+{375}{}{Certo.}
+{380}{}{O q’que cê quer que eu f’faça?}
+{381}{}{Lenny, eu sei que cê tá se esforçando. Mas por favor, sai da minha frente.}
+{382}{}{Preciso que você lute diferente, Lenny.}
+{383}{}{Preciso que você espere aqui.}
+{384}{}{Médico, cura-te a ti mesmo.}
+{385}{}{Preciso de uma cura, Lenny.}
+{386}{}{Preciso que você cure alguns dos nossos amigos aqui.}
+{387}{}{Preciso que você nos cure.}
+{388}{}{Como cê tá, veterano?}
+{389}{}{Não preciso de mais nada de você agora, Lenny.}
+{400}{}{Qué qué eu l’lute d’diferente?}
+{401}{}{Quero que você mude a distância.}
+{402}{}{Quero que você use sua melhor arma.}
+{403}{}{Quero que você use sua melhor armadura}
+{404}{}{Quero que você lute diferente.}
+{405}{}{Deixa quieto.}
+{410}{}{Q’quão l’longe você qué que eu fique? Sabe que é d’difícil pra mim m’me alcançar.}
+{411}{}{Quero que você fique só a uma curta distância de mim.}
+{412}{}{Quero que você fique a média distância.}
+{413}{}{Quero que você fique a longa distância.}
+{414}{}{Preciso que você vá na frente pra explorar.}
+{415}{}{Deixa quieto.}
+{420}{}{Qu’que qué qué eu f’faça?}
+{421}{}{Quero que você lute defensivamente por agora.}
+{422}{}{Preciso que você lute normalmente.}
+{423}{}{Preciso que você lute agressivamente.}
+{424}{}{Deixa quieto.}
+{430}{}{Acho qu’que dá pra ensinar truque novo pra c’cachorro velho. Que d’demais.}
+{431}{}{Eu s’simplesmente não c’consigo pegar o j’jeito, sei não.}
+{432}{}{Certo.}
+{440}{}{Ah, tá bom. Vou f'ficar esperando aqui até c'cê voltar. Vai me d'dar uma chance de d'descansar essas juntas doloridas.}
+{441}{}{Faça isso, Lenny. Até mais.}
+{442}{}{Cê devia esperar aqui; ah, e mais uma coisa...}
+{443}{}{Deixa quieto.}
+{450}{}{Eu p'preciso de uma a'arma maior.}
+{451}{}{Use sua melhor arma, Lenny.}
+{461}{}{Vista sua melhor armadura, Lenny.}
+{462}{}{Lenny, depois que cê vestir sua melhor armadura, tem mais uma coisa que preciso que faça por mim.}
+{463}{}{Deixa quieto.}
+{470}{}{Essa é uma b'boa ideia. Tava m'me perguntando quando a gente ia p'parar pra isso. Tô d'doendo p'pra caramba.}
+{471}{}{C'cê devia d'deixar eu d'dar uma olhada nesses f'ferimentos seus.}
+{472}{}{P'parece que a'alguém precisa que eu c'costure de novo.}
+{473}{}{Pode ir e se cure.}
+{474}{}{Cure-se, e depois tem mais uma coisa que preciso que faça.}
+{475}{}{Pode ir e me curar, por favor.}
+{476}{}{Me cure, e depois tem mais uma coisa que preciso que faça.}
+{477}{}{Pode ir e nos curar.}
+{478}{}{Cure a gente, e depois tem mais uma coisa que preciso que faça.}
+{479}{}{Deixa quieto.}
+{480}{}{Eu n-num c’consigo fazer isso. Não sou muito bom c’como batedor.}
+{481}{}{Ah, tá. Deixa quieto.}
+{490}{}{Eu v-vou f’ficar c’coladinho em cê.}
+{491}{}{Fica perto agora, Lenny.}
+{492}{}{Fica perto, e tem mais uma coisa que eu preciso que cê faça pra mim.}
+{493}{}{Deixa quieto.}
+{500}{}{Eu ach-cho que n-num queremos s’ser um alvo m’muito fácil, né?}
+{501}{}{Não fica muito perto, Lenny. Quero que eles se esforcem pra nos acertar.}
+{502}{}{Não fica muito juntinho. Tem mais uma coisa que eu preciso que cê faça pra mim, também.}
+{503}{}{Deixa quieto.}
+{510}{}{Tá, eu v-vou f’ficar um p’pouco mais longe. P’parece que o povo, na maioria, s’só quer é te matar, de qualquer jeito.}
+{511}{}{Preciso que cê fique afastado pela sua própria segurança. Não tem nada a ver com o jeito que cê fede.}
+{512}{}{Antes da gente se espalhar, preciso que cê faça mais uma coisa pra mim também.}
+{513}{}{Deixa quieto.}
+{520}{}{Eu f-fiquei bem b-bom em me c’cuidar sozinho c’com o passar dos anos.}
+{521}{}{Só preciso que cê tenha cuidado quando a gente entrar em briga.}
+{522}{}{Quero garantir que nada aconteça com cê. Aliás, cê é uma antiguidade. Mas tem mais uma coisa...}
+{523}{}{Deixa quieto.}
+{530}{}{É o ú-único jeito de f’fazer.}
+{531}{}{Só luta do jeito que cê normalmente lutaria, e deve ficar tudo certo.}
+{532}{}{Só relaxa e luta normalmente. Mais uma coisa...}
+{533}{}{Deixa quieto.}
+{540}{}{Eu n’num consigo fazer isso. J’já lutar é tudo que esses ossos v’velhos conseguem aguentar.}
+{541}{}{Tá. Deixa quieto.}
+{1000}{}{O q’que cê quer que eu f’faça?}
+{1100}{}{Eu t’tô bem.}
+{1200}{}{Eu t’tenho um machucado leve mas p’posso continuar.}
+{1300}{}{Essa é uma b'boa ideia. Tava m'me perguntando quando a gente ia p'parar pra isso. Tô d'doendo p'pra caramba.}
+{1400}{}{Eu p’preciso de cura agora ou eu v’vou morrer.}
+{1500}{}{Ah, tá. Eu v’vou esperar bem aqui até cê v’voltar. Me d’dá uma chance de d’descansar essas juntas d’doloridas.}
+{1600}{}{Certo.}
+{1700}{}{Eu v-vou f’ficar c’coladinho em cê.}
+{1800}{}{Eu ach-cho que n-num queremos s’ser um alvo m’muito fácil, né?}
+{1900}{}{Tá, eu v-vou f’ficar um p’pouco mais longe. P’parece que o povo, na maioria, s’só quer é te matar, de qualquer jeito.}
+{2000}{}{Tem t’tanta gente aqui. Cê n’num precisa mais da minha a’ajuda. B’boa sorte pra você.}
+{2100}{}{N’nunca pensei que ia v’viver pra ver o d’dia em que ia ter v’vergonha de fazer p’parte do que cê tá fazendo. Você é uma v’vergonha pra memória do Morador do Vault. B’dii-á, b’dii-á, adeus.}
+{2200}{}{Eu n’num tava certo que cê ia v’voltar.}
+{2300}{}{Qual é essa pressa toda o tempo?}
+{2301}{}{Ah, foi mal. Eu vou saí da sua frente.}
+{2302}{}{Pressa, pressa, pressa. Tá, relaxa, eu já tô saindo. Foi mal, não queria ficar no seu caminho.}
+{2303}{}{Desculpa, eu não consigo me mover mais rápido. Vou sair da sua frente então.}
+{2304}{}{Ah, tá, vou me arrastar pra fora do seu caminho.}
+{2305}{}{Vou cambalear pra lá então.}
+{2306}{}{Não quero ser um obstáculo.}
+{2307}{}{Ah, foi mal.}
+{3000}{}{Coisa demais dá errado perto de você. Vou embora antes que algo me aconteça.}
+{3001}{}{Eu não vou ajudar um matador de crianças. Adeus.}
+{3002}{}{Você me assusta com essa sede de sangue. Não vou mais te seguir.}
+{3003}{}{Não quero nada com um escravagista. Adeus.}
+{3004}{}{Você é um traidor! Destruiu nossa usina de energia. Não vou te ajudar.}
+{3005}{}{Eu n'não quero nada c'com você.}
+{4000}{}{Bom, tá bem, mas eu num queria ficar aqui sozinho.}
+{4001}{}{Tá bem, se você acha que é mesmo uma boa ideia.}
+{4002}{}{Bem, eu não gosto de usar armas a menos que seja realmente necessário, mas acho que consigo usar uma faca. Sei usar uma pistola, pelo menos eu sabia. Se fosse realmente preciso, acho que daria pra usar uma submetralhadora. Se pelo menos não fossem tão altas. Eu sou um curador, não um lutador.}
+{4003}{}{Ai, espero que eu não precise disso.}

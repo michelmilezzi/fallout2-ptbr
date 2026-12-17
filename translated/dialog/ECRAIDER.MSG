@@ -1,0 +1,19 @@
+{100}{}{Você vê uma pessoa de aparência hostil.}
+{101}{}{Você vê um saqueador.}
+{200}{}{Cê invadiu nossas terras. Agora vai morrer!}
+{201}{}{Como se atreve a vir aqui sem ser convidado!}
+{202}{}{Morra, morador da cidade!}
+{203}{}{Sua morte deve me trazer uma boa grana.}
+{204}{}{Fuja de mim, seu verminho!}
+{205}{}{Cês já sabem o esquema, senhores.}
+{206}{}{Nada de testemunhas.}
+{207}{}{Me cobre.}
+{208}{}{Sem piedade!}
+{209}{}{O chefe disse: nada de sobreviventes.}
+{210}{}{Bishop disse que é proibido invadir.}
+{211}{}{Vamo receber essa grana!}
+{300}{}{Você vê Frog Morton.}
+{301}{}{Você vê Toad Morton.}
+{302}{}{Você vê Newt Morton.}
+{303}{}{Você vê Snake Morton.}
+{305}{}{Cê matou meu irmão! Agora eu mato cê!}

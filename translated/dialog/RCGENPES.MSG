@@ -1,0 +1,130 @@
+{100}{}{Você vê um morador de Redding.}
+{101}{}{Esse homem parece que mora aqui.}
+{102}{}{Você vê um mineiro.}
+{103}{}{Você vê um fazendeiro de Redding.}
+{104}{}{Você vê um homem local.}
+{105}{}{Você vê uma mulher de Redding.}
+{106}{}{Essa mulher parece que mora aqui.}
+{107}{}{Você vê uma mulher local.}
+{108}{}{Você vê uma mulher que provavelmente trabalha nas minas.}
+{109}{}{Você vê uma fazendeira.}
+{110}{}{Tá olhando o quê?}
+{111}{}{Bem-vindo à cidade grande.}
+{112}{}{Olá.}
+{113}{}{Já tá em Redding há muito tempo?}
+{114}{}{Primeira vez em Redding, hein?}
+{115}{}{A gente não quer confusão aqui.}
+{116}{}{Eu também tava te olhando.}
+{117}{}{E aí, estranho.}
+{118}{}{E aí, beleza?}
+{119}{}{Como cê tá?}
+{120}{}{Bom dia pra você.}
+{121}{}{Ahan.}
+{122}{}{E aí.}
+{123}{}{Você vê um homem com uma bebida gelada na mão.}
+{124}{}{Você vê um homem pedindo uma cerveja.}
+{125}{}{Esse cara já bebeu demais.}
+{126}{}{Você vê uma beberrona.}
+{127}{}{Esse cavalheiro parece muito feliz.}
+{128}{}{Você vê uma mulher com uma bebida gelada na mão.}
+{129}{}{Você vê uma mulher pedindo uma cerveja.}
+{130}{}{Essa mulher já bebeu demais.}
+{131}{}{Você vê uma beberrona.}
+{132}{}{Essa mulher parece embriagada.}
+{133}{}{Olá, forasteiro.}
+{134}{}{Olá pra você.}
+{135}{}{Hmmm.}
+{136}{}{Arroto.}
+{137}{}{Glub-glub-glub.}
+{138}{}{Valeu, forasteiro.}
+{139}{}{Nada mal pra um tribal, eu diria.}
+{140}{}{Precisava disso.}
+{141}{}{Uhum.}
+{142}{}{Valeu.}
+{143}{}{Você é meu melhor amigo.}
+{144}{}{Que parceiro.}
+{145}{}{Você é o melhor.}
+{146}{}{Tribais também são gente.}
+{147}{}{Nada como os amigos, né?}
+{148}{}{Acho que vou cantar…}
+{149}{}{Retiro quase tudo que falei de você antes.}
+{150}{}{Que amigo.}
+{151}{}{Tribais são a nossa laia.}
+{152}{}{Viva, viva pro tribal.}
+{153}{}{./~ Como eu tô seco… ./~}
+{154}{}{./~ 99 garrafas de cerveja na parede, 99 garrafas de cerveja… ./~}
+{155}{}{Esse homem parece estar em casa.}
+{156}{}{Você vê um homem fazendo uma refeição.}
+{157}{}{Você vê um homem remendando uma roupa.}
+{158}{}{Esse homem tá descansando.}
+{159}{}{Esse homem tá relaxando na casa dele.}
+{160}{}{Essa mulher parece estar em casa.}
+{161}{}{Você vê uma mulher fazendo uma refeição.}
+{162}{}{Você vê uma mulher remendando uma roupa.}
+{163}{}{Essa mulher está descansando.}
+{164}{}{Essa mulher está relaxando na casa dela.}
+{165}{}{Olá.}
+{166}{}{O que cê tá fazendo aqui?}
+{167}{}{Eu não te convidei.}
+{168}{}{Vai embora. Não tem esmola pra tribais aqui.}
+{169}{}{Cai fora! Vaza!}
+{170}{}{Por que cê tá na minha casa?}
+{171}{}{Você vê um mineiro de Redding.}
+{172}{}{Você vê um mineiro.}
+{173}{}{Você vê um mineiro cansado.}
+{174}{}{Você vê um garimpeiro de ouro.}
+{175}{}{Você vê alguém coberto de terra.}
+{176}{}{Essa pessoa deve ser um mineiro.}
+{177}{}{./~ Mais um dia mais velho e mais endividado ./~}
+{178}{}{Tô com terra em todo canto.}
+{179}{}{É bem escuro lá embaixo mesmo.}
+{180}{}{Cavar nós devemos.}
+{181}{}{A gente cava e depois morre lá dentro.}
+{182}{}{Por que ouro nunca é achado na superfície?}
+{183}{}{Você vê uma pessoa animada.}
+{184}{}{Essa pessoa tá bem nervosa.}
+{185}{}{Você vê uma pessoa observando o ringue.}
+{186}{}{Essa pessoa parece agitada.}
+{187}{}{Você vê alguém que deve ter apostado dinheiro nas lutas.}
+{188}{}{Essa pessoa parece animada.}
+{189}{}{Pega ele!}
+{190}{}{Lá se vai o salário da semana... de novo.}
+{191}{}{É isso aí!}
+{192}{}{Mata, mata, mata!}
+{193}{}{Vai na garganta!}
+{194}{}{Mutila esse desgraçado!}
+{195}{}{Sobe nele!}
+{196}{}{Contorna! Não, pro outro lado!}
+{197}{}{Cuidado!}
+{198}{}{Agora sim!}
+{199}{}{Me faz rico!}
+{200}{}{Me dá esses sapato novo, baby!}
+{201}{}{Me dá um pouco dessa doçura!}
+{202}{}{Jogo de pernas, idiota! Jogo de pernas!}
+{203}{}{Acaba com ele!}
+{204}{}{Lutem!}
+{205}{}{Você vê um menino.}
+{206}{}{Esse garotinho veio pro mercado.}
+{207}{}{Você vê um jovem.}
+{208}{}{Você vê um garoto coberto de poeira.}
+{209}{}{Essa criança tá coberta de lama.}
+{210}{}{Você vê um garoto cutucando o nariz.}
+{211}{}{Você vê uma criança encarando você.}
+{212}{}{Você vê uma criancinha.}
+{213}{}{Você vê uma menina.}
+{214}{}{Você vê uma garotinha fofa.}
+{215}{}{Ei, moço.}
+{216}{}{Fazendo o quê, moço?}
+{217}{}{Cê é canibal?}
+{218}{}{Corre, corre!}
+{219}{}{Já toquei num gecko morto uma vez.}
+{220}{}{Você come gente?}
+{221}{}{Achei que você tinha que ter chifres na cabeça.}
+{222}{}{De onde cê é?}
+{223}{}{Cê veio de longe?}
+{224}{}{Não me pega!}
+{225}{}{Nhé, nhé, nhé, nhé, nhé!}
+{226}{}{Cê tem uma cara engraçada.}
+{227}{}{Cê tá fedendo.}
+{228}{}{E aí, dona.}
+{229}{}{O que cê tá fazendo, dona?}

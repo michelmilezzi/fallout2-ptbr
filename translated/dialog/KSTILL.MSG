@@ -1,0 +1,7 @@
+{100}{}{Você vê um destilador.}
+{101}{}{Você vê um destilador. Parece estar funcionando.}
+{110}{}{Parece que a birita tá destilando bem agora. Você ganha}
+{111}{}{pontos de exp. por reabastecer o destilador.}
+{120}{}{Isso não faz nada.}
+{130}{}{Você liga o destilador, mas o whisky tá com gosto de estragado.}
+{140}{}{Não há mais espaço no destilador para madeira.}

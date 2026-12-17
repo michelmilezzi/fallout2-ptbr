@@ -1,0 +1,39 @@
+{100}{}{Você vê um ghoul com algum tipo de talismã no pescoço.}
+{101}{}{Você vê um membro do Culto da Renovação.}
+{102}{}{Você vê um ghoul de aparência satisfeita.}
+{110}{}{Você vê um Glowing One com algum tipo de talismã no pescoço.}
+{111}{}{Você vê um membro do Culto da Renovação.}
+{112}{}{Você vê um Glowing One de aparência satisfeita.}
+{120}{}{Um de nós, um de nós…}
+{121}{}{Renove-se, camarada! Renove-se!}
+{122}{}{O tempo do último dia chegou.}
+{123}{}{Logo seremos todos peles-lisas como você, camarada.}
+{124}{}{O Átomo nos dá o poder.}
+{125}{}{Olá, camarada. O Cérebro sabe de tudo.}
+{126}{}{A Renovação está quase chegando, camarada.}
+{127}{}{Juntos seremos unidos como um só.}
+{128}{}{Abaixo o radicalismo livre, camarada.}
+{129}{}{Todos nós seremos Renovados juntos.}
+{130}{}{Olá, amigo. O Cérebro sabe de tudo.}
+{131}{}{Você é favorecido pelo Cérebro -— logo será um de nós.}
+{132}{}{Você busca notícias da Renovação, amigo?}
+{133}{}{Sente-se aos pés rosados dele e ouça sobre a Renovação.}
+{134}{}{Os sábios buscam a sabedoria dele.}
+{135}{}{Olá, amigo. Você busca a Renovação junto de nós?}
+{136}{}{Renove! Renove!}
+{137}{}{Se ao menos tivéssemos uma roda pra ele. (suspiro)}
+{138}{}{Salve, amigo. A Renovação está próxima pros escolhidos.}
+{139}{}{Ser amigo do Cérebro é algo maravilhoso.}
+{140}{}{Olá. É bom você ter cuidado.}
+{141}{}{Estamos de olho em você.}
+{142}{}{Busque a iluminação na sabedoria do Cérebro.}
+{143}{}{Eu não sei por que a gente deixa pele-lisa entrar aqui.}
+{144}{}{É melhor você ir direto até ele.}
+{145}{}{Você tá aqui pra ver o Cérebro?}
+{150}{}{Olá, pele-lisa. Você busca a Renovação?}
+{151}{}{Sua Suavidade quer te ver.}
+{152}{}{Você também pode Renovar!}
+{153}{}{Junte-se a nós e Renove!}
+{154}{}{Ele quer te ver?}
+{155}{}{A Renovação está aberta até pra pele-lisa.}
+{156}{}{Pele-lisa também pode Renovar.}

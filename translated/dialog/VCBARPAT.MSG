@@ -1,0 +1,53 @@
+{100}{}{Você vê um viajante com cara de empoeirado.}
+{101}{}{Você vê um frequentador do bar.}
+{102}{}{Você vê um viajante com cara de empoeirado.}
+{103}{}{Ei! Todo mundo! É aquele que chutou a bunda do Enclave!}
+{104}{}{Parabéns, herói!}
+{105}{}{Ei, herói! Deixa eu te pagar uma bebida, hein?}
+{106}{}{Parece que o Capitão tá dando uma de plebeu...}
+{107}{}{Ora, ora, se não é o lambe-botas favorito da Primeira Cidadã...}
+{108}{}{Ora, ora, se não é o "Capitão..."}
+{109}{}{Todo mundo se cuida. A lei acabou de entrar.}
+{110}{}{Tá dando uma de plebeu, Cidadão?}
+{111}{}{Você não devia tá lá dentro da cidade, "Cidadão"?}
+{112}{}{Esses Cidadãos de m***a entram e saem quando bem querem...}
+{113}{}{Uau... isso é um mutante?!}
+{114}{}{Todo mundo pra fora, garotos. Tem um mutante na casa.}
+{115}{}{Vai dar problema se os guardas virem esse mutante...}
+{116}{}{Agora tão deixando *mutantes* entrarem aqui?}
+{117}{}{Esse mutante vai acabar no Centro de Detenção...}
+{118}{}{Me diz que isso não é um ghoul.}
+{119}{}{Que *fedor* é esse?! Tira esse ghoul daqui!}
+{120}{}{Tira esse ghoul imundo daqui do bar!}
+{121}{}{Se esse ghoul deixar cair algum pedaço do corpo aqui, eu esfolo ele.}
+{122}{}{Esse ghoul vai virar alvo de prática se os guardas verem ele.}
+{123}{}{Hoje em dia mal dá pra pagar um Passe Diário...}
+{124}{}{O preço do Brahmin não para de subir...}
+{125}{}{Vai ser uma temporada ruim se a seca continuar...}
+{126}{}{Descendo ao lixo, Capitão?}
+{127}{}{Olha, eu não fiz nada, Capitão. Só tô cuidando da minha vida.}
+{128}{}{Eu não sei de nada, Capitão. Agora me deixa em paz.}
+{129}{}{Cai fora, "Capitão".}
+{130}{}{Parece que a Lynette faz qualquer um virar Cidadão hoje em dia.}
+{131}{}{Eu já paguei a propina dos guardas. Agora me deixa em paz.}
+{132}{}{Descendo ao lixo, Cidadão?}
+{133}{}{Talvez seja melhor cê entrar pros muros, Cidadão.}
+{134}{}{Vaza, Cidadão.}
+{135}{}{Cai fora, Cidadão.}
+{136}{}{Parece que a Lynette faz qualquer um virar Cidadão hoje em dia.}
+{137}{}{Esse Smith é um cara legal.}
+{138}{}{Acho que nunca vou conseguir um Passe Diário.}
+{139}{}{Não bebe a água daqui não. Ela faz os contadores geiger apitarem.}
+{140}{}{Sempre que esses Cidadãos passam, não olham nos olhos nem dão um oi.}
+{141}{}{A Cidade do Vault pode não gostar da gente, mas pelo menos nos protege.}
+{142}{}{Cuidado com esse Autodoc. Ele te cura... na maioria das vezes. Só não force a sorte.}
+{143}{}{O Ed, negociante de brahmin, teve que subir os preços de novo pra pagar a guarda do mês.}
+{144}{}{Aquele Skeev deixou eu passar um pouco de bebida pra cidade por uma porcentagem.}
+{145}{}{Tô na estrada faz uma semana. Vim da NCR, lá do sul.}
+{146}{}{Uns amigos meus foram pra Reno... não vejo eles desde então.}
+{147}{}{Ouvi dizer que Reno tá ficando tensa de novo. Aquelas famílias se odeiam.}
+{148}{}{Ouvi dizer que os ghouls lá de Gecko tão planejando atacar a cidade.}
+{149}{}{Não vá contrariar os Cidadãos, ou eles te jogam no Centro de Detenção.}
+{150}{}{Essa Lynette é fria como gelo.}
+{151}{}{A Cidade do Vault não é bem uma cidade "livre". Mas não é ruim.}
+{152}{}{A Cidade do Vault é melhor que o Den. Só que não é tão divertida.}

@@ -1,0 +1,16 @@
+{100}{}{Você vê uma porta de Vault típica.}
+{101}{}{Essa é uma porta de Vault típica. Parece que os acoplamentos de energia dela travaram.}
+{102}{}{Porta não mexe}
+{103}{}{Essa porta tá presa. Precisaria de alguém muito forte pra abrir.}
+{104}{}{*Hrnnnnnn*... *hfff*... *hfff*}
+{105}{}{Mesmo com o pé de cabra, você ainda não é forte o bastante pra forçar a porta.}
+{106}{}{*Hrnnnnnn*}
+{107}{}{Com a ajuda do pé de cabra, você força a porta e abre.}
+{108}{}{*Hrnnnnn*}
+{109}{}{Usando sua força física bruta, você força a porta e abre.}
+{110}{}{Uau. Isso nem arranhou.}
+{111}{}{BUM não machuca porta}
+{112}{}{A porta tá presa, não trancada.}
+{113}{}{Porta presinha não trancadinha}
+{114}{}{A porta não fecha. Tá enroscada.}
+{115}{}{Porta não mexe.}

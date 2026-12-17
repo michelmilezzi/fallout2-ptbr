@@ -1,0 +1,50 @@
+{100}{}{Você vê um viajante.}
+{101}{}{Essa pessoa parece estar procurando algo.}
+{200}{}{É um escravista! Mate ele!}
+{201}{}{Mate o opressor!}
+{202}{}{Mate o escravista maldito!}
+{203}{}{Abaixo a escravidão! Matem os escravistas!}
+{204}{}{Morra, lixo escravista!}
+{250}{}{Olá!}
+{251}{}{E aí, estranho!}
+{300}{}{E aí, estranho, o que cê tá fazendo por essas bandas?}
+{301}{}{Tô perdido.}
+{302}{}{Só vagando por aí.}
+{303}{}{Nada demais. O que você tá fazendo aqui?}
+{304}{}{Procurando gente pra matar.}
+{305}{}{Nada não. Tchau.}
+{306}{}{hã?}
+{307}{}{Hum, acho que preciso ir agora. Tchau.}
+{310}{}{Eu queria poder te ajudar, mas já tô vagando por essas bandas há tanto tempo que nem sei mais onde fica nada.}
+{311}{}{Por que cê tá vagando por aqui?}
+{312}{}{O que cê tá fazendo por aqui?}
+{313}{}{Bem, boa sorte pra você.}
+{314}{}{Ah, bem, boa sorte pra você. Ah, e por falar nisso, cuidado com o Den. Eles gostam de vender gente lá.}
+{315}{}{O Den?}
+{316}{}{Vender gente?}
+{317}{}{Claro, tanto faz. Tchau.}
+{320}{}{Parece que a galera por aqui gosta de manter escravos. Eu tô aqui pra tentar libertar esses escravos. E se um ou outro escravagista morrer no processo, sem problemas.}
+{321}{}{Qual é o problema de ter escravos? Eu teria uns se conseguisse achar.}
+{322}{}{Vou ficar de olho nesses bastardos.}
+{323}{}{Matar nunca se justifica.}
+{324}{}{Matar? Eu te ajudo a matar eles.}
+{330}{}{Sério? Que ótimo. Bem, eu preciso ir procurar mais escravos pra libertar.}
+{331}{}{Boa sorte.}
+{335}{}{Não, às vezes você precisa matar uns poucos pra salvar muitos. Sacrifícios da terra. Além disso, eles são escravagistas; não é como se fossem gente de verdade.}
+{336}{}{É, você tem razão. Bem, eu tenho que ir.}
+{337}{}{Sério? Bem, pra mim você é carne morta.}
+{338}{}{Tanto faz. Até mais.}
+{340}{}{Seu bastardo! Vou te matar por isso!}
+{341}{}{Sua vadia! Vou te matar por isso!}
+{342}{}{Só se eu te matar primeiro!}
+{350}{}{É. Eles atacam grupos pequenos de gente. Quem sobrevive vai pros leilões.}
+{351}{}{Que horror. Vou lembrar de tomar cuidado com eles. Valeu.}
+{355}{}{A Den é uma cidade. Eles são especialistas em escravidão e todo tipo de maldade. Não prestam pra nada.}
+{356}{}{Valeu pela informação. Até mais.}
+{360}{}{Só quero acabar com as rotas de escravos.}
+{361}{}{Como assim?}
+{362}{}{Ah, tá. Boa sorte pra você.}
+{363}{}{Tanto faz. Até mais.}
+{370}{}{Tenta os escravagistas. Eles fazem umas mortes bem boas. Bonitas e sangrentas.}
+{371}{}{Legal. Valeu pela informação.}
+{372}{}{Você tá aqui. Prefiro é te matar.}

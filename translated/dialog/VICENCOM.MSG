@@ -1,0 +1,173 @@
+{100}{}{Você vê um terminal de computador. Ele está rodando algum tipo de rotina de diagnóstico.}
+{101}{}{Você vê o computador central da Cidade do Vault.}
+{102}{}{Você vê um terminal de computador. Ele está rodando algum tipo de rotina de diagnóstico.}
+{103}{}{Você vê uma caixa de metal falando sozinha com voz de mulher.}
+{104}{}{Você vê uma caixa de metal falante.}
+{105}{}{Você vê uma caixa de metal falando sozinha com voz de mulher.}
+{106}{}{O terminal de computador foi desligado.}
+{107}{}{Iniciando Diagnóstico do Sistema.}
+{108}{}{Uma vez iniciado, o Diagnóstico do Sistema pode ser cancelado a qualquer momento pelo operador do sistema.}
+{109}{}{A Vault-Tec recomenda manutenção e diagnósticos regulares do sistema pra garantir o funcionamento perfeito.}
+{110}{}{Vault-Tec: O primeiro e último nome em tecnologia de Vault.}
+{111}{}{Iniciando Diagnóstico do Sistema.}
+{112}{}{Sistemas de Segurança...}
+{113}{}{Terminal de Entrada: Desativado.}
+{114}{}{Câmeras de Segurança... 1A... 1B... 1C estão operando com eficiência máxima.}
+{115}{}{Sistema de Segurança... 2A... 2B... 2C estão operando com eficiência máxima.}
+{116}{}{Sistema de Segurança... 3A... 3B... 3C estão operando com eficiência máxima.}
+{117}{}{Sistemas Ambientais...}
+{118}{}{Ventilação 1A... 1B... estão operando com eficiência máxima.}
+{119}{}{Ventilação 2A... 2B...}
+{120}{}{2B...}
+{121}{}{Confirmando...}
+{122}{}{Atenção: Obstrução detectada na Ventilação 2B.}
+{123}{}{Verificando Sistemas Ambientais…}
+{124}{}{A obstrução foi registrada no relatório de manutenção da engenharia e um operador foi notificado.}
+{125}{}{Continuando verificação...}
+{126}{}{Ventilação 2C... 2D... operando em eficiência ótima.}
+{127}{}{Ventilação 3A... 3B... 3C... 3D... 3E... operando em eficiência ótima.}
+{128}{}{Temperatura e umidade dentro do Vault estão dentro das especificações exigidas.}
+{129}{}{Fornecimento de Energia...}
+{130}{}{Todos os níveis de energia estão dentro das especificações exigidas.}
+{131}{}{O modo de economia de energia pros níveis dois e três permanece ativo.}
+{132}{}{Atenção: A porta do Vault está aberta. Em caso de emergência, a porta vai se fechar.}
+{133}{}{Todas as leituras normais. Diagnóstico do sistema concluído. Preparando pra gravar no disco...}
+{134}{}{Leituras foram salvas no holodisk.}
+{135}{}{A lista de leituras foi transferida pro Escritório Central de Listas.}
+{136}{}{Três listas de backup estão sendo inseridas no Source Safe.}
+{137}{}{O backup de segurança das listas está sendo enviado pro servidor central de listas pra distribuição a todos os outros terminais na Cidade do Vault.}
+{138}{}{Já é seguro desligar o terminal.}
+{139}{}{Obrigado.}
+{140}{}{Iniciando Diagnóstico do Sistema.}
+{141}{}{Uma vez iniciado, o Diagnóstico do Sistema pode ser cancelado a qualquer momento pelo operador do sistema.}
+{142}{}{A Vault-Tec recomenda manutenção e diagnósticos regulares do sistema pra garantir o funcionamento perfeito.}
+{143}{}{Vault-Tec: O primeiro e último nome em tecnologia de Vault.}
+{144}{}{Iniciando Diagnóstico do Sistema.}
+{145}{}{Sistemas de Segurança...}
+{146}{}{Terminal de Entrada: Desativado.}
+{147}{}{Câmeras de Segurança... 1A... 1B... 1C estão operando com eficiência máxima.}
+{148}{}{Sistema de Segurança... 2A... 2B... 2C estão operando com eficiência máxima.}
+{149}{}{Sistema de Segurança... 3A... 3B... 3C estão operando com eficiência máxima.}
+{150}{}{Sistemas Ambientais...}
+{151}{}{Ventilação 1A... 1B... estão operando com eficiência máxima.}
+{152}{}{Ventilação 2A... 2B... 2C... 2D... estão operando com eficiência máxima.}
+{153}{}{Ventilação 3A... 3B... 3C... 3D... 3E... estão operando com eficiência máxima.}
+{154}{}{Temperatura e umidade dentro do Vault estão dentro das especificações exigidas.}
+{155}{}{Fornecimento de Energia...}
+{156}{}{Todos os níveis de energia estão dentro das especificações exigidas.}
+{157}{}{O modo de economia de energia pros níveis dois e três permanece ativo.}
+{158}{}{Atenção: A porta do Vault está aberta. Em caso de emergência, a porta vai se fechar.}
+{159}{}{Todas as leituras normais. Diagnóstico do sistema concluído. Preparando pra gravar no disco...}
+{160}{}{Leituras foram salvas no holodisk.}
+{161}{}{A lista de leituras foi transferida pro Escritório Central de Listas.}
+{162}{}{Três listas de backup estão sendo inseridas no Source Safe.}
+{163}{}{O backup de segurança das listas está sendo enviado pro servidor central de listas pra distribuição a todos os outros terminais na Cidade do Vault.}
+{164}{}{Já é seguro desligar o terminal.}
+{165}{}{Obrigado.}
+{166}{}{Você vê uma caixa de metal falando com o ar numa voz de mulher. A mulher deve estar dentro da caixa! Ela deve estar mesmo bem apertada aí dentro.}
+{167}{}{Você acessou o Computador Central da Cidade do Vault. A interface parece relativamente fácil de entender; tudo parece estar dividido em arquivos.}
+{168}{}{Ôi? Ôi?}
+{169}{}{Tentar forçar a caixa pra abrir e deixar a mulher sair.}
+{170}{}{Andar cambaleando}
+{171}{}{Pesquisar nos arquivos a localização do Vault 13.}
+{172}{}{Pesquisar nos arquivos por qualquer menção ao Garden of Eden Creation Kit.}
+{173}{}{Inserir o disco da usina de energia de Gecko no computador.}
+{174}{}{Forçar o computador pra abrir e procurar um módulo de reconhecimento de voz.}
+{175}{}{Inserir o Pip Boy no slot que você notou antes.}
+{176}{}{Inserir o Pip Boy no slot que você notou antes.}
+{177}{}{Sair do terminal.}
+{178}{}{A caixa de metal não responde.}
+{179}{}{Tentar forçar a caixa pra abrir e deixar a mulher sair.}
+{180}{}{Andar cambaleando}
+{181}{}{Você se ajoelha embaixo da caixa de metal. Cava os dedos numa das tábuas embaixo da caixa e arranca ela. Não tem nenhuma mulher aí! Só um monte de cobras mortas e luzes brilhantes.}
+{182}{}{Meter a mão nas cobras, procurar por aí.}
+{183}{}{Andar cambaleando}
+{184}{}{Tem um TRRRRRRRZZZZZ e depois...}
+{185}{}{...você acorda.}
+{186}{}{Andar cambaleando}
+{187}{}{Você força o painel embaixo da máquina e procura por um módulo de reconhecimento de voz. Não acha nenhum... as placas de circuito desse computador parecem bem diferentes das do computador do Vault 13.}
+{188}{}{Recolocar o painel e olhar os arquivos do computador.}
+{189}{}{Valeu a tentativa. Melhor ir procurar em outro lugar.}
+{190}{}{Ao recolocar o painel, porém, você nota de repente uma pequena imagem do Pip Boy embaixo do terminal. Ao lado da imagem tem um encaixe que parece ter o tamanho do seu Pip Boy.}
+{191}{}{Encaixar seu Pip Boy no espaço vazio.}
+{192}{}{Deixar o terminal.}
+{193}{}{Bem na hora que você tá pra sair cambaleando, você vê o homenzinho sorridente do seu Pip Boy piscante embaixo da caixa de metal! Ele tá apontando pra um espaço vazio ao lado dele. Talvez ele queira falar com o homenzinho do seu Pip Boy.}
+{194}{}{Bem na hora que você tá pra virar as costas, você nota de repente uma pequena imagem do Pip Boy embaixo do terminal. Ao lado da imagem tem um encaixe que parece ter o tamanho do seu Pip Boy.}
+{195}{}{Meter a coisinha de mão do seu homenzinho Pip Boy no encaixe pra eles poderem falar.}
+{196}{}{Encaixar seu Pip Boy no espaço vazio.}
+{197}{}{Deixar o terminal.}
+{198}{}{Rapaz! Os dois parecem ter MUITO assunto pra conversar! Eles falam em palavras estranhas que parecem rangido, apito e chilrear de mantis. No final, tem um bipe e seu Pip Boy desliza pra fora.}
+{199}{}{Pegar seu Pip Boyzinho e ir embora}
+{200}{}{Uma pequena janela abre na tela do terminal com um Pip Boy sorridente ao lado. Enquanto você observa, o Pip Boy começa a assobiar silenciosamente e bater os pés. Uma luz vermelha pisca perto do slot do computador.}
+{201}{}{Esperar...}
+{202}{}{Cancelar o procedimento e sair do terminal.}
+{203}{}{Um barulho de atrito nada saudável vem do slot do Pip Boy. O Pip Boy continua a assobiar silenciosamente e bater os pés.}
+{204}{}{Esperar...}
+{205}{}{Cancelar o procedimento e sair do terminal.}
+{206}{}{O Pip Boy de repente para e franze a cara. Um ponto de exclamação aparece acima da cabeça dele, e ele começa a balançar o dedo pra você.}
+{207}{}{Mostrar o dedo de volta pro babaca!}
+{208}{}{Tentar descobrir o que tá errado.}
+{209}{}{Cancelar o procedimento e sair do terminal.}
+{210}{}{Um pequeno display abaixo do Pip Boy informa que sua última manutenção programada foi há 50.352 anos. Os arquivos estão corrompidos e precisam ser "reformatados". Deseja continuar?}
+{211}{}{Uh... claro.}
+{212}{}{Quê... não! De jeito nenhum!}
+{213}{}{Cancelar o procedimento e sair do terminal.}
+{214}{}{Iniciando procedimento... Reformatando o Pip Boy...}
+{215}{}{}
+{216}{}{Esperar...}
+{217}{}{Cancelar o procedimento e sair do terminal.}
+{218}{}{Iniciando procedimento...}
+{219}{}{Reformatando o Pip Boy...}
+{220}{}{Ei! Devolve o meu maldito Pip Boy!}
+{221}{}{Cancelar! Cancelar!}
+{222}{}{O Arquivo Geográfico do Norte da Califórnia está sendo copiado pro banco de dados do Pip Boy.}
+{223}{}{Copiando arquivo... Broken Hills... Gecko... New California Republic... New Reno... Redding... Cidade do Vault... Download completo.}
+{224}{}{Continuar procurando nos arquivos por mais informações.}
+{225}{}{Sair do terminal.}
+{226}{}{Você voltou ao menu principal. Uma série de arquivos e programas de busca estão listados na tela do terminal.}
+{227}{}{Procurar por qualquer menção ao Vault 13 nos arquivos.}
+{228}{}{Procurar por referências ao Garden of Eden Creation Kit.}
+{229}{}{Acessar os relatórios sobre o gerador de energia da Cidade do Vault.}
+{230}{}{Sair do terminal.}
+{231}{}{Segundo os relatórios de saída, parece que o Gordon tava certo. O gerador da Cidade do Vault já tá quase no limite. Sem um novo suprimento de energia, a Cidade do Vault não vai conseguir se expandir.}
+{232}{}{Continuar procurando nos arquivos.}
+{233}{}{Sair do terminal.}
+{234}{}{Os arquivos listam só dois vaults: o Vault 8 (este aqui) e o Vault 15, localizado bem ao sul. Estranhamente, não há nenhuma menção ao Vault 13.}
+{235}{}{Você registra a localização do Vault 15 no seu Pip Boy.}
+{236}{}{Continuar procurando nos arquivos por mais informações.}
+{237}{}{Sair do terminal.}
+{238}{}{Segundo os arquivos, não há nenhum GECK em estoque no Departamento de Utilidades da Cidade do Vault. O povo da Cidade do Vault parece ter usado o único que tinham pra ajudar a fundar o lugar quando vieram pra superfície.}
+{239}{}{Rolar pelo resto das informações.}
+{240}{}{Pelo que você consegue entender nos arquivos, dois GECKs faziam parte do pacote padrão de inventário de todo Vault. Porém, só um foi enviado pro Vault 8.}
+{241}{}{Fazer referência cruzada com as informações de envio do GECK.}
+{242}{}{Voltar ao menu principal.}
+{243}{}{Sair do terminal.}
+{244}{}{Devido a um erro de envio, parece que o Vault 8 recebeu uma caixa de chips de água excedentes destinada a outro Vault. O outro Vault provavelmente recebeu o segundo GECK do Vault 8.}
+{245}{}{Voltar ao menu principal.}
+{246}{}{Sair do terminal.}
+{247}{}{Uma pequena janela abre na tela do terminal com um Pip Boy sorridente ao lado. Enquanto você observa, o Pip Boy olha direto pra você, dá uma piscadinha e faz um sinal de aprovação com o polegar. Uma luz vermelha pisca ao lado do slot do computador.}
+{248}{}{Fazer um sinal de aprovação com o polegar pro Pip Boy.}
+{249}{}{Mostrar o dedo pro Pip Boy.}
+{250}{}{As Informações de Desenvolvimento do Fallout 2 estão sendo inseridas no banco de dados do Pip Boy. Copiando arquivo... Créditos de Desenvolvimento da Cidade do Vault... Download completo.}
+{251}{}{Danke.}
+{252}{}{É melhor essa perda de tempo valer alguns pontos de perícia extra, ou eu vou ficar bem puto.}
+{253}{}{O Pip Boy na tela dá um tchauzinho, e então a tela fica preta. O terminal foi desligado.}
+{254}{}{Sair.}
+{255}{}{É, é melhor cê correr, seu merdinha.}
+{256}{}{O terminal foi desligado. Você não tem a menor ideia de como ligar o sistema de novo.}
+{257}{}{Sair.}
+{258}{}{Lendo Disco... Dados do Reator: Usina de Energia Atômica... Eficiência: 43%/75%... Erro: Calibração da Usina - MD4/gh1... Deseja otimizar?}
+{259}{}{}
+{260}{}{}
+{261}{}{}
+{262}{}{}
+{263}{}{Iniciar procedimento de otimização.}
+{264}{}{Cancelar a operação e vasculhar os arquivos.}
+{265}{}{Sair do terminal.}
+{266}{}{Iniciando procedimento de otimização... Otimizando... Otimização concluída. Por favor, remova o disco.}
+{267}{}{}
+{268}{}{}
+{269}{}{}
+{270}{}{Vasculhar os arquivos.}
+{271}{}{Sair do terminal.}
+{272}{}{Oooooooh. Isso fórmiga tudim.}

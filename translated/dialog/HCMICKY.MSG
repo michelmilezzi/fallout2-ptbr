@@ -1,0 +1,47 @@
+{100}{}{Você vê um cavalheiro baixinho e ágil.}
+{101}{}{Você vê Micky, o caçador de tesouros.}
+{102}{}{Esse homem baixinho parece amigável e corajoso. Seu olhar dispara pra todo lado, como se procurasse objetos brilhantes.}
+{103}{}{E aí, amigo! Não viu nenhuma joia ou metal precioso jogado por aí, viu não?}
+{104}{}{Mais uma vez, você me agracia generosamente com sua presença. Algum tesouro escondido por aí que eu devesse saber?}
+{105}{}{E aí, alguma riqueza que precisa ser rastreada? Eu sou o melhor dos melhores!}
+{106}{}{Sem tresoro hoje.}
+{107}{}{Sim. Preciso da sua ajuda.}
+{108}{}{Quem C?}
+{109}{}{Tchau.}
+{110}{}{Não, hoje não. Mas se eu encontrar alguma coisa, te aviso.}
+{111}{}{Bem, na verdade, sim. Acho que você seria o parceiro perfeito pra, digamos assim, uma "parceria de negócios".}
+{112}{}{Qual é seu nome?}
+{113}{}{Deixa pra lá.}
+{114}{}{Eu? Sou Micky, o suave e charmoso Caçador de Tesouros de Broken Hills.}
+{115}{}{Cazadorr?}
+{116}{}{Tchauzinho.}
+{117}{}{Caçador de Tesouros?}
+{118}{}{Que legal. Bom dia.}
+{119}{}{Não me diga que você nunca ouviu falar de mim! Nunca te contaram as histórias do Micky Veloz? Dos tiroteios em fuga, da ação com as duas mãos, e das pilhagens perniciosas?}
+{120}{}{Nup.}
+{121}{}{Receio que nunca tive o prazer.}
+{122}{}{Bom, cê tá perdendo, amigo. Um dia desses vou te contar os detalhes macabros.}
+{123}{}{Bommm.}
+{124}{}{Vou ficar esperando ansioso.}
+{125}{}{Ah, bom. Acho que não devia me surpreender. O mercado pra Caçadores de Tesouro caiu muito nos últimos anos. Essa coisa toda de morte, fome e luta pela sobrevivência realmente prejudica o senso de aventura das pessoas. De qualquer forma, me mantenha em mente se aparecer alguma coisa.}
+{126}{}{Beleza.}
+{127}{}{Você vai ser o primeiro da minha lista.}
+{128}{}{Sério?! Que ótimo! O que vai ser? Ouro? Joias? Artefatos sagrados?}
+{129}{}{Muita grana.}
+{130}{}{Deixa pra lá.}
+{131}{}{Aparentemente, uma boa grana. O suficiente pra viver bem por um bom tempo.}
+{132}{}{Bom, na verdade, acho que vou trabalhar nisso sozinho por mais um tempo.}
+{133}{}{Uau! Essa é a chance que eu tava esperando. E aí, o que cê acha? Sociedade 50/50?}
+{134}{}{Yahh!}
+{135}{}{Nup. Tchau}
+{136}{}{Ah, pode apostar.}
+{137}{}{Pensando bem, acho que vou tentar conseguir sozinho. Até mais.}
+{138}{}{Excelente! Então qual é a história? Onde tão os vilões? O que cê quer que eu faça?}
+{139}{}{Vem cumigo! Vai em lugar escuro.}
+{140}{}{Digamos assim, cê vai passar um tempinho nas "cavernas" daqui.}
+{141}{}{Maneiro! Só me aponta a direção certa!}
+{142}{}{Onde tesôro? Centro?}
+{143}{}{Bom, eu não tenho certeza ainda. Me disseram que talvez eu achasse um tesouro por aqui.}
+{144}{}{O quê? Na área do centro? Ha! Quem cê disse isso ou tá mentindo ou é louco. Com exceção de alguns lugares mais fedidos e úmidos de Broken Hills, eu já vasculhei essa cidade inteira e não achei nada. Aliás, tô pensando em ir embora.}
+{145}{}{Que penna. Tchau-tchau.}
+{146}{}{Que pena. Eu tava mesmo esperando umas dicas. Bom, tchau.}

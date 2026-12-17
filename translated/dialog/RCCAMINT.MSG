@@ -1,0 +1,81 @@
+{100}{}{Você vê um minerador baixo e robusto, com cabelo preto encaracolado.}
+{101}{}{Você vê Caminetto, um minerador brigão da Mina Kokoweef.}
+{102}{}{Você vê um homem corpulento com ar de lutador confiante.}
+{103}{}{Caminetto, seus mineradores da Kokoweef são só conversa e nada de ação.}
+{104}{}{Eu vou te mostrar pra onde ir, Bette Blasfema.}
+{105}{}{Você não conseguiria me mostrar pra onde ir nem com um mapa.}
+{106}{}{Só porque eu não quereria chegar tão perto de você.}
+{107}{}{Não se lisonjeie, seu verme.}
+{108}{}{Cê ia ter sorte se pegasse um verme em vez daquela furadeira que cê costuma usar.}
+{109}{}{Bom, pelo menos minha furadeira dura mais que trinta segundos.}
+{110}{}{Não é de se estranhar que a maquinaria da Morningstar tá sempre quebrando.}
+{111}{}{Vou te mostrar quebrado, com meus punhos!}
+{112}{}{Seus punhos? Seu hálito já é ruim o suficiente.}
+{113}{}{Não sei como cê consegue sentir isso com esse fedor de 3 semanas que cê tem.}
+{114}{}{Fedor? Inferno, só de olhar pra você já me dá dor.}
+{115}{}{Você não sabe nada de dor, mas eu vou te ensinar uma coisa.}
+{116}{}{Você vai me ensinar?}
+{117}{}{É, isso mesmo. Porque sua mãe com certeza não ensinou.}
+{118}{}{Cê tá falando da minha mãe agora? Que original.}
+{119}{}{Vou fazer um trabalho melhor criando uma cara nova pra você. Essa velha aí não tem muita graça de se olhar.}
+{120}{}{Você e mais quem?}
+{121}{}{Só eu, e já basta. Mas aposto que nós, Morningstars, damos conta de vocês, Kokoweefs fracotes, qualquer hora.}
+{122}{}{Acho que não. Aqui quem manda é Kokoweef. Vou ter que te ensinar isso.}
+{123}{}{Vai ser difícil você fazer isso depois que eu te deixar desmaiado.}
+{124}{}{Acha que vai ter sorte, é?}
+{125}{}{Não preciso de sorte pra te esmagar.}
+{126}{}{Vai me esmagar com essa gordura toda? Ui, agora sim tô com medo.}
+{127}{}{Ou parte pra briga ou cala a boca, seu pirralho.}
+{128}{}{Vem pegar, sua bruxa velha.}
+{129}{}{Agora quem que tá esperando ter sorte?}
+{130}{}{Foi isso, vou acabar com você por essa.}
+{131}{}{Quem diabos é esse aí nos vigiando?}
+{132}{}{Alguém novo. Ei, isso aqui é um assunto privado! Vamos pegar ele!}
+{133}{}{Por uma vez eu concordo com você. Pega ele!}
+{134}{}{Você fez um belo trabalho aí. Colocou cada maldito mineiro de Redding atrás das grades.}
+{135}{}{Você teve muita cara de pau, nos trancando.}
+{136}{}{A gente só tava se divertindo um pouco. Nos solte.}
+{137}{}{O que a gente tava fazendo não era da sua conta.}
+{138}{}{Vai pra puta que pariu daqui.}
+{139}{}{Me tira daqui.}
+{140}{}{Ei, me solta.}
+{141}{}{Eu sou inocente.}
+{142}{}{Eu não fiz nada}
+{143}{}{Xerife? Eu preciso mijar.}
+{144}{}{Que diabos você quer?}
+{145}{}{Não vou deixar vocês brigarem.}
+{146}{}{Só quero saber o que tá rolando aqui.}
+{147}{}{Eu e meus rapazes vamos dar uma lição nesses maricas do Morningstar. Começando com a Bette Blasfema ali.}
+{148}{}{Por quê? O que começou isso?}
+{149}{}{Entendi. Bem, não posso deixar vocês fazerem isso. Parem com isso agora.}
+{150}{}{A gente só ficou cansado dos filhos da mãe fedendo o nosso bar.}
+{151}{}{Isso não é motivo suficiente. Não posso deixar vocês brigarem.}
+{152}{}{Bem, isso parece ser um problema, com certeza. Não te culpo. Boa sorte.}
+{153}{}{Ah é? Como você vai nos impedir?}
+{154}{}{Eu mato o primeiro que der um soco.}
+{155}{}{Vou só pedir bem educadinho. Depois vou carregar minhas armas e esperar um pouco de prática de tiro.}
+{156}{}{O Xerife me pediu pra ajudar ele enquanto tá de perna quebrada. Eu tenho que cumprir minha palavra com ele.}
+{157}{}{Bom, tá... pelo bem do Xerife, acho que dá pra segurar um pouco.}
+{158}{}{Valeu. Eu tava torcendo pra você ver as coisas assim. Até mais.}
+{159}{}{Nossa, mas que santinho você é. Acho que não gostei do seu tom, parceiro.}
+{160}{}{Cê não precisa gostar disso. Vai andando comigo até a Cadeia ou eu arrasto seu corpo até lá. Escolha sua.}
+{161}{}{Ah, desculpa. Não quis ser mal-educado. Já vou saindo. Adeus.}
+{162}{}{Tá bom, tá bom. Eu vou se cê prender a Bette também. Isso parece um acordo justo.}
+{163}{}{Você não tá em posição de fazer acordos.}
+{164}{}{Não é uma má ideia. Umas grades entre vocês dois deve esfriar as coisas um pouco. Vamos, vocês dois.}
+{165}{}{Se acha durão, né. Não acho que cê consiga nos levar sem que alguém morra. Cê acha que o Xerife vai gostar disso?}
+{166}{}{Não, acho que não.}
+{167}{}{Não importa pra mim. Não vai ser *meu* sangue que vai ser derramado.}
+{168}{}{Acho que me pegou aí. Tá, eu vou quietinho. (pros outros) Voltem pra mina, rapaziada. Vejo vocês amanhã.}
+{169}{}{Boa escolha.}
+{170}{}{Não se preocupa, eu vou levar a Bette pra te fazer companhia. Não é, Bette?}
+{171}{}{Não acho que vai ser assim. Acho que cê se meteu no meio e agora nós dois vamos te desmontar.}
+{172}{}{Então eu vou ter que prender você e a Bette.}
+{173}{}{Então eu vou ter que matar você e a Bette.}
+{174}{}{Hmm, acho que preciso ir pra outra parte de Redding. Agora mesmo. Adeus.}
+{175}{}{Pode apostar que não. Por que cê não volta e diz pra ele que não tinha nada que cê pudesse fazer?}
+{176}{}{Chega. Já tô cansado da sua boca. Última chance: vai quieto ou eu te desmonto.}
+{177}{}{Talvez eu faça isso. Não quero machucar ninguém. Adeus.}
+{178}{}{Tá bom, acho que a gente já entendeu o recado - né, Bette? (ela concorda) Cê nos pegou. Nos leve, Xerife.}
+{179}{}{Assim é que se fala.}
+{180}{}{Não, agora já era. Vou ter que abrir um pé de pancada em vocês dois.}

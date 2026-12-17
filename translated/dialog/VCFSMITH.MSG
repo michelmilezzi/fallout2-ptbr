@@ -1,0 +1,8 @@
+{100}{}{Você vê uma mulher com cara de cansada.}
+{101}{}{Você vê a Sra. Smith.}
+{102}{}{Cê vai querer falar com meu marido.}
+{103}{}{Eu e meu marido agradecemos.}
+{104}{}{Obrigada... meu marido tem uma coisa pra você, pelo incômodo.}
+{105}{}{Vamo precisar desse arado logo...}
+{106}{}{Cai fora daqui antes que eu chame os guardas!}
+{107}{}{Cê parece ser gente boa. Podia nos ajudar com um problema?}

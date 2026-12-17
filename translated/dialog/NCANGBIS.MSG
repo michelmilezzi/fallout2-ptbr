@@ -1,0 +1,201 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê Angela Bishop.}
+{101}{}{Você vê Angela Bishop gritando.}
+{150}{}{Você vê uma jovem atraente vestida em couro justo.}
+{151}{}{Você vê Angela Bishop. Quando ela cruza o olhar com o seu, lambe os lábios lentamente.}
+{175}{}{Você vê uma jovem vestida em couro justo. Ela parece chique demais pra ser puta.}
+{176}{}{Você vê Angela Bishop. Ela dá um sorriso de desdém pra você.}
+{200}{}{Meu pai vai te MATAR quando souber como você me tratou.}
+{205}{}{Eu SEI que foi você. Vou achar um jeito de te pegar pelo que fez com meu pai.}
+{210}{}{Hmpf. Se não é a grande heroína.}
+{215}{}{Melhor rezar pra não cair pelo chão, lata-velha.}
+{220}{}{Eu tô ENTEDIADA.}
+{221}{}{Olá.}
+{222}{}{Você. Fala comigo. Agora.}
+{223}{}{Você. Vem aqui. Agora.}
+{224}{}{Hmm, delícia.}
+{225}{}{Hmmmm.}
+{226}{}{Ora, ora…}
+{230}{}{Eu tô ENTEDIADA.}
+{231}{}{Parece uma das putas novas do papai…}
+{232}{}{Mais uma rameira barata do papai…}
+{240}{}{Não te vi por aqui antes. Qual é seu nome, estranho? (Sorri de canto.) Na verdade, deixa, não quero saber. Cê tá tão entediado quanto eu?}
+{241}{}{Você de novo. Já entediado?}
+{242}{}{Iami iami Eu gosta de iami}
+{243}{}{Eu costumava viajar com um chamado Iam ele ficava me atirando pelas costas com rajada}
+{244}{}{Eu também entediado}
+{245}{}{Nãããão eu tenho que ir agora}
+{246}{}{Não.}
+{247}{}{Sim.}
+{248}{}{Uh... por que cê tá me olhando assim?}
+{249}{}{Posso tá entediado. Por quê, tá procurando um pouco de emoção, princesa?}
+{250}{}{Não muito. Eu tenho um lugar pra ir.}
+{260}{}{Ah, ISSO vai ser interessante. Vem comigo, quero te mostrar meu quarto.}
+{261}{}{'Táa mocinha bonita.}
+{262}{}{Uh… nós vamo brincá?}
+{263}{}{Eu não vai.}
+{270}{}{Pode crer. Vem.}
+{271}{}{Eu vem}
+{272}{}{Eu gosta brincá. Mas eu só brinca comigo mesmo}
+{280}{}{Exatamente…}
+{281}{}{Siga ela.}
+{290}{}{Ah, qual é! Por faaavor? Eu realmente queria te mostrar meu quarto. Vai ser rapidinho, prometo.}
+{291}{}{Não vou! Eu não vou! Não me faz ir! Não me leva pra lugar ruim! Não!}
+{292}{}{Tá bom. Eu não quero você triste. Eu vou}
+{293}{}{EU VOU EMBORA PARA DE FALAR COMIGO}
+{300}{}{Chega, seu retardado idiota! Sai daqui então! ::Idiota.::}
+{310}{}{Cê é NOVO ou coisa assim? Eu sou Angela BISHOP. Meu pai é o CHEFE da Família Bishop.}
+{311}{}{Cê trabalha pra ele, o que significa que trabalha pra MIM.}
+{312}{}{É melhor cê fazer o que eu digo, e eu digo que cê vem comigo. Agora.}
+{313}{}{Cê tá certa: Seu pai É o chefe da Família Bishop. É por isso que a gente não vai a lugar nenhum.}
+{314}{}{Bom, se cê vai usar essa carta toda... vamos lá.}
+{315}{}{Não é que eu não esteja LISONJEADO, mas…}
+{316}{}{Não. Eu falei sério da primeira vez.}
+{317}{}{Sem chance, docinho. Corre pro seu canto antes que leve umas palmadas.}
+{318}{}{Vamo deixar uma coisa clara, princesa: eu dou as ordens, você as recebe.}
+{320}{}{Se cê tá entediada, princesa… senta na sua mão e gira. Eu tô fora daqui.}
+{330}{}{Cê vai se arrepender de ter me rejeitado. O papai vai começar a ouvir TODO tipo de coisa sobre você em breve. Só espera.}
+{340}{}{Por quê? Tô conseguindo uma reação sua? (Ela dá um passo em sua direção, e sua voz baixa.) Tô te dando um... trabalhinho DIFÍCIL?}
+{341}{}{Não muito.}
+{342}{}{Garota, cê é encrenca. Vamos parar com isso agora.}
+{343}{}{Com licença. Cê podia recuar um pouco, por favor?}
+{344}{}{Sim, tá ficando bem difícil. Você pode me ajudar com isso?}
+{345}{}{Não, mas eu preciso ir.}
+{350}{}{(Dá mais um passo pra frente, quase te tocando.) Eu não TÔ com vontade. O que você vai fazer sobre isso?}
+{352}{}{Nada. Olha, recua. Não tô no clima.}
+{353}{}{Recua. Eu NÃO tô no clima pra essa sua onda de má-menina, ouviu bem?}
+{354}{}{O que VOCÊ vai fazer sobre isso? Cê fala grosso, mas será que aguenta o tranco?}
+{360}{}{Claro que posso.}
+{361}{}{Olha: eu tenho um pouco de Jet no meu quarto… e NÃO aquela porcaria barata que dão pras prostitutas e drogados de esquina. Quer voar?}
+{362}{}{Claro. Aperta o cinto, gata.}
+{363}{}{Eu vou nessa viagem com você.}
+{364}{}{Seu pai sabe que você faz essa merda?}
+{365}{}{Mudei de ideia. Não, obrigado.}
+{366}{}{Não, só quis ver se você era a piranha que eu achava que era. Até mais, princesa.}
+{370}{}{Cuidado com o que fala comigo. Eu sou a Angela BISHOP. Meu pai é o CHEFE da Família Bishop. Você vai me tratar com o mesmo respeito que trata ele, ou vão ficar recolhendo pedaços de você da parede. ENTENDEU?}
+{371}{}{Sim, entendi que você precisa que alguém te ponha no seu lugar, PRINCESA, e eu sou justo o homem pra isso.}
+{372}{}{Entendido. Que bom que esclarecemos essa coisa da família.}
+{373}{}{Calma. Eu só tava brincando com você.}
+{374}{}{Deixa isso de lado.}
+{375}{}{Esquece essa merda. Eu vou embora.}
+{380}{}{Seu filho da... eu devia ir contar pro papai agora mesmo o que você me disse.}
+{381}{}{Então por que você não vai? Não tô te impedindo, princesa.}
+{382}{}{Acho que não vai. Acho que você quer ver que tipo de homem eu sou.}
+{383}{}{Vamos parar com isso agora antes que alguém se machuque.}
+{384}{}{É, por que você não vai fazer isso? Tenho coisa melhor pra fazer.}
+{385}{}{Esquece essa palhaçada de criança. Eu tô fora.}
+{390}{}{Você... você não vale meu TEMPO.}
+{391}{}{E você não vale o meu, moleque mimado.}
+{392}{}{Querida, você não teria como PAGAR pelo meu tempo.}
+{393}{}{O sentimento é mútuo.}
+{394}{}{É, foi o que eu pensei. Eu tô fora.}
+{400}{}{Ah, é? Que tipo de homem você é? Vai me MOSTRAR?}
+{401}{}{É. Vamos pro seu quarto, princesa, e eu te mostro o que é um homem de verdade.}
+{402}{}{Não, só tava curioso pra ver o quanto de puta você realmente é. Até mais, gata.}
+{410}{}{É, é melhor você saber como as coisas funcionam por aqui. (Te olha de cima a baixo.)}
+{411}{}{Uh...}
+{413}{}{(Fica ali sem graça enquanto ela te examina.)}
+{420}{}{Tudo bem então... (Te olha de cima a baixo.)}
+{422}{}{Ok, então...}
+{430}{}{(Dá de ombros.) Ele não se importa. (Franze a testa.) Olha, você quer vir voar comigo ou não?}
+{432}{}{Tudo bem, então. Vamos pro seu quarto.}
+{433}{}{Olha, não podemos só ser amigos?}
+{434}{}{Não, é melhor eu ir.}
+{435}{}{Não. Se eu quisesse uma cadela, eu ia buscar um cachorro. Até mais.}
+{440}{}{O QUÊ que cê acabou de me dizer?}
+{441}{}{Nada. Vamos pro seu quarto.}
+{442}{}{Eu disse: "não podemos só ser amigos?"}
+{443}{}{Nada. Olha, é melhor eu ir.}
+{450}{}{Ei, é você… nós tivemos bons momentos antes de você sair por aí chutando a bunda da Enclave. Quer reviver alguns desses momentos?}
+{451}{}{Você de novo. Quer perder um tempinho?}
+{452}{}{Agora não.}
+{453}{}{Tá bom. Vamos pro seu quarto.}
+{460}{}{Eu ouvi sobre o que você fez com a Enclave,}
+{1460}{}{.}
+{1461}{}{. Eu vi seu último filme.}
+{462}{}{Bem, bem:}
+{1462}{}{. Eu ouvi sobre suas proezas no ringue.}
+{463}{}{MUITO impressionante. Acho que você é exatamente a pessoa certa pra me ajudar com esse… problema que eu tenho.}
+{464}{}{Eu ter problemas}
+{465}{}{Só cê pode evitar incêndio na floresta}
+{466}{}{Sair cambaleando}
+{467}{}{Que problema é esse?}
+{468}{}{Não, acho que não. Melhor eu ir indo.}
+{469}{}{Não tenho tempo pra isso. Tô fora daqui.}
+{480}{}{Olha só, eu tenho uma leva de Jet de primeira no meu quarto, e não consigo dar conta sozinho.}
+{481}{}{Ah, é?}
+{482}{}{E isso é um problema porque...?}
+{483}{}{Uh... acho que eu não sou a pessoa cert...}
+{490}{}{Nunca te vi por aqui antes. Cê é uma das putas novas do Papai?}
+{491}{}{Hã?}
+{493}{}{Não. E você?}
+{494}{}{Não, só de passagem.}
+{495}{}{Você deve ser a filha do Bishop. Eu trabalho pro seu pai, Srta. Bishop.}
+{496}{}{Na verdade, eu TRABALHO pro seu pai. Sou um dos homens de confiança dele.}
+{497}{}{Na verdade, eu TRABALHO pra ele como um dos seus capangas.}
+{499}{}{Não sou puta, mas acabei de falar com uma.}
+{510}{}{Bem, dá pra ver que os padrões de contratação do Papai não mudaram nada. Se cuida por aqui, querida, ou cê vai se machucar.}
+{511}{}{Okayeee! Valeu!}
+{520}{}{Tipo merda escorrendo pelos intestinos, né? Não fica muito tempo, sua vadia, ou cê vai se machucar.}
+{521}{}{Tanto faz.}
+{522}{}{Vadia...}
+{531}{}{É, entendo que cê precisa de alguém pra te botar no seu lugar, PRINCESA, e eu sou bem a pessoa certa pra isso.}
+{532}{}{Entendido, Srta. Bishop.}
+{534}{}{Melhor eu ir indo.}
+{535}{}{Tô fora daqui.}
+{540}{}{Eu te CHAMEI de vagabunda, não chamei? Não tem muita diferença entre ser 'feita' e dar uma trepada, né?}
+{541}{}{Executora, vagabunda… qual é a diferença?}
+{542}{}{Tem uma baita diferença. Quer que eu te ensine, sua vadiazinha mimada?}
+{543}{}{Não tem muita diferença, Srta. Bishop.}
+{544}{}{Desculpa, Srta. Bishop, não tenho tempo pra conversa agora.}
+{550}{}{Cê dá um passo na minha direção e vai morrer antes de completar o segundo.}
+{551}{}{Quer apostar? Acho que cê vai perder.}
+{552}{}{Vamos ver isso. Tô fora daqui.}
+{560}{}{Você... você me toca, e o Papai vai ficar sabendo.}
+{561}{}{Ele não vai ligar.}
+{563}{}{Se acalma. Era só brincadeira, tá bom?}
+{564}{}{É, vamos ver.}
+{570}{}{Ele... ele vai sim. Cê vai ver só.}
+{571}{}{Sai daqui, sua vadiazinha. Agora.}
+{573}{}{Se acalma. Era só brincadeira.}
+{580}{}{(Ela dá um sorriso de desprezo pra você, depois se vira e sai batendo o pé.)}
+{581}{}{(Ir embora.)}
+{590}{}{(Ela continua te encarando, mas parece incerta. Ela morde o lábio, depois se afasta apressada.)}
+{591}{}{É, ACHEI que sim.}
+{600}{}{(Ela cospe aos seus pés.) É, eu também era. (Ela te dá um último desprezo, depois vai embora.)}
+{610}{}{'Não faz muita diferença, Srta. Bishop.' E eu achando que minha Mãe era a única escrava do Papai. Suma da minha frente.}
+{620}{}{'Entendido, Srta. Bishop.' E eu achando que minha Mãe era a única escrava do Papai. Suma da minha frente.}
+{630}{}{'DESCULPA, Srta. Bishop, não tenho tempo pra falar com você agora.' E eu achando que minha Mãe era a única escrava do Papai. Suma da minha frente.}
+{640}{}{É, pode ir andando. O Papai vai começar a ouvir TODO tipo de coisa sobre você em breve. Só espera.}
+{641}{}{(Vira as costas.)}
+{642}{}{Você fala uma palavra pro bom e velho Papai, e vai se ver 'voando' do topo do prédio mais alto de New Reno. Assim que acharem o bilhetinho que eu vou deixar, todo mundo vai chamar de suicídio. Vai ser uma tragédia TERRÍVEL. Vão chorar rios de lágrimas.}
+{643}{}{(Ir embora.)}
+{650}{}{Não, acho que essa é uma aposta que VOCÊ vai perder, sua vadia. Tenta.}
+{651}{}{(Atacá-la.)}
+{652}{}{(Deixar pra lá.)}
+{660}{}{Fica longe de mim. Não tenho nada pra falar com você.}
+{661}{}{O Papai vai começar a ouvir TODO tipo de coisa sobre você em breve. Só espera.}
+{670}{}{E não só isso, quando eu tomo Jet, fico toda DESCONTROLADA, e mal consigo me segurar. Preciso de alguém que saiba assumir o comando pra garantir que eu não faça nenhuma… besteira.}
+{671}{}{Sou seu homem. Vamos nessa.}
+{672}{}{Às vezes ser um herói significa proteger mulheres jovens e bonitas delas mesmas, custe o que custar. Guia o caminho.}
+{673}{}{Acho que você tá me confundindo com alguém que realmente consideraria te tocar.}
+{680}{}{Você vê Angela Bishop, que está dormindo. Ela ronca baixinho, o cabelo tá todo desarrumado, e ela tem um sorriso enorme no rosto.}
+{690}{}{Você vê uma jovem de couro justo que tá gritando a plenos pulmões.}
+{700}{}{Zzxxssnnn… ah,}
+{1700}{}{, oooooh… zzxnhzzz}
+{701}{}{Zzzzz….}
+{1701}{}{, de novo? Oooh…}
+{800}{}{Estupro! Socorro!}
+{801}{}{Socorro, ele me agrediu! Socorro!}
+{802}{}{Estupro! Estupro!}
+{810}{}{(Angela te leva pro quarto dela no terceiro andar. Lá, ela abre uma portinha na parede, tira uma garrafa plástica estranha e te oferece.) Quer um pouco, gato? Tem mais que o suficiente pra nós dois voarmos.}
+{811}{}{(Angela te leva pro quarto dela no terceiro andar. Enquanto isso, ela abre um cofre na parede, tira um pouco de Jet e te oferece.) Quer um pouco, gato? Tem mais que o suficiente pra nós dois voarmos.}
+{812}{}{Uh-huh}
+{813}{}{Unh-unh}
+{820}{}{Mmmmmmmm... (Angela dá um trago profundo da garrafa.) Mmmmmmm... por que cê não vem aqui? (Ela se deita na cama, dá outro trago.) Se cê se apressar, ainda pode sugar um pouco desse Jet da minha boca...}
+{821}{}{Bem, já que cê colocou assim... claro.}
+{822}{}{Não, obrigado. Posso vomitar se inalar essa merda... ou se ficar aqui mais um segundo.}
+{830}{}{(Os olhos de Angela ardem de raiva. Ela salta da cama e começa a gritar a plenos pulmões!) Estupro! Socorro! Estupro!}
+{831}{}{Shhhh! Se você não ficar quieto, o George não vai deixar eu brincar com os coelhinhos! Shhhh!}
+{832}{}{Não grita! Não grita!}
+{833}{}{Eu tô fora dessa, com certeza.}

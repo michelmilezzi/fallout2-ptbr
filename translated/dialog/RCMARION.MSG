@@ -1,0 +1,189 @@
+{100}{}{Você vê um homem negro de aparência poderosa.}
+{101}{}{Você vê Earl Marion, o Xerife de Redding.}
+{102}{}{Você vê um homem de constituição robusta olhando pra você fixamente.}
+{103}{}{Cê tá faltando um taco pra completar o combo, sabia?}
+{104}{}{Aqui não tem esmola não. Agora cai fora!}
+{105}{}{Cê tá faltando umas fritas pra completar o combo, não é?}
+{106}{}{Anda, vaza, cachorrinho.}
+{107}{}{Anda, vaza.}
+{108}{}{E aí. Meu nome é Earl Marion. Sou o Xerife dessas bandas aqui. Parece bem pitoresco, não é? Pois é, é meu trabalho.}
+{109}{}{O que o Xerife Marion pode fazer por você?}
+{110}{}{Como Xerife, o que cê faz aqui na cidade?}
+{111}{}{Tô aqui na cidade pra chutar bunda e mascar chiclete - e meu chiclete acabou.}
+{112}{}{Não vou causar problema nenhum. Já tava de saída. Adeus.}
+{113}{}{E aí, Ranger. Meu nome é Earl Marion e sou o Xerife de Redding. Que bom ter você na cidade, Ranger.}
+{114}{}{E aí, Ranger. O que o Xerife Marion pode fazer por você?}
+{115}{}{Como cê sabe que sou um Ranger?}
+{116}{}{Como Xerife, o que cê faz aqui na cidade?}
+{117}{}{Bom tá aqui. Só tava dando um oi, Xerife. Até mais. Adeus.}
+{118}{}{Simples. Tá tatuado na sua nuca.}
+{119}{}{Não tá não.}
+{120}{}{É?}
+{121}{}{Droga, achei que fosse segredo.}
+{122}{}{Ah, achei que você tinha reconhecido o aperto de mão secreto que te dei.}
+{123}{}{(Rá, rá) Se você fosse peixe, eu teria fisgado um bem grande. Tava só brincando. Mas falando sério, é meu trabalho saber esse tipo de coisa.}
+{124}{}{Ah, entendi. O que mais você faz como Xerife?}
+{125}{}{Ainda tô curioso pra saber como você soube.}
+{126}{}{Acho que é por isso que você é o Xerife, Earl. Até mais.}
+{127}{}{Bom, se cê insiste em roubar todo o drama e mistério do meu momento... eu tenho amigos na NCR. Bons amigos. Cê podia até dizer que temos interesses em comum, também.}
+{128}{}{Ah, bom, isso explica. Eu tava curioso. O que você faz aqui na cidade como Xerife?}
+{129}{}{Interesses em comum? Que tipo de interesses em comum?}
+{130}{}{Entendi. Bom, vou seguir em frente agora. Até mais.}
+{131}{}{Eu não queria revelar tão fácil assim. Qualquer um podia saber o aperto de mão.}
+{132}{}{Ah.}
+{133}{}{Mantenho a paz, principalmente. Pelo menos é isso que eu tava fazendo se essa minha perna não tivesse toda quebrada.}
+{134}{}{É como eu já disse antes. Minha perna tá toda quebrada, e eu não consigo fazer meu trabalho por causa disso.}
+{135}{}{O que aconteceu com sua perna?}
+{136}{}{Isso deve dificultar seu trabalho como Xerife.}
+{137}{}{Foi um osso duro de roer, isso sim. Ops. Quer dizer, azar. Até mais.}
+{138}{}{Eu tava saindo pra encontrar uma caravana e já tava tarde, então tirei uma soneca. Na hora seguinte, um maldito gecko tava tentando fazer um lanche do meu joelho. A droga quase conseguiu, também. Mais uma boa mordida e eu ia ficar sentado pro resto da vida.}
+{139}{}{Então sua perna ainda tá mal, né?}
+{140}{}{Bem, eu já não era grande coisa de dançarino antes disso acontecer, e acho que não vou ser depois, também. Consigo mancar por aí, mas o Doutor Johnson disse que é melhor eu não fazer isso se quiser que sare direito. Mas uma ajudinha cairia bem.}
+{141}{}{Não que eu possa fazer muita coisa agora, com a perna toda arrebentada. Preciso ficar sem pisar nela por um tempo, segundo o Doutor Johnson. Em que posso ajudar?}
+{142}{}{O que cê quer aprontar comigo agora?}
+{143}{}{Quem é o Doutor Johnson?}
+{144}{}{Precisa de ajuda, Xerife?}
+{145}{}{Enquanto o gato não tá olhando…}
+{146}{}{Bem, não vou te segurar mais. Deve precisar descansar. Até mais.}
+{147}{}{O bom e velho Doutor Johnson Sem-Dor é o médico da cidade. Tem dor de dente ou osso quebrado, ele resolve. Também vende remédio. Todo tipo de remédio, se é que cê me entende. Pra *qualquer* mal que te aflija.}
+{148}{}{Parece ser um cara útil de se ter por perto. Onde ele fica aqui na cidade?}
+{149}{}{Interessante. Deixa eu te perguntar outra coisa, Xerife Marion.}
+{150}{}{Valeu. Nos vemos por aí. Até mais.}
+{151}{}{Sim, eu bem que podia usar uma ajuda com umas coisinhas. Só meio período. Paga bem de verdade, e cê ainda ia tá fazendo um bem pra cidade de Redding.}
+{152}{}{Bem de verdade? Quão bem é bem de verdade?}
+{153}{}{Como posso ajudar?}
+{154}{}{Como Ranger, eu não poderia fazer menos que te ajudar num momento de necessidade.}
+{155}{}{Acho que não posso te ajudar agora, Xerife. Talvez outra hora. Até mais.}
+{156}{}{Eu não teria ideias brilhantes, não. Ainda dou conta de dois de vocês, com ou sem uma perna boa.}
+{157}{}{Ei, era só brincadeira. Deixa eu te perguntar outra coisa.}
+{158}{}{Sim, cê e que exército?}
+{159}{}{Era só brincadeira mesmo. Uh, quer dizer... uh. Até mais, Xerife.}
+{160}{}{O consultório do Doutor fica na parte oeste do centro. Ele quase sempre tá feliz em ver pacientes novos.}
+{161}{}{Entendo. Deixa eu te perguntar outra coisa.}
+{162}{}{Acho que vou visitar ele por um tempo. Adeus, Xerife.}
+{163}{}{Todos nós respeitamos a necessidade de lei e ordem, claro. E também temos umas preocupações quanto ao futuro de Redding.}
+{164}{}{O futuro de Redding?}
+{165}{}{Faz sentido, já que cê é o Xerife. Fala aí, o que o Xerife faz aqui na cidade?}
+{166}{}{Claro. Redding não vai conseguir ficar sozinha pra sempre. Em algum momento vamos precisar de um amigo. Só quero garantir que teremos um amigo quando precisarmos. O amigo *certo*.}
+{167}{}{Existem amigos errados?}
+{168}{}{Pode apostar que sim. New Reno ia só esfolar Redding pelo nosso ouro, e a Cidade do Vault ia nos manter como cidadãos de segunda classe em vez de fazer de nós parceiros de verdade.}
+{169}{}{Cê acha que a NCR seria diferente?}
+{170}{}{Eu sei que seria. A NCR é o futuro do ermo. Trabalhando junto por um futuro maior. Igualzinho aos cartazes deles dizem. Eles querem que a gente se junte a eles, não que se submeta.}
+{171}{}{Entendo. Mas como cê consegue influenciar Redding?}
+{172}{}{Todo mundo tem um interesse próprio, não é? Adeus, Xerife.}
+{173}{}{Bem, ainda não é hora certa pra um movimento de verdade. Mas eu deixo as pessoas saberem em quem elas vão poder contar quando a coisa apertar. Isso já basta... por agora.}
+{174}{}{Interessante. Deixa eu te perguntar outra coisa.}
+{175}{}{Hmm, algo pra pensar, de qualquer forma. Adeus.}
+{176}{}{Não acredito que cê usou uma frase tão manjada. Cê andou lendo demais essas revistinhas de faroeste. Aqui vai uma pra você: cê vai puxar o ferro e sacar essa carroça de fumaça, ou vai só ficar aí parado suando?}
+{177}{}{Certo, Xerife! Saca!}
+{178}{}{Ei, eu não quis dizer nada com isso. Tava só brincando. Deixa eu te perguntar uma coisa.}
+{179}{}{Uh, ei... eu tava só brincando. Eu vou só suar, obrigado. Uh, adeus, Xerife.}
+{180}{}{É. Eu imaginei que cê era assim.}
+{181}{}{Heh, heh. Adeus, Xerife Marion.}
+{182}{}{O que cê sabe sobre mim? Chega. Cê vai pagar por isso. Tô te desafiando.}
+{183}{}{A paga varia de acordo com o trampo, mas eu tenho um simples pra cê começar. É só expulsar um caloteiro de um barraco. Pago $100 pra você fazer isso.}
+{184}{}{Não parece muito difícil. Me conta mais sobre isso.}
+{185}{}{Acho que não tenho tempo pra isso agora, Xerife. Adeus.}
+{186}{}{Muito bem, Ranger, bom ouvir isso. A Viúva Rooney tá muito atrasada com o aluguel dela. A casa dela fica do outro lado do beco daqui, pro oeste. Cê só precisa expulsar ela da casa - a menos que ela consiga arranjar o aluguel que deve ao Prefeito Ascorti.}
+{187}{}{A Viúva Rooney tá muito atrasada com o aluguel dela. A casa dela fica do outro lado do beco daqui, pro oeste. Cê só precisa expulsar ela da casa - a menos que ela consiga arranjar o aluguel que deve ao Prefeito Ascorti.}
+{188}{}{Lá vamos nós de novo. A Viúva Rooney tá muito atrasada com o aluguel dela. A casa dela fica do outro lado do beco daqui, pro oeste. Cê só precisa expulsar ela da casa - a menos que ela consiga arranjar o aluguel que deve ao Prefeito Ascorti.}
+{189}{}{Quanto ela deve ao Prefeito Ascorti?}
+{190}{}{Como um Ranger de verdade, vou ficar feliz em ajudar a manter a lei e a ordem. Claro que faço esse trampo pra você.}
+{191}{}{Prefeito Ascorti? Quem é esse?}
+{192}{}{Não parece tão ruim. Eu faço.}
+{193}{}{Acho que não quero fazer isso. Adeus, Xerife.}
+{194}{}{Ótimo. Valeu pela ajuda. Só voltar aqui quando terminar, que eu te pago e vejo se arrumo mais alguma coisa pra você fazer.}
+{195}{}{Tá bom, adeus, Xerife.}
+{196}{}{Não sei. Mas aposto que ela pode te dizer. Cê vai fazer?}
+{197}{}{Certo, eu faço isso.}
+{198}{}{Prefeito Ascorti? Quem é esse?}
+{199}{}{Acho que não quero fazer isso agora. Adeus, Xerife.}
+{200}{}{Ascorti é o Prefeito aqui em Redding. Ele cuida do Ascorti's Ace, ali do outro lado da rua. Bem ao norte daqui. Então, vai me ajudar?}
+{201}{}{Quanto ela deve pra ele?}
+{202}{}{Certo, eu faço isso.}
+{203}{}{Acho que não quero te ajudar agora. Adeus, Xerife.}
+{204}{}{Que pena ouvir isso. Eu bem que precisava da ajuda. Bom, se mudar de ideia... sabe onde me achar.}
+{205}{}{Antes de eu ir, deixa eu te perguntar outra coisa.}
+{206}{}{É sim. Adeus, Xerife.}
+{207}{}{Ah, mais uma coisa. Quase esqueci. Aqui, um distintivo. Pode precisar dele.}
+{208}{}{Obrigado, Xerife; é uma honra. Não vou sujar ele com atitudes que cê não aprovaria.}
+{209}{}{Caramba, já me sinto mais importante. Adeus.}
+{210}{}{Ei, você. Sinto muito que não pôde me ajudar antes. Voltou porque mudou de ideia?}
+{211}{}{Talvez. Me diz de novo o que eu preciso fazer.}
+{212}{}{Não, só tava andando pela cidade. Adeus, de novo.}
+{213}{}{Que bom te ver de novo. Mas cê tem que resolver aquele problema da Viúva Rooney antes de eu te pagar.}
+{214}{}{Claro. Uh, o que era mesmo que eu tinha que fazer?}
+{215}{}{Ah, certo. Adeus.}
+{216}{}{Cê fez um bom trabalho com a Viúva Rooney. Aqui estão seus $100. Tá pronto pro próximo serviço? Eu bem que preciso da ajuda.}
+{217}{}{Me fale sobre o próximo serviço.}
+{218}{}{Acho que não. Adeus, Xerife.}
+{219}{}{Cê fez uma coisa muito boa pela Viúva Rooney. Fez amizade com todo mundo e manteve a paz. Obrigado. Tá pronto pra outro serviço? Acho que cê tem um talento natural pra isso.}
+{220}{}{Me fale sobre o próximo serviço.}
+{221}{}{Não agora, Xerife. Até mais.}
+{222}{}{Cê passou longe da linha com a Viúva Rooney. Ela era só uma velhinha viúva, pelo amor de Deus. Por que cê tinha que ir e matar ela? Aqui tá seu dinheiro, mas é bom cê ficar de olho nesse gatilho sensível no próximo trabalho.}
+{223}{}{Me fale sobre o próximo serviço.}
+{224}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{225}{}{Cê não fez muita coisa pra acabar com aquela briga de bar. Não posso te pagar por algo que cê não fez direito. Mas eu ainda tô com essa perna capenga. Tá pronto pra outro trabalho?}
+{226}{}{Me fale sobre o próximo serviço.}
+{227}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{228}{}{Botar os mineiros da Morningstar na cadeia parece ter funcionado, mas o Dan McGrew, chefe deles, não vai ficar nada feliz com isso. Aqui tá seu dinheiro. Pronto pro próximo trabalho?}
+{229}{}{Me fale sobre o próximo serviço.}
+{230}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{231}{}{A Marge vai ficar bem puta com cê por botar os mineiros dela na cadeia. Mas funcionou. Aqui tá seu dinheiro. Pronto pra outro trabalho?}
+{232}{}{Me fale sobre o próximo serviço.}
+{233}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{234}{}{Não tenho tanta certeza que jogar todo mineiro maldito da cidade na minha cadeia foi o melhor jeito de resolver aquilo. Mas parece que funcionou. Aqui tá seu dinheiro. Pronto pro próximo trabalho?}
+{235}{}{Me fale sobre o próximo serviço.}
+{236}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{237}{}{Isso foi tipo dar uma machadada num bebê. Cê exagerou nessa. Só vai receber meio pagamento por isso. Talvez isso te ensine alguma coisa. Ninguém precisa morrer numa briga de bar. É bom cê se sair melhor no próximo trabalho. Tá pronto?}
+{238}{}{Me fale sobre o próximo serviço.}
+{239}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{240}{}{Olá. Fico contente que cê tá cuidando desse assunto feio de uma das garotas do Lou que ficou toda cortada. Volte quando tiver resolvido o caso.}
+{241}{}{Já tô trabalhando nisso, Xerife. Adeus.}
+{242}{}{Vou garantir que isso seja feito. É, imediatamente. Adeus.}
+{243}{}{Cê deixou aquele bastardo que cortou a garota sair livre? Que tipo de idiota cê é, afinal? Vou te dar outro serviço, mas não vou te pagar por esse aqui.}
+{244}{}{Vou te falar sobre idiota, seu novato de estrela de lata e pé chato!}
+{245}{}{Me fale sobre o próximo serviço.}
+{246}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{247}{}{Graças a Deus cê prendeu aquele bastardo assassino do Hakeswill. Vamos mostrar um pouco de justiça pra ele - e depois vamos enforcá-lo. Bom trabalho. Aqui tá seu dinheiro. Pronto pra mais um serviço?}
+{248}{}{Me fale sobre o próximo serviço.}
+{249}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{250}{}{Não duvido que o bastardo que cortou aquela garota merecesse o que cê deu a ele, mas com certeza cê não fez amigos entre os mineiros ao matá-lo. Eles gostam mesmo é de ver um bom julgamento antes de um belo enforcamento. Ainda assim, cê fez o serviço. Aqui tá seu dinheiro. Pronto pro próximo serviço?}
+{251}{}{Me fale sobre o próximo serviço.}
+{252}{}{Acho que não quero outro serviço agora, Xerife. Adeus.}
+{253}{}{Cê já sabe sobre o Frog Morton. Bem, precisamos tirar ele daqui. É perigoso demais deixar ele montar base perto da cidade. Vou te dar $1000 pra ir até a Mina Great Wanamingo, a oeste da cidade, e matar o Frog e sua gangue. Ele é um cara ruim, então se cuida.}
+{254}{}{Tá bom pra mim. Já vou nessa.}
+{255}{}{Acho que não tô à altura de enfrentar uma gangue inteira. Desculpa, isso não é pra mim. Adeus.}
+{256}{}{Cê conseguiu. Matou o Frog. Ótimo trabalho, ótimo trabalho. Aqui tá $1000 de recompensa. Claro que os irmãos dele não vão ficar muito felizes com cê quando souberem disso - mas ah, isso é parte do serviço.}
+{257}{}{Irmãos? Cê não me disse que o Frog tinha irmãos.}
+{258}{}{Não disse? Deve ter escapado da minha cabeça. Pois é, foi isso que aconteceu. Bem, ele tem três irmãos mais velhos... até mais malvados do que ele, pelo que ouvi falar. Deixa eu ver... Toad, Newt e Snake Morton, se eu lembro bem. Ah, cê sabe como as histórias exageram. A propósito, fica com aquele distintivo que te dei. Cê mereceu... Xerife. (ele sorri)}
+{259}{}{Uh, é. Claro. Bem, é melhor eu ir andando. Tenho um compromisso, em outro lugar. Um lugar bem longe de Redding. Adeus.}
+{260}{}{Só mais três marcas na minha arma. Sem problema. Até mais, Xerife.}
+{261}{}{Sinto muito ouvir isso; eu bem que precisava de ajuda. Bom, se mudar de ideia, volte correndo aqui.}
+{262}{}{Farei isso, Xerife. Até mais.}
+{263}{}{Vou pensar. Até mais.}
+{264}{}{Ouvi dizer que os mineiros das minas Morningstar e Kokoweef aqui na cidade tão prontos pra armar confusão no Salão Malamute do Lou. Te pago $300 pra acabar com isso. Vá pra lá agora mesmo. É bem ali do outro lado da rua, indo pro lado oeste da cidade.}
+{265}{}{Vou cuidar disso agora mesmo, Xerife. Até mais.}
+{266}{}{Acho que não quero me meter em briga de soco. Eu machuco fácil. Até mais, Xerife.}
+{267}{}{Alguém esfaqueou uma prostituta lá no Salão Malamute do Lou. Bem ali do outro lado da rua, no centro. Vá descobrir quem fez isso e traga o culpado. Te pago $500 por isso. Esse tipo de coisa é ruim pros negócios, ruim pra tudo.}
+{268}{}{Vou pegar quem fez isso. Sem problema. Até mais, Xerife.}
+{269}{}{Não é bem a minha praia, na real. É melhor eu seguir em frente. Até mais, Xerife.}
+{270}{}{Tem um bandido, chamado Frog Morton, que se instalou nas ruínas da Grande Mina Wanamingo, a oeste da cidade. Preciso que você o extermine. Mas tome cuidado. Ele é astuto e deve ter parte da gangue dele junto. Te dou $1000 pra se livrar dessa praga.}
+{271}{}{Por que chamam ele de Frog Morton?}
+{272}{}{Pode deixar, Xerife.}
+{273}{}{Ah, francamente, isso não é bem a minha praia, mon frere. Até mais.}
+{274}{}{O nome dele é Morton, e chamam ele de Frog porque ele 'coaxa' as pessoas... quer dizer, mata elas. Pronto pra ir pegar ele?}
+{275}{}{Ohhhh. Ai. Isso é terrível. Que dor, que dor…}
+{276}{}{Pode deixar.}
+{277}{}{Acho que não quero arriscar ser 'coaxado', Xerife. Até mais.}
+{278}{}{Ei, eu não inventei essa - foi ele. Com trocadilhos tão ruins assim, eu diria que é mais um motivo pra matar o cara. Topa a missão?}
+{279}{}{Já indo, Xerife. Pode deixar.}
+{280}{}{Parece meio perigoso demais pra mim. Adeus.}
+{281}{}{Já foi acabar com aquela briga de bar? Então vai lá. Gente vai se machucar se cê não mexer esse traseiro. Agora vai!}
+{282}{}{Uh, claro, Xerife.}
+{283}{}{Vou ver o que posso fazer. Adeus, Xerife.}
+{284}{}{E aí, cê tem um trabalho pra fazer. Volta aqui quando tiver estripado aquele Frog pra nós.}
+{285}{}{Só tava me reabastecendo. Já vou cuidar disso. Adeus.}
+{286}{}{Já tô de saída pra lá, Xerife. Adeus.}
+{300}{}{Esse trabalho pode ser meio difícil demais pra você. Volta quando tiver um pouco mais de experiência.}
+{301}{}{Certo, Xerife}

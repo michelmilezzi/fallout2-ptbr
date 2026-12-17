@@ -1,0 +1,59 @@
+{100}{}{Você vê um homem forte em roupas de trabalho. Ele mantém os olhos firmemente fixos no chão.}
+{101}{}{Você vê um escravo da Cidade do Vault.}
+{102}{}{Você vê um homem forte em roupas de trabalho. Ele mantém os olhos firmemente fixos no chão.}
+{103}{}{Você vê uma mulher de aparência saudável em roupas de trabalho. Ela mantém os olhos firmemente fixos no chão.}
+{104}{}{Você vê um escravo da Cidade do Vault.}
+{105}{}{Você vê uma mulher de aparência saudável em roupas de trabalho. Ela mantém os olhos firmemente fixos no chão.}
+{106}{}{Já ouvi falar dos seus feitos valentes. Você prestou um grande serviço pra Cidade do Vault... e pro mundo.}
+{107}{}{Sua batalha contra o Enclave impressionou até a Primeira Cidadã.}
+{108}{}{Eu queria poder te dar algo por tudo que fez por nós, mas não tenho nada pra oferecer... exceto minha gratidão.}
+{109}{}{Os outros servos vão ficar com invveja de eu ter falado com o herói do Ermo.}
+{110}{}{Sim, Capitão?}
+{111}{}{Capitão?}
+{112}{}{Tem algo que queira que eu faça, Capitão?}
+{113}{}{Tinha uma tarefa pra mim, Capitão?}
+{114}{}{Desculpe, Capitão. Vou tentar trabalhar mais.}
+{115}{}{Desculpe, Capitão. Vou tentar ser mais atento.}
+{116}{}{Sim, Cidadão?}
+{117}{}{Cidadão?}
+{118}{}{Tem algo que queira que eu faça, Cidadão?}
+{119}{}{Tinha uma tarefa pra mim, Cidadão?}
+{120}{}{Sinto muito, Cidadão. Vou tentar trabalhar mais.}
+{121}{}{Sinto muito, Cidadão. Vou tentar ser mais atento.}
+{122}{}{Mutantes não são permitidos dentro da cidade!}
+{123}{}{Se os guardas virem seu mutante, cê vai ser forçado a ir embora.}
+{124}{}{Mutantes não são permitidos dentro da cidade! Cê precisa ir embora!}
+{125}{}{Ghouls não são permitidos dentro da cidade!}
+{126}{}{Se os guardas virem seu ghoul, cê vai ser forçado a ir embora.}
+{127}{}{Ghouls não são permitidos dentro da cidade! Cê precisa ir embora!}
+{128}{}{Sim, eu já tenho dono. O Centro de Alocação de Servos tem meus papéis.}
+{129}{}{Por favor, me deixe em paz. Sou um servo da Cidade do Vault.}
+{130}{}{Eu te suplico: cê viu duas crianças, cabelo escuro…? Foram levadas por outros escravagistas há dois anos e vendidas pro Norte.}
+{131}{}{Por favor… não tenho permissão pra falar com ninguém.}
+{132}{}{Se um Cidadão me pegar falando com um escravagista, eu vou ser punido.}
+{133}{}{Os guardas vão me denunciar se cê continuar falando comigo.}
+{134}{}{Não posso falar com você. Tenho deveres a cumprir.}
+{135}{}{Por favor, vá embora, escravagista. Não quero problema.}
+{136}{}{Fugir? Eu... nunca tentei fugir daqui. A vida aqui é boa.}
+{137}{}{Os Cidadãos me disseram que se eu trabalhar duro o bastante, um dia *eu* poderia me tornar um Cidadão.}
+{138}{}{Os Cidadãos nos ensinam que o trabalho é sua própria recompensa.}
+{139}{}{Os Cidadãos nos dizem que nosso serviço dá a eles tempo pra assuntos mais importantes.}
+{140}{}{Tive sorte que a Cidade do Vault precisava de servos. Podia ter acabado em New Reno.}
+{141}{}{A Cidade do Vault recompensa os servos que trabalham com empenho com ração extra.}
+{142}{}{Ouvi dizer que fazem coisas horríveis com os escravos em New Reno.}
+{143}{}{Os Cidadãos trouxeram toda a minha tribo pra dentro da Cidade pra servir como servos.}
+{144}{}{Os Cidadãos me tiraram do ermo e me ensinaram a ler.}
+{145}{}{Os Cidadãos me tratam muito bem. A comida aqui é excelente.}
+{146}{}{Não tenho permissão pra falar com Forasteiros.}
+{147}{}{No começo, senti falta da minha família, mas já faz muitos anos que não os vejo.}
+{148}{}{Fui levado de uma aldeia tribal ao norte daqui. A vida é muito melhor aqui.}
+{149}{}{Fui capturado primeiro no Den. Por sorte, acabei aqui.}
+{150}{}{Ouvi dizer que a Primeira Cidadã, de vez em quando, perde a paciência com os servos dela.}
+{151}{}{Não posso falar com você. Tenho trabalho a fazer.}
+{152}{}{Preciso terminar minhas tarefas dentro de uma hora.}
+{153}{}{Falar com Forasteiros vai contra as regras.}
+{154}{}{Fugir? Por quê?}
+{155}{}{Sim? Posso te ajudar?}
+{156}{}{Fui capturado por escravagistas há muito tempo. Quase não me lembro disso.}
+{157}{}{Eu tinha dois filhos, mas foram levados pro norte. Espero que um dia eles venham até aqui.}
+{158}{}{Desculpe, mas não tenho tempo pra conversar.}

@@ -1,0 +1,16 @@
+{100}{}{Você vê um cidadão da Cidade do Vault.}
+{101}{}{Olá, Cidadão.}
+{102}{}{Que dia maravilhoso estamos tendo, não é?}
+{103}{}{Aquela reunião do conselho ontem foi bem produtiva. Fizemos várias listas. *Várias* listas.}
+{104}{}{Não vejo a hora de voltar pra dentro dos muros.}
+{105}{}{Bom dia, Cidadão.}
+{106}{}{Com licença.}
+{107}{}{Você tá no meu caminho.}
+{108}{}{Por que você não volta pra fora com os outros?}
+{109}{}{Pode manter uma distância, por favor?}
+{110}{}{Só fica aí.}
+{111}{}{Você devia seguir seu caminho.}
+{112}{}{Saia daqui.}
+{113}{}{Tome cuidado ou eu vou chamar os guardas.}
+{114}{}{Tô te vigiando.}
+{115}{}{É gente de fora como você...}

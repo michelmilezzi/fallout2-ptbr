@@ -1,0 +1,77 @@
+{100}{}{Você vê um homem robusto e corpulento, com cabelo curto e desgrenhado.}
+{101}{}{Você vê James Hoffy, o mestre de caravanas.}
+{102}{}{Você vê um homem cheio de cicatrizes, de aparência dura e olhar calculista.}
+{103}{}{Vamos, cai fora daqui.}
+{104}{}{Isso aqui não é enfermaria de caridade. Agora cai fora.}
+{105}{}{Afinal, quem deixou você sair de casa?}
+{106}{}{Tem alguém em casa aí dentro?}
+{107}{}{Cê nem consegue grunhir direito, né?}
+{108}{}{Vamos logo. Só sai daqui.}
+{109}{}{Não tenho tempo pra idiota.}
+{110}{}{Ouvi dizer que cê teve uns probleminha com algumas das suas caravanas. Todo mundo tem problema às vezes - só não vá fazer disso um hábito.}
+{111}{}{Ouvi dizer que cê já trabalhou com caravanas antes. Isso é bom. Sempre tem espaço pra um bom guarda de caravana.}
+{112}{}{Quem é você?}
+{113}{}{Tem alguma caravana pronta pra sair agora?}
+{114}{}{Pra onde as caravanas de Redding costumam ir?}
+{115}{}{Ouviu alguma novidade pela cidade ultimamente?}
+{116}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{117}{}{Valeu por me avisar. Até mais.}
+{118}{}{Olá, eu sou James Hoffy. Mas geralmente me chamam de Jimmy. Sou eu que organizo as caravanas por aqui.}
+{119}{}{O que cê quer, Pally?}
+{120}{}{Tem alguma caravana pronta pra sair agora?}
+{121}{}{Pra onde as caravanas de Redding costumam ir?}
+{122}{}{Ouviu alguma novidade pela cidade ultimamente?}
+{123}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{124}{}{Só tava dando uma olhada, Jimmy. Obrigado. Adeus.}
+{125}{}{Isso eu não sei. Tinha que perguntar pros condutores da caravana. Cê geralmente acha uma caravana aqui no dia 1º, 11 e 21 de cada mês. Bem certinho e organizado, desse jeito. Olha aqui, é assim que funciona: quando uma caravana tá na cidade procurando ajuda, o mestre da caravana monta a tenda dele bem aqui, ao sul do meu castelo. Bem certinho e organizado, desse jeito.}
+{126}{}{Seu castelo? Como assim?}
+{127}{}{Entendi. Acho que vou falar com eles, então. Obrigado. Adeus.}
+{128}{}{A gente manda caravana pra caramba de lugar. Deixa eu te contar: temos minério de ouro indo pra Cidade do Vault, temos uns indo pra New Reno (ooo-la-la, se cê entende o que eu quero dizer), e até temos uns indo pros bundões metidos da NCR.}
+{129}{}{O que cê pode me contar sobre a Cidade do Vault?}
+{130}{}{O que cê pode me contar sobre New Reno?}
+{131}{}{O que cê pode me contar sobre a NCR?}
+{132}{}{Deixa eu te perguntar outra coisa.}
+{133}{}{É tudo que eu preciso saber por agora. Obrigado, adeus.}
+{134}{}{O que mais seria a casa de um homem? Xi, cê foi criado numa tenda ou o quê?}
+{135}{}{Na verdade... foi sim.}
+{136}{}{Já ouvi o suficiente de você, seu preconceituoso de merda. Adeus.}
+{137}{}{Ah, sei. Bom, acho que isso explica umas coisas, então. Um monte de coisas. Rá, rá.}
+{138}{}{Agora que já esclarecemos isso, deixa eu te perguntar outra coisa.}
+{139}{}{Ah, aposto que sim. Adeus.}
+{140}{}{Cidade do Vault (Jimmy cospe com desdém). Ah, deixa eu te falar sobre esses filhos da puta. Esses bastardos se acham melhor que todo mundo. Só trocam remédio com a gente porque precisam do nosso ouro. Se não fosse isso, deixavam a gente apodrecer. Eu não perderia muito tempo lá, garoto. Mas se cê quiser ver, o Ben Wade sai daqui todo dia 1° do mês.}
+{141}{}{O que cê pode me contar sobre New Reno?}
+{142}{}{O que cê pode me contar sobre a NCR?}
+{143}{}{Obrigado. Deixa eu te perguntar outra coisa.}
+{144}{}{É só isso que eu precisava saber por agora. Até mais.}
+{145}{}{Isso sim que é uma cidade. Só toma cuidado e mantém a arma à mão. Tem muita briga rolando lá. Se essas famílias trabalhassem juntas ????? dia, New Reno ia ser um poder e tanto. Mas do jeito que tá... Pffft. Se cê quiser ir, junta-te ao Savinelli - ele sai daqui todo dia 21 do mês.}
+{146}{}{O que cê pode me contar sobre a Cidade do Vault?}
+{147}{}{O que cê pode me contar sobre a NCR?}
+{148}{}{Obrigado. Deixa eu te perguntar outra coisa.}
+{149}{}{É só isso que eu precisava saber por agora. Até mais.}
+{150}{}{A New California Republic é uma cidade cheia de filhos da puta metidos a santos. Eles têm tudo lá bem arrumadinho e organizado. Um pouco demais, aliás. É o bando mais hipócrita que cê já viu na vida. O Stanwell leva uma caravana daqui pra NCR todo dia 11 do mês.}
+{151}{}{O que cê pode me contar sobre a Cidade do Vault?}
+{152}{}{O que cê pode me contar sobre New Reno?}
+{153}{}{Obrigado. Deixa eu te perguntar outra coisa.}
+{154}{}{É só isso que eu precisava saber por agora. Até mais.}
+{155}{}{Um Garden of Eden Creation Kit? Não sei ao certo, só sei que não tem nenhum aqui. Hmm. Talvez cê devesse tentar um Vault. Dizem que eles têm todo tipo de trambolho tec-no-lógico, não é?}
+{156}{}{Acho que vou ter que tentar isso. Deixa eu te perguntar outra coisa.}
+{157}{}{Obrigado pela dica. Até mais.}
+{158}{}{É, ouvi dizer que arrumaram um novato pra ir catar coisa na mina Wanamingo procurando uma peça velha.}
+{159}{}{Ouvi dizer que o Xerife conseguiu alguém pra fazer o serviço sujo dele.}
+{160}{}{Não tem muita coisa acontecendo ultimamente, eu acho. Só a escavação de sempre, e caravanas e tal.}
+{161}{}{É, pois é, esse novato sou eu. Tem problema com isso?}
+{162}{}{Alguém tem que manter a ordem nessa cidade fedorenta.}
+{163}{}{Deixa eu te perguntar uma coisa.}
+{164}{}{Só quis confirmar. Valeu e até mais.}
+{165}{}{Não, sem problema nenhum. Sabe que tá mexendo com política com isso, né?}
+{166}{}{Como assim?}
+{167}{}{É, claro. Tchau.}
+{168}{}{Bem, seja qual for o dono da mina pra quem cê der o chip, vai se dar muito bem com isso. Bem o suficiente pra tirar a outra mina do mercado.}
+{169}{}{E…?}
+{170}{}{Isso se chama capitalismo, meu amigo. Tchau.}
+{171}{}{Bem, se a mina pra quem cê der o chip for a Mina Kokoweef, aí a gente vai ver muito mais Jet na cidade. Se cê der o chip pro Dan McGrew, lá na Morningstar, a gente vai ter é um monte daqueles babacas da NCR bisbilhotando por aí, em vez disso. De um jeito ou de outro, alguém ganha e alguém perde.}
+{172}{}{Se eu não fizesse, outro faria. Me conta outra coisa.}
+{173}{}{É assim que o mundo funciona, né não? Tchau.}
+{174}{}{Contanto que não seja eu, camarada. Contanto que não seja eu.}
+{175}{}{Deixa eu te perguntar uma coisa.}
+{176}{}{Só conferindo. Até mais.}

@@ -1,0 +1,7 @@
+{100}{}{Há o corpo de um velho dentro do caixão. A garganta dele foi cortada. Não há nada no corpo.}
+{101}{}{O corpo de Pritchard está num caixão de madeira resistente, e parece que alguém cortou sua garganta.}
+{150}{}{Enquanto revista o corpo de Pritchard, você arranca as botas dele e nota que um dos calcanhares tá solto. Ao arrancá-lo, você encontra um mapa amassado que leva a algo chamado "SAD." Você registra o mapa no seu PipBoy.}
+{200}{}{A lápide diz: "Aqui jaz Sam Pritchard: Ele falava demais, então demos a ele uma segunda boca."}
+{250}{}{Você encontrou o túmulo de Pritchard... e o mapa pro Sierra Army Depot.}
+{255}{}{Hmmm... parece que achei uma pista.}
+{256}{}{Hmmm... nem papur pra cuwar em.}

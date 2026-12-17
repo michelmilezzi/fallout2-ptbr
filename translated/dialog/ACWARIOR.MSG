@@ -1,0 +1,98 @@
+#############################################################
+#  Message File: ACWarior.msg                               #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the dialog for a     #
+#           new character from which is used by the         #
+#           design tool. It will be updated using the       #
+#           the tool. This is just a tool file, and not     #
+#           meant to be used in the game.                   #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: December 01, 1997                               #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{Você vê um membro da tribo.}
+{101}{}{Você vê uma mulher da tribo.}
+{150}{}{Diante de você está um grande guerreiro da sua vila, vestindo calças feitas de couro de animal.}
+{151}{}{[FALAR]}
+{152}{}{Olá, Escolhido, posso ajudar em sua jornada?}
+{153}{}{Só tô dando uma última olhada pela vila antes de partir.}
+{154}{}{O que pode me dizer sobre os mercadores que negociam com vocês?}
+{155}{}{Você poderia me dizer onde encontro mais pó de cura?}
+{156}{}{Que os deuses te dêem velocidade pra trazer o Éden de volta antes que seja tarde demais.}
+{157}{}{Tenho uma pergunta pra você.}
+{158}{}{Adeus, meu amigo.}
+{159}{}{Ah, cê tá me testando. Vá ver o Hakunin no canto norte da vila. Ele que faz nossos remédios.}
+{160}{}{Obrigado. Até mais.}
+{161}{}{Bem, eu já os vi quando o Mynoc nos põe pra guardar a ponte, mas quem negocia é ele. Fale com ele na grande ponte.}
+{162}{}{Obrigado. Até mais.}
+{163}{}{Poderia me dizer onde fica a grande ponte?}
+{164}{}{Mais uma pergunta, se puder.}
+{165}{}{Escolhido? A grande ponte fica no extremo sul da vila. Sabe, cê já esteve lá várias vezes.}
+{166}{}{Obrigado. Até mais.}
+{167}{}{Mais uma pergunta, se puder.}
+{168}{}{Claro, o que é?}
+{169}{}{Podia me dizer onde eu encontro umas ervas de cura?}
+{170}{}{O que pode me dizer sobre os mercadores que negociam com vocês?}
+{171}{}{Deixa pra lá.}
+{172}{}{Ah, sem-graça. Dizem que cê é o Escolhido. Tenho que dizer, o espírito do Fundador age de formas estranhas.}
+{173}{}{Oon Ga.}
+{174}{}{Faça boa viagem, sem-graça -- pelo nosso bem.}
+{175}{}{????}
+{176}{}{Cê nos traiu. Tem que morrer.}
+{177}{}{Um traidor do próprio povo!}
+{178}{}{Por que faz isso?}
+{179}{}{Morte ao maligno!}
+{180}{}{Eles não são nada pra nós! Vivem catando os restos do cadáver agonizante do ermo.}
+{181}{}{Podia me dizer onde eu encontro umas ervas de cura?}
+{182}{}{Obrigado. Até mais.}
+{183}{}{Mais uma pergunta, se me permite.}
+{300}{}{Olá de novo, Escolhido. Que os espíritos guerreiros o protejam e guiem.}
+{301}{}{Tá tendo dificuldades, Escolhido? Cê não pode nos falhar -- por favor, se apresse.}
+{302}{}{Por que demora tanto? Precisamos do GECK logo. Escolhido, nossa vila tá morrendo.}
+{303}{}{Escolhido, nossa vila já tá quase morta. Por que ainda não trouxe o sagrado GECK pra nós?}
+{970}{}{Esse é o meu nome.}
+{971}{}{Você tá falando comigo.}
+{972}{}{Que pergunta boba. Sou eu mesmo.}
+{980}{}{Não sei nada sobre isso.}
+{981}{}{Desculpa. Não faço ideia.}
+{982}{}{Nunca ouvi falar.}
+{1000}{}{Ancião}
+{1001}{}{Fundador}
+{1002}{}{Morador do Vault}
+{1003}{}{Arroyo}
+{1004}{}{Klamath}
+{1005}{}{Vault}
+{1006}{}{Escolhido}
+{1007}{}{Xamã}
+{1008}{}{Hakunin}
+{1009}{}{Pó de Cura}
+{1010}{}{Ponte}
+{1011}{}{Mynoc}
+{1100}{}{A Ancião é sua mãe e nossa líder.}
+{1101}{}{Nosso grande ancestral que nos deu o conhecimento.}
+{1102}{}{O primeiro a lutar e vencer o caos.}
+{1103}{}{Essa seria nossa bela vila.}
+{1104}{}{É um posto de comércio a alguns dias a leste daqui.}
+{1105}{}{O Vault é o paraíso.}
+{1106}{}{Você é o Escolhido.}
+{1107}{}{Ele nos cura com ervas e magia. Ele fica na parte norte da nossa vila.}
+{1108}{}{Ele nos cura com ervas e magia. Ele fica na parte norte da nossa vila.}
+{1109}{}{É um pó mágico que vai te curar, mas vai te deixar com sono.}
+{1110}{}{A Grande Ponte sai da nossa vila pelo sul.}
+{1111}{}{Ele guarda a ponte que leva à nossa vila.}

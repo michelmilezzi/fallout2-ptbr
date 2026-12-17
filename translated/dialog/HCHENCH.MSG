@@ -1,0 +1,20 @@
+{100}{}{Você vê uma pessoa carregando uma arma poderosa.}
+{101}{}{Você vê um membro do corpo de comércio e proteção de Broken Hills.}
+{102}{}{Você vê uma pessoa carregando uma arma poderosa, coberta pela poeira da estrada.}
+{103}{}{Te digo uma coisa, mais um grupo de bandidos e eu vou de dinamite na próxima viagem.}
+{104}{}{Podia usar mais ajuda nas caravanas.}
+{105}{}{Cara... trabalhar na Patrulha da Unidade tá ficando bem chato.}
+{106}{}{Daí eu vi esse tribal vindo e... deixa quieto.}
+{107}{}{Mais uma piadinha de "Patrulha Arco-Íris" e eu mato alguém.}
+{108}{}{Juro, se os bandidos piorarem mais um pouco, a gente morre até o ano que vem.}
+{109}{}{De que vilarejo perdido cê veio?}
+{110}{}{Paga uma bebida pra um trabalhador?}
+{111}{}{Tô muito cansado desse trabalho de caravana pra falar.}
+{112}{}{Precisa de algo? Fala com o Bill, o Fornecedor.}
+{113}{}{Você pensaria que depois de tanto tempo tentando civilizar o Ermo, a gente já tava mais perto do objetivo.}
+{114}{}{Tô cansado dessa briga toda entre humanos e mutantes. A gente não devia ser um exemplo?}
+{115}{}{Quer o quê? Não vê que tô descansando?}
+{116}{}{Quando sai a próxima caravana?}
+{117}{}{Patrulha, patrulha, patrulha... só faço isso por aqui.}
+{118}{}{Acho que preciso de uma soneca.}
+{119}{}{Eu mereço um aumento. Isso aqui é serviço perigoso.}

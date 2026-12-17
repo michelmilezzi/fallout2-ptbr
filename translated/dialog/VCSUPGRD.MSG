@@ -1,0 +1,90 @@
+{100}{}{Você vê Martin.}
+{101}{}{Você vê um homem de queixo caído que fica piscando rapidamente.}
+{102}{}{Você vê Martin.}
+{103}{}{Você vê um homem de queixo caído que fica piscando rapidamente.}
+{104}{}{Vaaaa-valeu por nos suh-suh-salvar. Ouvi falar até auh-auh-aqui embaixo.}
+{105}{}{Suh-socorro! Intruso!}
+{106}{}{Um muh-muh-mutante! Socorro!}
+{107}{}{Um guh-guh-ghoul! Socorro!}
+{108}{}{::Bum-ba-bum-ba::}
+{109}{}{2 Segundos}
+{110}{}{"Taaaal-veeez..."}
+{111}{}{2 Segundos}
+{112}{}{"Vooocê vai pensar em miiim...quando estiver toooodo soziiinho..."}
+{113}{}{2 Segundos}
+{114}{}{"Taaaal-veeez...aquele quee...está esperaaaando por vooocê..."}
+{115}{}{2 Segundos}
+{116}{}{"...vai se revelaaaar men-tiiira..."}
+{117}{}{2 Segundos}
+{118}{}{"...e aí o que vooocê vai faaazeeer?"}
+{119}{}{2 Segundos}
+{120}{}{::Pantomima de aplausos, multidão em delírio::}
+{121}{}{2 Segundos}
+{122}{}{Ob-ob-obrigado, ob-ob-obrigado... vuh-vuh-vocês são um público maravilhoso.}
+{123}{}{2 Segundos}
+{124}{}{Um b-bis? Áh-ah, tá bom!}
+{125}{}{*Snfff*}
+{126}{}{Qu-?! Aiiiii!}
+{127}{}{Aiiiiii!}
+{128}{}{Opa, calma aí!}
+{129}{}{Qual é o seu problema?! Se calma!}
+{130}{}{Vuh-vuh-você quase me matou d-do coração.}
+{131}{}{Aiiiiii! Aiiiiii!}
+{132}{}{Desculpa, não quis te assustar.}
+{133}{}{Tuh-tuh-TALVEZ se cê prestasse atenção no que tá acontecendo ao redor, talvez não desse um ataque cardíaco em NÓS DOIS, amigão.}
+{134}{}{Tuh-tá tudo bem.}
+{135}{}{Duh-desc-desculpa.}
+{136}{}{É que nuh-num muh-muita gente entra no Vault.}
+{137}{}{(Tá tudo bem. É que não é muita gente que entra no Vault.)}
+{138}{}{(Desculpa. É que não é muita gente que entra no Vault.)}
+{139}{}{O que cê faz aqui?}
+{140}{}{Pode me dizer onde tá o Computador Central do Vault?}
+{141}{}{Ah. Boa conversa. Tchau.}
+{142}{}{É juh-justo ali... é o cuh-cuh-computador que fuh-fala.}
+{143}{}{(É só ali. É o computador que fala.)}
+{144}{}{O que cê faz aqui?}
+{145}{}{Obrigado. Tchau.}
+{146}{}{Suh-só fico de o-o-olho nas coisas aqui do depósito. Guh-garanto que as portas fiquem tuh-trancadas.}
+{147}{}{(Só fico de olho nas coisas aqui do depósito. Garanto que as portas fiquem trancadas.)}
+{148}{}{Cê tem uma chave?}
+{149}{}{O que cês guardam aqui?}
+{150}{}{Até mais. Tchau.}
+{151}{}{U-uh. Não fuh-faz diferença, pruh-porque a maioria das portas tá em-emperrada de qualquer jeito.}
+{152}{}{(Uh-uh. Não faz diferença, porque a maioria das portas tá emperrada de qualquer jeito.)}
+{153}{}{O que cês guardam aqui?}
+{154}{}{Até mais. Tchau.}
+{155}{}{Peh-peh-peças sobressalentes... suh-suprimentos... e muh-minério...}
+{156}{}{(Peças sobressalentes, suprimentos e minério.)}
+{157}{}{Minério?}
+{158}{}{Ah. Obrigado pela informação.}
+{159}{}{Muh-minério de Ruh-Ruh-Redding... nuh-não tanto assim muh-mais.}
+{160}{}{(Minério de Redding. Não muito mais.)}
+{161}{}{Não tem muito minério de Redding? Por quê?}
+{162}{}{Ah. Obrigado pela informação.}
+{163}{}{N-n-num sei. Mic-Clure tá muito puh-preocupado com isso.}
+{164}{}{(Não sei. McClure tá muito preocupado com isso.)}
+{165}{}{Pode me dizer onde é o Computador Central?}
+{166}{}{Talvez eu fale com ele então. Obrigado.}
+{167}{}{Ah, oi de novo. Cê pruh-precisa de alguma coisa?}
+{168}{}{(Oi, de novo. Você precisa de alguma coisa?)}
+{169}{}{Geeechk}
+{170}{}{Pode parar com esse maldito canto?! Tá me deixando loco.}
+{171}{}{Você tem uma voz ótima pra cantar. Devia continuar praticando.}
+{172}{}{O que era mesmo que cê faz aqui?}
+{173}{}{Deixa quieto. Desculpa te incomodar.}
+{174}{}{Ob-ob-obrigado! Que legal cê dizer isso.}
+{175}{}{O que era mesmo que cê faz aqui?}
+{176}{}{Só pensei que cê devia saber. Se cuida.}
+{177}{}{Duh-duh-desculpa. Vou puh-parar.}
+{178}{}{(Desculpa. Vou parar.)}
+{179}{}{Agora... o que era mesmo que cê faz aqui?}
+{180}{}{Bom. Faça um favor ao mundo e fique quieto.}
+{181}{}{Vuh-vuh-você tem que fuh-ficar quieto! Shhhhhh!}
+{182}{}{Deshculpaaa}
+{183}{}{O-o-o que cê tá fazendo aqui embaixo?!}
+{184}{}{GEK}
+{185}{}{Guh-guh-GECK? Cê puh-pode ch-checar o cuh-computador...a cuh-caixa fuh-faladeira.}
+{186}{}{Tá. Obgda.}
+{187}{}{Zzzzzzzzz}
+{188}{}{F-f-fique luh-longe dess-ssa p-p-porta!}
+{189}{}{Zzzzzzz.}

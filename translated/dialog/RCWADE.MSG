@@ -1,0 +1,59 @@
+{100}{}{Você vê um homem vestindo um macacão.}
+{101}{}{Você vê Ben Wade, o mestre de caravana da rota Redding-Cidade do Vault.}
+{102}{}{Você vê um homem vestindo um Vault Suit.}
+{103}{}{Cê tem cara de pau de vir procurar emprego aqui. Nunca mais vai trabalhar pra mim.}
+{104}{}{Sai da minha frente, pelo amor de Deus.}
+{105}{}{Vamo tirar eles daqui. Adeus!}
+{106}{}{Tá bom, vamos.}
+{107}{}{Olá. Meu nome é Ben. Ben Wade. Eu cuido das caravanas de comércio entre Redding e Cidade do Vault. Geralmente preciso de um guarda extra, e a gente tá pronto pra partir agora mesmo.}
+{108}{}{Olá. Meu nome é Ben. Ben Wade. Eu cuido das caravanas de comércio entre Redding e Cidade do Vault. Geralmente preciso de um ou dois guardas extras. A gente sai da cidade todo dia 1º do mês. Se quiser se alistar, garanta que tá aqui nessa data.}
+{109}{}{O que cê quer agora?}
+{110}{}{Moo-moos?}
+{111}{}{Precisa de um guarda, hein?}
+{112}{}{O que essa caravana transporta?}
+{113}{}{Por que tá esperando até o dia 1º?}
+{114}{}{Acho que isso não é pra mim. Adeus.}
+{115}{}{Parece que fica mais difícil a cada viagem.}
+{116}{}{Hah! Deviam ter pensado duas vezes antes de atacar minha caravana.}
+{117}{}{Bom que cê veio nessa viagem.}
+{118}{}{Que amolação. As coisas não são mais como eram por aqui.}
+{119}{}{Esses ermos não são mais tão seguros como eram antes.}
+{120}{}{Cê não é um guarda - é um vigarista. Sai daqui, seu covarde.}
+{121}{}{Você abandonou a caravana. Agora sai daqui também.}
+{122}{}{Você não é nada além de um ladrão. Provavelmente já ficou com sua parte - agora cai fora.}
+{123}{}{Ladrão? Até que a acusação me cai bem, seu ingrato de merda. Eu tô indo. Adeus.}
+{124}{}{Um dia desses, você vai se arrepender de ter cruzado o meu caminho. Adeus.}
+{125}{}{Se cê tivesse feito seu trabalho e guardado minha caravana, eu teria dinheiro pra te pagar. Do jeito que tá... bem, você colhe o que planta. Não vai receber nada.}
+{126}{}{Seu avarento de merda! Cê vai pagar por me passar a perna. Adeus.}
+{127}{}{Bem, às vezes uns têm mais sorte que outros. Essa foi uma das vezes sem sorte. Adeus.}
+{128}{}{Essa viagem foi ruim. Só posso te dar $500 - e mesmo assim vou ficar liso. Desculpa.}
+{129}{}{Bem, algo é melhor que nada, eu acho. Adeus.}
+{130}{}{Seu miserável de merda! Ninguém poderia ter feito um trabalho melhor. Você vai se arrepender de me passar a perna. Adeus.}
+{131}{}{Essa caravana foi um sucesso. Aqui tá seu $1000. Foi um prazer trabalhar com você. Espero te ver de novo algum dia.}
+{132}{}{Acho que não quero mais passar tanto tempo olhando pra bunda de um brahmin. Adeus.}
+{133}{}{Isso não foi nada mal. Até mais. Adeus.}
+{134}{}{Uhu! Essa foi uma corrida e tanto! $1000 pra você, e mais $200 de bônus. Cê deve ser um tipo de amuleto da sorte. Junte-se a nós de novo se tiver indo pro mesmo lado.}
+{135}{}{Bom encontrar alguém que reconhece qualidade quando vê uma. Talvez a gente se veja por aí. Adeus.}
+{136}{}{Sempre bom ganhar uma grana extra. Obrigado, e adeus.}
+{137}{}{Difícil dizer, na verdade. Acho que depende de quanto tempo leva pra juntar minério suficiente. Não sou minerador, mas chuto que não vai levar mais que umas duas semanas.}
+{138}{}{Bem, porque eu não tenho certeza de quanto tempo vai levar pra juntar todos os suprimentos médicos. Provavelmente não muito mais que duas semanas. Depois disso, a gente pode ir. Só continua checando comigo.}
+{139}{}{O que cê costuma transportar?}
+{140}{}{Deixa eu te perguntar outra coisa.}
+{141}{}{Obrigado, vou fazer isso. Tchau.}
+{142}{}{Geralmente a gente procura guardas de caravana, mas essa aqui ainda não vai ficar pronta por um tempo. Mas pode voltar pra falar comigo depois.}
+{143}{}{Quando, no dia 1?}
+{144}{}{O que essa caravana transporta?}
+{145}{}{Certo, obrigado. Tchau.}
+{146}{}{Foi mal, cara, já temos retardados demais trabalhando nessa caravana.}
+{147}{}{Ah, tá.}
+{148}{}{Bom, a gente pega principalmente suprimentos médicos na Cidade do Vault e troca com Redding por minério de ouro.}
+{149}{}{Interessante. Cê disse que tá procurando guardas?}
+{150}{}{Deixa eu te perguntar outra coisa.}
+{151}{}{Ah, tá. Tchau.}
+{152}{}{Cê chegou na hora certa. A gente tá pronto pra partir agora mesmo. O trabalho paga $1000, mas só vou te pagar pelo serviço já que só preciso de mais um guarda. Pronto pra se juntar a nós?}
+{153}{}{Cê chegou na hora certa. A gente tá pronto pra partir agora mesmo. O trabalho paga $1000. Pronto pra se juntar a nós?}
+{154}{}{Parece ótimo. Tô pronto. Vamos lá.}
+{155}{}{Acho que não quero ser guarda de caravana. A gente se vê por aí. Tchau.}
+{156}{}{Cê teve transporte seguro e três refeições quentes por dia. Agora cai fora daqui, seu idiota.}
+{157}{}{Oooo? Tchau tchau.}
+{158}{}{Arrrrrr! Eu mato!}

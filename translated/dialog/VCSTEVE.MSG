@@ -1,0 +1,15 @@
+{100}{}{Você vê um jovem alegre.}
+{101}{}{Você vê Steve, Subchefe de Recepção da Cidade do Vault.}
+{102}{}{Ele tem um olhar vazio nos olhos.}
+{103}{}{Olá e seja bem-vindo à Cidade do Vault, a melhor cidade da New California! Eu sou o Steve... como posso ajudar?}
+{104}{}{Essa área cercada é tudo que existe da cidade?}
+{105}{}{O que você quer dizer com "a melhor"?}
+{106}{}{Estou procurando o Vault. Pode me dizer onde fica?}
+{107}{}{Adeus.}
+{108}{}{Hum… (Olha para um folheto na mão.) Uh... cê não devia ter perguntado isso. Não tem resposta pra isso aqui.}
+{109}{}{Você sabe alguma coisa?}
+{110}{}{Obrigado assim mesmo.}
+{111}{}{(Lendo o folheto.) Se o Forasteiro… deve ser você… te insultar… deve ser eu… então encaminhe pro Chefe de Recepção. Ah… eu devo te encaminhar pra Melinda, a Chefe de Recepção.}
+{112}{}{Então vou falar com ela.}
+{113}{}{Bem-vindo ao Escritório de Recepção. Eu sou o Steve.}
+{114}{}{Desculpa, tenho que estudar essa coisa aqui.}

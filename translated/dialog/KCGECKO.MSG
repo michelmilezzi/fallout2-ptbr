@@ -1,0 +1,49 @@
+{100}{}{Você vê um trapper maltrapilho.}
+{101}{}{Você vê um trapper robusto.}
+{102}{}{Você vê um trapper de gecko.}
+{200}{}{Você vai se encaixar bem aqui.}
+{201}{}{Que tal pagar uma rodada de bebida, hein?}
+{202}{}{Vai encarar os Dunton no braço-de-ferro?}
+{203}{}{Você parece ter vindo do norte, do Den.}
+{204}{}{Tá olhando o quê?}
+{205}{}{Cê tem uma pele bem bonitinha, gata. Rá, rá, rá.}
+{206}{}{Arrgh, eu bem que topava outra caneca de mijo de gecko.}
+{207}{}{Se precisa de grana, os Dunton tão precisando de ajuda.}
+{208}{}{Cê não é tão ruim assim pra um tribal.}
+{209}{}{96 canecas de mijo na parede, 96 canecas de mijo...}
+{210}{}{Vou pro sul, pro Den; tem bastante trampo lá.}
+{211}{}{Mais mijo de gecko aqui, Salvadore!}
+{212}{}{A caça anda ruim; deve ter um jeito mais fácil de ganhar uns trocado.}
+{213}{}{Eu não tô tão bêbado quanto cê pensa.}
+{214}{}{Ei, parceiro, esses dados te parecem viciados? (chacoalha, chacoalha)}
+{215}{}{Fala com os Dunton ou com o barman se quiser trampo, amigo.}
+{216}{}{Cê escolheu o lugar certo pra beber, amigo.}
+{217}{}{Não, Bishop; não de novo aquela história da faca.}
+{218}{}{Alguém a fim de um joguinho de dados?}
+{219}{}{É bom não ter o Aldo fedendo o lugar.}
+{220}{}{Já pegou algum brahmin que não era seu?}
+{221}{}{Cuidado com o Espírito que Caminha!}
+{222}{}{Tem um espírito num cânion a leste daqui.}
+{223}{}{Armar armadilha é perigoso; perdi um bom armador há umas semanas.}
+{224}{}{Adoraria enganar aquele Torr.}
+{300}{}{Olha quem veio nos visitar.}
+{301}{}{(murmúrio, murmúrio) ...tipo bonzinho aqui... (murmúrio)}
+{302}{}{Você não tá na parte errada da cidade?}
+{303}{}{Não precisamos do seu tipo aqui, tribal.}
+{304}{}{Talvez se pagar uma rodada pra nós, deixamos você ficar.}
+{305}{}{Cai fora, tribal.}
+{306}{}{Tá olhando pra quê, hein?}
+{307}{}{Os Dunton vão te ajeitar, tribal.}
+{308}{}{Cê escolheu bem o lugar errado pra beber.}
+{309}{}{Sua mãe não tá aqui, garoto. Tenta a Casa de Banhos.}
+{310}{}{Por que não vai brincar em outro lugar?}
+{311}{}{Tem um cânion bem gostoso pra você, ali a leste daqui.}
+{312}{}{O que cê quer?}
+{313}{}{Melhor cuidar da sua própria vida.}
+{314}{}{Seu nome é Torr? (rá, rá, rá)}
+{315}{}{Vai beber com o Aldo, por que não vai?}
+{316}{}{Esse lugar não é pra você, moleque.}
+{317}{}{Você não é o tipo de gente com quem eu bebo.}
+{318}{}{Humpf. (cospe no chão)}
+{319}{}{Cê não é lá grande coisa de se olhar não.}
+{320}{}{Já tá se sentindo mal recebido... ou ainda não?}

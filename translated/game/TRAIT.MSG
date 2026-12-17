@@ -1,0 +1,41 @@
+#
+#   Messages from trait.c
+#
+#
+#   TRAIT NAMES
+#
+{100}{}{Metabolismo Acelerado}
+{101}{}{Brutamontes}
+{102}{}{Estrutura Pequena}
+{103}{}{Um Só Braço}
+{104}{}{Destreza}
+{105}{}{Kamikaze}
+{106}{}{Mão Pesada}
+{107}{}{Tiro Rápido}
+{108}{}{Sangue na Área}
+{109}{}{Pé Frio}
+{110}{}{Bom Coração}
+{111}{}{Dependente de Química}
+{112}{}{Resistente a Químicos}
+{113}{}{Apelo Sexual}  # was: Night Person
+{114}{}{Habilidoso}
+{115}{}{Prodígio}
+#
+#   TRAIT DESCRIPTIONS
+#
+{200}{}{Seu metabolismo é duas vezes mais rápido que o normal. Isso significa que você é bem menos resistente a radiação e veneno, mas seu corpo se cura mais rápido.}
+{201}{}{Um pouco mais lento, mas um pouco maior. Talvez você não acerte tanto, mas quando acertar, vão sentir! Seus pontos de ação totais diminuem, mas sua Força aumenta.}
+{202}{}{Você não é tão grande quanto os outros moradores, mas isso nunca te atrapalhou. Você carrega menos peso, mas é mais ágil.}
+{203}{}{Uma das suas mãos é bem mais dominante. Você se destaca com armas de uma mão, mas armas de duas mãos causam problema.}
+{204}{}{Seus ataques mostram muita finesse. Você não causa tanto dano, mas causa mais acertos críticos.}
+{205}{}{Por não prestar atenção em ameaças, você age bem mais rápido num turno. Isso baixa sua classe de armadura pro que você tá vestindo, mas você entra na sequência de combate muito mais rápido.}
+{206}{}{Você golpeia com mais força, não com mais técnica. Seus ataques são bem brutais, mas sem finesse. Raramente você causa um bom crítico, mas sempre causa mais dano corpo a corpo.}
+{207}{}{Você não tem tempo pra mirar um ataque certeiro, porque ataca mais rápido que gente normal. Isso custa um ponto de ação a menos pra armas de fogo e armas de arremesso.}
+{208}{}{Por algum estranho golpe do destino, as pessoas ao seu redor morrem de forma violenta. Você sempre vê a pior maneira que uma pessoa pode morrer.}
+{209}{}{O lado bom é que todo mundo ao seu redor tem mais falhas críticas em combate, o lado ruim é que você também tem!}
+{210}{}{Você estudou habilidades menos combativas enquanto crescia. Suas habilidades de combate começam num nível mais baixo, mas Primeiros Socorros, Médico, Discurso e Barganha são bem melhoradas.}
+{211}{}{Você é mais facilmente influenciado por químicos. Sua chance de ficar dependente do uso de químicos é o dobro do normal, mas você se recupera mais rápido dos efeitos ruins.}
+{212}{}{Químicos só te afetam pela metade do tempo normal, mas sua chance de ficar dependente também é só 50% do normal.}
+{213}{}{Você tem aquele algo especial. Pessoas do sexo oposto se sentem atraídas por você, mas as do mesmo sexo tendem a ficar bem invejosas.}
+{214}{}{Já que você passou mais tempo aprimorando suas habilidades do que uma pessoa normal, você ganha 5 pontos de habilidade extras por nível de experiência. A troca é que você não ganha tantas habilidades extras. Você ganha um perk a cada quatro níveis.}
+{215}{}{Você tem mais habilidades inatas que a maioria, então não passou tanto tempo afiando suas habilidades. Seus atributos primários são cada um +1, mas você perde -10% em todas as habilidades pra começar, e recebe 5 pontos de habilidade a menos por nível.}

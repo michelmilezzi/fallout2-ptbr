@@ -1,0 +1,8 @@
+{100}{}{Você vê um prisioneiro.}
+{101}{}{Você vê um prisioneiro forasteiro.}
+{102}{}{Bem, essa foi a última vez que *eu* furo o toque de recolher.}
+{103}{}{Mais uma semana e é de volta pro Centro de Alocação...}
+{104}{}{Melhor continuar andando, amigo. Se nos virem conversando, nós dois vamos pagar caro.}
+{105}{}{Maldito Barkus, me largando aqui. Quando eu botar as mãos nele...}
+{106}{}{Quem me dera nunca ter vindo pra Cidade do Vault. Cidade "livre"... que piada.}
+{107}{}{Pelo menos a comida não é ruim.}

@@ -1,0 +1,2146 @@
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+# Text labels and messages used by town and world map
+#
+# ±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±±
+#
+
+#
+# Town map entry-point selection names
+#
+# Format:
+#	city type.
+#	Up to 10 selection names
+#
+# Arroyo
+{200}{}{Ponte}
+{201}{}{Vilarejo}
+{202}{}{Entrada do Templo}
+{203}{}{Terras Selvagens}
+{204}{}{Interior do Templo}
+#
+# Den
+{210}{}{Lado Oeste}
+{211}{}{Lado Leste}
+{212}{}{Área Residencial do Den}
+#
+# Klamath
+{220}{}{Centro}
+{221}{}{Vila dos Caçadores}
+{222}{}{Cavernas dos Ratos}
+{223}{}{Terreno de Caça}
+{224}{}{Área de Pastagem}
+{225}{}{Cânion}
+#
+# Modoc
+{230}{}{Rua Principal}
+{231}{}{Cama e Café}
+{232}{}{Pastagens de Brahmin do Grisham}
+{233}{}{Jardim do Farrel}
+{234}{}{Descendo o Ralo}
+{235}{}{Poço da Cidade}
+#
+# Vault City
+{240}{}{Pátio}
+{241}{}{Cidade Interior}
+{242}{}{Conselho}
+{243}{}{Vault}
+#
+# Gecko
+{250}{}{Povoado}
+{251}{}{Usina de Energia}
+{252}{}{Ferro-velho}
+{253}{}{Túneis de Acesso}
+#
+# Broken Hills
+{260}{}{Centro}
+{261}{}{Residencial}
+#
+# New Reno
+{270}{}{Rua Virgin}
+{271}{}{Rua 2}
+{272}{}{Rua Comercial}
+{273}{}{Lado Leste}
+{274}{}{Desmanche}
+{275}{}{Arena de Boxe}
+{276}{}{Área do Vertibird}
+#
+# Sierra Army Base
+{280}{}{Campo de Batalha}
+{281}{}{Depósito Nível 1: Pessoal}
+{282}{}{Depósito Nível 2: Baia de Estoque}
+{283}{}{Depósito Nível 3: Laboratório de Robótica}
+{284}{}{Depósito Nível 4: Laboratório de Biopesquisa}
+#
+# Vault 15
+{290}{}{O Acampamento}
+{291}{}{Ocupantes}
+{292}{}{Ocupantes}
+{293}{}{Vault 15}
+{294}{}{Entrada Leste}
+#
+# New California Republic
+{300}{}{Bazar}
+{301}{}{Conselho 2}
+{302}{}{Centro}
+{303}{}{Salão do Conselho}
+{304}{}{Rancho Westin}
+{305}{}{Pastagens}
+#
+# Vault 13
+{310}{}{Entrada da Caverna}
+{311}{}{Vault 13}
+#
+# Military Base
+{320}{}{Entrada}
+{321}{}{Nível 1}
+{322}{}{Nível 2}
+{323}{}{Nível 3}
+{324}{}{Nível 4}
+#
+# Redding
+{330}{}{Centro}
+{331}{}{Grande Mina Wanamingo}
+{332}{}{Mina Wanamingo}
+{333}{}{Campo de Mineração}
+{334}{}{Túneis do Centro}
+{335}{}{Túneis da Mina}
+#
+# San Francisco
+{340}{}{Chinatown}
+{341}{}{Doca}
+{342}{}{Petroleiro}
+{343}{}{Exterior da Lançadeira}
+{344}{}{Interior da Lançadeira}
+{345}{}{Hubologistas}
+{346}{}{Templo Shi}
+#
+# Navarro
+{350}{}{Posto de Gasolina}
+{351}{}{Portão Principal}
+#
+# The Enclave
+{360}{}{Doca}
+{361}{}{Centro de Detenção}
+{362}{}{Chefão Final}
+{363}{}{Alojamentos}
+{364}{}{Área Presidencial}
+{365}{}{Reator}
+{366}{}{Sala da Armadilha}
+#
+# Abbey
+{370}{}{Error:Blank}
+#
+# Primitive Tribe
+{380}{}{Error:Blank}
+#
+# Environmental Protection Agency
+{390}{}{Error:Blank}
+#
+# Modoc: Ghost Town Sub-Area
+{400}{}{A Cidade Fantasma}
+{401}{}{Caverna Principal}
+{402}{}{Lago Subterrâneo}
+#
+# Car Out of Gas
+{410}{}{Carro sem energia}
+#
+# Destroyed Arroyo
+{420}{}{Ponte Destruída}
+#
+# Klamath Toxic Caves
+{430}{}{Cavernas Tóxicas}
+#
+# Den Slave Runs
+{440}{}{Rota de Escravos de Den}
+#
+# Raiders
+{450}{}{Poço}
+{451}{}{Penhasco}
+{452}{}{Caverna de Entrada}
+#
+# Random Encounter Desert
+{460}{}{Deserto}
+{461}{}{Deserto}
+{462}{}{Deserto}
+{463}{}{Deserto}
+{464}{}{Deserto}
+{465}{}{Deserto}
+{466}{}{Deserto}
+{467}{}{Deserto}
+{468}{}{Deserto}
+{469}{}{Deserto}
+#
+# Random Encounter Mountain
+{470}{}{Montanha}
+{471}{}{Caverna}
+{472}{}{Montanha}
+{473}{}{Caverna}
+{474}{}{Caverna}
+{475}{}{Caverna}
+{476}{}{Caverna}
+{477}{}{Caverna}
+{478}{}{Montanha}
+{479}{}{Montanha}
+#
+# Random Encounter City
+{480}{}{Cidade em Ruínas}
+{481}{}{Cidade em Ruínas}
+{482}{}{Cidade em Ruínas}
+{483}{}{Cidade em Ruínas}
+{484}{}{Cidade em Ruínas}
+{485}{}{Cidade em Ruínas}
+{486}{}{Cidade em Ruínas}
+{487}{}{Cidade em Ruínas}
+#
+# Random Encounter Coast
+{490}{}{Litoral}
+{491}{}{Litoral}
+{492}{}{Litoral}
+{493}{}{Litoral}
+{494}{}{Litoral}
+{495}{}{Litoral}
+{496}{}{Litoral}
+{497}{}{Litoral}
+{498}{}{Litoral}
+{499}{}{Litoral}
+#
+# New Reno: Golgatha
+{500}{}{Golgotha}
+#
+# Special Encounter: Whale Encounter
+{510}{}{Tripas de Baleia Esmagadas}
+#
+# Special Encounter: Tin Woodsman
+{520}{}{Homem de Lata}
+#
+# Special Encounter: Big Head
+{521}{}{Cabeção}
+#
+# Special Encounter: Crashed Federation Shuttle
+{530}{}{Local da Queda}
+#
+# Special Encounter: Unwashed Villagers
+{540}{}{Deserto}
+#
+# Special Encounter: Bridge Guardian
+{550}{}{Ponte}
+#
+# Special Encounter: Cafe of Broken Dreams
+{560}{}{Café dos Sonhos Desfeitos}
+#
+# Special Encounter: Holy Hand Grenade 1
+{570}{}{Deserto}
+#
+# Special Encounter: Holy Hand Grenade 2
+{580}{}{Caverna}
+#
+# Special Encounter: Guardian of Forever
+{590}{}{Guardião da Eternidade}
+#
+# Special Encounter: Toxic Waste Dump
+{600}{}{Depósito de Resíduos Tóxicos}
+#
+# Special Encounter: Pariahs
+{610}{}{Deserto}
+#
+# Special Encounter: Mad Brahmin
+{620}{}{Rebanho de Brahmin}
+#
+# Caravan Encounters
+{630}{}{Deserto}
+{631}{}{Montanha}
+#
+# Fake Vault 13 A
+{640}{}{Caverna do Vault 13}
+#
+# Fake Vault 13 B
+{650}{}{Caverna}
+#
+# Shadow Areas (Those which fit nowhere else
+{660}{}{Litoral}
+{661}{}{Litoral}
+{662}{}{Deserto}
+{663}{}{Deserto}
+{664}{}{Deserto}
+{665}{}{Montanha}
+{666}{}{Montanha}
+{667}{}{Deserto}
+{668}{}{Deserto}
+#
+# New Reno Stables
+{670}{}{Estábulos}
+
+
+#
+# Terrain type names for world map hover button
+#
+{1000}{}{Deserto}
+{1001}{}{Montanhas}
+{1002}{}{Cidade}
+{1003}{}{Costa}
+{1004}{}{Desconhecido}  # Unknown/visited city
+
+
+# Misc messages
+{1500}{}{Você ganhou 10.000 pontos de experiência!}
+{1501}{}{Ruínas}
+{1502}{}{O carro está sem energia.}
+{1503}{}{Isto é um carro. Não parece estar funcionando.}
+
+
+
+#
+# Worldmap Encounter messages
+#
+
+{2998}{}{Você encontra:}
+{2999}{}{Deseja encontrar:}
+
+# Encounter Table 0
+{3000}{}{Um bando de saqueadores.}
+{3001}{}{Alguns radscorpions.}
+{3002}{}{Ratos gigantes.}
+{3003}{}{Uma caravana de mercadores.}
+{3004}{}{<Especial>}
+
+# Encounter Table 1
+{3050}{}{Um bando de saqueadores.}
+{3051}{}{Alguns mantis.}
+{3052}{}{Um grupo de geckos.}
+{3053}{}{Um grupo de ratos-toupeira.}
+{3054}{}{Um grupo de radscorpions.}
+{3055}{}{Um grupo de ratos gigantes.}
+{3056}{}{Uma caravana de mercadores.}
+{3057}{}{<Especial>}
+
+# Encounter Table 2
+{3100}{}{Um bando de saqueadores.}
+{3101}{}{Um grupo de radscorpions.}
+{3102}{}{Um grupo de ratos gigantes.}
+{3103}{}{Uma caravana de mercadores.}
+{3104}{}{<Especial>}
+
+# Encounter Table 3
+{3150}{}{Um bando de saqueadores.}
+
+# Encounter Table 4
+{3200}{}{Um bando de saqueadores.}
+
+# Encounter Table 5
+{3250}{}{Um bando de saqueadores.}
+
+# Encounter Table 6
+{3300}{}{Um bando de guerra.}
+{3301}{}{Um grupo de canibais.}
+{3302}{}{Um grupo de plantas-esporo e alguns gecos prateados.}
+{3303}{}{Um grupo de gecos prateados.}
+{3304}{}{Alguns caçadores de recompensa.}
+{3305}{}{Alguns caçadores de recompensa.}
+{3306}{}{Alguns caçadores de recompensa.}
+{3307}{}{Alguns caçadores de recompensa.}
+{3308}{}{Alguns caçadores de recompensa.}
+{3309}{}{Alguns caçadores de recompensa.}
+{3310}{}{Alguns caçadores de recompensa.}
+{3311}{}{Alguns caçadores de recompensa.}
+{3312}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3313}{}{Um grupo de escorpiões.}
+{3314}{}{Um grupo de plantas de esporos.}
+{3315}{}{Um grupo de porcos-ratos.}
+{3316}{}{Um grupo de ratos.}
+{3317}{}{Um grupo de caça lutando contra canibais.}
+{3318}{}{Um grupo de formigas.}
+{3319}{}{Um grupo de caça lutando contra alguns escorpiões.}
+{3320}{}{Um pequeno grupo de porcos-ratos.}
+{3321}{}{Um pequeno grupo de radescorpiões.}
+{3322}{}{Um pequeno grupo de formigas.}
+{3323}{}{Um grupo de caça.}
+{3324}{}{Um grupo de nômades.}
+{3325}{}{Um homem guardando uma ponte.}
+{3326}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 7
+{3350}{}{Depósito de lixo tóxico}
+{3351}{}{Um cachorro sobrevivente solitário.}
+{3352}{}{Um rebanho de brahmin.}
+{3353}{}{Um bando de guerra.}
+{3354}{}{Alguns caçadores de recompensa.}
+{3355}{}{Alguns caçadores de recompensa.}
+{3356}{}{Alguns caçadores de recompensa.}
+{3357}{}{Alguns caçadores de recompensa.}
+{3358}{}{Alguns caçadores de recompensa.}
+{3359}{}{Alguns caçadores de recompensa.}
+{3360}{}{Alguns caçadores de recompensa.}
+{3361}{}{Alguns caçadores de recompensa.}
+{3362}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3363}{}{Um grupo de canibais.}
+{3364}{}{Um grupo de plantas-esporo e alguns gecos prateados.}
+{3365}{}{Um grupo de gecos prateados.}
+{3366}{}{Um grupo de escorpiões.}
+{3367}{}{Um grupo de plantas de esporos.}
+{3368}{}{Um grupo de porcos-ratos.}
+{3369}{}{Um grupo de ratos.}
+{3370}{}{Um grupo de caça lutando contra canibais.}
+{3371}{}{Um grupo de formigas.}
+{3372}{}{Um grupo de caça lutando contra alguns escorpiões.}
+{3373}{}{Um pequeno grupo de porcos-ratos.}
+{3374}{}{Um pequeno grupo de radescorpiões.}
+{3375}{}{Um pequeno grupo de formigas.}
+{3376}{}{Um grupo de caça.}
+{3377}{}{Um grupo de nômades.}
+{3378}{}{Os restos de uma baleia.}
+{3379}{}{Uma cabeça de pedra gigante.}
+{3380}{}{Uma nave espacial destruída.}
+{3381}{}{Um Portal Guardião.}
+{3382}{}{Os Cavaleiros do Rei Arthur.}
+{3383}{}{Um lenhador de lata}
+{3384}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 8
+{3400}{}{Um bando de guerra.}
+{3401}{}{Um grupo de canibais.}
+{3402}{}{Um grupo de plantas-esporo e alguns gecos prateados.}
+{3403}{}{Um grupo de gecos prateados.}
+{3404}{}{Alguns caçadores de recompensa.}
+{3405}{}{Alguns caçadores de recompensa.}
+{3406}{}{Alguns caçadores de recompensa.}
+{3407}{}{Alguns caçadores de recompensa.}
+{3408}{}{Alguns caçadores de recompensa.}
+{3409}{}{Alguns caçadores de recompensa.}
+{3410}{}{Alguns caçadores de recompensa.}
+{3411}{}{Alguns caçadores de recompensa.}
+{3412}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3413}{}{Um grupo de escorpiões.}
+{3414}{}{Um grupo de plantas de esporos.}
+{3415}{}{Um grupo de porcos-ratos.}
+{3416}{}{Um grupo de ratos.}
+{3417}{}{Um grupo de caça lutando contra canibais.}
+{3418}{}{Um grupo de formigas.}
+{3419}{}{Um grupo de caça lutando contra alguns escorpiões.}
+{3420}{}{Um pequeno grupo de porcos-ratos.}
+{3421}{}{Um pequeno grupo de radescorpiões.}
+{3422}{}{Um pequeno grupo de formigas.}
+{3423}{}{Um grupo de caça.}
+{3424}{}{Um grupo de nômades.}
+
+# Encounter Table 9
+{3450}{}{Depósito de lixo tóxico}
+{3451}{}{Um cachorro sobrevivente solitário.}
+{3452}{}{Um rebanho de brahmin.}
+{3453}{}{Um bando de renegados.}
+{3454}{}{Alguns caçadores de recompensa.}
+{3455}{}{Alguns caçadores de recompensa.}
+{3456}{}{Alguns caçadores de recompensa.}
+{3457}{}{Alguns caçadores de recompensa.}
+{3358}{}{Alguns caçadores de recompensa.}
+{3359}{}{Alguns caçadores de recompensa.}
+{3360}{}{Alguns caçadores de recompensa.}
+{3361}{}{Alguns caçadores de recompensa.}
+{3362}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3463}{}{Um grupo de gente santa.}
+{3464}{}{Uns geckos e uns ratazanas radioativas.}
+{3465}{}{Uns geckos.}
+{3466}{}{Alguns radscorpions escondidos entre plantas de esporo.}
+{3467}{}{Algumas plantas de esporos.}
+{3468}{}{Uma família de radscorpions.}
+{3469}{}{Um grupo de Ratocas.}
+{3470}{}{Um grupo de gente santa segurando uma tropa de guerra.}
+{3471}{}{Uma banda de nômades}
+{3472}{}{Os restos de uma baleia.}
+{3473}{}{Uma cabeça de pedra gigante.}
+{3474}{}{Uma nave espacial destruída.}
+{3475}{}{Um Portal Guardião.}
+{3476}{}{Os Cavaleiros do Rei Arthur.}
+{3477}{}{Um lenhador de lata}
+{3478}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 10
+{3500}{}{Um bando de renegados.}
+{3501}{}{Um grupo de gente santa.}
+{3502}{}{Alguns caçadores de recompensa.}
+{3503}{}{Alguns caçadores de recompensa.}
+{3504}{}{Alguns caçadores de recompensa.}
+{3505}{}{Alguns caçadores de recompensa.}
+{3506}{}{Alguns caçadores de recompensa.}
+{3507}{}{Alguns caçadores de recompensa.}
+{3508}{}{Alguns caçadores de recompensa.}
+{3509}{}{Alguns caçadores de recompensa.}
+{3510}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3511}{}{Alguns lagartos prateados escondidos entre plantas de esporo.}
+{3512}{}{Uns geckos.}
+{3513}{}{Alguns radscorpions escondidos entre plantas de esporo.}
+{3514}{}{Algumas plantas de esporos.}
+{3515}{}{Uma família de radscorpions.}
+{3516}{}{Um grupo de Ratocas.}
+{3517}{}{Um grupo de gente santa segurando uma tropa de guerra.}
+{3518}{}{Uma banda de nômades}
+{3519}{}{Um homem guardando uma ponte.}
+{3520}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 11
+{3550}{}{Depósito de lixo tóxico}
+{3551}{}{Um cachorro sobrevivente solitário.}
+{3552}{}{Um rebanho de brahmin.}
+{3553}{}{Um bando de lagartos dourados e uma família de radescorpiões.}
+{3554}{}{Uns bandidos.}
+{3555}{}{Um grupo de sem-teto.}
+{3556}{}{Um bando de lagartos dourados.}
+{3557}{}{Alguns caçadores de recompensa.}
+{3558}{}{Alguns caçadores de recompensa.}
+{3559}{}{Alguns caçadores de recompensa.}
+{3560}{}{Alguns caçadores de recompensa.}
+{3561}{}{Alguns caçadores de recompensa.}
+{3562}{}{Alguns caçadores de recompensa.}
+{3563}{}{Alguns caçadores de recompensa.}
+{3564}{}{Alguns caçadores de recompensa.}
+{3565}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3566}{}{Uma família de radscorpions.}
+{3567}{}{Algumas plantas de esporos.}
+{3568}{}{Uns bandidos atacados por uns lagartos dourados.}
+{3569}{}{Uns fazendeiros se defendendo de uns lagartos.}
+{3570}{}{Uns fazendeiros repelindo uns lagartos dourados.}
+{3571}{}{Uns caçadores lutando contra uns lagartos dourados.}
+{3572}{}{Uns caçadores repelindo uns bandidos.}
+{3573}{}{Um grupo de caçadores dominando uns lagartos.}
+{3574}{}{Uns bandidos emboscando uns sem-teto.}
+{3575}{}{Uns sem-teto massacrando uns fazendeiros.}
+{3576}{}{Uns bandidos atacando uns fazendeiros.}
+{3577}{}{Uns fazendeiros repelindo uns escorpiões.}
+{3578}{}{Uns caçadores lutando contra uns escorpiões.}
+{3579}{}{Uns caçadores atacando uns ratos-porco.}
+{3580}{}{Uns fazendeiros eliminando uma infestação de ratos-porco.}
+{3581}{}{Uns fazendeiros.}
+{3582}{}{Um grupo de caçadores.}
+{3483}{}{Os restos de uma baleia.}
+{3484}{}{Uma cabeça de pedra gigante.}
+{3485}{}{Uma nave espacial destruída.}
+{3486}{}{Um Portal Guardião.}
+{3487}{}{Os Cavaleiros do Rei Arthur.}
+{3488}{}{Um lenhador de lata}
+{3489}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 12
+{3600}{}{Um bando de lagartos dourados e uma família de radescorpiões.}
+{3601}{}{Uns bandidos.}
+{3602}{}{Um grupo de sem-teto.}
+{3603}{}{Um bando de lagartos dourados.}
+{3604}{}{Alguns caçadores de recompensa.}
+{3605}{}{Alguns caçadores de recompensa.}
+{3606}{}{Alguns caçadores de recompensa.}
+{3607}{}{Alguns caçadores de recompensa.}
+{3608}{}{Alguns caçadores de recompensa.}
+{3609}{}{Alguns caçadores de recompensa.}
+{3610}{}{Alguns caçadores de recompensa.}
+{3611}{}{Alguns caçadores de recompensa.}
+{3612}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3613}{}{Uma família de radscorpions.}
+{3614}{}{Algumas plantas de esporos.}
+{3615}{}{Uns bandidos atacados por uns lagartos dourados.}
+{3616}{}{Uns fazendeiros se defendendo de uns lagartos.}
+{3617}{}{Uns fazendeiros repelindo uns lagartos dourados.}
+{3618}{}{Uns caçadores lutando contra uns lagartos dourados.}
+{3619}{}{Uns caçadores repelindo uns bandidos.}
+{3620}{}{Um grupo de caçadores dominando uns lagartos.}
+{3621}{}{Uns bandidos emboscando uns sem-teto.}
+{3622}{}{Uns sem-teto massacrando uns fazendeiros.}
+{3623}{}{Uns bandidos atacando uns fazendeiros.}
+{3624}{}{Uns fazendeiros repelindo uns escorpiões.}
+{3625}{}{Uns caçadores lutando contra uns escorpiões.}
+{3626}{}{Uns caçadores atacando uns ratos-porco.}
+{3627}{}{Uns fazendeiros eliminando uma infestação de ratos-porco.}
+{3628}{}{Uns fazendeiros.}
+{3629}{}{Um grupo de caçadores.}
+{3630}{}{Um homem guardando uma ponte.}
+{3631}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 13
+{3650}{}{Depósito de lixo tóxico}
+{3651}{}{Um cachorro sobrevivente solitário.}
+{3652}{}{Um rebanho de brahmin.}
+{3653}{}{Um mercador e alguns guardas.}
+{3654}{}{Alguns caçadores de recompensa.}
+{3655}{}{Alguns caçadores de recompensa.}
+{3656}{}{Alguns caçadores de recompensa.}
+{3657}{}{Alguns caçadores de recompensa.}
+{3658}{}{Alguns caçadores de recompensa.}
+{3659}{}{Alguns caçadores de recompensa.}
+{3660}{}{Alguns caçadores de recompensa.}
+{3661}{}{Alguns caçadores de recompensa.}
+{3662}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3663}{}{Uns armadilheiros.}
+{3664}{}{Uns bandidos atacando uma caravana de mercadores.}
+{3665}{}{Uns bandidos emboscando uns caçadores de peles.}
+{3666}{}{Uma família de radscorpions atacando uma caravana de mercadores.}
+{3667}{}{Uns caçadores de peles tentando capturar radscorpions.}
+{3668}{}{Um grupo de radscorpions.}
+{3669}{}{Uma família de ratotoupeiras.}
+{3670}{}{Uns bandidos.}
+{3671}{}{Um grupo de caçadores tentando pegar uns geckos dourados.}
+{3672}{}{Uns escorpiões lutando com uns geckos dourados.}
+{3673}{}{Uns escorpiões atacando uns ratos-toupeira e ratos-porco.}
+{3674}{}{Uns caçadores e uma caravana de mercadores se defendendo de bandidos.}
+{3675}{}{Alguns gecko dourados.}
+{3676}{}{Uns caçadores lutando com uns ratos-toupeira e ratos-porco.}
+{3677}{}{Uma caravana de mercadores se defendendo de ratos-toupeira e ratos-porco.}
+{3678}{}{Os restos de uma baleia.}
+{3679}{}{Uma cabeça de pedra gigante.}
+{3680}{}{Uma nave espacial destruída.}
+{3681}{}{Um Portal Guardião.}
+{3682}{}{Os Cavaleiros do Rei Arthur.}
+{3683}{}{Um lenhador de lata}
+{3684}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 14
+{3700}{}{Depósito de lixo tóxico}
+{3701}{}{Um cachorro sobrevivente solitário.}
+{3702}{}{Um rebanho de brahmin.}
+{3703}{}{Uma gangue de assaltantes de estrada.}
+{3704}{}{Alguns caçadores de recompensa.}
+{3705}{}{Alguns caçadores de recompensa.}
+{3706}{}{Alguns caçadores de recompensa.}
+{3707}{}{Alguns caçadores de recompensa.}
+{3708}{}{Alguns caçadores de recompensa.}
+{3709}{}{Alguns caçadores de recompensa.}
+{3710}{}{Alguns caçadores de recompensa.}
+{3711}{}{Alguns caçadores de recompensa.}
+{3712}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3713}{}{Uma gangue de assaltantes.}
+{3714}{}{Uma quadrilha de ladrões e assaltantes de estrada.}
+{3715}{}{Alguns geckos dourados e uns radscorpions.}
+{3716}{}{Uma família de geckos dourados.}
+{3717}{}{Uma família de ratotoupeiras.}
+{3718}{}{Um grande grupo de radscorpions.}
+{3719}{}{Uma grande infestação de plantas de esporo.}
+{3720}{}{Um bando de ladrões disputando território com salteadores.}
+{3721}{}{Uma caravana de mercador se defendendo de salteadores.}
+{3722}{}{Uma caravana de mercador se defendendo de ladrões.}
+{3723}{}{Uma caravana de mercador se defendendo de radscorpions.}
+{3724}{}{Um grupo de geckos dourados batalhando contra radscorpions.}
+{3725}{}{Um mercador com alguns guardas.}
+{3726}{}{Os restos de uma baleia.}
+{3727}{}{Uma cabeça de pedra gigante.}
+{3728}{}{Uma nave espacial destruída.}
+{3729}{}{Um Portal Guardião.}
+{3730}{}{Os Cavaleiros do Rei Arthur.}
+{3731}{}{Um lenhador de lata}
+{3732}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 15
+{3750}{}{Uma gangue de assaltantes de estrada.}
+{3751}{}{Uma gangue de assaltantes.}
+{3752}{}{Uma quadrilha de ladrões e assaltantes de estrada.}
+{3753}{}{Alguns geckos dourados e uns radscorpions.}
+{3754}{}{Alguns caçadores de recompensa.}
+{3755}{}{Alguns caçadores de recompensa.}
+{3756}{}{Alguns caçadores de recompensa.}
+{3757}{}{Alguns caçadores de recompensa.}
+{3758}{}{Alguns caçadores de recompensa.}
+{3759}{}{Alguns caçadores de recompensa.}
+{3760}{}{Alguns caçadores de recompensa.}
+{3761}{}{Alguns caçadores de recompensa.}
+{3762}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3763}{}{Uma família de geckos dourados.}
+{3764}{}{Uma família de ratotoupeiras.}
+{3765}{}{Um grande grupo de radscorpions.}
+{3766}{}{Uma grande infestação de plantas de esporo.}
+{3767}{}{Um bando de ladrões disputando território com salteadores.}
+{3768}{}{Uma caravana de mercador se defendendo de salteadores.}
+{3769}{}{Uma caravana de mercador se defendendo de ladrões.}
+{3770}{}{Uma caravana de mercador se defendendo de radscorpions.}
+{3771}{}{Um grupo de geckos dourados batalhando contra radscorpions.}
+{3772}{}{Um mercador com alguns guardas.}
+{3773}{}{Um homem guardando uma ponte.}
+{3774}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 16
+{3800}{}{Depósito de lixo tóxico}
+{3801}{}{Um cachorro sobrevivente solitário.}
+{3802}{}{Um rebanho de brahmin.}
+{3803}{}{Um grupo de escravagistas e escravos.}
+{3804}{}{Alguns caçadores de recompensa.}
+{3805}{}{Alguns caçadores de recompensa.}
+{3806}{}{Alguns caçadores de recompensa.}
+{3807}{}{Alguns caçadores de recompensa.}
+{3808}{}{Alguns caçadores de recompensa.}
+{3809}{}{Alguns caçadores de recompensa.}
+{3810}{}{Alguns caçadores de recompensa.}
+{3811}{}{Alguns caçadores de recompensa.}
+{3812}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3813}{}{Um grupo de assaltantes de estrada.}
+{3814}{}{Uma gangue de assaltantes.}
+{3815}{}{Uns geckos dourados se escondendo entre uma grande quantidade de plantas de esporo.}
+{3816}{}{Um bando de radscorpions e uns molerats.}
+{3817}{}{Uma matilha de radescorpiões.}
+{3818}{}{Um grupo de molerats.}
+{3819}{}{Uma quadrilha de assaltantes emboscando um grupo de salteadores.}
+{3820}{}{Um grupo de escravagistas tentando escravizar uns pobres coitados.}
+{3821}{}{Um grupo de escravagistas e escravos se defendendo de assaltantes.}
+{3822}{}{Escravagistas e escravos se defendendo de geckos dourados.}
+{3823}{}{Uns radescorpiões saqueando uma festa Rave.}
+{3824}{}{Uma festa Rave.}
+{3825}{}{Os restos de uma baleia.}
+{3826}{}{Uma cabeça de pedra gigante.}
+{3827}{}{Uma nave espacial destruída.}
+{3828}{}{Um Portal Guardião.}
+{3829}{}{Os Cavaleiros do Rei Arthur.}
+{3830}{}{Um lenhador de lata}
+{3831}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 17
+{3850}{}{Um grupo de escravagistas e escravos.}
+{3851}{}{Um grupo de assaltantes de estrada.}
+{3852}{}{Uma gangue de assaltantes.}
+{3853}{}{Uns geckos dourados se escondendo entre uma grande quantidade de plantas de esporo.}
+{3854}{}{Alguns caçadores de recompensa.}
+{3855}{}{Alguns caçadores de recompensa.}
+{3856}{}{Alguns caçadores de recompensa.}
+{3857}{}{Alguns caçadores de recompensa.}
+{3858}{}{Alguns caçadores de recompensa.}
+{3859}{}{Alguns caçadores de recompensa.}
+{3860}{}{Alguns caçadores de recompensa.}
+{3861}{}{Alguns caçadores de recompensa.}
+{3862}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3863}{}{Um bando de radscorpions e uns molerats.}
+{3864}{}{Uma matilha de radescorpiões.}
+{3865}{}{Um grupo de molerats.}
+{3866}{}{Uma quadrilha de assaltantes emboscando um grupo de salteadores.}
+{3867}{}{Um grupo de escravagistas tentando escravizar uns pobres coitados.}
+{3868}{}{Um grupo de escravagistas e escravos se defendendo de assaltantes.}
+{3869}{}{Escravagistas e escravos se defendendo de geckos dourados.}
+{3870}{}{Um homem guardando uma ponte.}
+{3871}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 18
+{3900}{}{Alguns assaltantes e ladrões de estrada.}
+{3901}{}{Alguns assaltantes de estrada.}
+{3902}{}{Um grande bando de geckos dourados.}
+{3903}{}{Uns escorpiões escondidos nas plantas de esporo.}
+{3904}{}{Alguns caçadores de recompensa.}
+{3905}{}{Alguns caçadores de recompensa.}
+{3906}{}{Alguns caçadores de recompensa.}
+{3907}{}{Alguns caçadores de recompensa.}
+{3908}{}{Alguns caçadores de recompensa.}
+{3909}{}{Alguns caçadores de recompensa.}
+{3910}{}{Alguns caçadores de recompensa.}
+{3911}{}{Alguns caçadores de recompensa.}
+{3912}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3913}{}{Uns assaltantes lutando com uns escorpiões.}
+{3914}{}{Alguns ladrões.}
+{3915}{}{Uma caravana de mercadores atacada por salteadores.}
+{3916}{}{Uma caravana de mercadores emboscada por assaltantes.}
+{3917}{}{Uns salteadores atacados por plantas de esporo.}
+{3918}{}{Uma caravana de mercadores.}
+{3919}{}{Um homem guardando uma ponte.}
+{3920}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 19
+{3950}{}{Alguns assaltantes de estrada.}
+{3951}{}{Alguns ladrões.}
+{3952}{}{Uns sem-teto.}
+{3953}{}{Umas lagartixas douradas e mantis.}
+{3954}{}{Alguns caçadores de recompensa.}
+{3955}{}{Alguns caçadores de recompensa.}
+{3956}{}{Alguns caçadores de recompensa.}
+{3957}{}{Alguns caçadores de recompensa.}
+{3958}{}{Alguns caçadores de recompensa.}
+{3959}{}{Alguns caçadores de recompensa.}
+{3960}{}{Alguns caçadores de recompensa.}
+{3961}{}{Alguns caçadores de recompensa.}
+{3962}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{3963}{}{Alguns brahmins selvagens.}
+{3964}{}{Uns escorpiões.}
+{3965}{}{Uns fabricantes de bebida atacados por uns assaltantes.}
+{3966}{}{Uns assaltantes atacando uns sem-teto.}
+{3967}{}{Uns fabricantes de bebida e fazendeiros.}
+{3968}{}{Uns mantis atacando uns fazendeiros.}
+{3969}{}{Uns fabricantes de bebida em luta com uns fazendeiros.}
+{3970}{}{Uns brahmins se defendendo de uns mantis.}
+{3971}{}{Uns mantis atacando uns ratos-toupeira.}
+{3972}{}{Uns fabricantes de bebida.}
+{3973}{}{Uns fazendeiros.}
+{3974}{}{Um rebanho de brahmin.}
+{3975}{}{Um homem guardando uma ponte.}
+{3976}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 20
+{4000}{}{Uns assaltantes de estrada rastreando com cachorros selvagens.}
+{4001}{}{Uns assaltantes procurando com cachorros selvagens.}
+{4002}{}{Uma gangue de assaltantes.}
+{4003}{}{Uma gangue de assaltantes de estrada.}
+{4004}{}{Alguns caçadores de recompensa.}
+{4005}{}{Alguns caçadores de recompensa.}
+{4006}{}{Alguns caçadores de recompensa.}
+{4007}{}{Alguns caçadores de recompensa.}
+{4008}{}{Alguns caçadores de recompensa.}
+{4009}{}{Alguns caçadores de recompensa.}
+{4010}{}{Alguns caçadores de recompensa.}
+{4011}{}{Alguns caçadores de recompensa.}
+{4012}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4013}{}{Um enxame de mantis infestando umas plantas de esporo.}
+{4014}{}{Uma matilha de cachorros selvagens entre umas plantas de esporo.}
+{4015}{}{Um enxame de louva-a-deus.}
+{4016}{}{Uma matilha de cães selvagens.}
+{4017}{}{Alguns assaltantes se defendendo de cães selvagens.}
+{4018}{}{Uma caravana atacada por cães selvagens.}
+{4019}{}{Uma caravana emboscada por assaltantes.}
+{4020}{}{Uma caravana emboscada por salteadores.}
+{4021}{}{Uma caravana.}
+{4022}{}{Um homem guardando uma ponte.}
+{4023}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 21
+{4050}{}{Depósito de lixo tóxico}
+{4051}{}{Um cachorro sobrevivente solitário.}
+{4052}{}{Um rebanho de brahmin.}
+{4053}{}{Uns assaltantes de estrada rastreando com cachorros selvagens.}
+{4054}{}{Alguns caçadores de recompensa.}
+{4055}{}{Alguns caçadores de recompensa.}
+{4056}{}{Alguns caçadores de recompensa.}
+{4057}{}{Alguns caçadores de recompensa.}
+{4058}{}{Alguns caçadores de recompensa.}
+{4059}{}{Alguns caçadores de recompensa.}
+{4060}{}{Alguns caçadores de recompensa.}
+{4061}{}{Alguns caçadores de recompensa.}
+{4062}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4063}{}{Uns assaltantes procurando com cachorros selvagens.}
+{4064}{}{Uma gangue de assaltantes.}
+{4065}{}{Uma gangue de assaltantes de estrada.}
+{4066}{}{Um enxame de mantis infestando umas plantas de esporo.}
+{4067}{}{Uma matilha de cachorros selvagens entre umas plantas de esporo.}
+{4068}{}{Um enxame de louva-a-deus.}
+{4069}{}{Uma matilha de cães selvagens.}
+{4070}{}{Alguns assaltantes se defendendo de cães selvagens.}
+{4071}{}{Uma caravana atacada por cães selvagens.}
+{4072}{}{Uma caravana emboscada por assaltantes.}
+{4073}{}{Uma caravana emboscada por salteadores.}
+{4074}{}{Uma caravana.}
+{4075}{}{Os restos de uma baleia.}
+{4076}{}{Uma cabeça de pedra gigante.}
+{4077}{}{Uma nave espacial destruída.}
+{4078}{}{Um Portal Guardião.}
+{4079}{}{Os Cavaleiros do Rei Arthur.}
+{4080}{}{Um lenhador de lata}
+{4081}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 22
+{4100}{}{Alguns gecko dourados.}
+{4101}{}{Um enxame de louva-a-deus.}
+{4102}{}{Alguns radscorpions.}
+{4103}{}{Alguns brahmins selvagens.}
+{4104}{}{Alguns caçadores de recompensa.}
+{4105}{}{Alguns caçadores de recompensa.}
+{4106}{}{Alguns caçadores de recompensa.}
+{4107}{}{Alguns caçadores de recompensa.}
+{4108}{}{Alguns caçadores de recompensa.}
+{4109}{}{Alguns caçadores de recompensa.}
+{4110}{}{Alguns caçadores de recompensa.}
+{4111}{}{Alguns caçadores de recompensa.}
+{4112}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4113}{}{Um mercador e guardas lutando contra geckos dourados.}
+{4114}{}{Um enxame de mantis massacrando uma caravana de comércio.}
+{4115}{}{Um enxame de mantis lutando contra brahmins selvagens.}
+{4116}{}{Alguns radscorpions se banqueteando com mantis.}
+{4117}{}{Alguns radscorpions trucidando uns brahmins selvagens.}
+{4118}{}{Um mercador e guardas.}
+{4119}{}{Um homem guardando uma ponte.}
+{4120}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 23
+{4150}{}{Depósito de lixo tóxico}
+{4151}{}{Um cachorro sobrevivente solitário.}
+{4152}{}{Um rebanho de brahmin.}
+{4153}{}{Alguns gecko dourados.}
+{4154}{}{Alguns caçadores de recompensa.}
+{4155}{}{Alguns caçadores de recompensa.}
+{4156}{}{Alguns caçadores de recompensa.}
+{4157}{}{Alguns caçadores de recompensa.}
+{4158}{}{Alguns caçadores de recompensa.}
+{4159}{}{Alguns caçadores de recompensa.}
+{4160}{}{Alguns caçadores de recompensa.}
+{4161}{}{Alguns caçadores de recompensa.}
+{4162}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4163}{}{Um enxame de louva-a-deus.}
+{4164}{}{Alguns radscorpions.}
+{4165}{}{Alguns brahmins selvagens.}
+{4166}{}{Um mercador e guardas lutando contra geckos dourados.}
+{4167}{}{Um enxame de mantis massacrando uma caravana de comércio.}
+{4168}{}{Um enxame de mantis lutando contra brahmins selvagens.}
+{4169}{}{Alguns radscorpions se banqueteando com mantis.}
+{4170}{}{Alguns radscorpions trucidando uns brahmins selvagens.}
+{4171}{}{Um mercador e guardas.}
+{4172}{}{Os restos de uma baleia.}
+{4173}{}{Uma cabeça de pedra gigante.}
+{4174}{}{Uma nave espacial destruída.}
+{4175}{}{Um Portal Guardião.}
+{4176}{}{Os Cavaleiros do Rei Arthur.}
+{4177}{}{Um lenhador de lata}
+{4178}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 24
+{4200}{}{Depósito de lixo tóxico}
+{4201}{}{Um cachorro sobrevivente solitário.}
+{4202}{}{Um rebanho de brahmin.}
+{4203}{}{Alguns ratos-toupeira mutantes.}
+{4204}{}{Alguns caçadores de recompensa.}
+{4205}{}{Alguns caçadores de recompensa.}
+{4206}{}{Alguns caçadores de recompensa.}
+{4207}{}{Alguns caçadores de recompensa.}
+{4208}{}{Alguns caçadores de recompensa.}
+{4209}{}{Alguns caçadores de recompensa.}
+{4210}{}{Alguns caçadores de recompensa.}
+{4211}{}{Alguns caçadores de recompensa.}
+{4212}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4213}{}{Alguns ratos-porco mutantes.}
+{4214}{}{Algumas plantas de esporos.}
+{4215}{}{Um eremita e alguns cachorros lutando contra ratos-toupeira mutantes.}
+{4216}{}{Um eremita se defendendo de uns cachorros selvagens.}
+{4217}{}{Um eremita se defendendo de uns porco-ratos mutantes.}
+{4218}{}{Um eremita com uns cachorros lutando contra ratos-toupeira mutantes.}
+{4219}{}{Uns ratos-toupeira mutantes lutando contra uns porco-ratos mutantes.}
+{4220}{}{Uns ratos-toupeira mutantes lutando contra umas plantas de esporo.}
+{4221}{}{Uns porco-ratos mutantes lutando contra uns cachorros selvagens.}
+{4222}{}{Um eremita.}
+{4223}{}{Os restos de uma baleia.}
+{4224}{}{Uma cabeça de pedra gigante.}
+{4225}{}{Uma nave espacial destruída.}
+{4226}{}{Um Portal Guardião.}
+{4227}{}{Os Cavaleiros do Rei Arthur.}
+{4228}{}{Um lenhador de lata}
+{4229}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 25
+{4250}{}{Alguns ratos-toupeira mutantes.}
+{4251}{}{Alguns ratos-porco mutantes.}
+{4252}{}{Algumas plantas de esporos.}
+{4253}{}{Um eremita e alguns cachorros lutando contra ratos-toupeira mutantes.}
+{4254}{}{Alguns caçadores de recompensa.}
+{4255}{}{Alguns caçadores de recompensa.}
+{4256}{}{Alguns caçadores de recompensa.}
+{4257}{}{Alguns caçadores de recompensa.}
+{4258}{}{Alguns caçadores de recompensa.}
+{4259}{}{Alguns caçadores de recompensa.}
+{4260}{}{Alguns caçadores de recompensa.}
+{4261}{}{Alguns caçadores de recompensa.}
+{4262}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4263}{}{Um eremita se defendendo de uns cachorros selvagens.}
+{4264}{}{Um eremita se defendendo de uns porco-ratos mutantes.}
+{4265}{}{Um eremita com uns cachorros lutando contra ratos-toupeira mutantes.}
+{4266}{}{Uns ratos-toupeira mutantes lutando contra uns porco-ratos mutantes.}
+{4267}{}{Uns ratos-toupeira mutantes lutando contra umas plantas de esporo.}
+{4268}{}{Uns porco-ratos mutantes lutando contra uns cachorros selvagens.}
+{4269}{}{Um eremita.}
+{4270}{}{Um homem guardando uma ponte.}
+{4271}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 26
+{4300}{}{Um bando de escravagistas e uns cães.}
+{4301}{}{Uma gangue de escravagistas.}
+{4302}{}{Alguns gecko dourados.}
+{4303}{}{Uma matilha de cães selvagens.}
+{4304}{}{Alguns caçadores de recompensa.}
+{4305}{}{Alguns caçadores de recompensa.}
+{4306}{}{Alguns caçadores de recompensa.}
+{4307}{}{Alguns caçadores de recompensa.}
+{4308}{}{Alguns caçadores de recompensa.}
+{4309}{}{Alguns caçadores de recompensa.}
+{4310}{}{Alguns caçadores de recompensa.}
+{4311}{}{Alguns caçadores de recompensa.}
+{4312}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4313}{}{Uma unidade de patrulha com cães dominando escravagistas.}
+{4314}{}{Uma gangue de escravagistas se defendendo de gecko dourados.}
+{4315}{}{Uma unidade de patrulha lutando contra escravagistas.}
+{4316}{}{Uma unidade de patrulha batalhando contra gecko dourados.}
+{4317}{}{Uma unidade de patrulha se defendendo de cães selvagens.}
+{4318}{}{Uma unidade de patrulha.}
+{4319}{}{Um homem guardando uma ponte.}
+{4320}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 27
+{4350}{}{Depósito de lixo tóxico}
+{4351}{}{Um cachorro sobrevivente solitário.}
+{4352}{}{Um rebanho de brahmin.}
+{4353}{}{Um bando de escravagistas e uns cães.}
+{4354}{}{Alguns caçadores de recompensa.}
+{4355}{}{Alguns caçadores de recompensa.}
+{4356}{}{Alguns caçadores de recompensa.}
+{4357}{}{Alguns caçadores de recompensa.}
+{4358}{}{Alguns caçadores de recompensa.}
+{4359}{}{Alguns caçadores de recompensa.}
+{4360}{}{Alguns caçadores de recompensa.}
+{4361}{}{Alguns caçadores de recompensa.}
+{4362}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4363}{}{Uma gangue de escravagistas.}
+{4364}{}{Alguns gecko dourados.}
+{4365}{}{Uma matilha de cães selvagens.}
+{4366}{}{Uma unidade de patrulha com cães dominando escravagistas.}
+{4367}{}{Uma gangue de escravagistas se defendendo de gecko dourados.}
+{4368}{}{Uma unidade de patrulha lutando contra escravagistas.}
+{4369}{}{Uma unidade de patrulha batalhando contra gecko dourados.}
+{4370}{}{Uma unidade de patrulha se defendendo de cães selvagens.}
+{4371}{}{Uma unidade de patrulha.}
+{4372}{}{Os restos de uma baleia.}
+{4373}{}{Uma cabeça de pedra gigante.}
+{4374}{}{Uma nave espacial destruída.}
+{4375}{}{Um Portal Guardião.}
+{4376}{}{Os Cavaleiros do Rei Arthur.}
+{4377}{}{Um lenhador de lata}
+{4378}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 28
+{4400}{}{Uma leva de saqueadores.}
+{4401}{}{Uns catadores ghoul.}
+{4402}{}{Uma cambada de loucos.}
+{4403}{}{Uns ghouls loucos.}
+{4404}{}{Alguns caçadores de recompensa.}
+{4405}{}{Alguns caçadores de recompensa.}
+{4406}{}{Alguns caçadores de recompensa.}
+{4407}{}{Alguns caçadores de recompensa.}
+{4408}{}{Alguns caçadores de recompensa.}
+{4409}{}{Alguns caçadores de recompensa.}
+{4410}{}{Alguns caçadores de recompensa.}
+{4411}{}{Alguns caçadores de recompensa.}
+{4412}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4413}{}{Uns geckos.}
+{4414}{}{Uma matilha de cães selvagens.}
+{4415}{}{Uma família de radscorpions.}
+{4416}{}{Uma cambada de porco-ratos mutantes.}
+{4417}{}{Uma matilha de ratos mutantes.}
+{4418}{}{Uns catadores batalhando contra uma cambada de loucos.}
+{4419}{}{Uns catadores ghoul se defendendo de uns loucos}
+{4420}{}{Uns geckos lutando contra uns loucos.}
+{4421}{}{Uns ratos mutantes infestando uns catadores ghoul.}
+{4422}{}{Um homem guardando uma ponte.}
+{4423}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 29
+{4450}{}{Depósito de lixo tóxico}
+{4451}{}{Um cachorro sobrevivente solitário.}
+{4452}{}{Um rebanho de brahmin.}
+{4453}{}{Uma leva de saqueadores.}
+{4454}{}{Alguns caçadores de recompensa.}
+{4455}{}{Alguns caçadores de recompensa.}
+{4456}{}{Alguns caçadores de recompensa.}
+{4457}{}{Alguns caçadores de recompensa.}
+{4458}{}{Alguns caçadores de recompensa.}
+{4459}{}{Alguns caçadores de recompensa.}
+{4460}{}{Alguns caçadores de recompensa.}
+{4461}{}{Alguns caçadores de recompensa.}
+{4462}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4463}{}{Uns catadores ghoul.}
+{4464}{}{Uma cambada de loucos.}
+{4465}{}{Uns ghouls loucos.}
+{4466}{}{Uns geckos.}
+{4467}{}{Uma matilha de cães selvagens.}
+{4468}{}{Uma família de radscorpions.}
+{4469}{}{Uma cambada de porco-ratos mutantes.}
+{4470}{}{Uma matilha de ratos mutantes.}
+{4471}{}{Uns catadores batalhando contra uma cambada de loucos.}
+{4472}{}{Uns catadores ghoul se defendendo de uns loucos}
+{4473}{}{Uns geckos lutando contra uns loucos.}
+{4474}{}{Uns ratos mutantes infestando uns catadores ghoul.}
+{4475}{}{Os restos de uma baleia.}
+{4476}{}{Uma cabeça de pedra gigante.}
+{4477}{}{Uma nave espacial destruída.}
+{4478}{}{Um Portal Guardião.}
+{4479}{}{Os Cavaleiros do Rei Arthur.}
+{4480}{}{Um lenhador de lata}
+{4481}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 30
+{4500}{}{Uns canibais.}
+{4501}{}{Uns selvagens.}
+{4502}{}{Um bando de guerra.}
+{4503}{}{uns marginalizados.}
+{4504}{}{Alguns caçadores de recompensa.}
+{4505}{}{Alguns caçadores de recompensa.}
+{4506}{}{Alguns caçadores de recompensa.}
+{4507}{}{Alguns caçadores de recompensa.}
+{4508}{}{Alguns caçadores de recompensa.}
+{4509}{}{Alguns caçadores de recompensa.}
+{4510}{}{Alguns caçadores de recompensa.}
+{4511}{}{Alguns caçadores de recompensa.}
+{4512}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4513}{}{Uma família de radscorpions.}
+{4514}{}{Uns molerats.}
+{4515}{}{Uns pescadores enfrentando uns canibais.}
+{4516}{}{Uns canibais brigando com uns selvagens.}
+{4517}{}{Uns radscorpions atacando uns selvagens.}
+{4518}{}{Uns pescadores.}
+
+# Encounter Table 31
+{4550}{}{Depósito de lixo tóxico}
+{4551}{}{Um cachorro sobrevivente solitário.}
+{4552}{}{Um rebanho de brahmin.}
+{4553}{}{Uns canibais.}
+{4554}{}{Alguns caçadores de recompensa.}
+{4555}{}{Alguns caçadores de recompensa.}
+{4556}{}{Alguns caçadores de recompensa.}
+{4557}{}{Alguns caçadores de recompensa.}
+{4558}{}{Alguns caçadores de recompensa.}
+{4559}{}{Alguns caçadores de recompensa.}
+{4560}{}{Alguns caçadores de recompensa.}
+{4561}{}{Alguns caçadores de recompensa.}
+{4562}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4563}{}{Uns proscritos.}
+{4564}{}{Uns selvagens.}
+{4565}{}{Um bando de guerra.}
+{4566}{}{Uns geckos escondidos em umas plantas de esporo.}
+{4567}{}{Uns geckos e uns radscorpions.}
+{4568}{}{Uns geckos.}
+{4569}{}{Uns radscorpions escondidos em umas plantas de esporo.}
+{4570}{}{Uns escorpiões.}
+{4571}{}{Uns geckos atacando uns marginais.}
+{4572}{}{Uns geckos brigando com uns selvagens.}
+{4573}{}{Uns radscorpions brigando com uns canibais.}
+{4574}{}{Uns radscorpions atacando um eremita.}
+{4575}{}{Um eremita.}
+{4576}{}{Os restos de uma baleia.}
+{4577}{}{Uma cabeça de pedra gigante.}
+{4578}{}{Uma nave espacial destruída.}
+{4579}{}{Um Portal Guardião.}
+{4580}{}{Os Cavaleiros do Rei Arthur.}
+{4581}{}{Um lenhador de lata}
+{4582}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 32
+{4600}{}{Uns canibais.}
+{4601}{}{Uns proscritos.}
+{4602}{}{Uns selvagens.}
+{4603}{}{Um bando de guerra.}
+{4604}{}{Alguns caçadores de recompensa.}
+{4605}{}{Alguns caçadores de recompensa.}
+{4606}{}{Alguns caçadores de recompensa.}
+{4607}{}{Alguns caçadores de recompensa.}
+{4608}{}{Alguns caçadores de recompensa.}
+{4609}{}{Alguns caçadores de recompensa.}
+{4610}{}{Alguns caçadores de recompensa.}
+{4611}{}{Alguns caçadores de recompensa.}
+{4612}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4613}{}{Uns geckos escondidos em umas plantas de esporo.}
+{4614}{}{Uns geckos e uns radscorpions.}
+{4615}{}{Uns geckos.}
+{4616}{}{Uns radscorpions escondidos em umas plantas de esporo.}
+{4617}{}{Uns escorpiões.}
+{4618}{}{Uns geckos atacando uns marginais.}
+{4619}{}{Uns geckos brigando com uns selvagens.}
+{4620}{}{Uns radscorpions brigando com uns canibais.}
+{4621}{}{Uns radscorpions atacando um eremita.}
+{4622}{}{Um eremita.}
+{4623}{}{Um homem guardando uma ponte.}
+{4624}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 33
+{4650}{}{Depósito de lixo tóxico}
+{4651}{}{Um cachorro sobrevivente solitário.}
+{4652}{}{Um rebanho de brahmin.}
+{4653}{}{Uma caravana do Den.}
+{4654}{}{Alguns caçadores de recompensa.}
+{4655}{}{Alguns caçadores de recompensa.}
+{4656}{}{Alguns caçadores de recompensa.}
+{4657}{}{Alguns caçadores de recompensa.}
+{4658}{}{Alguns caçadores de recompensa.}
+{4659}{}{Alguns caçadores de recompensa.}
+{4660}{}{Alguns caçadores de recompensa.}
+{4661}{}{Alguns caçadores de recompensa.}
+{4662}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4663}{}{Alguns assaltantes e ladrões de estrada.}
+{4664}{}{Alguns assaltantes de estrada.}
+{4665}{}{Alguns ladrões.}
+{4666}{}{Uma caravana de Redding se defendendo de assaltantes.}
+{4667}{}{Uma caravana de New Reno se defendendo de assaltantes.}
+{4668}{}{Uma caravana do Den se defendendo de assaltantes.}
+{4669}{}{Uns assaltantes emboscando uma caravana.}
+{4670}{}{Uma caravana do Den atacando uma caravana da Cidade do Vault.}
+{4671}{}{Uns assaltantes de estrada lutando com uns ladrões.}
+{4672}{}{Uma caravana da Cidade do Vault.}
+{4673}{}{Uma caravana do Den.}
+{4674}{}{Os restos de uma baleia.}
+{4675}{}{Uma cabeça de pedra gigante.}
+{4676}{}{Uma nave espacial destruída.}
+{4677}{}{Um Portal Guardião.}
+{4678}{}{Os Cavaleiros do Rei Arthur.}
+{4679}{}{Um lenhador de lata}
+{4680}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 34
+{4700}{}{Uma caravana do Den.}
+{4701}{}{Alguns assaltantes e ladrões de estrada.}
+{4702}{}{Alguns assaltantes de estrada.}
+{4703}{}{Alguns ladrões.}
+{4704}{}{Alguns caçadores de recompensa.}
+{4705}{}{Alguns caçadores de recompensa.}
+{4706}{}{Alguns caçadores de recompensa.}
+{4707}{}{Alguns caçadores de recompensa.}
+{4708}{}{Alguns caçadores de recompensa.}
+{4709}{}{Alguns caçadores de recompensa.}
+{4710}{}{Alguns caçadores de recompensa.}
+{4711}{}{Alguns caçadores de recompensa.}
+{4712}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4713}{}{Uma caravana de Redding se defendendo de assaltantes.}
+{4714}{}{Uma caravana de New Reno se defendendo de assaltantes.}
+{4715}{}{Uma caravana do Den se defendendo de assaltantes.}
+{4716}{}{Uns assaltantes emboscando uma caravana.}
+{4717}{}{Uma caravana do Den atacando uma caravana da Cidade do Vault.}
+{4718}{}{Uns assaltantes de estrada lutando com uns ladrões.}
+{4719}{}{Uma caravana da Cidade do Vault.}
+{4720}{}{Uma caravana do Den.}
+{4721}{}{Um homem guardando uma ponte.}
+{4722}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 35
+{4750}{}{Depósito de lixo tóxico}
+{4751}{}{Um cachorro sobrevivente solitário.}
+{4752}{}{Um rebanho de brahmin.}
+{4753}{}{Uns geckos e uns lobos.}
+{4754}{}{Alguns caçadores de recompensa.}
+{4755}{}{Alguns caçadores de recompensa.}
+{4756}{}{Alguns caçadores de recompensa.}
+{4757}{}{Alguns caçadores de recompensa.}
+{4758}{}{Alguns caçadores de recompensa.}
+{4759}{}{Alguns caçadores de recompensa.}
+{4760}{}{Alguns caçadores de recompensa.}
+{4761}{}{Alguns caçadores de recompensa.}
+{4762}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4763}{}{Uns grileiros de terra.}
+{4764}{}{Alguns lobos.}
+{4765}{}{Uns geckos.}
+{4766}{}{Uns garimpeiros brigando com uns grileiros de terra.}
+{4767}{}{Uns armadilheiros brigando com uns geckos.}
+{4768}{}{Uns contrabandistas brigando com uns lobos.}
+{4769}{}{Uns colonos brigando com uns grileiros de terra.}
+{4770}{}{Uns colonos se defendendo de uns lobos.}
+{4771}{}{Uns contrabandistas.}
+{4772}{}{Uns armadilheiros.}
+{4773}{}{Uns garimpeiros.}
+{4774}{}{Os restos de uma baleia.}
+{4775}{}{Uma cabeça de pedra gigante.}
+{4776}{}{Uma nave espacial destruída.}
+{4777}{}{Um Portal Guardião.}
+{4778}{}{Os Cavaleiros do Rei Arthur.}
+{4779}{}{Um lenhador de lata}
+{4780}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 36
+{4800}{}{Uns geckos e uns lobos.}
+{4801}{}{Uns grileiros de terra.}
+{4802}{}{Alguns lobos.}
+{4803}{}{Uns geckos.}
+{4804}{}{Alguns caçadores de recompensa.}
+{4805}{}{Alguns caçadores de recompensa.}
+{4806}{}{Alguns caçadores de recompensa.}
+{4807}{}{Alguns caçadores de recompensa.}
+{4808}{}{Alguns caçadores de recompensa.}
+{4809}{}{Alguns caçadores de recompensa.}
+{4810}{}{Alguns caçadores de recompensa.}
+{4811}{}{Alguns caçadores de recompensa.}
+{4812}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4813}{}{Uns garimpeiros brigando com uns grileiros de terra.}
+{4814}{}{Uns armadilheiros brigando com uns geckos.}
+{4815}{}{Uns contrabandistas brigando com uns lobos.}
+{4816}{}{Uns colonos brigando com uns grileiros de terra.}
+{4817}{}{Uns colonos se defendendo de uns lobos.}
+{4818}{}{Uns contrabandistas.}
+{4819}{}{Uns armadilheiros.}
+{4820}{}{Uns garimpeiros.}
+{4821}{}{Um homem guardando uma ponte.}
+{4822}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 37
+{4850}{}{Uma matilha de lobos e uns ratazanas-toupeira.}
+{4851}{}{Uns radscorpions e uns lobos.}
+{4852}{}{Uns ratazanas-toupeira mutantes e uns radscorpions}
+{4853}{}{Uma matilha de geckos.}
+{4854}{}{Alguns caçadores de recompensa.}
+{4855}{}{Alguns caçadores de recompensa.}
+{4856}{}{Alguns caçadores de recompensa.}
+{4857}{}{Alguns caçadores de recompensa.}
+{4858}{}{Alguns caçadores de recompensa.}
+{4859}{}{Alguns caçadores de recompensa.}
+{4860}{}{Alguns caçadores de recompensa.}
+{4861}{}{Alguns caçadores de recompensa.}
+{4862}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4863}{}{Uma matilha de lobos.}
+{4864}{}{Uma matilha de ratotopos mutantes.}
+{4865}{}{Uma matilha de radescorpiões}
+{4866}{}{Uma matilha de lobos e alguns lagartos.}
+{4867}{}{Uns ratos-toupeira mutantes brigando com uns lagartos.}
+{4868}{}{Uns ratos-toupeira brigando com uns radescorpiões.}
+{4869}{}{Um homem guardando uma ponte.}
+{4870}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 38
+{4900}{}{Uma gangue de saqueadores.}
+{4901}{}{Alguns lobos.}
+{4902}{}{Uma caravana se defendendo de uns saqueadores.}
+{4903}{}{Uma caravana se defendendo de uns saqueadores.}
+{4904}{}{Alguns caçadores de recompensa.}
+{4905}{}{Alguns caçadores de recompensa.}
+{4906}{}{Alguns caçadores de recompensa.}
+{4907}{}{Alguns caçadores de recompensa.}
+{4908}{}{Alguns caçadores de recompensa.}
+{4909}{}{Alguns caçadores de recompensa.}
+{4910}{}{Alguns caçadores de recompensa.}
+{4911}{}{Alguns caçadores de recompensa.}
+{4912}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4913}{}{Uma caravana se defendendo de uns saqueadores.}
+{4914}{}{Uma caravana se defendendo de uns saqueadores.}
+{4915}{}{Uma caravana.}
+{4916}{}{Uma caravana.}
+{4917}{}{Uma caravana.}
+{4918}{}{Uma caravana.}
+{4919}{}{Um homem guardando uma ponte.}
+{4920}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 39
+{4950}{}{Depósito de lixo tóxico}
+{4951}{}{Um cachorro sobrevivente solitário.}
+{4952}{}{Um rebanho de brahmin.}
+{4953}{}{Uma gangue de saqueadores.}
+{4954}{}{Alguns caçadores de recompensa.}
+{4955}{}{Alguns caçadores de recompensa.}
+{4956}{}{Alguns caçadores de recompensa.}
+{4957}{}{Alguns caçadores de recompensa.}
+{4958}{}{Alguns caçadores de recompensa.}
+{4959}{}{Alguns caçadores de recompensa.}
+{4960}{}{Alguns caçadores de recompensa.}
+{4961}{}{Alguns caçadores de recompensa.}
+{4962}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{4963}{}{Alguns lobos.}
+{4964}{}{Uma caravana se defendendo de uns saqueadores.}
+{4965}{}{Uma caravana se defendendo de uns saqueadores.}
+{4966}{}{Uma caravana se defendendo de uns saqueadores.}
+{4967}{}{Uma caravana se defendendo de uns saqueadores.}
+{4968}{}{Uma caravana.}
+{4969}{}{Uma caravana.}
+{4970}{}{Uma caravana.}
+{4971}{}{Uma caravana.}
+{4972}{}{Os restos de uma baleia.}
+{4973}{}{Uma cabeça de pedra gigante.}
+{4974}{}{Uma nave espacial destruída.}
+{4975}{}{Um Portal Guardião.}
+{4976}{}{Os Cavaleiros do Rei Arthur.}
+{4977}{}{Um lenhador de lata}
+{4978}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 40
+{5000}{}{Uma gangue de saqueadores conduzindo uns lobos.}
+{5001}{}{Umas plantas de esporo e uns lobos.}
+{5002}{}{Uma gangue de saqueadores.}
+{5003}{}{Uma matilha de lobos.}
+{5004}{}{Alguns caçadores de recompensa.}
+{5005}{}{Alguns caçadores de recompensa.}
+{5006}{}{Alguns caçadores de recompensa.}
+{5007}{}{Alguns caçadores de recompensa.}
+{5008}{}{Alguns caçadores de recompensa.}
+{5009}{}{Alguns caçadores de recompensa.}
+{5010}{}{Alguns caçadores de recompensa.}
+{5011}{}{Alguns caçadores de recompensa.}
+{5012}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5013}{}{Uma matilha de radescorpiões.}
+{5014}{}{Uma matilha de lobos brigando com uns saqueadores.}
+{5015}{}{Um homem guardando uma ponte.}
+{5016}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 41
+{5050}{}{Depósito de lixo tóxico}
+{5051}{}{Um cachorro sobrevivente solitário.}
+{5052}{}{Um rebanho de brahmin.}
+{5053}{}{Uma gangue de saqueadores conduzindo uns lobos.}
+{5054}{}{Alguns caçadores de recompensa.}
+{5055}{}{Alguns caçadores de recompensa.}
+{5056}{}{Alguns caçadores de recompensa.}
+{5057}{}{Alguns caçadores de recompensa.}
+{5058}{}{Alguns caçadores de recompensa.}
+{5059}{}{Alguns caçadores de recompensa.}
+{5060}{}{Alguns caçadores de recompensa.}
+{5061}{}{Alguns caçadores de recompensa.}
+{5062}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5063}{}{Umas plantas de esporo e uns lobos.}
+{5064}{}{Uma gangue de saqueadores.}
+{5065}{}{Uma matilha de lobos.}
+{5066}{}{Uma matilha de radescorpiões.}
+{5067}{}{Uma matilha de lobos brigando com uns saqueadores.}
+{5068}{}{Os restos de uma baleia.}
+{5069}{}{Uma cabeça de pedra gigante.}
+{5070}{}{Uma nave espacial destruída.}
+{5071}{}{Um Portal Guardião.}
+{5072}{}{Os Cavaleiros do Rei Arthur.}
+{5073}{}{Um lenhador de lata}
+{5074}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 42
+{5100}{}{Depósito de lixo tóxico}
+{5101}{}{Um cachorro sobrevivente solitário.}
+{5102}{}{Um rebanho de brahmin.}
+{5103}{}{Uma Patrulha da Enclave.}
+{5104}{}{Alguns caçadores de recompensa.}
+{5105}{}{Alguns caçadores de recompensa.}
+{5106}{}{Alguns caçadores de recompensa.}
+{5107}{}{Alguns caçadores de recompensa.}
+{5108}{}{Alguns caçadores de recompensa.}
+{5109}{}{Alguns caçadores de recompensa.}
+{5110}{}{Alguns caçadores de recompensa.}
+{5111}{}{Alguns caçadores de recompensa.}
+{5112}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5113}{}{Os restos de uma baleia.}
+{5114}{}{Uma cabeça de pedra gigante.}
+{5115}{}{Uma nave espacial destruída.}
+{5116}{}{Um Portal Guardião.}
+{5117}{}{Os Cavaleiros do Rei Arthur.}
+{5118}{}{Um lenhador de lata}
+{5119}{}{Os Aldeões Imundos caçando um spammer.}
+{5120}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 43
+{5150}{}{Uma Patrulha da Enclave.}
+{5151}{}{Alguns caçadores de recompensa.}
+{5152}{}{Alguns caçadores de recompensa.}
+{5153}{}{Alguns caçadores de recompensa.}
+{5154}{}{Alguns caçadores de recompensa.}
+{5155}{}{Alguns caçadores de recompensa.}
+{5156}{}{Alguns caçadores de recompensa.}
+{5157}{}{Alguns caçadores de recompensa.}
+{5158}{}{Alguns caçadores de recompensa.}
+{5159}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5160}{}{Um homem guardando uma ponte.}
+{5161}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 44
+{5200}{}{Uma Patrulha da Enclave.}
+{5201}{}{Alguns caçadores de recompensa.}
+{5202}{}{Alguns caçadores de recompensa.}
+{5203}{}{Alguns caçadores de recompensa.}
+{5204}{}{Alguns caçadores de recompensa.}
+{5208}{}{Alguns caçadores de recompensa.}
+{5209}{}{Alguns caçadores de recompensa.}
+{5210}{}{Alguns caçadores de recompensa.}
+{5211}{}{Alguns caçadores de recompensa.}
+{5212}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+
+# Encounter Table 45
+{5250}{}{Depósito de lixo tóxico}
+{5251}{}{Um cachorro sobrevivente solitário.}
+{5252}{}{Um rebanho de brahmin.}
+{5253}{}{Uns alienígenas e deathclaws.}
+{5254}{}{Alguns caçadores de recompensa.}
+{5255}{}{Alguns caçadores de recompensa.}
+{5256}{}{Alguns caçadores de recompensa.}
+{5257}{}{Alguns caçadores de recompensa.}
+{5258}{}{Alguns caçadores de recompensa.}
+{5259}{}{Alguns caçadores de recompensa.}
+{5260}{}{Alguns caçadores de recompensa.}
+{5261}{}{Alguns caçadores de recompensa.}
+{5262}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5263}{}{Um exército de floaters e centauros.}
+{5264}{}{Uns geckos de fogo.}
+{5265}{}{Uma grande matilha de alienígenas.}
+{5266}{}{Uns deathclaws.}
+{5267}{}{Uns geckos de fogo.}
+{5268}{}{Uns alienígenas.}
+{5269}{}{Uma matilha de centauros.}
+{5270}{}{Um enxame de floaters.}
+{5271}{}{Os restos de uma baleia.}
+{5272}{}{Uma cabeça de pedra gigante.}
+{5273}{}{Uma nave espacial destruída.}
+{5274}{}{Um Portal Guardião.}
+{5275}{}{Os Cavaleiros do Rei Arthur.}
+{5276}{}{Um lenhador de lata}
+{5277}{}{Os Aldeões Imundos caçando um spammer.}
+{5278}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 46
+{5300}{}{Uns alienígenas e deathclaws.}
+{5301}{}{Um exército de floaters e centauros.}
+{5302}{}{Uns geckos de fogo.}
+{5303}{}{Uma grande matilha de alienígenas.}
+{5304}{}{Alguns caçadores de recompensa.}
+{5305}{}{Alguns caçadores de recompensa.}
+{5306}{}{Alguns caçadores de recompensa.}
+{5307}{}{Alguns caçadores de recompensa.}
+{5308}{}{Alguns caçadores de recompensa.}
+{5309}{}{Alguns caçadores de recompensa.}
+{5310}{}{Alguns caçadores de recompensa.}
+{5311}{}{Alguns caçadores de recompensa.}
+{5312}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5313}{}{Uns deathclaws.}
+{5314}{}{Uns geckos de fogo.}
+{5315}{}{Uns alienígenas.}
+{5316}{}{Uma matilha de centauros.}
+{5317}{}{Um enxame de floaters.}
+{5318}{}{Um homem guardando uma ponte.}
+{5319}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 47
+{5350}{}{Uns alienígenas e deathclaws.}
+{5351}{}{Um exército de floaters e centauros.}
+{5352}{}{Uns geckos de fogo.}
+{5353}{}{Uma grande matilha de alienígenas.}
+{5354}{}{Alguns caçadores de recompensa.}
+{5355}{}{Alguns caçadores de recompensa.}
+{5356}{}{Alguns caçadores de recompensa.}
+{5357}{}{Alguns caçadores de recompensa.}
+{5358}{}{Alguns caçadores de recompensa.}
+{5359}{}{Alguns caçadores de recompensa.}
+{5360}{}{Alguns caçadores de recompensa.}
+{5361}{}{Alguns caçadores de recompensa.}
+{5362}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5363}{}{Uns deathclaws.}
+{5364}{}{Uns geckos de fogo.}
+{5365}{}{Uns alienígenas.}
+{5366}{}{Uma matilha de centauros.}
+{5367}{}{Um enxame de floaters.}
+
+# Encounter Table 48
+{5400}{}{Depósito de lixo tóxico}
+{5401}{}{Um cachorro sobrevivente solitário.}
+{5402}{}{Um rebanho de brahmin.}
+{5403}{}{Uma matilha de geckos de fogo.}
+{5404}{}{Alguns caçadores de recompensa.}
+{5405}{}{Alguns caçadores de recompensa.}
+{5406}{}{Alguns caçadores de recompensa.}
+{5407}{}{Alguns caçadores de recompensa.}
+{5408}{}{Alguns caçadores de recompensa.}
+{5409}{}{Alguns caçadores de recompensa.}
+{5410}{}{Alguns caçadores de recompensa.}
+{5411}{}{Alguns caçadores de recompensa.}
+{5412}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5413}{}{Uma matilha de geckos de fogo.}
+{5414}{}{Um grande bando de geckos dourados.}
+{5415}{}{Os restos de uma baleia.}
+{5416}{}{Uma cabeça de pedra gigante.}
+{5417}{}{Uma nave espacial destruída.}
+{5418}{}{Um Portal Guardião.}
+{5419}{}{Os Cavaleiros do Rei Arthur.}
+{5420}{}{Um lenhador de lata}
+{5421}{}{Os Aldeões Imundos caçando um spammer.}
+{5422}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 49
+{5450}{}{Uma matilha de geckos de fogo.}
+{5451}{}{Uma matilha de geckos de fogo.}
+{5452}{}{Um grande bando de geckos dourados.}
+{5453}{}{Alguns caçadores de recompensa.}
+{5454}{}{Alguns caçadores de recompensa.}
+{5455}{}{Alguns caçadores de recompensa.}
+{5456}{}{Alguns caçadores de recompensa.}
+{5457}{}{Alguns caçadores de recompensa.}
+{5458}{}{Alguns caçadores de recompensa.}
+{5459}{}{Alguns caçadores de recompensa.}
+{5460}{}{Alguns caçadores de recompensa.}
+{5461}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5462}{}{Um homem guardando uma ponte.}
+{5463}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 50
+{5500}{}{Uma matilha de geckos de fogo.}
+{5501}{}{Uma matilha de geckos de fogo.}
+{5502}{}{Um grande bando de geckos dourados.}
+{5503}{}{Alguns caçadores de recompensa.}
+{5504}{}{Alguns caçadores de recompensa.}
+{5505}{}{Alguns caçadores de recompensa.}
+{5506}{}{Alguns caçadores de recompensa.}
+{5507}{}{Alguns caçadores de recompensa.}
+{5508}{}{Alguns caçadores de recompensa.}
+{5509}{}{Alguns caçadores de recompensa.}
+{5510}{}{Alguns caçadores de recompensa.}
+{5511}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+
+# Encounter Table 51
+{5550}{}{Depósito de lixo tóxico}
+{5551}{}{Um cachorro sobrevivente solitário.}
+{5552}{}{Um rebanho de brahmin.}
+{5553}{}{Uma matilha de deathclaws.}
+{5554}{}{Alguns caçadores de recompensa.}
+{5555}{}{Alguns caçadores de recompensa.}
+{5556}{}{Alguns caçadores de recompensa.}
+{5557}{}{Alguns caçadores de recompensa.}
+{5558}{}{Alguns caçadores de recompensa.}
+{5559}{}{Alguns caçadores de recompensa.}
+{5560}{}{Alguns caçadores de recompensa.}
+{5561}{}{Alguns caçadores de recompensa.}
+{5562}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5563}{}{Uma matilha de geckos de fogo.}
+{5564}{}{Uma caravana se defendendo de deathclaws.}
+{5565}{}{Uma caravana se defendendo de deathclaws.}
+{5566}{}{Uma caravana se defendendo de geckos de fogo.}
+{5567}{}{Uma caravana se defendendo de geckos de fogo.}
+{5568}{}{Uma caravana.}
+{5569}{}{Uma caravana.}
+{5570}{}{Uma caravana.}
+{5571}{}{Uma caravana.}
+{5572}{}{Os restos de uma baleia.}
+{5573}{}{Uma cabeça de pedra gigante.}
+{5574}{}{Uma nave espacial destruída.}
+{5575}{}{Um Portal Guardião.}
+{5576}{}{Os Cavaleiros do Rei Arthur.}
+{5577}{}{Um lenhador de lata}
+{5578}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 52
+{5600}{}{Uma matilha de deathclaws.}
+{5601}{}{Uma matilha de geckos de fogo.}
+{5602}{}{Uma caravana se defendendo de deathclaws.}
+{5603}{}{Uma caravana se defendendo de deathclaws.}
+{5604}{}{Alguns caçadores de recompensa.}
+{5605}{}{Alguns caçadores de recompensa.}
+{5606}{}{Alguns caçadores de recompensa.}
+{5607}{}{Alguns caçadores de recompensa.}
+{5608}{}{Alguns caçadores de recompensa.}
+{5609}{}{Alguns caçadores de recompensa.}
+{5610}{}{Alguns caçadores de recompensa.}
+{5611}{}{Alguns caçadores de recompensa.}
+{5612}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5613}{}{Uma caravana se defendendo de geckos de fogo.}
+{5614}{}{Uma caravana se defendendo de geckos de fogo.}
+{5615}{}{Uma caravana.}
+{5616}{}{Uma caravana.}
+{5617}{}{Uma caravana.}
+{5618}{}{Uma caravana.}
+{5619}{}{Um homem guardando uma ponte.}
+{5620}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 53
+{5650}{}{Depósito de lixo tóxico}
+{5651}{}{Um cachorro sobrevivente solitário.}
+{5652}{}{Um rebanho de brahmin.}
+{5653}{}{Uns yakuza.}
+{5654}{}{Alguns caçadores de recompensa.}
+{5655}{}{Alguns caçadores de recompensa.}
+{5656}{}{Alguns caçadores de recompensa.}
+{5657}{}{Alguns caçadores de recompensa.}
+{5658}{}{Alguns caçadores de recompensa.}
+{5659}{}{Alguns caçadores de recompensa.}
+{5660}{}{Alguns caçadores de recompensa.}
+{5661}{}{Alguns caçadores de recompensa.}
+{5662}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5663}{}{Uma gangue.}
+{5664}{}{Uma matilha de lobos.}
+{5665}{}{Uns mafiosos lutando contra uns yakuza.}
+{5666}{}{Uns mafiosos brigando com uma gangue.}
+{5667}{}{Uns mafiosos.}
+{5668}{}{Um viajante.}
+{5669}{}{Os restos de uma baleia.}
+{5670}{}{Uma cabeça de pedra gigante.}
+{5671}{}{Uma nave espacial destruída.}
+{5672}{}{Um Portal Guardião.}
+{5673}{}{Os Cavaleiros do Rei Arthur.}
+{5674}{}{Um lenhador de lata}
+{5675}{}{Os Aldeões Imundos caçando um spammer.}
+{5676}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 54
+{5700}{}{Uns yakuza.}
+{5701}{}{Uma gangue.}
+{5702}{}{Uma matilha de lobos.}
+{5703}{}{Uns mafiosos lutando contra uns yakuza.}
+{5704}{}{Alguns caçadores de recompensa.}
+{5705}{}{Alguns caçadores de recompensa.}
+{5706}{}{Alguns caçadores de recompensa.}
+{5707}{}{Alguns caçadores de recompensa.}
+{3308}{}{Alguns caçadores de recompensa.}
+{3309}{}{Alguns caçadores de recompensa.}
+{3310}{}{Alguns caçadores de recompensa.}
+{3311}{}{Alguns caçadores de recompensa.}
+{3312}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5713}{}{Uns mafiosos brigando com uma gangue.}
+{5714}{}{Uns mafiosos.}
+{5715}{}{Um viajante.}
+{5716}{}{Um homem guardando uma ponte.}
+{5717}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 55
+{5750}{}{Uns yakuza.}
+{5751}{}{Uma gangue.}
+{5752}{}{Uma matilha de lobos.}
+{5753}{}{Uns mafiosos lutando contra uns yakuza.}
+{5754}{}{Alguns caçadores de recompensa.}
+{5755}{}{Alguns caçadores de recompensa.}
+{5756}{}{Alguns caçadores de recompensa.}
+{5757}{}{Alguns caçadores de recompensa.}
+{5758}{}{Alguns caçadores de recompensa.}
+{5759}{}{Alguns caçadores de recompensa.}
+{5760}{}{Alguns caçadores de recompensa.}
+{5761}{}{Alguns caçadores de recompensa.}
+{5762}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5763}{}{Uns mafiosos brigando com uma gangue.}
+{5764}{}{Uns mafiosos.}
+{5765}{}{Um viajante.}
+
+# Encounter Table 56
+{5800}{}{Depósito de lixo tóxico}
+{5801}{}{Um cachorro sobrevivente solitário.}
+{5802}{}{Um rebanho de brahmin.}
+{5803}{}{Um grupo de vagabundos e alguns lobos.}
+{5804}{}{Alguns caçadores de recompensa.}
+{5805}{}{Alguns caçadores de recompensa.}
+{5806}{}{Alguns caçadores de recompensa.}
+{5807}{}{Alguns caçadores de recompensa.}
+{5808}{}{Alguns caçadores de recompensa.}
+{5809}{}{Alguns caçadores de recompensa.}
+{5810}{}{Alguns caçadores de recompensa.}
+{5811}{}{Alguns caçadores de recompensa.}
+{5812}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5813}{}{Um grupo de vagabundos.}
+{5814}{}{Uma matilha de lobos.}
+{5815}{}{Uma matilha de radescorpiões.}
+{5816}{}{Uma floresta de plantas de esporo.}
+{5817}{}{Uma patrulha da Unity lutando contra uns vigaristas.}
+{5818}{}{Uma patrulha da Unity lutando contra lobos.}
+{5819}{}{Uma patrulha da Unity.}
+{5820}{}{Os restos de uma baleia.}
+{5821}{}{Uma cabeça de pedra gigante.}
+{5822}{}{Uma nave espacial destruída.}
+{5823}{}{Um Portal Guardião.}
+{5824}{}{Os Cavaleiros do Rei Arthur.}
+{5825}{}{Um lenhador de lata}
+{5826}{}{Os Aldeões Imundos caçando um spammer.}
+
+# Encounter Table 57
+{5850}{}{Um grupo de vagabundos e alguns lobos.}
+{5851}{}{Um grupo de vagabundos.}
+{5852}{}{Uma matilha de lobos.}
+{5853}{}{Uma matilha de radescorpiões.}
+{5854}{}{Alguns caçadores de recompensa.}
+{5855}{}{Alguns caçadores de recompensa.}
+{5856}{}{Alguns caçadores de recompensa.}
+{5857}{}{Alguns caçadores de recompensa.}
+{5858}{}{Alguns caçadores de recompensa.}
+{5859}{}{Alguns caçadores de recompensa.}
+{5860}{}{Alguns caçadores de recompensa.}
+{5861}{}{Alguns caçadores de recompensa.}
+{5862}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5863}{}{Uma floresta de plantas de esporo.}
+{5864}{}{Uma patrulha da Unity lutando contra uns vigaristas.}
+{5865}{}{Uma patrulha da Unity lutando contra lobos.}
+{5866}{}{Uma patrulha da Unity.}
+{5867}{}{Um homem guardando uma ponte.}
+{5868}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 58
+{5900}{}{Um bando de mercenários.}
+{5901}{}{Um grupo de recrutamento forçado.}
+{5902}{}{Uma manada de deathclaws.}
+{5903}{}{Uma leva de geckos de fogo.}
+{5904}{}{Alguns caçadores de recompensa.}
+{5905}{}{Alguns caçadores de recompensa.}
+{5906}{}{Alguns caçadores de recompensa.}
+{5907}{}{Alguns caçadores de recompensa.}
+{5908}{}{Alguns caçadores de recompensa.}
+{5909}{}{Alguns caçadores de recompensa.}
+{5910}{}{Alguns caçadores de recompensa.}
+{5911}{}{Alguns caçadores de recompensa.}
+{5912}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5913}{}{Uma penca de alienígenas.}
+{5914}{}{Hubólogos lutando contra mercenários.}
+{5915}{}{Hubólogos se defendendo de um grupo de recrutamento forçado.}
+{5916}{}{Hubólogos.}
+
+# Encounter Table 59
+{5950}{}{Um bando de mercenários.}
+{5951}{}{Um grupo de recrutamento forçado.}
+{5952}{}{Uma manada de deathclaws.}
+{5953}{}{Uma leva de geckos de fogo.}
+{5954}{}{Alguns caçadores de recompensa.}
+{5955}{}{Alguns caçadores de recompensa.}
+{5956}{}{Alguns caçadores de recompensa.}
+{5957}{}{Alguns caçadores de recompensa.}
+{5958}{}{Alguns caçadores de recompensa.}
+{5959}{}{Alguns caçadores de recompensa.}
+{5960}{}{Alguns caçadores de recompensa.}
+{5961}{}{Alguns caçadores de recompensa.}
+{5962}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{5963}{}{Uma penca de alienígenas.}
+{5964}{}{Hubólogos lutando contra mercenários.}
+{5965}{}{Hubólogos se defendendo de um grupo de recrutamento forçado.}
+{5966}{}{Hubólogos.}
+{5967}{}{Um homem guardando uma ponte.}
+{5968}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 60
+{6000}{}{Um bando de mercenários.}
+{6001}{}{Um grupo de recrutamento forçado.}
+{6002}{}{Uma manada de deathclaws.}
+{6003}{}{Uma leva de geckos de fogo.}
+{6004}{}{Alguns caçadores de recompensa.}
+{6005}{}{Alguns caçadores de recompensa.}
+{6006}{}{Alguns caçadores de recompensa.}
+{6007}{}{Alguns caçadores de recompensa.}
+{6008}{}{Alguns caçadores de recompensa.}
+{6009}{}{Alguns caçadores de recompensa.}
+{6010}{}{Alguns caçadores de recompensa.}
+{6011}{}{Alguns caçadores de recompensa.}
+{6012}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6013}{}{Uma penca de alienígenas.}
+{6014}{}{Hubólogos lutando contra mercenários.}
+{6015}{}{Hubólogos se defendendo de um grupo de recrutamento forçado.}
+{6016}{}{Hubólogos.}
+
+# Encounter Table 61
+{6050}{}{Depósito de lixo tóxico}
+{6051}{}{Um cachorro sobrevivente solitário.}
+{6052}{}{Um rebanho de brahmin.}
+{6053}{}{Um bando de mercenários.}
+{6054}{}{Alguns caçadores de recompensa.}
+{6055}{}{Alguns caçadores de recompensa.}
+{6056}{}{Alguns caçadores de recompensa.}
+{6057}{}{Alguns caçadores de recompensa.}
+{6058}{}{Alguns caçadores de recompensa.}
+{6059}{}{Alguns caçadores de recompensa.}
+{6050}{}{Alguns caçadores de recompensa.}
+{6061}{}{Alguns caçadores de recompensa.}
+{6062}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6063}{}{Um grupo de recrutamento forçado.}
+{6064}{}{Uma manada de deathclaws.}
+{6065}{}{Uma leva de geckos de fogo.}
+{6066}{}{Uma penca de alienígenas.}
+{6067}{}{Hubólogos lutando contra mercenários.}
+{6068}{}{Hubólogos se defendendo de um grupo de recrutamento forçado.}
+{6069}{}{Hubólogos.}
+{6070}{}{Os restos de uma baleia.}
+{6071}{}{Uma cabeça de pedra gigante.}
+{6072}{}{Uma nave espacial destruída.}
+{6073}{}{Um Portal Guardião.}
+{6074}{}{Os Cavaleiros do Rei Arthur.}
+{6075}{}{Um lenhador de lata}
+{6076}{}{Os Aldeões Imundos caçando um spammer.}
+{6077}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 62
+{6100}{}{Depósito de lixo tóxico}
+{6101}{}{Um cachorro sobrevivente solitário.}
+{6102}{}{Um rebanho de brahmin.}
+{6103}{}{Um bando de mercenários.}
+{6104}{}{Alguns caçadores de recompensa.}
+{6105}{}{Alguns caçadores de recompensa.}
+{6106}{}{Alguns caçadores de recompensa.}
+{6107}{}{Alguns caçadores de recompensa.}
+{6108}{}{Alguns caçadores de recompensa.}
+{6109}{}{Alguns caçadores de recompensa.}
+{6110}{}{Alguns caçadores de recompensa.}
+{6111}{}{Alguns caçadores de recompensa.}
+{6112}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6113}{}{Uma matilha de deathclaws.}
+{6114}{}{Uma matilha de geckos de fogo.}
+{6115}{}{Uma penca de alienígenas.}
+{6116}{}{Uma caravana se defendendo de mercenários.}
+{6117}{}{Uma caravana se defendendo de mercenários.}
+{6118}{}{Uma caravana se defendendo de geckos de fogo.}
+{6119}{}{Uma caravana se defendendo de alienígenas.}
+{6120}{}{Uma caravana.}
+{6121}{}{Uma caravana.}
+{6122}{}{Os restos de uma baleia.}
+{6123}{}{Uma cabeça de pedra gigante.}
+{6124}{}{Uma nave espacial destruída.}
+{6125}{}{Um Portal Guardião.}
+{6126}{}{Os Cavaleiros do Rei Arthur.}
+{6127}{}{Um lenhador de lata}
+{6128}{}{Os Aldeões Imundos caçando um spammer.}
+{6129}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 63
+{6150}{}{Um bando de mercenários.}
+{6151}{}{Uma matilha de deathclaws.}
+{6152}{}{Uma matilha de geckos de fogo.}
+{6153}{}{Uma penca de alienígenas.}
+{6154}{}{Alguns caçadores de recompensa.}
+{6155}{}{Alguns caçadores de recompensa.}
+{6156}{}{Alguns caçadores de recompensa.}
+{6157}{}{Alguns caçadores de recompensa.}
+{6158}{}{Alguns caçadores de recompensa.}
+{6159}{}{Alguns caçadores de recompensa.}
+{6160}{}{Alguns caçadores de recompensa.}
+{6161}{}{Alguns caçadores de recompensa.}
+{6162}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6163}{}{Uma caravana se defendendo de mercenários.}
+{6164}{}{Uma caravana se defendendo de mercenários.}
+{6165}{}{Uma caravana se defendendo de geckos de fogo.}
+{6166}{}{Uma caravana se defendendo de alienígenas.}
+{6167}{}{Uma caravana.}
+{6168}{}{Uma caravana.}
+
+# Encounter Table 64
+{6200}{}{Depósito de lixo tóxico}
+{6201}{}{Um cachorro sobrevivente solitário.}
+{6202}{}{Um rebanho de brahmin.}
+{6203}{}{Uma patrulha do Enclave.}
+{6204}{}{Alguns caçadores de recompensa.}
+{6205}{}{Alguns caçadores de recompensa.}
+{6206}{}{Alguns caçadores de recompensa.}
+{6207}{}{Alguns caçadores de recompensa.}
+{6208}{}{Alguns caçadores de recompensa.}
+{6209}{}{Alguns caçadores de recompensa.}
+{6210}{}{Alguns caçadores de recompensa.}
+{6211}{}{Alguns caçadores de recompensa.}
+{6212}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6213}{}{Remanescentes do exército do Mestre.}
+{6214}{}{Uma matilha de Deathclaws.}
+{6215}{}{Um enxame de louva-a-deus.}
+{6216}{}{Os restos de uma baleia.}
+{6217}{}{Uma cabeça de pedra gigante.}
+{6218}{}{Uma nave espacial destruída.}
+{6219}{}{Um Portal Guardião.}
+{6220}{}{Os Cavaleiros do Rei Arthur.}
+{6221}{}{Um lenhador de lata}
+{6222}{}{Os Aldeões Imundos caçando um spammer.}
+{6223}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 65
+{6250}{}{Uma patrulha do Enclave.}
+{6251}{}{Remanescentes do exército do Mestre.}
+{6252}{}{Uma matilha de Deathclaws.}
+{6253}{}{Um enxame de louva-a-deus.}
+{6254}{}{Alguns caçadores de recompensa.}
+{6255}{}{Alguns caçadores de recompensa.}
+{6256}{}{Alguns caçadores de recompensa.}
+{6257}{}{Alguns caçadores de recompensa.}
+{6258}{}{Alguns caçadores de recompensa.}
+{6259}{}{Alguns caçadores de recompensa.}
+{6260}{}{Alguns caçadores de recompensa.}
+{6261}{}{Alguns caçadores de recompensa.}
+{6262}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6263}{}{Um homem guardando uma ponte.}
+{6264}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 66
+{6300}{}{Depósito de lixo tóxico}
+{6301}{}{Um cachorro sobrevivente solitário.}
+{6302}{}{Um rebanho de brahmin.}
+{6303}{}{Uma caravana se defendendo de restos do exército do Mestre.}
+{6304}{}{Alguns caçadores de recompensa.}
+{6305}{}{Alguns caçadores de recompensa.}
+{6306}{}{Alguns caçadores de recompensa.}
+{6307}{}{Alguns caçadores de recompensa.}
+{6308}{}{Alguns caçadores de recompensa.}
+{6309}{}{Alguns caçadores de recompensa.}
+{6310}{}{Alguns caçadores de recompensa.}
+{6311}{}{Alguns caçadores de recompensa.}
+{6312}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6313}{}{Uma caravana se defendendo de restos do exército do Mestre.}
+{6314}{}{Uma caravana se defendendo de uns deathclaws.}
+{6315}{}{Uma caravana.}
+{6316}{}{Uma caravana.}
+{6317}{}{Uma caravana.}
+{6318}{}{Os restos de uma baleia.}
+{6319}{}{Uma cabeça de pedra gigante.}
+{6320}{}{Uma nave espacial destruída.}
+{6321}{}{Um Portal Guardião.}
+{6322}{}{Os Cavaleiros do Rei Arthur.}
+{6323}{}{Um lenhador de lata}
+{6324}{}{Os Aldeões Imundos caçando um spammer.}
+{6325}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 67
+{6350}{}{Uma caravana se defendendo de restos do exército do Mestre.}
+{6351}{}{Uma caravana se defendendo de restos do exército do Mestre.}
+{6352}{}{Uma caravana se defendendo de uns deathclaws.}
+{6353}{}{Uma caravana.}
+{6354}{}{Alguns caçadores de recompensa.}
+{6355}{}{Alguns caçadores de recompensa.}
+{6356}{}{Alguns caçadores de recompensa.}
+{6357}{}{Alguns caçadores de recompensa.}
+{6358}{}{Alguns caçadores de recompensa.}
+{6359}{}{Alguns caçadores de recompensa.}
+{6360}{}{Alguns caçadores de recompensa.}
+{6361}{}{Alguns caçadores de recompensa.}
+{6362}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6363}{}{Uma caravana.}
+{6364}{}{Uma caravana.}
+{6365}{}{Um homem guardando uma ponte.}
+{6366}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 68
+{6400}{}{Uma matilha de lobos.}
+{6401}{}{Um enxame de louva-a-deus.}
+{6402}{}{Uma família de radscorpions.}
+{6403}{}{Alguns caçadores de recompensa.}
+{6404}{}{Alguns caçadores de recompensa.}
+{6405}{}{Alguns caçadores de recompensa.}
+{6406}{}{Alguns caçadores de recompensa.}
+{6407}{}{Alguns caçadores de recompensa.}
+{6408}{}{Alguns caçadores de recompensa.}
+{6409}{}{Alguns caçadores de recompensa.}
+{6410}{}{Alguns caçadores de recompensa.}
+{6411}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6412}{}{Um homem guardando uma ponte.}
+{6413}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 69
+{6450}{}{Depósito de lixo tóxico}
+{6451}{}{Um cachorro sobrevivente solitário.}
+{6452}{}{Um rebanho de brahmin.}
+{6453}{}{Uma matilha de lobos.}
+{6454}{}{Alguns caçadores de recompensa.}
+{6455}{}{Alguns caçadores de recompensa.}
+{6456}{}{Alguns caçadores de recompensa.}
+{6457}{}{Alguns caçadores de recompensa.}
+{6458}{}{Alguns caçadores de recompensa.}
+{6459}{}{Alguns caçadores de recompensa.}
+{6460}{}{Alguns caçadores de recompensa.}
+{6461}{}{Alguns caçadores de recompensa.}
+{6462}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6463}{}{Um enxame de louva-a-deus.}
+{6464}{}{Uma família de radscorpions.}
+{6465}{}{Os restos de uma baleia.}
+{6466}{}{Uma cabeça de pedra gigante.}
+{6467}{}{Uma nave espacial destruída.}
+{6468}{}{Um Portal Guardião.}
+{6469}{}{Os Cavaleiros do Rei Arthur.}
+{6470}{}{Um lenhador de lata}
+{6471}{}{Os Aldeões Imundos caçando um spammer.}
+{6472}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 70
+{6500}{}{Depósito de lixo tóxico}
+{6501}{}{Um cachorro sobrevivente solitário.}
+{6502}{}{Um rebanho de brahmin.}
+{6503}{}{Uma horda de marauders.}
+{6504}{}{Alguns caçadores de recompensa.}
+{6505}{}{Alguns caçadores de recompensa.}
+{6506}{}{Alguns caçadores de recompensa.}
+{6507}{}{Alguns caçadores de recompensa.}
+{6508}{}{Alguns caçadores de recompensa.}
+{6509}{}{Alguns caçadores de recompensa.}
+{6510}{}{Alguns caçadores de recompensa.}
+{6511}{}{Alguns caçadores de recompensa.}
+{6512}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6513}{}{Uma matilha de lobos.}
+{6514}{}{Uma matilha de radescorpiões.}
+{6515}{}{Uma caravana se defendendo de saqueadores.}
+{6516}{}{Uma caravana se defendendo de saqueadores.}
+{6517}{}{Uma caravana se defendendo de lobos.}
+{6518}{}{Uma caravana se defendendo de radscorpions.}
+{6519}{}{Uma caravana.}
+{6520}{}{Uma caravana.}
+{6521}{}{Uma caravana.}
+{6522}{}{Uma caravana.}
+{6523}{}{Um viajante.}
+{6524}{}{Os restos de uma baleia.}
+{6525}{}{Uma cabeça de pedra gigante.}
+{6526}{}{Uma nave espacial destruída.}
+{6527}{}{Um Portal Guardião.}
+{6528}{}{Os Cavaleiros do Rei Arthur.}
+{6529}{}{Um lenhador de lata}
+{6530}{}{Os Aldeões Imundos caçando um spammer.}
+{6531}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 71
+{6550}{}{Uma horda de marauders.}
+{6551}{}{Uma matilha de lobos.}
+{6552}{}{Uma matilha de radescorpiões.}
+{6553}{}{Uma caravana se defendendo de saqueadores.}
+{6554}{}{Alguns caçadores de recompensa.}
+{6555}{}{Alguns caçadores de recompensa.}
+{6556}{}{Alguns caçadores de recompensa.}
+{6557}{}{Alguns caçadores de recompensa.}
+{6558}{}{Alguns caçadores de recompensa.}
+{6559}{}{Alguns caçadores de recompensa.}
+{6560}{}{Alguns caçadores de recompensa.}
+{6561}{}{Alguns caçadores de recompensa.}
+{6562}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6563}{}{Uma caravana se defendendo de saqueadores.}
+{6564}{}{Uma caravana se defendendo de lobos.}
+{6565}{}{Uma caravana se defendendo de radscorpions.}
+{6566}{}{Uma caravana.}
+{6567}{}{Uma caravana.}
+{6568}{}{Uma caravana.}
+{6569}{}{Uma caravana.}
+{6570}{}{Um viajante.}
+{6571}{}{Um homem guardando uma ponte.}
+{6572}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 72
+{6600}{}{Um destacamento dos exércitos do Master.}
+{6601}{}{Uma horda de marauders.}
+{6602}{}{Uns Rangers repelindo um esquadrão dos exércitos do Master.}
+{6603}{}{Uns Rangers lutando contra uns marauders.}
+{6604}{}{Alguns caçadores de recompensa.}
+{6605}{}{Alguns caçadores de recompensa.}
+{6606}{}{Alguns caçadores de recompensa.}
+{6607}{}{Alguns caçadores de recompensa.}
+{6608}{}{Alguns caçadores de recompensa.}
+{6609}{}{Alguns caçadores de recompensa.}
+{6610}{}{Alguns caçadores de recompensa.}
+{6611}{}{Alguns caçadores de recompensa.}
+{6612}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6613}{}{Uns fazendeiros repelindo partes dos exércitos do Master.}
+{6614}{}{Uns fazendeiros repelindo marauders.}
+{6615}{}{Um destacamento de Rangers da NCR.}
+{6616}{}{Uns fazendeiros.}
+{6617}{}{Um homem guardando uma ponte.}
+{6618}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 73
+{6650}{}{Depósito de lixo tóxico}
+{6651}{}{Um cachorro sobrevivente solitário.}
+{6652}{}{Um rebanho de brahmin.}
+{6653}{}{Um destacamento dos exércitos do Master.}
+{6654}{}{Alguns caçadores de recompensa.}
+{6655}{}{Alguns caçadores de recompensa.}
+{6656}{}{Alguns caçadores de recompensa.}
+{6657}{}{Alguns caçadores de recompensa.}
+{6658}{}{Alguns caçadores de recompensa.}
+{6659}{}{Alguns caçadores de recompensa.}
+{6660}{}{Alguns caçadores de recompensa.}
+{6661}{}{Alguns caçadores de recompensa.}
+{6662}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6663}{}{Uma horda de marauders.}
+{6664}{}{Uns Rangers repelindo um esquadrão dos exércitos do Master.}
+{6665}{}{Uns Rangers lutando contra uns marauders.}
+{6666}{}{Uns fazendeiros repelindo partes dos exércitos do Master.}
+{6667}{}{Uns fazendeiros repelindo marauders.}
+{6668}{}{Um destacamento de Rangers da NCR.}
+{6669}{}{Uns fazendeiros.}
+{6670}{}{Os restos de uma baleia.}
+{6671}{}{Uma cabeça de pedra gigante.}
+{6672}{}{Uma nave espacial destruída.}
+{6673}{}{Um Portal Guardião.}
+{6674}{}{Os Cavaleiros do Rei Arthur.}
+{6675}{}{Um lenhador de lata}
+{6676}{}{Os Aldeões Imundos caçando um spammer.}
+{6677}{}{O Café dos Sonhos Desfeitos.}
+
+# Encounter Table 74
+{6700}{}{Remanescentes do exército do Master lutando contra ratotopos mutantes.}
+{6701}{}{Remanescentes dos exércitos do Master.}
+{6702}{}{Um enxame de louva-a-deus.}
+{6703}{}{Uma matilha de ratotopos mutantes.}
+{6704}{}{Alguns caçadores de recompensa.}
+{6705}{}{Alguns caçadores de recompensa.}
+{6706}{}{Alguns caçadores de recompensa.}
+{6707}{}{Alguns caçadores de recompensa.}
+{6708}{}{Alguns caçadores de recompensa.}
+{6709}{}{Alguns caçadores de recompensa.}
+{6710}{}{Alguns caçadores de recompensa.}
+{6711}{}{Alguns caçadores de recompensa.}
+{6712}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6713}{}{Uma matilha de radescorpiões.}
+{6714}{}{Um homem guardando uma ponte.}
+{6715}{}{Cavaleiros do Rei Arthur lutando contra um rato.}
+
+# Encounter Table 75
+{6750}{}{Depósito de lixo tóxico}
+{6751}{}{Um cachorro sobrevivente solitário.}
+{6752}{}{Um rebanho de brahmin.}
+{6753}{}{Remanescentes do exército do Master lutando contra ratotopos mutantes.}
+{6754}{}{Alguns caçadores de recompensa.}
+{6755}{}{Alguns caçadores de recompensa.}
+{6756}{}{Alguns caçadores de recompensa.}
+{6757}{}{Alguns caçadores de recompensa.}
+{6758}{}{Alguns caçadores de recompensa.}
+{6759}{}{Alguns caçadores de recompensa.}
+{6760}{}{Alguns caçadores de recompensa.}
+{6761}{}{Alguns caçadores de recompensa.}
+{6762}{}{Um bando de arruaceiros liderado por um Irmão Morton.}
+{6763}{}{Remanescentes dos exércitos do Master.}
+{6764}{}{Um enxame de louva-a-deus.}
+{6765}{}{Uma matilha de ratotopos mutantes.}
+{6766}{}{Uma matilha de radescorpiões.}
+{6767}{}{Os restos de uma baleia.}
+{6768}{}{Uma cabeça de pedra gigante.}
+{6769}{}{Uma nave espacial destruída.}
+{6770}{}{Um Portal Guardião.}
+{6771}{}{Os Cavaleiros do Rei Arthur.}
+{6772}{}{Um lenhador de lata}
+{6773}{}{Os Aldeões Imundos caçando um spammer.}
+{6774}{}{O Café dos Sonhos Desfeitos.}

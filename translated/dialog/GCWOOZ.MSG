@@ -1,0 +1,184 @@
+{100}{}{Você vê um ghoul alto de cabelo longo.}
+{101}{}{Você vê Wooz.}
+{102}{}{Você vê um ghoul extremamente alto e magricela, de cabelo longo.}
+{110}{}{Eu sou Wooz. O que você quer?}
+{111}{}{O que você quer agora? Cê é burro?}
+{112}{}{Olá. O que você quer?}
+{113}{}{Bebida, Wooz.}
+{114}{}{O que você faz aqui?}
+{115}{}{Me fala sobre esse lugar.}
+{116}{}{Já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{117}{}{Não quero nada com você. Adeus.}
+{120}{}{Acabei de te dizer que todo Vault tem um. Isso aqui parece um Vault pra você? Cê é burro? Por que tá procurando um GECK aqui? Tenta um Vault.}
+{121}{}{Onde fica o Vault mais próximo?}
+{122}{}{Vou te mostrar quem é burro. Falar assim comigo é que é burrice. Eu sou o Escolhido, sabe.}
+{123}{}{Uh, bem, eu ia... e pensei que você poderia... ah, deixa. Adeus.}
+{130}{}{Um Garden of Eden Creation Kit? Cê fala do dispositivo que vem com todo Vault, pra ser usado quando o pessoal sair do Vault e for reconstruir a civilização?}
+{131}{}{Sim! Isso mesmo! Onde eu acho um?}
+{132}{}{Uh, não, eu falei de outro Garden of Eden Creation Kit.}
+{140}{}{Eu tomo conta desse lugar. Cê é burro? Eu vendo bebida, faço trocas, conto histórias e jogo Trágico.}
+{141}{}{O que você quer agora?}
+{142}{}{Eu quero uma bebida.}
+{143}{}{Eu quero negociar.}
+{144}{}{Contar histórias?}
+{145}{}{Jogar Trágico?}
+{146}{}{Acho que não preciso de nada agora. Adeus.}
+{150}{}{Negociar? Tô sempre pronto pra trocar cartas de Trágico. Tenho uns Vox Mubies velhos, uma Black Dahlia, e umas Rare Earths.}
+{151}{}{Suponho que cê só quer trocar umas coisas, né?}
+{152}{}{Que diabos cê tá falando?}
+{153}{}{Uh, não sei o que cê tá usando, mas espero que tenha um pouco no inventário pra trocar.}
+{154}{}{Sim, eu gostaria de negociar.}
+{155}{}{Hmm... deixa eu perguntar outra coisa primeiro.}
+{156}{}{Não preciso negociar agora. Adeus.}
+{160}{}{Não tem muito o que contar, na real. Só um bando de ghouls se agarrando com tudo na bunda-final da vida.}
+{161}{}{Não, eu quis dizer me conte sobre esse bar.}
+{162}{}{Bem, isso descreve muita gente. Nada de novo nisso.}
+{170}{}{Cê quer uma bebida, né? Bom, temos a nossa própria Gamma Gulp Beer a $5 a garrafa e, pra ocasiões especiais, nosso Roentgen Rum a $12 a garrafa.}
+{171}{}{O que vai ser?}
+{172}{}{Gulp?}
+{173}{}{Eu quero uma Gamma Gulp Beer. Ela é pra brilhar assim mesmo?}
+{174}{}{Essa é uma ocasião especial, de certa forma. Quero uma garrafa do seu Roentgen Rum.}
+{175}{}{Quero comprar uma rodada dessa Gamma Gulp Beer fabulosa pra todo mundo aqui.}
+{176}{}{É, tchau.}
+{180}{}{Cê não tem dinheiro suficiente. Cê é burro?}
+{181}{}{Urro?}
+{182}{}{Ops. Desculpa. Deixa eu comprar outra coisa.}
+{183}{}{Certo, deixa eu te fazer uma pergunta, então.}
+{184}{}{Acho que sou burro mesmo. Desculpa. Deixa eu te perguntar outra coisa.}
+{185}{}{Burro? Falar assim comigo é bem estúpido, amigão. Cê pode se machucar falando desse jeito. Tchau.}
+{186}{}{Desculpa. Tchau.}
+{190}{}{Cê quer comprar uma rodada de bebida pra todo mundo aqui? Cê deve tá muito precisado de amigos. Isso vai custar $35.}
+{191}{}{Dinheiro não é problema, meu caro. Quero uma rodada de bebidas pra todo mundo aqui, Wooz.}
+{192}{}{Wooz, meu chapa, quero comprar uma bebida pra todos os meus amigos aqui. Esses caras são os melhores.}
+{193}{}{Wooz, vem cá... esheshs cara são os melhô amigo que uma pessoa pode ter. Me dá mais uma rodada pra todo mundo.}
+{194}{}{Wooz! Me dá outra rodada pra todo mundo aqui! Esheshs cara são os melhô! EU AMO VOCÊS, CARA! Abraço em grupo!}
+{195}{}{Pensando bem, eu devo ter um buraco na cabeça pra querer comprar bebida pra um monte de zumbi podre.}
+{196}{}{Acho que prefiro comprar uma bebida só pra mim mesmo.}
+{200}{}{Tenho uma história ótima. É bem engraçada. Cê vê, tem essa cabeça, sabe?}
+{201}{}{Uma cabeça?}
+{202}{}{Uh, acho que já ouvi essa. Não tenho tempo pra ouvir isso agora. Tchau.}
+{210}{}{Cê é burro? Tragic the Garnering é a coisa mais viciante desde o Jet.}
+{211}{}{Como eu ia dizendo. Trágico o Reunindo é o jogo pra jogar.}
+{212}{}{Me fala mais sobre esse Trágico o Reunindo.}
+{213}{}{O que é Jet?}
+{214}{}{Vou confiar na sua palavra. Adeus.}
+{220}{}{Hmm, desculpa. Esse é o único que eu conheço. Aliás, cê viu uma maçã por aí ultimamente?}
+{221}{}{Uma maçã?}
+{222}{}{Tô muito decepcionado pra falar agora. Adeus.}
+{230}{}{Eu adoro maçãs, mas quase não sobrou nenhuma em lugar nenhum. Eu quase nunca vejo uma.}
+{231}{}{Eu não sabia que cê era um fetichista de frutas. Me fala outra coisa.}
+{232}{}{Eu ouvi dizer que cê conseguia saborear bem uma maçã porque ela era lenta de comer.}
+{240}{}{Lenta?!? Cê é burro. Vai se fuder! Maçã é tão rápida de comer quanto qualquer outra fruta. Maçã é o bicho. Se não fosse por uma conspiração dos fabricantes de frutas, todo mundo teria maçã.}
+{241}{}{Cê tá pirado, não tá? Acho que cê andou provando demais da sua própria bebida aqui. Me fala de outra coisa.}
+{242}{}{Ah, sim... maçãs realmente são maravilhosas. (você recua lentamente) Sim, isso mesmo. Isso, Wooz, com calma. Adeus.}
+{250}{}{Acho que conseguimos chegar a um entendimento. Precisa de mais alguma coisa?}
+{251}{}{Na verdade, acho que tem mais uma coisa que eu poderia usar.}
+{252}{}{É só isso de troca que eu quero fazer por agora. Mas eu tenho algumas perguntas.}
+{253}{}{Não preciso de mais nada agora. Adeus.}
+{260}{}{Ah, o Escolhido. Ai, eu não tinha percebido. Vou tentar parar de tremer tempo o suficiente pra te contar uma coisa então. (Wooz sorri) Se aproxima que eu te conto no ouvido.}
+{261}{}{Bem, assim é que se fala. Eu mereço um pouco mais de respeito por aqui.}
+{262}{}{Eu não vou me aproximar mais de você, seu aberração magricela. Sai daqui. Adeus.}
+{270}{}{Vault mais próximo? Ah, sei não. Talvez cê devesse perguntar pro povo da Cidade do Vault onde tem um Vault. A Cidade do Vault é bem ao sul daqui. Cê é burro mesmo, né?}
+{271}{}{Eu já sabia disso. Só tava te testando. Nossa, Wooz, cê é tão esperto. Me conta mais alguma coisa.}
+{272}{}{Não sou não! Você é que é burro. Vou embora. Adeus.}
+{280}{}{(Wooz te chama pra mais perto) Deixa eu cochichar no seu ouvido…}
+{281}{}{Tá bom.}
+{282}{}{Acho que não; cê só quer comer meu cérebro, né? Vou embora. Adeus.}
+{290}{}{VAI SE FUDER!!! Agora sai do meu bar. Escolhido. Francamente, que perdedor.}
+{291}{}{Eu nem queria ficar no seu bar idiota, de qualquer jeito. Não precisava gritar desse jeito. Adeus.}
+{292}{}{É isso, leproso do caralho. Hora de te dar uma injeçãozinha de chumbo.}
+{300}{}{Vai se foder! Cê é burro. Que diabos cê quer aqui?}
+{301}{}{Uh, desculpa mesmo por ter te irritado, Sr. Wooz. Eu só queria te perguntar uma coisa.}
+{302}{}{Eu que me foda? Vai você se foder! Seu bar é um lixo. Vou sair daqui.}
+{303}{}{Uh, nada não. Desculpa, Wooz.}
+{304}{}{Uh, já te disse o quanto eu adoro maçãs?}
+{310}{}{Sério? Não sabia disso. Bem, se cê gosta de maçãs, acho que não pode ser todo ruim. Agora, que diabos cê quer?}
+{311}{}{Eu tinha umas perguntas pra você, Wooz.}
+{320}{}{Zumbis? Vai se foder! Nós somos ghouls. Zumbis são um tipo de morto-vivo sem livre-arbítrio. Apesar de compartilharmos certas características físicas -- principalmente a carne apodrecida e a morbidez característica -- nós somos criaturas de livre-arbítrio. Deixa eu te mostrar.}
+{321}{}{Hã?}
+{330}{}{Tô demonstrando meu livre-arbítrio te mandando SAIR! Maldito pele-lisa preconceituoso. Volta pra Cidade do Vault, que é o seu lugar.}
+{331}{}{Ghoul, zumbi, quem se importa? Vocês são todos uns aberrações.}
+{340}{}{Bem, Tragic the Garnering não é só um jogo -- é uma obsessão. Também não é um perfume. Alguns acham que a forma como ele muda a vida da pessoa é trágica, mas eles simplesmente não entendem.}
+{341}{}{Uh-huh.}
+{350}{}{Jet é uma droga que vem de New Reno. Cê nasceu ontem, ou é só burro mesmo?}
+{351}{}{Ah, aquele Jet. Claro, eu já sabia disso. Me conta mais sobre esse Tragic the Garnering.}
+{360}{}{Não, sério. É maravilhoso. Cê devia jogar. Só uma vez. A primeira caixa de cartas é de graça. Um agrado meu pra você.}
+{361}{}{Obrigado. Ei, essas aqui tão ótimas. (você arranca a embalagem) Mmm, eu adoro esse cheiro.}
+{362}{}{Eu só digo 'Não' pro Tragic. Adeus.}
+{370}{}{Olá. Parece que cê é outro jogador de Tragic. Tem tempo pra uma partida? Ou é covarde? Tô te desafiando.}
+{371}{}{Eu realmente não tenho tempo pra... bom, quanto tempo um jogo pequeno pode levar...}
+{372}{}{Claro, só deixa eu... Não! Preciso parar. (sua mão se estica pro seu baralho, parecendo agir por vontade própria) Nãããão!}
+{375}{}{Eu jogaria Tragic com você, mas parece que tô sem nenhum baralho.}
+{376}{}{Espera até semana que vem, vou montar um baralho imbatível.}
+{377}{}{Cê levou algumas das minhas melhores cartas. Eu odeio esse jogo!}
+{380}{}{Essa é só a primeira parte. Agora que cê é um de nós, quer jogar uma partida?}
+{381}{}{Claro, mas vai ter que me mostrar como.}
+{382}{}{Acho que não tenho tempo pra isso agora. Mas deixa eu te perguntar uma coisa.}
+{383}{}{Eu adoraria ficar aqui trocando cartas de Tragic com você, mas tenho coisas pra fazer. Sabe, na vida real? Adeus.}
+{390}{}{Bem, é simples, na verdade. Até alguém burro consegue entender. Primeiro, cê monta um baralho de jogo com as cartas que tem, e então cê...}
+{391}{}{Uh-huh. Cê disse que dá carta pro terceiro jogador a menos que seja quinta-feira? Ok, acho que entendi agora. Vamos jogar.}
+{392}{}{Talvez eu jogue depois. Obrigado por explicar, mesmo assim. Adeus.}
+{400}{}{Você ganhou? Vai se foder! Preciso de uma revisão nisso. Você só teve sorte, dessa vez. Esse meu baralho simplesmente não funcionou. Vou ter que montar um melhor.}
+{401}{}{Obrigado pelas cartas, Wooz. E eu que pensei que cê sabia jogar esse jogo? Acho que cê é burro.}
+{402}{}{Bom, é assim que a vida é, Wooz. Adeus.}
+{410}{}{Eu ganhei! Vai se foder! Você é burro. Eu te esmaguei. Agora posso montar um baralho ainda melhor com suas cartas.}
+{411}{}{É, é. Você ganhou. Adeus.}
+{412}{}{Que surpresa. Bom, pelo menos não tive que escutar uma das suas histórias. Adeus.}
+{420}{}{Nem um segundo. Vamos lá. Tenho um baralho novo que quero testar.}
+{421}{}{Certo. Então prepare-se.}
+{422}{}{Não, tenho que resistir ao canto da sereia. Sai da minha frente, Trágico! Preciso perguntar outra coisa.}
+{430}{}{Sei bem o que cê quer dizer. Eu posso parar quando quiser. Só não hoje.}
+{431}{}{Cê não tá brincando. Na verdade, eu queria te perguntar outra coisa.}
+{432}{}{Arrrgh! Preciso ir enquanto ainda posso. Adeus.}
+{440}{}{Bom, o Harp tem esse nome por causa de um lugar que eu costumava frequentar antes da guerra. Acho que é só uma lembrança dos tempos passados. Meio que uma piada sobre a única forma que a gente vai conseguir um acordo melhor.}
+{441}{}{Antes da guerra? Mas isso foi há muito tempo.}
+{442}{}{Acordo melhor? Como assim?}
+{450}{}{Pode ser, mas nem todo mundo tem uma cidade cheia de lunáticos sedentos pelo seu sangue.}
+{451}{}{Como assim?}
+{460}{}{Foi há muito tempo mesmo, sim. Como cê acha que os ghouls são feitos? Cê acha que alguns de nós simplesmente levantamos um belo dia e pensamos: "Ah, será como é ter minha carne apodrecendo fora do meu corpo, caralho?"}
+{461}{}{Bem, não, não pensei. Diz aí, como é que se faz um ghoul?}
+{462}{}{Sabe, eu não dou a mínima pro que te deixou tão feio assim. Adeus.}
+{470}{}{Aqueles idiotas da Cidade do Vault. Se alguém vai acabar com a gente, é eles. São loucos de fudê. Qualquer um que não seja tão fodido na cabeça quanto eles, eles querem matar. Eu ficaria de olho neles, se fosse você.}
+{471}{}{Parece um bom conselho. Vou ter cuidado. Mas deixa eu te perguntar uma coisa.}
+{472}{}{Acho que eles têm a ideia certa. Só uma limpeza genética. Espero que comecem com você. Adeus.}
+{480}{}{A única forma de nós, ghouls, ganharmos um respiro é quando a gente mesmo tiver uma harpa na mão.}
+{481}{}{Eu não sabia que os ghouls eram tão musicais assim.}
+{482}{}{Ah, entendi. Rá, rá. Deixa eu te perguntar uma coisa.}
+{490}{}{Com sininhos de prata e conchinhas do mar e... Cara, cê é burro mesmo, né? Radiação severa. É assim que funciona. Como cê acha? Sabe, muitas bombas explodem, clarão de luz e calor, a carne queima toda, mas cê não morre-direito-tipo-radiação-severa?}
+{491}{}{Uh, bom, quer dizer...}
+{500}{}{Bom, eu não achava que sim. Vai se fuder bem gentilmente por trazer de volta essas memórias tão dolorosas. Idiota. Somos uma cidade de sobras fudidas -— sobras levemente requentadas demais.}
+{501}{}{Eu prefiro ao ponto, sinceramente. Ei, deixa eu te perguntar outra coisa.}
+{502}{}{Bom, eu, uh, hum. Desculpa. Vou deixar cê se afundar na autopiedade, então. Adeus.}
+{510}{}{Bom, geralmente eu só bato nas cabeças vazias dos meus clientes -— tipo bongôs. Como diabos deixaram cê saír da sua aldeia? Cê é um perigo pra si mesmo e pros outros.}
+{511}{}{Bongôs?}
+{520}{}{Cê caiu da árvore da burrice e bateu em cada galho no caminho, não foi?}
+{521}{}{Árvore? Acho que eu simplesmente não entendo a sua gíria... cara. Uh, deixa eu te perguntar uma coisa.}
+{530}{}{Sim, é uma cabeça. Mas não tá presa a um corpo. Sabe, ela foi decepada.}
+{531}{}{Uma cabeça decepada. Entendi. E isso fica engraçado quando, exatamente?}
+{540}{}{Só espera um minuto. Essa cabeça decepada, sabe, ela tá no Inferno (rá, rá). E ela voa por aí, sabe, no Inferno. E ela cruza com um monte de gente famosa lá... (hô, hô, hô)}
+{541}{}{Espera, uma cabeça decepada tá no Inferno, e voa por aí... fazendo o quê?}
+{550}{}{Bom, ela tá fazendo coisas. (hi, hi) Sabe. Ela tem, coisas que quer fazer, ou talvez coisas que é forçada a fazer. O importante é que ela tá fazendo coisas, sabe, lá no Inferno. Ah, meu Deus (rá, rá, rá) eu não consigo aguentar!}
+{551}{}{Cê é meio obcecado com isso, né? Hmm. Você e sua mãe eram próximos? Já teve algum problema em fazer xixi na cama?}
+{560}{}{Não, você simplesmente não entende. É tudo sobre uma cabeça decepada. Sacou? Eh, eh, eh, é engraçado! Como cê pode pensar numa cabeça decepada, logo no Inferno, e não rir?}
+{561}{}{Wooz, eu não te conheço muito bem, e tenho quase certeza que não quero. Mas acho que posso dizer, sem medo de exagerar, que você precisa de ajuda. Ajuda imediata e competente.}
+{562}{}{Ah. Entendi. Ora, sim. Claro, muito engraçado mesmo. Eh eh. Não consigo conter minha diversão... Mas chega de alegria -- ai, minhas costelas doem de rir -- preciso te perguntar uma coisa.}
+{570}{}{Vai se foder! Você é igualzinho a todos os outros. Eu tô te dizendo, isso é hilariamente engraçado. A culpa não é minha se cê não tem senso de humor.}
+{571}{}{Você tem razão, Wooz. Acho que eu simplesmente não sou tão esperto quanto você. Você é realmente uma pérola em meio a porcos. Agora me diga outra coisa.}
+{572}{}{Eu tenho senso de humor o suficiente pra reconhecer a ausência dele nos outros. Adeus.}
+{600}{}{Cê é burro? Eu já te contei tudo sobre o Tragic. Deve ter uma memória bem curta.}
+{601}{}{Viu? Eu falei que era engraçado. Precisa de mais alguma coisa?}
+{700}{}{Cê é burro?}
+{701}{}{Me dá uma cola gigante!}
+{702}{}{Eu preciso de um veredito sobre isso!}
+{703}{}{Me chuta no piru.}
+{704}{}{E aí, otários.}
+{705}{}{Vai se foder.}
+{706}{}{Eu não te enganaria nessa.}
+{707}{}{Vamos jogar Tragic.}
+{708}{}{Eu sou o pior jogador de Tragic do mundo.}
+{709}{}{FORTE!}
+{710}{}{Eu sou péssimo em todos os jogos.}
+{711}{}{Eu sou a pessoa mais burra que eu já conheci.}
+{712}{}{ÓDIO!!!}
+{713}{}{Cadê a horda de mulher baixinha?}
+{714}{}{Já viu um homem adulto PELADO?!}

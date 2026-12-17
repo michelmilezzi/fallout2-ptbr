@@ -1,0 +1,162 @@
+{100}{}{Você vê um terminal.}
+{101}{}{Você vê um terminal. Parece estar operacional.}
+{102}{}{Você vê um DataPlex 2000 SmarTerminal, com 64k inteiros de RAM, é o que há de mais moderno em tecnologia - pena que não tá funcionando agora.}
+{103}{}{Você vê um DataPlex 2000 SmarTerminal, com 64k inteiros de RAM, é o que há de mais moderno em tecnologia.}
+{104}{}{Bem-vindo à PoseidoNet. Escolha uma opção no menu:}
+{105}{}{Fazer Login.}
+{106}{}{Ajuda.}
+{107}{}{Encerrar Sessão.}
+{108}{}{Este terminal tá passando um filme indiano, mas é bem chato.}
+{109}{}{Este terminal tá passando um programa de tiro ao alvo. Só dá pra ver uma mosca de alvo.}
+{110}{}{Este terminal tá exibindo uma espécie de arte moderna - algo com listras de várias cores diferentes.}
+{111}{}{Você vê um terminal. Ele mostra bombinhas verdes se movendo na diagonal pela tela.}
+{112}{}{Este terminal tem uma mensagem: "Agora é seguro desligar seu computador." Você fica sem entender o que isso quer dizer.}
+{113}{}{Você vê uma imagem de pontos de luz vermelhos, verdes e azuis combinados formando a figura de algo...}
+{114}{}{Tem um rosto hediondo olhando de volta pra você. Ah, espera, esse terminal tá desligado.}
+{115}{}{Esta janela dá pra uma dimensão escura além do espaço e do tempo.}
+{116}{}{Este terminal tem uma mensagem: "Carregando Fenestra '98." O terminal tá coberto por uma grossa camada de poeira.}
+{117}{}{Este terminal parece ser da marca Apricot. Tá rodando uma coisa chamada Fallout 2. Uau, parece que é multiplayer e em 3D.}
+{118}{}{Digite o ID de Usuário:}
+{119}{}{(Deixa eu tentar isso) Listar usuários.}
+{120}{}{(Será que isso vai funcionar?) Smith, J.}
+{121}{}{Voltar.}
+{123}{}{Acho melhor eu fazer isso em outro lugar.}
+{124}{}{Listando (o terminal exibe uma lista de umas 500 pessoas)}
+{125}{}{Listando (o computador exibe uma lista de nomes)}
+{126}{}{Selecione ID de Usuário ou Desconectar:}
+{127}{}{(Esse aqui tem acesso razoável.) Smith, J.}
+{128}{}{(Esse parece meio especial.) Senha Presidencial-Anulação de Segurança}
+{129}{}{(Esse tem acesso melhor que a média.) Murray, T.}
+{130}{}{(Esse aqui tem bom acesso.) Curling, Dr. C.}
+{131}{}{(Esse aqui parece ter um acesso muito bom.) Bird, D.}
+{132}{}{(Talvez eu tente isso depois.) Desconectar.}
+{133}{}{Selecionar:}
+{134}{}{C.E.A.: Operações da Usina Atômica,}
+{135}{}{Status de Segurança?}
+{136}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{137}{}{Status de Segurança}
+{138}{}{Voltar para ID de Usuário:}
+{139}{}{Selecionar:}
+{140}{}{Nível de Segurança: Status Atual}
+{141}{}{Corpo Químico: Relatório de Status do Projeto}
+{142}{}{C.E.A.: Operações da Usina Atômica}
+{143}{}{Status de Segurança?}
+{144}{}{Segurança/Nível: Status Atual}
+{145}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{146}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{147}{}{Status de Segurança}
+{148}{}{Voltar para ID de Usuário:}
+{149}{}{Selecionar:}
+{150}{}{Estado da Nação: Status Atual,}
+{151}{}{(LISTA DE PALAVRAS),}
+{152}{}{Nível de Segurança: Status Atual,}
+{153}{}{Corpo Químico: Relatório de Status do Projeto,}
+{154}{}{C.E.A.: Operações da Usina Atômica,}
+{155}{}{Status de Segurança?}
+{156}{}{Estado da Nação: Status Atual}
+{157}{}{Baixar Lista de Palavras}
+{158}{}{Segurança/Nível: Status Atual}
+{159}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{160}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{161}{}{Status de Segurança}
+{162}{}{Voltar para ID de Usuário:}
+{163}{}{Selecionar: Status de Segurança?}
+{164}{}{Status de Segurança}
+{165}{}{Encerrar Acesso}
+{166}{}{Download Completo.}
+{167}{}{Estado da Nação: Status Atual}
+{168}{}{Baixar Lista de Palavras}
+{169}{}{Segurança/Nível: Status Atual}
+{170}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{171}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{172}{}{Voltar para ID de Usuário:}
+{173}{}{Download Completo.}
+{174}{}{Baixar Lista de Palavras}
+{175}{}{Segurança/Nível: Status Atual}
+{176}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{177}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{178}{}{Status de Segurança}
+{179}{}{Voltar para ID de Usuário:}
+{180}{}{Download Completo.}
+{181}{}{Estado da Nação: Status Atual}
+{182}{}{Segurança/Nível: Status Atual}
+{183}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{184}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{185}{}{Status de Segurança}
+{186}{}{Voltar para ID de Usuário:}
+{187}{}{Nível dos Alojamentos da Guarda: Torretas de segurança atualmente em status de Alerta Armado.}
+{188}{}{Nível dos Alojamentos da Guarda: Torretas de segurança atualmente em status Normal.}
+{189}{}{Nível dos Alojamentos da Guarda: Torretas de segurança atualmente em status de Manutenção Desativada.}
+{190}{}{Nível de Contenção de Cobaias: Torretas de segurança atualmente em status de Alerta Armado.}
+{191}{}{Nível de Contenção de Cobaias: Torretas de segurança atualmente em status Normal.}
+{192}{}{Nível de Contenção de Cobaias: Torretas de segurança atualmente em status de Manutenção Desativada.}
+{193}{}{Área de Projetos de Pesquisa e Desenvolvimento: Torretas de segurança atualmente em status de Alerta Armado.}
+{194}{}{Área de Projetos de Pesquisa e Desenvolvimento: Torretas de segurança atualmente em status Normal.}
+{195}{}{Área de Projetos de Pesquisa e Desenvolvimento: Torretas de segurança atualmente em status de Manutenção Desativada.}
+{196}{}{Área de Escritórios Executivos: Torretas de segurança atualmente em status de Alerta Armado.}
+{197}{}{Área de Escritórios Executivos: Torretas de segurança atualmente em status Normal.}
+{198}{}{Área de Escritórios Executivos: Torretas de segurança atualmente em status de Manutenção Desativada.}
+{199}{}{Nível de Informações e Usina: Torretas de segurança atualmente em status de Alerta Armado.}
+{200}{}{Nível de Informações e Usina: Torretas de segurança atualmente em status Normal.}
+{201}{}{Informações e Nível da Usina: Torres de segurança atualmente em status de Manutenção Desativada.}
+{202}{}{Ajustar nível de segurança}
+{203}{}{Estado da Nação: Status atual}
+{204}{}{Baixar Lista de Palavras.}
+{205}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{206}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{207}{}{Status de segurança}
+{208}{}{Voltar para ID de Usuário:}
+{209}{}{Download completo.}
+{210}{}{Baixar Estado da Nação: Status atual}
+{211}{}{Baixar Lista de Palavras}
+{212}{}{Segurança/Nível: Status Atual}
+{213}{}{Baixar A. E. C.: Operações da Usina Atômica}
+{215}{}{Status de Segurança}
+{216}{}{Voltar para ID de Usuário:}
+{217}{}{Download completo.}
+{218}{}{Baixar Estado da Nação: Status atual}
+{219}{}{Baixar Lista de Palavras}
+{220}{}{Segurança/Nível: Status atual}
+{221}{}{Baixar Corpo Químico: Relatório de Status do Projeto}
+{222}{}{Status de segurança}
+{223}{}{Voltar para ID de Usuário:}
+{224}{}{Este terminal tá executando diagnóstico profundo. Por favor, tente outro terminal. Obrigado.}
+{225}{}{Bem-vindo ao sistema de Ajuda da PoseidoNet. Lamentamos, mas seus arquivos de Ajuda tão desatualizados e indisponíveis. Buscar atualização do arquivo de Ajuda? (S/N)}
+{226}{}{Sim}
+{227}{}{Não, Voltar}
+{228}{}{Atualização do arquivo de Ajuda do Usuário não disponível na versão de teste da PoseidoNet. Por favor, compre a versão completa pra ter acesso total a todas as atualizações futuras. Seu período de teste de acesso à PoseidoNet tá atrasado em 59.439 dias.}
+{229}{}{Voltar para o Login.}
+{230}{}{Terminar sessão}
+{231}{}{Substituição de segurança requer senha exclusiva do Presidente. Opções permitidas: Contrainsurgência, Desativação de Emergência dos Sistemas Defensivos.}
+{232}{}{(Vou dar uma olhada nessa.) Contrainsurgência.}
+{233}{}{(Vou dar uma olhada nessa.) Desativação de Emergência dos Sistemas Defensivos.}
+{234}{}{(Talvez eu deva tentar algo menos chamativo.) Voltar para ID de Usuário.}
+{235}{}{(Acho que não quero me meter nisso agora.) Sair}
+{236}{}{Contrainsurgência. Em caso de rebelião armada, o Cartão de Segurança Presidencial permite ativar sistemas defensivos contra todas as unidades antes leais, mas agora ameaçadoras, numa área. Sistemas defensivos são programados pra atacar o inimigo mais perigoso primeiro. Aviso! Nível operacional atual - Apenas níveis iniciais!}
+{237}{}{(Isso parece útil.) Ativar Protocolo de Contrainsurgência.}
+{238}{}{(Talvez eu tente isso outra hora.) Voltar}
+{239}{}{(Não quero mais ficar brincando com o computador agora.) Desconectar.}
+{240}{}{Senha de Segurança Presidencial reconhecida. Bom dia, Sr. Presidente... Protocolo de Emergência de Contrainsurgência iniciado... Alvo adquirido}
+{241}{}{(Acho que vou ficar de longe e ver o que acontece.)}
+{242}{}{Chave de Segurança Presidencial reconhecida. Bom dia, Sr. Presidente…. Protocolo de Emergência Anti-Insurgência iniciado…**Falha**… Link de segurança offline neste nível. Favor enviar o formulário FG-I-106-32-0635 pra autorizar serviços de reparo. Obrigado por usar mais um ótimo produto Vault-Tek. Bom dia.}
+{243}{}{(Talvez funcione nos níveis de entrada. Hmm, isso deve significar a área bem antes da doca. Vou tentar por lá.) Voltar pro ID de Usuário.}
+{244}{}{(Será que tem mais alguma coisa pra tentar?) Voltar}
+{245}{}{Cartão de Segurança Presidencial necessário pra acessar essa função. Cartão não encontrado.}
+{246}{}{(Será que tem mais alguma coisa pra tentar?) Voltar}
+{247}{}{Desligamento de Emergência dos Sistemas de Defesa desativa temporariamente os sistemas de segurança ativos, nível por nível. O desligamento inicia um procedimento de diagnóstico profundo antes de iniciar a reinicialização automática dos sistemas de segurança.}
+{248}{}{(Isso parece bom pra tentar.) Ativar Desligamento de Emergência dos Sistemas de Defesa.}
+{249}{}{(Hmm, talvez eu tente isso outra hora.) Voltar.}
+{250}{}{(Não quero mais ficar brincando com o computador agora.) Desconectar.}
+{251}{}{Chave de Segurança Presidencial reconhecida. Bom dia, Sr. Presidente…. Desligamento de Emergência dos Sistemas de Defesa iniciado…Executando diagnóstico profundo. Alpha….Bravo….Charlie….}
+{252}{}{(Por algum motivo estranho, acho que não quero fazer isso agora.) Voltar.}
+{253}{}{(É melhor eu me mexer, enquanto essa coisa ainda tá rodando o diagnóstico). Desconectar.}
+{254}{}{Chave de Segurança Presidencial não reconhecida. Acesso negado.}
+{255}{}{(Hmm, será que consigo enganar o scanner pra ele pensar que eu tenho a chave, invadindo o arquivo de acesso? Acho que vou tentar.)}
+{256}{}{(Ah bom, valeu a tentativa.) Voltar.}
+{257}{}{Falha no Scanner do Cartão de Segurança detectada…Reinicializando scanner….}
+{258}{}{(Essa é minha chance, agora só falta fazer ele pensar que reconheceu o Cartão Presidencial….)}
+{259}{}{(Droga, bem, quem não arrisca…..) Voltar.}
+{260}{}{Scanner reinicializado. Reescaneando….}
+{261}{}{(Aqui vem o grande momento.)-Você digita febrilmente.}
+{262}{}{Procedimento ilegal detectado. Acesso adicional a este terminal foi negado... Alerta de manutenção enviado.}
+{263}{}{Droga. Não era isso que eu queria.}

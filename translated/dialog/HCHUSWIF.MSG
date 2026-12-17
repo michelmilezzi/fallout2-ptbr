@@ -1,0 +1,26 @@
+{100}{}{Você vê um mutante com aparência suja.}
+{101}{}{Ele está vestindo uma camisa social manchada de suor com uma camiseta amarelada por baixo. Ele parece estar esperando por algo.}
+{102}{}{Você vê uma mutante com cara de irritada.}
+{103}{}{Ela está usando um avental manchado com um poodle estampado. Tem bobes de plástico rosa no cabelo.}
+{104}{}{Cadê minha maldita torta de brahmin, mulher?!}
+{105}{}{Vai com calma na pimenta dessa vez, sua vaca!}
+{106}{}{Onde você tava ontem à noite?!}
+{107}{}{Cadê minha revista? Você jogou fora de novo, não foi?}
+{108}{}{**Ptiiiiiiiiii**}
+{109}{}{Zaius, lá da mina, disse que pode ter um trampo pra mim mês que vem.}
+{110}{}{Essa casa tá uma zona danada! Quando cê vai limpar isso, mulher?}
+{111}{}{Cê tá com essa boca solta demais, mulher!}
+{112}{}{Eu te amo, fofurinha.}
+{113}{}{Você quer levar o verso da minha mão, mulher?}
+{140}{}{Faz sua própria torta, seu monte de pus preguiçoso!}
+{141}{}{...(resmunga) boto quanta pimenta eu quiser nessa porcaria (resmunga)...}
+{142}{}{Lavando suas cuecas fedidas no poço da cidade, que novidade!}
+{143}{}{Pra que você quer essa imundície se me tem bem aqui?!}
+{144}{}{Eu falei pra você parar de comer aquele espeto de iguana! Abre uma janela! Argh!}
+{145}{}{Ótimo! Se isso tirar sua bunda gorda de casa, eu tô super a favor!}
+{146}{}{Assim que você começar a me dar um pouco de respeito, seu bastardo!}
+{147}{}{Tem que ter um pouco de miolo em ALGUM lugar dessa casa!}
+{148}{}{Eu também te amo, docinho.}
+{149}{}{Eu não quero NADA associado com sua bunda!}
+{200}{}{Que diabos você quer? Sai da minha casa, rosinha.}
+{201}{}{Eu juro, um dia desses eu vou simplesmente pegar e ir embora. Aí o que essa pele mole vai fazer, hein?}

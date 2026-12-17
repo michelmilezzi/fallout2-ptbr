@@ -1,0 +1,2 @@
+{100}{}{A mina desmoronou.}
+{101}{}{A explosão do purificador de ar fez a mina inteira desmoronar.}

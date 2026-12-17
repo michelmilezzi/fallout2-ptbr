@@ -1,0 +1,145 @@
+{100}{}{Você vê um homem de olhar perturbado. Apesar do cabelo desgrenhado e da barba por fazer, suas roupas parecem limpas e bem cuidadas.}
+{101}{}{Você vê Thomas Moore.}
+{102}{}{Você vê Thomas Moore. Apesar do cabelo desgrenhado e da barba por fazer, suas roupas parecem limpas e bem cuidadas.}
+{103}{}{Olá e seja bem-vindo, viajante! Já ouviu a palavra hoje?}
+{104}{}{Uurmph}
+{105}{}{Argh}
+{106}{}{Portzebie}
+{107}{}{Cai fora}
+{108}{}{Ora, não... não ouvi.}
+{109}{}{E você é...?}
+{110}{}{Uh, não, e nem quero ouvir. Adeus.}
+{111}{}{A palavra, meu amigo... a palavra é EGOÍSMO. Misture uma boa dose de arrogância, e o que você tem? A Cidade do Vault... em toda sua gloriosa hipocrisia e comércio de escravos.}
+{112}{}{Por que cê mora aqui se odeia tanto esse lugar?}
+{113}{}{Amém, irmão!}
+{114}{}{Acho que já ouvi o suficiente. Adeus.}
+{115}{}{Vai vender essa loucura em outro lugar, amigo... aqui já tá tudo abastecido.}
+{116}{}{Sim!}
+{117}{}{É HORA de ouvir os lamentos dos nossos irmãos lá fora e deixá-los entrar! Temos mais que o suficiente pra alimentar e abrigar nossos irmãos... não precisamos ser ricos quando TANTOS são pobres.}
+{118}{}{Eu te ouço!}
+{119}{}{Finalmente, alguém que fala com sensatez! Por que outros devem sofrer quando há ajuda dentro destas paredes?}
+{120}{}{Já ouvi o suficiente. Adeus.}
+{121}{}{Amigo... enquanto olho pra você hoje, vejo FORÇA. Vejo FÉ. Meus olhos me enganam? Ou eles veem uma alma gêmea que compartilha da minha causa?}
+{122}{}{Isso mesmo, com certeza!}
+{123}{}{Sim! Saiba que é a HORA... hora dessa cidade, construída sobre pecado e escravidão, abrir seus portões pra todo mundo!}
+{124}{}{Preciso ir. Foi bom falar... er, escutar você.}
+{125}{}{Então deixe eu te perguntar isso, meu amigo - até que PONTO você iria pra espalhar a palavra?}
+{126}{}{Bem, isso depende de quanto dinheiro você tem no bolso... "amigo".}
+{127}{}{Não existe ponto longe demais... nenhuma distância grande demais, quando a causa é justa e a palavra é verdadeira. O que for preciso fazer, eu farei!}
+{128}{}{Não tô gostando do rumo dessa conversa. Bom dia.}
+{129}{}{Mesmo que isso signifique o banimento desse oásis?}
+{130}{}{Isso não é um oásis, meu irmão. É uma cidade, construída sobre egoísmo e ganância. Ela precisa ser salva de si mesma... nessa luz, o banimento é um preço alto demais? Eu acho que não.}
+{131}{}{Qualquer coisa pra libertar meus semelhantes das amarras deles!}
+{132}{}{Não sei... o que você tá me pedindo pra fazer?}
+{133}{}{Hmmm. Bem, já que você colocou dessa forma, não, acho que não. Bom dia.}
+{134}{}{(Se inclina.) Eu tenho uma pasta... com informações vitais pra nossa causa. Você entregaria ela em New Reno pra mim? Eu mesmo faria, mas os Cidadãos aqui tão me vigiando...}
+{135}{}{Então, você admite que tem ligações com New Reno, é? Isso vai custar caro... "amigo".}
+{136}{}{Claro. Me dá aqui.}
+{137}{}{Não, obrigado... isso é arriscado demais pra mim. Pode me tirar dessa.}
+{138}{}{Aqui está... entregue isso a um homem, John Bishop, em New Reno. Vá com cuidado, minha criança, e leve a palavra com você.}
+{139}{}{Entregar essa pasta pro John Bishop? Sem problema.}
+{140}{}{Meu nome? Sou Thomas Moore, pregador da palavra e da verdade. E o que te traz até mim hoje, amigo? VOCÊ busca a palavra?}
+{141}{}{A palavra?}
+{142}{}{Uh, não, hoje não, valeu. Tchau.}
+{143}{}{Até os que parecem mais inocentes podem enganar um mensageiro da palavra... como sei que você é um VERDADEIRO crente?}
+{144}{}{Você vai ser um verdadeiro crente quando eu enfiar meu pé no seu rabo!}
+{145}{}{EU SOU um verdadeiro crente, irmão. Como posso provar minha devoção?}
+{146}{}{Eu sei que essa cidade construiu suas fundações no pecado e na escravidão, e que só os justos podem endireitá-la!}
+{147}{}{Sabe, acho melhor a gente conversar depois.}
+{148}{}{Pagão ignorante! Você tem ouvidos, mas não escuta! Você tem olhos, mas é cego! Saia da minha vista, porco imundo!}
+{149}{}{Porco... uh... imu... o quê? Ninguém fala assim comigo! Espero que você não tenha família pra sentir sua falta, defunto...}
+{150}{}{Ninguém fala assim comigo, muito menos um pregador de caixote de segunda categoria. Acho que chegou a hora de você aprender uma lição, defunto.}
+{151}{}{Se acalme. Já vou saindo.}
+{152}{}{Hummmmm. É preciso ter cuidado com serpentes que ecoam as palavras da verdade, mas escondem a falsidade no coração.}
+{153}{}{Amém, irmão!}
+{154}{}{Se não há confiança entre nós, eu vou embora. Adeus.}
+{155}{}{Uh... claro. Talvez a gente converse depois.}
+{156}{}{O quê?! Como você OUSA me chantagear, seu... seu... (Franze a testa.)... você tem toda minha atenção agora.}
+{157}{}{Vamos discutir o pagamento, então?}
+{158}{}{Ora... que lugar melhor pra pregar do que onde mais precisam ouvir?}
+{159}{}{Acho que você tem razão. Quem é você?}
+{160}{}{Testemunhe, irmão! Fale a palavra!}
+{161}{}{Exatamente! Essa cidade foi construída em cima de pecado e escravidão, e precisa da força dos justos pra se endireitar!}
+{162}{}{Uh... certo. Bem, foi bom conversar com você. Adeus.}
+{163}{}{Toma... essa maleta tem os números da minha conta. Entregue ela pro John Bishop em New Reno, e ele vai te dar acesso às minhas contas.}
+{164}{}{Esquece isso. Vou te entregar de qualquer jeito.}
+{165}{}{Então esquece o pagamento. Não vou pra Reno.}
+{166}{}{Ótimo! Mas é bom que valha a pena.}
+{167}{}{Parece que a natureza já te puniu, escravista. Talvez um dia você se redima.}
+{168}{}{Eh... não é isso não. Ande com cuidado pelo ermo, meu simples amigo.}
+{169}{}{Urf}
+{170}{}{Então, amigo, já reconsiderou?}
+{171}{}{Considerei que pode valer bastante dinheiro pra mim manter seu segredo. Entendeu?}
+{172}{}{Eu vi a luz, irmão... o que devo fazer?}
+{173}{}{Não, desculpe. Bom dia.}
+{174}{}{Hã? O que cê tá fazendo aqui? Você não entregou...}
+{175}{}{...a maleta pro Bishop? Bem, eu TENTEI, só que ele leu esse bilhetinho que você deixou dentro e tentou me MATAR. Engraçado, né? Espero que esteja pronto pra morrer, Moore.}
+{176}{}{Entreguei sim, mas voltei pra te encher de buracos e depois cobrir seu corpo com uma fina camada de terra.}
+{177}{}{Só te mantendo alerta. Tchau.}
+{178}{}{Ah! Bem-vindo de novo, companheiro buscador da verdade! Como posso te ajudar hoje?}
+{179}{}{O que você sabe sobre a NCR?}
+{180}{}{Eu tinha uma pergunta: por que a Cidade do Vault tem escravos? Ouvi dizer que era uma cidade livre.}
+{181}{}{Quero ouvir a palavra, irmão!}
+{182}{}{Essa cidade foi construída sobre pecado e escravidão, e eu vim pra corrigir isso!}
+{183}{}{Nada por hoje, obrigado.}
+{184}{}{Eu sei que eles tão se esforçando pra reviver a verdade e a justiça, e nós não vamos levantar um dedo pra ajudar.}
+{185}{}{O que a gente pode fazer?}
+{186}{}{Isso parece muito com traição.}
+{187}{}{Que pena. Ah, bom, tchau.}
+{188}{}{A gente pode abrir nossos portões de par em par e recebê-los! Eles precisam da nossa ajuda, e ainda assim continuamos fingindo não ver!}
+{189}{}{Amém! A tecnologia avançada da Cidade do Vault devia ser compartilhada, não acumulada.}
+{190}{}{Hmm... não sei. A gente vive bem aqui. Será que a gente realmente precisa deles? No fim das contas, eles iam baixar nosso padrão de vida... até nos contaminar.}
+{191}{}{Hmmm. Bem, é algo pra se pensar. Tchau.}
+{192}{}{Não posso responder isso, pois uma cidade construída sobre a escravidão nunca pode ser verdadeiramente livre.}
+{193}{}{Sim, mas eles conseguem ficar ricos, né?}
+{194}{}{Suas palavras... elas tocam algo em mim. Talvez libertar os escravos, recebê-los, seja o melhor pra Cidade do Vault.}
+{195}{}{A gente devia libertar os escravos e recebê-los como irmãos!}
+{196}{}{Ah, não me venha com essa merda de brahmin. Escravidão... e a Cidade do Vault... vão durar muito tempo por aqui.}
+{197}{}{Palavras interessantes. Talvez a gente converse de novo.}
+{198}{}{Vejo que você é um traficante de carne humana. Eu NÃO tenho nada a dizer pra alguém como você.}
+{199}{}{Uurmph}
+{200}{}{Argh}
+{201}{}{Portzebie}
+{202}{}{Cai fora}
+{203}{}{Ei, eu só agi como escravista pra conseguir informação.}
+{204}{}{Bom, eu tinha algo pra te dizer: por que a Cidade do Vault tem escravos? Achei que essa fosse uma cidade livre.}
+{205}{}{Ei, até os meios mais baixos justificam um fim nobre.}
+{206}{}{Tá bom então. Tchau.}
+{207}{}{É bom ver a intolerância viva e passando bem. Bom dia.}
+{208}{}{O ato é igual ao feito. Cai fora, escravista.}
+{209}{}{Mas eu aprendi com meus erros!}
+{210}{}{Chega. Hora de te abrir e ver do que cê é feito...}
+{211}{}{Tá bom então.}
+{212}{}{Não tenho nada a dizer pra alguém de índole tão vil. Vá embora.}
+{213}{}{Quer índole vil? Eu vou te MOSTRAR índole vil...}
+{214}{}{Eu vi o erro dos meus caminhos. Vim me arrepender e ouvir a palavra!}
+{215}{}{Meu coração se partiu por causa da inumanidade do homem pro homem!}
+{216}{}{Tá bom então.}
+{217}{}{Olá de novo, companheiro peregrino! Cê entregou a informação como eu pedi?}
+{218}{}{Olá de novo, companheiro peregrino! Como posso te ajudar nesse dia?}
+{219}{}{Vamos parar com essa baboseira, "Tomcat". Eu sei tudo sobre cê e seus "amigos" lá na NCR.}
+{220}{}{Por que você trabalharia pra NCR? Eu pensei que você fosse um homem honrado.}
+{221}{}{É... olha, o Bishop disse que você trabalhava pra NCR. Isso é verdade?}
+{222}{}{Sim, só queria avisar que já resolvi isso.}
+{223}{}{Me alegra saber que minhas palavras criaram raízes no seu coração. Talvez nossos caminhos se cruzem outra vez.}
+{224}{}{Talvez sim. Mantenha a fé, irmão.}
+{225}{}{Adeus.}
+{226}{}{A NCR tá tentando trazer honra e governo pra toda a Califórnia, e a Cidade do Vault tem o poder de fazer isso acontecer! Pense no bem que poderíamos fazer com acesso à tecnologia da Cidade do Vault!}
+{227}{}{Não caio nessa. Acho que devia te entregar - a menos, claro, que você queira comprar meu silêncio.}
+{228}{}{Mas essa é a tecnologia da Cidade do Vault. Os outros não têm direito a ela.}
+{229}{}{Nada de bom vem de mentiras e traição, Moore. A Cidade do Vault vem mentindo pra si mesma há anos... não vá por esse caminho, tá bom?}
+{230}{}{Hmm. Vou ter que pensar sobre isso.}
+{231}{}{Você tá certo. Desculpa por ter duvidado de você.}
+{232}{}{TODOS os homens têm direito aos frutos do mundo antigo. Tecnologia é pra ser compartilhada, não acumulada.}
+{233}{}{Você simplesmente não ENTENDE, né, Moore? Talvez uma boa e velha surra ponha juízo na sua cabeça.}
+{234}{}{Ah, ah, corta essa onda de "santinho". Passa uma grana, ou eu te entrego.}
+{235}{}{Vou ter que pensar sobre isso. Tchau.}
+{236}{}{Por favor, entregue o caso em New Reno, amigo. O tempo é curto!}
+{237}{}{O que fazer? Ora, espalhe a palavra, e isso já basta. Caminhe com cuidado e propósito pelos ermos, meu amigo. Com a palavra como sua luz, você não se perderá.}
+{238}{}{Obrigado, irmão. Farei como você disse.}
+{239}{}{Você ouviu a palavra hoje?}
+{240}{}{Ouça a palavra! A palavra vai te libertar!}
+{241}{}{A escravidão vai condenar essa cidade!}
+{242}{}{Temos que abrir os portões da Cidade do Vault e abraçar o mundo lá fora!}
+{243}{}{Por que não podemos compartilhar nossa riqueza?!}
+{244}{}{Você não consegue ouvir os gritos dos que sofrem fora dos nossos muros?!}

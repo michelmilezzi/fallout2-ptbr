@@ -1,0 +1,95 @@
+#############################################################
+#  Message File: KCaldo.msg                                 #
+#                                                           #
+#       Body Type:                                          #
+#       Combat AI: Flee                                     #
+#       Weapons: None                                       #
+#       HP: 15                                              #
+#       Skills to note: Barter 50                           #
+#       Inventory: 2 bottles of booze, 1 bottle of beer     #
+#                  and 2 molotov cocktails                  #
+#  Log:                                                     #
+#                                                           #
+#  Created: January 14, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{Você vê um homem com aparência doentia, vestindo trajes muito sujos.}
+{101}{}{Você vê Aldo, o Saudador da Cidade. Você acha que consegue sentir o hálito dele daqui.}
+{200}{}{Olá, não te vi por aqui em Klamath antes. Sou Aldo, o saudador da cidade. (hic) Meu trabalho é dar as boas-vindas a quem chega na cidade e responder perguntas sobre nosso vilarejo bucólico. Bem-vindo a Klamath. (hic) Quem é você?}
+{201}{}{Uh, obrigado pelas boas-vindas. Sou só um viajante.}
+{202}{}{Meu nome é}
+{203}{}{. Obrigado por me receber aqui.}
+{204}{}{de Arroyo. Eu sou o Escolhido.}
+{205}{}{Você não precisa saber meu nome nem mais nada sobre mim. Vai embora, seu bêbado imundo.}
+{206}{}{Não acho que uma cidade como Klamath teria um bêbado como você de saudador, ou de qualquer outra coisa.}
+{300}{}{O Escolhido. Ah, poderoso}
+{301}{}{, você deve ser muito importante e poderoso entre seu povo. Certamente alguém de tamanha (hic) estatura ficaria feliz em seguir nosso costume de dar uma gorjeta ao saudador da cidade. (urp)}
+{302}{}{Aqui vai uma dica pra você — fica longe da bebida por uns tempos.}
+{303}{}{Uma gorjeta, hã? Bom, acho que vale $5 pra tirar você das minhas costas.}
+{304}{}{Bem, eu não ia querer ir contra o costume. $5 é suficiente?}
+{305}{}{Você devia me dar uma gorjeta, só pra eu não perder tempo limpando Klamath dessa sua pele suja.}
+{306}{}{Desculpe, o Escolhido não tem muito uso pra dinheiro — não tenho nada pra te dar.}
+{350}{}{Bem, amigo}
+{351}{}{, já que você é novo por (hic) essas bandas, e parece que podia usar (urp) umas dicas, vou te avisar que é costume dar uma gorjeta ao saudador da cidade antes de fazer perguntas e tal.}
+{355}{}{Desculpe, não posso te dar dinheiro nenhum.}
+{400}{}{Bem, estranho, já que você é (hic) novo por essas bandas, provavelmente não (urp) sabe que é (hic) costume dar uma gorjeta ao saudador da cidade antes de fazer perguntas e tal.}
+{450}{}{Valeu pela grana, amigo. (arrot) Vou usar pra comprar um (soluço) remédio pra minha garganta seca. Considere-se oficialmente (soluço) recebido na cidade de Klamath. Tem alguma pergunta sobre nossa bela (arrot) metrópole?}
+{451}{}{Não, valeu, acho que consigo me virar sozinho por aqui.}
+{452}{}{Bem, na verdade, eu tava curioso sobre umas coisinhas.}
+{453}{}{Aldo, tô procurando um mercador que vende coisas de antigamente. Sabe, coisa bem velha.}
+{500}{}{Pode perguntar, ó meu benfeitor.}
+{501}{}{O que as pessoas fazem aqui em Klamath?}
+{502}{}{Onde posso trocar coisas ou encontrar cura?}
+{503}{}{Me conta sobre os geckos.}
+{504}{}{Onde vocês compram a bebida?}
+{505}{}{Valeu, acho que é isso que eu precisava saber por enquanto.}
+{506}{}{Cê sabe onde eu posso achar um GECK?}
+{550}{}{Valeu por nada. Espero que não fique muito tempo na cidade. Não precisamos do seu tipo aqui. Hmpf. Tribais -- são todos iguais.}
+{600}{}{Aqui em Klamath, umas pessoas plantam, outras criam brahmin, mas caçar geckos é o que a maioria faz.}
+{601}{}{O que é um gecko?}
+{602}{}{Ah, valeu. Acho que é isso que eu precisava saber.}
+{603}{}{Interessante. Mas tenho outra pergunta.}
+{650}{}{Gecko é um lagarto grande caçado pelos caçadores dessas bandas por causa da carne e do couro. Mas dá um trabalho danado pra pegar essas criaturas -- e é perigoso também. Meu conselho de amigo... evite isso. É trabalho demais.}
+{651}{}{Ah, valeu. Acho que é isso que eu precisava saber.}
+{652}{}{Hmm. Mais uma coisa, Aldo.}
+{700}{}{Cê pode comprar ou trocar coisas na Casa Buckner e também no Golden Gecko. Às vezes até têm ervas curativas disponíveis -- não que dessem alguma pra mim por causa da minha (soluço) condição. Os dois são administrados por uns pão-duros. Basta atrasar um pouco na sua (soluço) conta que já te botam pra fora, no frio e na chuva.}
+{701}{}{Valeu pela informação, é só isso que eu precisava saber por agora.}
+{702}{}{Sempre achei o ar fresco revigorante. Hmm, tenho outra pergunta pra você.}
+{750}{}{Eu sei que cê não tinha nenhum dinheiro pro recepcionista oficial da cidade mais cedo, mas talvez (hic) dessa vez cê tá se sentindo mais generoso e pronto pra ser recebido 'oficialmente' em Klamath.}
+{751}{}{Acho que posso soltar uns $5 pra tirar você das minhas costas.}
+{752}{}{Senti que faltava algo. Aqui tá $5; tô pronto pra ser Recebido.}
+{753}{}{Não, obrigado, acho que não preciso da sua recepção oficial.}
+{754}{}{Acho que prefiro que suas entranhas recebam minha lâmina.}
+{800}{}{Ei, amigo, bom te ver de novo. Cê pode soltar uma grana pra um pouco de remédio? Minha garganta tá cada vez mais seca e áspera (hic) o tempo todo. Eu ainda posso jogar outra recepção (urp) oficial de brinde.}
+{801}{}{Claro, sempre posso soltar $5 pelo remédio de um amigo.}
+{802}{}{Desculpa, Aldo, não posso dar nada agora.}
+{803}{}{Acho que você já tomou remédio suficiente. Devia suar esse veneno do seu corpo com um pouco de trabalho pesado.}
+{810}{}{Valeu por nada. Como cê pode ser tão cruel com alguém tão mal quanto eu? Malditos tribais! (Aldo cospe no chão perto dos seus pés, escorrendo um pouco no queixo desgrenhado)}
+{820}{}{Tenho certeza que sua generosidade com alguém tão necessitado quanto eu (hic) vai te trazer boa sorte. Espero te ver de novo em breve.}
+{830}{}{Eu bem que podia usar uma grana pro remédio. Tô me sentindo bem fraco - mas se cê não pode (cof, cof) dar nada (cof), acho que entendo. Talvez na próxima, se eu ainda tiver por aqui (cof) até então.}
+{850}{}{Cê tá falando do meu remédio tão necessário? (hic) Bem, eu costumava comprar no Golden Gecko ou no Buckner Place (urp), mas eles não vendem pra mim até eu pagar minha conta. Sorte minha que o Whiskey Bob tem feito um pouco de remédio pra alguns amigos dele.}
+{851}{}{Que bom que cê achou uma fonte pro seu remédio. Acho que é só isso que eu precisava saber por agora.}
+{852}{}{Interessante. Onde eu acharia esse Whiskey Bob?}
+{853}{}{Valeu, Aldo. Mas me conta sobre outra coisa.}
+{860}{}{O Whiskey Bob geralmente tá (urp) no Buckner's Place, bem aqui no centro. Acho que ele não tem conseguido sair pra cuidar do alambique dele ultimamente. Ele simplesmente não é uma fonte confiável de remédio pra alguém tão (hic) mal quanto eu.}
+{861}{}{Valeu pela informação, Aldo. É praticamente tudo que eu precisava saber.}
+{862}{}{Que bom que cê achou outro fornecedor. Uh, cê podia respirar um pouco mais a favor do vento? Tenho outra pergunta pra você.}
+{870}{}{Olá, Amigo -- cê parece meio perdido. O que cê precisa é de um amigo aqui na cidade. Eu sou o Aldo, o recepcionista da cidade.}
+{871}{}{Amigo? Heh, heh,}
+{872}{}{gosta de amigo.}
+{873}{}{Urk, (fungada, fungada) cheiro ruim. Vai embora agora.}
+{880}{}{Se cê me der $20 eu serei seu amigo e vou garantir que todo mundo também seja. É assim que funciona aqui na cidade grande.}
+{881}{}{Veeen-teee? Uk? Cee-dade Graan-de? Uk?}
+{882}{}{Dá pro homem a folha bonita agora?}
+{890}{}{Um Geck? Ah, cê deve tá falando de um geco. Nunca ouvi falar de geck nenhum, mas posso te contar sobre gecos.}
+{900}{}{Coisa antiga, é? (arroto) Bem, o único (hic) mercador que eu conheço que negocia bastante coisa antiga é (hic) o Vic.}
+{901}{}{Vic? Onde eu posso encontrar esse Vic?}
+{910}{}{Bem, agora (hic), eu não vejo o Vic há um tempo. Não sei bem (arroto) pra onde ele foi. Cê podia falar com (arroto) a Jenny lá na casa de banhos. Ela e o Vic eram bem (hic) próximos. Heh, heh, heh. Entendeu? Ai, ai, ainda tenho meu talento.}
+{911}{}{É bom saber que não importa quão baixo cê caia, cê não pode perder algo que nunca teve. Deixa eu arriscar te perguntar outra coisa.}
+{912}{}{Que bom que cê é único, Aldo. Acho que é só isso que eu precisava saber.}

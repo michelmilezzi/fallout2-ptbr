@@ -1,0 +1,131 @@
+{100}{}{Você vê alguém cuja pele foi muito gravemente queimada.}
+{101}{}{Você vê um ghoul cidadão de Gecko.}
+{102}{}{Você vê alguém cuja pele parece ter sido queimada por radiação. Aquela quantidade de radiação parece que devia ter matado, mas ele parece estar bem.}
+{110}{}{A pessoa que você vê está brilhando levemente. A pele dela parece estar gravemente queimada.}
+{111}{}{Você vê um Reluzente cidadão de Gecko.}
+{112}{}{Você vê alguém que foi exposto a tanta radiação que agora brilha levemente. Aquela quantidade de radiação parece que devia ter matado, mas ele parece estar bem.}
+{120}{}{Obrigado por nos salvar da Cidade do Vault.}
+{121}{}{Aqueles fanáticos da Cidade do Vault teriam nos matado se não fosse por você.}
+{122}{}{Você é um herói.}
+{123}{}{Pode vir na minha casa comer ensopado de gecko quando quiser.}
+{124}{}{Obrigado por conserta o nosso reator.}
+{125}{}{Tá mais frio agora, mas obrigado por conserta o vazamento no nosso reator.}
+{126}{}{Obrigado por lidar com aqueles fanáticos da Cidade do Vault por nós.}
+{127}{}{Se cê não tivesse ajudado, a Cidade do Vault teria nos destruído.}
+{128}{}{Você é nosso herói.}
+{129}{}{Obrigado de novo.}
+{130}{}{Obrigado pela ajuda.}
+{131}{}{Cê é o melhor. Obrigado.}
+{132}{}{Nada mal, pra uma pele-lisa.}
+{140}{}{Olá, meu amigo pele-lisa.}
+{141}{}{Bem-vindo a Gecko.}
+{142}{}{Olá, amigo.}
+{143}{}{Cê não é como os outros pele-lisa.}
+{144}{}{Viu algo interessante lá no ermo?}
+{145}{}{Oi.}
+{146}{}{E aí, amigo.}
+{147}{}{Nosso reator atômico me deixa brilhando de orgulho.}
+{148}{}{Nós dominamos o poder do átomo aqui.}
+{149}{}{Um dia, outros vão poder usar nossa energia.}
+{150}{}{Ainda bem que nem todo pele-lisa é como os da Cidade do Vault.}
+{151}{}{Se a galera da Cidade do Vault fosse como você, a gente não teria problema com eles.}
+{160}{}{Hmpf, mais um pele-lisa trapaceiro.}
+{161}{}{E aí, pele-lisa.}
+{162}{}{Olá.}
+{163}{}{E aí, beleza?}
+{164}{}{Seja educado enquanto tiver na cidade.}
+{165}{}{Veio de longe pra chegar aqui?}
+{166}{}{Cê parece que é da Cidade do Vault.}
+{167}{}{A gente é tolerante aqui, mas não é bobo, pele-lisa.}
+{168}{}{Fica longe da Cidade do Vault. Aquela galera lá é um bando de babacas.}
+{169}{}{Olá. Tá muito seco esses dias.}
+{180}{}{Realmente tá seco esses dias.}
+{181}{}{Maldito seja esse mato todo.}
+{182}{}{Acho que o reator atômico deixa o mato pior ainda.}
+{183}{}{Já ouvi dizer que algumas ervas são perigosas.}
+{184}{}{Já ouvi dizer que os tribais sabem como chamar chuva.}
+{185}{}{Boa colheita esse ano.}
+{186}{}{O milho tá crescendo mais alto que o olho de uma deathclaw.}
+{187}{}{Vegetais fazem bem pra você.}
+{188}{}{Quase na hora de colher.}
+{189}{}{Bem que podia vir mais chuva.}
+{200}{}{Tem que ficar de olho nesses brahmin.}
+{201}{}{Esses brahmin são tão fofos. Nem tô ansioso pra matar eles.}
+{202}{}{Eu tô muito entediado.}
+{203}{}{Muu, muu, muu?}
+{204}{}{Já tô aqui há tempo demais.}
+{205}{}{Esse cheiro é seu ou é do brahmin?}
+{206}{}{Eles quase parecem saber o que vem por aí.}
+{207}{}{Alguém derrubou um ontem à noite.}
+{208}{}{Alguns deles são bem mais fofos que os outros.}
+{209}{}{Hmm, será por que ninguém monta nelas.}
+{220}{}{E aí, pele-lisa.}
+{221}{}{Paga uma bebida pra nós, pele-lisa.}
+{222}{}{Cara, que sede.}
+{223}{}{Bom demais pra beber com a gente?}
+{224}{}{Cadê meus parceiros, Johnny Stroller e Jim Bean?}
+{225}{}{Quero a minha batida, não misturada.}
+{226}{}{Pede pro Wooz contar uma história.}
+{227}{}{Vamos cantar uma música.}
+{228}{}{…E aí as cabeças fazem o quê? Eu simplesmente não entendo o Wooz.}
+{229}{}{O que é uma maçã?}
+{240}{}{Cê é bem gente boa pra uma pele-lisa.}
+{241}{}{Paga mais uma rodada pra nós, docinho.}
+{242}{}{./~ Como eu tô seco, como eu tô seco…. ./~}
+{243}{}{Pra mim, cê tá de boa.}
+{244}{}{Ei, cuidado com o rato.}
+{245}{}{Será por que o Skeeter nunca vem com a gente?}
+{246}{}{A gente tá tentando criar um novo tipo de brahmin -— com só uma cabeça.}
+{247}{}{Alguém devia começar a fazer mais roupa aqui.}
+{248}{}{Ahh, cerveja é bom.}
+{249}{}{Essa cerveja é ótima. É a água -— e muito mais.}
+{260}{}{Cê é a melhor pele-lisa que eu já conheci.}
+{261}{}{Mais suco brilhante! Mais suco brilhante!}
+{262}{}{Nos dá mais uma, hein, pele-lisa?}
+{263}{}{Coitados dos mutantes de Broken Hills.}
+{264}{}{Ouvi dizer que os geckos são que nem a gente. Mudados pela radiação.}
+{265}{}{A gente só se agarra à vida aqui, que nem um gecko na parede.}
+{266}{}{Ouvi dizer que o Skeeter tá construindo um robô gigante.}
+{267}{}{Ouvi dizer que o Chester é espião da Cidade do Vault.}
+{268}{}{Eu queria Renovar pra virar um pele-lisa.}
+{269}{}{Juro que já vi coisas voando sobre a gente de noite.}
+{280}{}{Eu te amo, cara.}
+{281}{}{Cê é o melhor.}
+{282}{}{Detona a Cidade do Vault até ela brilhar!}
+{283}{}{./~99 seringas de Rad-away na parede, 99 seringas…. ./~}
+{284}{}{./~ Eu tô trabalhando no re-a-tor, o dia inteiro…. ./~}
+{285}{}{Antes de você, eu não confiava em pele-lisa nenhum.}
+{286}{}{Acho que alguns de vocês, pele-lisas, não são tão ruins assim.}
+{287}{}{A gente devia chamar o Chester pra beber com a gente.}
+{288}{}{Quando eu Renovar, quero ficar igualzinho a você.}
+{289}{}{Que bom que o reator tá funcionando.}
+{290}{}{Devo tá bêbado. Wooz tá começando a fazer sentido pra mim.}
+{291}{}{Acho que já vi uma maçã uma vez… ou era uma banana?}
+{300}{}{O reator tá funcionando tão bem que cê quase escuta ele zunindo.}
+{301}{}{Obrigado por resolver as coisas com a Cidade do Vault pra nós.}
+{302}{}{Agora vamos ter energia de sobra.}
+{303}{}{Não falta muito pra vendermos energia pra Cidade do Vault.}
+{304}{}{Nossa, vamos precisar de muito cobre de Redding agora.}
+{305}{}{O reator tá funcionando ótimo agora. Obrigado.}
+{306}{}{Cê é o melhor.}
+{307}{}{Obrigado por conserta nosso reator atômico.}
+{308}{}{Reator tá ronronando, do jeitinho que cê gosta. Obrigado.}
+{309}{}{Cê é a melhor pele-lisa que eu já conheci.}
+{320}{}{Renove, camarada. Renove!}
+{321}{}{Você é um de nós.}
+{322}{}{Olá, camarada. A renovação está próxima.}
+{323}{}{Em breve seremos todos um só.}
+{324}{}{Ele sabe tudo. Adore o pelo macio dele.}
+{325}{}{Malditos seguidores de culto. Saia daqui.}
+{326}{}{Renova isso (faz um gesto com a mão), seu idiota.}
+{327}{}{Sua Renovação tá bem aqui, amigão.}
+{328}{}{Não dá pra virar de costas hoje em dia sem pisar em mais um maldito cultista.}
+{329}{}{Cê nunca vai me pegar adorando um maldito rato gigante.}
+{340}{}{Cê devia ir ver o Lenny com esses ferimentos.}
+{341}{}{Cê tá todo machucado. Vai ver o Lenny.}
+{342}{}{Cê não devia brigar com um deathclaw. Vai ver o Lenny.}
+{343}{}{O Lenny tá no escritório do Harold. Cê devia deixar ele dar uma olhada nesses ferimentos.}
+{344}{}{Como cê ficou todo retalhado assim?}
+{345}{}{Ai. Cê devia ir ver o Lenny.}
+{346}{}{O Lenny tá no assentamento; vai lá deixar ele examinar seus ferimentos.}
+{347}{}{Eu ia odiar ver como ficou o outro cara.}

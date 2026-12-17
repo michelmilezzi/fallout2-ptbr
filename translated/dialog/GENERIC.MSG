@@ -1,0 +1,280 @@
+#############################################################
+#  Message File: Generic.msg                                #
+#                                                           #
+#  Note: Characters within curly braces (like line 100)     #
+#        will be read in as a message string. Caution       #
+#        should be used when making comments. All comments  #
+#        should be prepended with a pound symbol for        #
+#        visual ease. This does not comment out the line    #
+#        though.                                            #
+#                                                           #
+#  Purpose: This message file contains the information      #
+#           concerning doors in a locked state, trapped     #
+#           state, locked and trapped state.                #
+#                                                           #
+#  Log: Please note any changes that have been made to this #
+#       file and comment which lines have changed.          #
+#                                                           #
+#  Created: October 1, 1997                                 #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for giving out experience points #
+#  to the player.                                           #
+#############################################################
+
+# Player gains [x] of experience points
+{100}{}{Você ganha}
+{101}{}{pontos de experiência.}
+{102}{}{Você desarma a armadilha com sucesso.}
+{103}{}{Você falha ao tentar desarmar a armadilha.}
+{104}{}{Você aciona a armadilha sem querer.}
+{105}{}{desarma a armadilha com sucesso.}
+{106}{}{falha ao tentar desarmar a armadilha.}
+{107}{}{aciona a armadilha sem querer.}
+{200}{}{Obrigado.}
+{201}{}{Bom dia.}
+{202}{}{Valeu.}
+{203}{}{Valeu!}
+{204}{}{Não, obrigado.}
+{205}{}{Não, valeu.}
+{206}{}{Claro.}
+{207}{}{Sim.}
+{208}{}{Não.}
+{209}{}{Tá.}
+{300}{}{Ug.}
+{301}{}{Og.}
+{302}{}{Ooga.}
+{303}{}{Urg.}
+{350}{}{[FIM]}
+{351}{}{[TCHAU]}
+{352}{}{[MAIS]}
+{353}{}{[CONTINUAR]}
+{354}{}{[COMBATE]}
+{355}{}{[DAR DINHEIRO]}
+{375}{}{Tchau.}
+{376}{}{Adeus.}
+{400}{}{Você morre devido à injeção letal do Dr. Troy.}
+{450}{}{Tá tudo limpo. Vamos nessa!}
+{900}{}{A porta velha e gasta parece que podia ser destruída com um explosivo bem colocado.}
+{901}{}{Você vê a carroça de escravos pra levar os escravos de volta pra Den.}
+{905}{}{Au! Au!}
+{910}{}{Você leva um choque do piso eletrificado.}
+{911}{}{leva um choque do piso eletrificado.}
+{912}{}{O nível de energia cai a zero e depois volta a 50% quando os geradores reserva entram em ação.}
+{913}{}{Um leve zumbido é ouvido enquanto a energia volta a fluir pela base.}
+{920}{}{Você encontra os restos de Nagor, que morreu tentando salvar seu cachorro.}
+{921}{}{Nagor morreu tentando arrastar o corpo do cachorro dele de volta pra vila.}
+{930}{}{Auuuuuuu!}
+{950}{}{Você aproveita um tempo pra praticar alguns golpes. Sua habilidade de combate desarmado aumenta em 5%.}
+{951}{}{O ratotopo de luta avança pro golpe fatal.}
+{952}{}{A luta terminou.}
+{1000}{}{Você passou no Teste de Cidadania.}
+{1001}{}{Você denunciou a Jet Reliance de Redding pra McClure.}
+{1002}{}{Você liberou o comércio com Redding.}
+{1003}{}{Você desativa os campos de força.}
+{1004}{}{Você invade o computador.}
+{1005}{}{Você conserta o poço.}
+{1006}{}{Você leva Hakeswill à justiça.}
+{1007}{}{Você entrega o chip da escavadeira.}
+{1008}{}{Você resolveu o problema da Viúva Rooney.}
+{1009}{}{Você passou pelas provas de Arroyo.}
+{1010}{}{Você deu ao Dr. Troy a fórmula do antídoto.}
+{1011}{}{Você destruiu o reator.}
+{1012}{}{AVISO! DERRETIMENTO total do reator!}
+{1013}{}{AVISO! TOXINAS liberadas nos dutos de ar.}
+{1014}{}{Você limpou a Mina Wanamingo.}
+{1015}{}{Você sobreviveu à sala de quebra-cabeça.}
+{1016}{}{Ops, quase esqueci o GECK. Será que tem um por aqui?}
+{1017}{}{A porta explode e abre com seu código do GECK.}
+{1018}{}{Você exterminou a Gangue do Frog Morton.}
+{1050}{}{Você mói o veneno de escorpião até virar antídoto.}
+{1051}{}{Você mistura a raiz xander e a flor broc até virar pó de cura.}
+{1099}{}{O GECK é muito valioso pra vila pra você simplesmente deixar aqui.}
+{2000}{}{zero}
+{2001}{}{um}
+{2002}{}{dois}
+{2003}{}{três}
+{2004}{}{quatro}
+{2005}{}{cinco}
+{2006}{}{seis}
+{2007}{}{sete}
+{2008}{}{oito}
+{2009}{}{nove}
+{2010}{}{dez}
+{2011}{}{onze}
+{2012}{}{doze}
+{2013}{}{treze}
+{2014}{}{quatorze}
+{2015}{}{quinze}
+{2016}{}{dezesseis}
+{2017}{}{dezessete}
+{2018}{}{dezoito}
+{2019}{}{dezenove}
+{21020}{}{vinte}
+{2021}{}{vinte e um}
+{2022}{}{vinte e dois}
+{2023}{}{vinte e três}
+{2024}{}{vinte e quatro}
+{2025}{}{vinte e cinco}
+{2026}{}{vinte e seis}
+{2027}{}{vinte e sete}
+{2028}{}{vinte e oito}
+{2029}{}{vinte e nove}
+{2030}{}{trinta}
+{2031}{}{trinta e um}
+{2032}{}{trinta e dois}
+{2033}{}{trinta e três}
+{2034}{}{trinta e quatro}
+{2035}{}{trinta e cinco}
+{2036}{}{trinta e seis}
+{2037}{}{trinta e sete}
+{2038}{}{trinta e oito}
+{2039}{}{trinta e nove}
+{2040}{}{quarenta}
+{2041}{}{quarenta e um}
+{2042}{}{quarenta e dois}
+{2043}{}{quarenta e três}
+{2044}{}{quarenta e quatro}
+{2045}{}{quarenta e cinco}
+{2046}{}{quarenta e seis}
+{2047}{}{quarenta e sete}
+{2048}{}{quarenta e oito}
+{2049}{}{quarenta e nove}
+{2050}{}{cinquenta}
+{2051}{}{cinquenta e um}
+{2052}{}{cinquenta e dois}
+{2053}{}{cinquenta e três}
+{2054}{}{cinquenta e quatro}
+{2055}{}{cinquenta e cinco}
+{2056}{}{cinquenta e seis}
+{2057}{}{cinquenta e sete}
+{2058}{}{cinquenta e oito}
+{2059}{}{cinquenta e nove}
+{2060}{}{sessenta}
+{2061}{}{sessenta e um}
+{2062}{}{sessenta e dois}
+{2063}{}{sessenta e três}
+{2064}{}{sessenta e quatro}
+{2065}{}{sessenta e cinco}
+{2066}{}{sessenta e seis}
+{2067}{}{sessenta e sete}
+{2068}{}{sessenta e oito}
+{2069}{}{sessenta e nove}
+{2070}{}{setenta}
+{2071}{}{setenta e um}
+{2072}{}{setenta e dois}
+{2073}{}{setenta e três}
+{2074}{}{setenta e quatro}
+{2075}{}{setenta e cinco}
+{2076}{}{setenta e seis}
+{2077}{}{setenta e sete}
+{2078}{}{setenta e oito}
+{2079}{}{setenta e nove}
+{2080}{}{oitenta}
+{2081}{}{oitenta e um}
+{2082}{}{oitenta e dois}
+{2083}{}{oitenta e três}
+{2084}{}{oitenta e quatro}
+{2085}{}{oitenta e cinco}
+{2086}{}{oitenta e seis}
+{2087}{}{oitenta e sete}
+{2088}{}{oitenta e oito}
+{2089}{}{oitenta e nove}
+{2090}{}{noventa}
+{2091}{}{noventa e um}
+{2092}{}{noventa e dois}
+{2093}{}{noventa e três}
+{2094}{}{noventa e quatro}
+{2095}{}{noventa e cinco}
+{2096}{}{noventa e seis}
+{2097}{}{noventa e sete}
+{2098}{}{noventa e oito}
+{2099}{}{noventa e nove}
+{2100}{}{cem}
+{3000}{}{}
+{3025}{}{}
+{3050}{}{Se tentar isso de novo, vou ter que te matar.}
+{3051}{}{Não tenho nada pra roubar, seu idiota.}
+{3052}{}{Acho que a gente não se conhece *tão* bem assim.}
+{3053}{}{Toca nisso de novo e vai ter que pagar.}
+{3054}{}{Tira as mãos de mim.}
+{3055}{}{Faz isso de novo e eu arranco sua cabeça.}
+{3056}{}{Mãos ao alto, tira daí!}
+{3057}{}{Tá procurando problema?}
+{3058}{}{Me toca de novo e morre.}
+{3059}{}{Problema só se for de graça.}
+{3060}{}{Ei! Pra trás.}
+{3061}{}{Cuidado!}
+{3062}{}{Tá louco pra morrer?}
+{3063}{}{Tenta isso de novo e eu quebro sua cara.}
+{3064}{}{Isso é meu; tira a mão!}
+{3075}{}{}
+{3100}{}{}
+{3300}{}{}
+{3325}{}{Por que cê não põe tudo de volta onde encontrou?}
+{3326}{}{Sabia que não é legal pegar o que não é seu.}
+{3327}{}{Sai daí, moleque!}
+{3328}{}{Nem vem me dizer que tá "só procurando suas chaves". Sai daqui!}
+{3329}{}{O que quer que cê esteja procurando, não tá aí. Entendeu?}
+{3350}{}{}
+{3375}{}{}
+{3400}{}{}
+{3600}{}{}
+{3625}{}{Ei, você! Por que tá bisbilhotando isso?}
+{3626}{}{Se cê não tem uma chave na mão, é melhor se afastar.}
+{3627}{}{Tá trancado por um motivo, moleque.}
+{3628}{}{Para com isso antes que dê problema!}
+{3650}{}{}
+{3675}{}{}
+{3700}{}{}
+{3900}{}{}
+{3925}{}{Ei, você! O que tá fazendo aí?}
+{3926}{}{Você não devia estar aqui!}
+{3927}{}{Se pensa que vai passar por mim assim, esquece!}
+{3928}{}{É bom não estar planejando o que eu acho que tá planejando, estranho.}
+{3929}{}{O quê? Acha que eu não te notei? Cai fora daqui!}
+{3950}{}{}
+{3975}{}{}
+{4000}{}{}
+{4200}{}{}
+{4225}{}{}
+{4250}{}{}
+{4275}{}{}
+{4300}{}{}
+{4500}{}{}
+{4525}{}{}
+{4550}{}{}
+{4575}{}{}
+{4600}{}{}
+{4800}{}{}
+{4825}{}{}
+{4850}{}{}
+{4875}{}{}
+{4900}{}{}
+{5100}{}{}
+{5125}{}{}
+{5150}{}{}
+{5175}{}{}
+{5200}{}{}
+{5400}{}{Fique longe daí.}
+{9000}{}{Reparos concluídos.}
+{9001}{}{Rearmamento concluído.}
+{9002}{}{Reparando dano estrutural.}
+{10000}{}{Me conta uma coisa.}
+{10001}{}{Cê devia se curar agora.}
+{10002}{}{Preciso que espere aqui até eu voltar.}
+{10003}{}{Guarde sua arma.}
+{10004}{}{Fique perto de mim.}
+{10005}{}{Não se afaste muito.}
+{10006}{}{A gente devia se espalhar um pouco.}
+{10007}{}{É só isso por agora.}
+{10008}{}{A gente precisa mudar a distância entre nós.}
+{10009}{}{Preciso falar com você sobre seu equipamento.}
+{10010}{}{Pensando bem, acho que essa distância tá boa por agora.}
+{10011}{}{Na verdade, acho que não preciso saber nada sobre seu equipamento agora.}
+{10012}{}{Preciso que você tire a armadura que tá usando.}
+{10013}{}{Preciso saber que tipo de arma você sabe usar.}
+{10100}{}{Vamos.}

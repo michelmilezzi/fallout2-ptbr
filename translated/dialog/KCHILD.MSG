@@ -1,0 +1,119 @@
+#############################################################
+#  Message File: kchild.msg                                 #
+#                                                           #
+#       Body Type: CHILD                                    #
+#       Combat AI: Flee                                     #
+#       Weapons: None                                       #
+#       HP: 20                                              #
+#       Skills to note: None                                #
+#                                                           #
+#  Log:                                                     #
+#                                                           #
+#  Created: January 13, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{Você vê uma das Crianças de Klamath.}
+{101}{}{Você vê uma das Crianças de Klamath.}
+{150}{}{Não me come!}
+{151}{}{Eeeee! O bicho-papão!}
+{152}{}{Papai diz que cê é gente ruim.}
+{153}{}{Aieeee! Corre!}
+{154}{}{Cê tá me assustando.}
+{155}{}{Para de olhar pra mim.}
+{156}{}{Não posso falar com tribais.}
+{157}{}{Cê é igualzinho aos Dunton.}
+{158}{}{Minha mãe disse que cê me come se eu for malcriado.}
+{159}{}{Eu não tenho medo de você!}
+{160}{}{Socorroooo!}
+{161}{}{Tá atrás de mim!}
+{162}{}{Por favor, não me machuca!}
+{163}{}{Fica longe de mim!}
+{164}{}{Eeeeeeeee!}
+{165}{}{Eu te odeio!}
+{166}{}{Mamãe, mamãe, mamãe!}
+{167}{}{Me deixa em paz!}
+{168}{}{Cê tá fedendo!}
+{170}{}{Olá.}
+{171}{}{Quer brincar de casinha?}
+{172}{}{Você realmente enfia um osso no nariz?}
+{173}{}{Por que cê é tão estranho?}
+{174}{}{Minha mãe diz que cê é primitivo.}
+{175}{}{Sua tribo já parou de comer gente?}
+{176}{}{Quem te vestiu assim tão engraçado?}
+{177}{}{Aposto que cê é mais gentil do que parece.}
+{178}{}{Vamos brincar de pega-pega. Cê é o pegador.}
+{179}{}{Cê não fede tanto assim.}
+{180}{}{Você viu meu amigo invisível?}
+{181}{}{Quero viajar pelo mundo quando eu tiver a sua idade.}
+{182}{}{Cê é um tribal legal, não como os outros.}
+{183}{}{Aposto que cê toma banho sim.}
+{184}{}{Cê é mais inteligente que o Torr.}
+{185}{}{Essa lâmina que cê tem é bem afiada mesmo?}
+{186}{}{Quero ser igualzinho a você quando crescer.}
+{187}{}{Meu cachorro adora carne seca.}
+{188}{}{Achei uma pedrinha brilhante.}
+{189}{}{Você viu meu amigo invisível?}
+{190}{}{Posso entrar na sua tribo?}
+{191}{}{Você é legal.}
+{192}{}{Você parece engraçado.}
+{193}{}{Cê tá vestindo o quê?}
+{194}{}{Eu quero andar num brahmin!}
+{195}{}{Você é de bem longe?}
+{196}{}{Weeee! Ha Ha Ha!}
+{197}{}{Não vai embora!}
+{198}{}{Você tem comida?}
+{199}{}{Eu tô incomodando você?}
+{200}{}{Aonde cê vai?}
+{201}{}{Posso ir com você?}
+{202}{}{Quantos anos cê tem?}
+{203}{}{Qual é seu nome?}
+{204}{}{Você gosta de criança?}
+{205}{}{O que é isso?}
+{206}{}{Cê quer jogar um jogo?}
+{207}{}{O que cê tá fazendo?}
+{208}{}{Você viu algum bichinho?}
+{209}{}{Onde cê conseguiu isso?}
+{210}{}{Posso ficar com isso?}
+{211}{}{O que cê faz?}
+{212}{}{Eu corro rápido. Quer ver?}
+{213}{}{Olha eu! Olha eu!}
+{214}{}{Mamãe diz que eu falo demais.}
+{215}{}{Onde é sua casa?}
+{216}{}{Hiii! Hiii!}
+{217}{}{Cê vai ficar aqui?}
+{218}{}{Cê tem filhos?}
+{219}{}{Por que cê veio pra cá?}
+{220}{}{Eu gosto de você.}
+{221}{}{Cê gosta de mim?}
+{222}{}{Cê é casado?}
+{223}{}{Um, dois, três - weee!}
+{1000}{}{Ancião}
+{1001}{}{Fundador}
+{1002}{}{Morador do Vault}
+{1003}{}{Arroyo}
+{1004}{}{Klamath}
+{1005}{}{Vault}
+{1006}{}{Escolhido}
+{1007}{}{Xamã}
+{1008}{}{Hakunin}
+{1009}{}{Pó de Cura}
+{1010}{}{Ponte}
+{1011}{}{Mynoc}
+{1100}{}{A Anciã é sua mãe e nossa líder.}
+{1101}{}{Nosso grande ancestral que nos deu conhecimento.}
+{1102}{}{O primeiro a lutar e vencer o caos.}
+{1103}{}{Essa seria nossa bela aldeia.}
+{1104}{}{É um posto de comércio a alguns dias a leste daqui.}
+{1105}{}{O Vault é o paraíso.}
+{1106}{}{Você é o Escolhido.}
+{1107}{}{Ele nos cura com ervas e magia. Fica na parte norte da nossa aldeia.}
+{1108}{}{Ele nos cura com ervas e magia. Fica na parte norte da nossa aldeia.}
+{1109}{}{É um pó mágico que vai te curar, mas vai te deixar com sono.}
+{1110}{}{A Grande Ponte sai da nossa aldeia pelo sul.}
+{1111}{}{Ele guarda a ponte que leva até nossa aldeia.}

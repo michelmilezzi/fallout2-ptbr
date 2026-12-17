@@ -1,0 +1,70 @@
+{100}{}{Você vê um Cidadão num macacão azul brilhante. Parece o traje do Morador do Vault, mas não tem número nas costas.}
+{101}{}{Você vê um Cidadão da Cidade do Vault.}
+{102}{}{Você vê um Cidadão num macacão azul brilhante. Parece o traje do Morador do Vault, mas não tem número nas costas.}
+{103}{}{::aplaude::}
+{104}{}{É o herói! Olha só!}
+{105}{}{Minha nossa! É o herói, aqui, na Cidade do Vault!}
+{106}{}{Bom dia, Capitão.}
+{107}{}{A Cidade do Vault prevalece, Capitão.}
+{108}{}{Vai ficar pro jantar, Capitão?}
+{109}{}{Bom dia, Cidadão.}
+{110}{}{Vault City prevalece, Cidadão.}
+{111}{}{Vai ficar pro jantar?}
+{112}{}{Um mutante! Guardas! Guardas!}
+{113}{}{Um ghoul! Guardas! Guardas!}
+{114}{}{Por favor, limpe os pés antes de entrar na casa.}
+{115}{}{Desculpa, nós te convidamos pra entrar?}
+{116}{}{Posso te ajudar?}
+{117}{}{Vocês, Forasteiros, deviam aprender umas boas maneiras.}
+{118}{}{Típico de Forasteiro, entrando aqui sem cerimônia...}
+{119}{}{Já ouvi falar dos seus feitos corajosos. Você prestou um grande serviço à Cidade do Vault... e ao mundo.}
+{120}{}{Sua batalha contra a Enclave impressionou até o Primeiro Cidadão.}
+{121}{}{Ouvi dizer que cê viajou até tão ao sul quanto San... Fran... Cisco. Isso é verdade?}
+{122}{}{Talvez a Cidade do Vault *devesse* receber Forasteiros de bom grado.}
+{123}{}{Era verdade? O governo do mundo antigo ainda travava a guerra?}
+{124}{}{Cê devia catalogar suas viagens no computador da Cidade do Vault, pra que outros possam ler sobre elas.}
+{125}{}{Você é bem-vindo pra ficar o quanto quiser, herói.}
+{126}{}{Cê devia catalogar seus feitos heroicos contra a Enclave numa lista bem organizada.}
+{127}{}{*Bocejo*... hrmnnn? Sim? O que é?}
+{128}{}{Tá meio tarde pra visitas.}
+{129}{}{A MAIORIA dos Cidadãos já tava dormindo a essa hora.}
+{130}{}{Dormindo? Não, não mais.}
+{131}{}{Por favor... volte de manhã. Amanhã tenho um longo dia de fazer listas.}
+{132}{}{Bom dia, Capitão.}
+{133}{}{A Cidade do Vault prevalece, Capitão.}
+{134}{}{Vai ficar pro jantar, Capitão? Nosso Servo tá fazendo um goulash delicioso.}
+{135}{}{Quer umas rosquinhas, Capitão?}
+{136}{}{Algo errado, Capitão?}
+{137}{}{Espero que nenhum daqueles Forasteiros imundos esteja te dando trabalho, Capitão.}
+{138}{}{Quer levar comida pros seus guardas, Capitão?}
+{139}{}{Bom dia, Cidadão.}
+{140}{}{Vault City prevalece, Cidadão.}
+{141}{}{Como Cidadãos, faz parte do nosso dever civil fazer e manter listas.}
+{142}{}{Por favor, fique pro jantar, Cidadão. Nosso Servo tá fazendo um goulash delicioso.}
+{143}{}{Passei a maior parte do dia fazendo aquela lista pro Procônsul, depois checando ela. Eu adoro fazer listas.}
+{144}{}{Eu trabalho no Escritório de Listas. A maioria de nós trabalha. Aqui na Cidade do Vault, nós *amamos* fazer listas.}
+{145}{}{Passei a maior parte do dia hoje atualizando aquela lista pro Escritório de Listas. Foi um trabalho bom, honesto e produtivo.}
+{146}{}{Ouvi dizer que cê realmente viajou pelo mundo exterior. Como sobreviveu entre esses Forasteiros nojentos?}
+{147}{}{Oh! Cê é o novo Cidadão. Bem-vindo à Cidade do Vault.}
+{148}{}{Precisa de um lugar pra ficar enquanto tá na cidade?}
+{149}{}{O Conselho tem nossos interesses no coração.}
+{150}{}{Devemos ter cuidado pra manter nossa cidade linda limpa.}
+{151}{}{Cada família recebe um quarto na casa comunal.}
+{152}{}{A cidade nos fornece tudo o que precisamos.}
+{153}{}{Os Servos? Ah, nós os usamos pra tarefas braçais.}
+{154}{}{Hmmmm. Preciso mandar um Servo lavar o depósito com a mangueira...}
+{155}{}{Um Servo deve vir mais tarde pra capinar o jardim...}
+{156}{}{Aquela reunião do Conselho ontem foi bem produtiva. Fizemos *muitas* listas. Aqui na Cidade do Vault a gente ama fazer listas.}
+{157}{}{Sim?}
+{158}{}{Perdão, posso ajudar?}
+{159}{}{É educado perguntar antes de entrar na casa de alguém.}
+{160}{}{Por favor, limpe os pés antes de entrar na casa.}
+{161}{}{Desculpa, nós te convidamos pra entrar?}
+{162}{}{Posso te ajudar?}
+{163}{}{Vocês, Forasteiros, deviam aprender umas boas maneiras.}
+{164}{}{A cidade nos fornece tudo o que precisamos.}
+{165}{}{Os Servos? Ah, nós os usamos pra tarefas braçais.}
+{166}{}{Hmmmm. Preciso mandar um Servo lavar o depósito com a mangueira...}
+{167}{}{Um Servo deve vir mais tarde pra capinar o jardim...}
+{168}{}{Sim, eu posso sentir o cheiro... digo, ver, que você é um Forasteiro.}
+{169}{}{Você é um Forasteiro? Que curioso.}

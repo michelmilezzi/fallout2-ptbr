@@ -1,0 +1,71 @@
+# 0. LOOK, CLOSED (WTG)
+{100}{}{Você vê um cofre embutido firmemente na parede. Está fechado.}
+{150}{}{Você vê um cofre embutido firmemente na parede. Está aberto.}
+{200}{}{(Tem uma portinha na parede. Um perhsun bem, bem pequeno deve viver aí dentro! Tem uma maçaneta com números no meio da porta.)}
+{000}{}{(You examine the wall safe. It looks securely fastened into the wall and has a combination dial on the outside.)}
+{000}{}{Knock on door}
+{000}{}{Turn the knob}
+{000}{}{Ir embora}
+{000}{}{[JBJBJB]}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial randomly.}
+{000}{}{Examine the safe for the trap Mrs. Bishop mentioned.}
+{000}{}{Examine the safe for traps.}
+{000}{}{Leave the safe alone.}
+{220}{}{(Ouve-se um TÁ-CLONC, e o cofre se abre.)}
+{000}{}{(The safe is open.)}
+{000}{}{(The door swings open. Th' inside of the tiny house is reeeally dark. And small.)}
+{000}{}{(The door is open! Th' inside is reeeally dark. And small.)}
+{000}{}{Search the house for people}
+{000}{}{Ir embora}
+{000}{}{Loot the safe.}
+{000}{}{Leave the safe alone.}
+{230}{}{(Uma inspeção mais de perto revela um pequeno cubo de explosivo plástico embutido na parede, bem abaixo do cofre, pronto pra explodir se alguém digitar a combinação errada. Tava coberto com uma fina camada de gesso pra disfarçar.)}
+{000}{}{Try and disarm the trap.}
+{000}{}{Reset the trap to work with a different combination.}
+{000}{}{Leave the safe alone.}
+{240}{}{(Você gira o mostrador lentamente por vários minutos, mas não consegue identificar nada.)}
+{000}{}{[JBJBJB]}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial randomly.}
+{000}{}{Leave the safe alone.}
+{250}{}{(Você não encontra nenhuma armadilha no cofre.)}
+{000}{}{[JBJBJB]}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial randomly.}
+{000}{}{Examine the safe for traps again.}
+{000}{}{Leave the safe alone.}
+{260}{}{(Você gira a maçaneta... quando repentinamente um CLIQUE-CLONC se ouve, e a porta abre!)}
+{000}{}{(You are spinning the dial randomly, when suddenly the dial catches on a number...there is a KER-KLANK, and the safe pops open!)}
+{000}{}{Hullo? Hulllooo? Anbody hoome?}
+{000}{}{Yeah, *I* got the touch...}
+{270}{}{(Você gira a maçaneta, mas a portinha não abre!)}
+{000}{}{(You spin the dial for several minutes, and nothing happens.)}
+{000}{}{Knock on door}
+{000}{}{Keep turning the knob}
+{000}{}{Ir embora}
+{000}{}{[JBJBJB]}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Spin the dial, listen for clicking noises.}
+{000}{}{Keep spinning the dial randomly.}
+{000}{}{Leave the safe alone.}
+{290}{}{(Você não ouve ninguém, e não vê nenhuma campainha. Talvez não tenha ninguém em casa.)}
+{000}{}{(Nobody comes to the door.)}
+{000}{}{(Your hand is starting to hurt.)}
+{000}{}{(If anybody's home, they aren't answering the door.)}
+{000}{}{Knock on door again}
+{000}{}{Turn the knob}
+{000}{}{Ir embora}
+{300}{}{(Com precisão cirúrgica, você desarma o fusível e arranca o explosivo plástico da parede. A armadilha está desarmada agora.)}
+{000}{}{Now to crack this safe...}
+{000}{}{Leave the safe alone.}
+{310}{}{(Com precisão cirúrgica, você abre o gatilho e ajusta a combinação do tambor. O dono desse cofre vai ter uma surpresa quando tentar abri-lo de novo.)}
+{000}{}{Now to crack this safe...}
+{000}{}{Leave the safe alone.}

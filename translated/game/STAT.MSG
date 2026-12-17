@@ -1,0 +1,147 @@
+#
+#	 Messages from stat.c
+#
+#
+#	 STAT NAMES
+#
+{100}{}{Força}
+{101}{}{Percepção}
+{102}{}{Resistência}
+{103}{}{Carisma}
+{104}{}{Inteligência}
+{105}{}{Agilidade}
+{106}{}{Sorte}
+{107}{}{Pontos de Vida Máximos}
+{108}{}{Pontos de Ação Máximos}
+{109}{}{Classe de Armadura}
+{110}{}{Dano Desarmado}
+{111}{}{Dano Corpo a Corpo}
+{112}{}{Capacidade de Carga}
+{113}{}{Sequência}
+{114}{}{Taxa de Cura}
+{115}{}{Chance de Crítico}
+{116}{}{Críticos Melhores}
+{117}{}{Limiar de Dano}
+{118}{}{Limiar de Dano Laser}
+{119}{}{Limiar de Dano Fogo}
+{120}{}{Limiar de Dano Plasma}
+{121}{}{Limiar de Dano Elétrico}
+{122}{}{Limiar de Dano EMP}
+{123}{}{Limiar de Dano de Explosão}
+{124}{}{Resistência a Dano}
+{125}{}{Resistência a Dano Laser}
+{126}{}{Resistência a Dano de Fogo}
+{127}{}{Resistência a Dano de Plasma}
+{128}{}{Resistência a Dano Elétrico}
+{129}{}{Resistência a Dano EMP}
+{130}{}{Resistência a Dano de Explosão}
+{131}{}{Resistência a Radiação}
+{132}{}{Resistência a Veneno}
+{133}{}{Idade}
+{134}{}{Sexo}
+{135}{}{Pontos de Vida Atuais}
+{136}{}{Nível de Veneno Atual}
+{137}{}{Nível de Radiação Atual}
+#
+#	 STAT DESCRIPTIONS
+#
+# @ Basic stats @
+#
+# Strength
+{200}{}{Força física bruta. Uma Força alta é boa pra personagens físicos. Modifica: Pontos de Vida, Dano Corpo a Corpo e Peso Carregável.}
+# Perception
+{201}{}{A habilidade de ver, ouvir, sentir gosto e notar coisas incomuns. Uma Percepção alta é importante pra um atirador de elite. Modifica: Sequência e modificadores de distância em combate à distância.}
+# Endurance
+{202}{}{Resistência física e disposição. Um personagem com Resistência alta sobrevive onde outros não sobreviveriam. Modifica: Pontos de Vida, Resistência a Veneno & Radiação, Taxa de Cura, e os pontos de vida extras por nível.}
+# Charisma
+{203}{}{Uma combinação de aparência e carisma. Carisma alto é importante pra quem quer influenciar as pessoas com palavras. Modifica: reações dos NPCs e preços de troca.}
+# Intelligence
+{204}{}{Conhecimento, sabedoria e a capacidade de pensar rápido. Inteligência alta é importante pra qualquer personagem. Modifica: número de novos pontos de perícia por nível, opções de diálogo, e várias perícias.}
+# Agility
+{205}{}{Coordenação e a capacidade de se mover bem. Agilidade alta é importante pra qualquer personagem ativo. Modifica: Pontos de Ação, Classe de Armadura, Sequência, e várias perícias.}
+# Luck
+{206}{}{Destino. Karma. Uma Sorte extremamente alta ou baixa vai afetar o personagem - de algum jeito. Eventos e situações vão mudar dependendo do quanto seu personagem é sortudo (ou azarado).}
+#
+# Derived/Non Derived stats
+#
+# Maximum Hit Points
+{207}{}{Quanto de dano seu personagem pode sofrer antes de morrer. Se você chegar a 0 PV ou menos, tá morto.}
+# Maximum Action Points
+{208}{}{O número de ações que o personagem pode fazer durante um turno de combate.}
+# Armor Class
+{209}{}{Modifica a chance de acertar esse personagem em particular.}
+# Unarmed Damage
+{210}{}{A quantidade de dano bônus que seu personagem causa em combate corpo a corpo.}
+{211}{}{A quantidade de dano bônus que seu personagem causa em combate corpo a corpo.}
+# Carry Weight
+{212}{}{A quantidade máxima de equipamento que seu personagem pode carregar, em libras.}
+# Sequence
+{213}{}{Determina quão cedo no turno de combate seu personagem consegue reagir.}
+# Healing Rate
+{214}{}{No final de cada dia, seu personagem recupera 1 PV pra cada ponto de Taxa de Cura. Quando você descansa, cura a cada seis horas.}
+# Critical Chance
+{215}{}{A chance de causar um acerto crítico em combate aumenta nessa quantidade.}
+{216}{}{Críticos Melhores}
+{217}{}{Limiar de Dano}
+{218}{}{Limiar de Dano Laser}
+{219}{}{Limiar de Dano Fogo}
+{220}{}{Limiar de Dano Plasma}
+{221}{}{Limiar de Dano Elétrico}
+{222}{}{Limiar de Dano EMP}
+{223}{}{Limiar de Dano de Explosão}
+# Damage Resistance
+{224}{}{Todo dano sofrido é reduzido por essa quantia. A Resistência a Dano pode ser aumentada usando armadura.}
+{225}{}{Resistência a Dano Laser}
+{226}{}{Resistência a Dano de Fogo}
+{227}{}{Resistência a Dano de Plasma}
+{228}{}{Resistência a Dano Elétrico}
+{229}{}{Resistência a Dano EMP}
+{230}{}{Resistência a Dano de Explosão}
+# Radiation Resistance
+{231}{}{A quantidade de radiação a que você é exposto é reduzida nessa porcentagem. A Resistência à Radiação pode ser alterada pelo tipo de armadura usada e por químicos anti-radiação.}
+# Poison Resistance
+{232}{}{Reduz o dano de veneno nessa quantia.}
+{233}{}{Idade}
+{234}{}{Sexo}
+{235}{}{Pontos de Vida Atuais}
+{236}{}{Nível de Veneno Atual}
+{237}{}{Nível de Radiação Atual}
+#
+# STAT LEVEL DESCRIPTIONS
+#
+{301}{}{Péssimo}
+{302}{}{Ruim}
+{303}{}{Fraco}
+{304}{}{Razoável}
+{305}{}{Médio}
+{306}{}{Bom}
+{307}{}{Muito Bom}         # Abbreviated for character editor
+{308}{}{Ótimo}
+{309}{}{Excelente}
+{310}{}{Heroico}
+#
+#	 PC STAT NAMES
+#
+{400}{}{Pontos de Perícia Não Usados}
+{401}{}{Nível}
+{402}{}{Experiência}
+{403}{}{Reputação}
+{404}{}{Karma}
+#
+#	 PC STAT DESCRIPTIONS
+#
+# Unspent Skill Points
+{500}{}{Pontos ganhos ao subir de Nível. Podem ser usados pra aumentar uma perícia em 1%, ou uma perícia marcada em 2%, por ponto gasto.}
+# Level
+{501}{}{A competência geral do seu personagem. Uma medida da sua experiência e habilidades.}
+# Experience
+{502}{}{Uma recompensa por completar tarefas específicas, ou derrotar inimigos em combate. Mais pontos de experiência são necessários pra alcançar Níveis mais altos.}
+# Reputation
+{503}{}{O que o mundo sabe sobre suas ações e feitos. Isso vai modificar as reações dos NPCs.}
+# Karma
+{504}{}{Os efeitos das ações que você tomou. Informações importantes serão exibidas.}
+
+#
+#  Experience-gain messages
+#
+{600}{}{Você subiu de nível.}

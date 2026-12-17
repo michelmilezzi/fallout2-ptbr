@@ -1,0 +1,43 @@
+{100}{}{Você vê um homem em armadura de metal.}
+{101}{}{Você vê Luke.}
+{102}{}{Você vê um homem usando armadura de metal com uma insígnia de raio nela.}
+{103}{}{Olá,}
+{104}{}{. Eu sou Luke, o que posso fazer por você?}
+{105}{}{Como sabe nome?}
+{106}{}{Como você sabe meu nome?}
+{107}{}{Joshua mencionou que você passou pelo nosso escritório em Den. Ele disse que você é um peixe pequeno causando ondas grandes.}
+{108}{}{As notícias correm. Você é um peixe pequeno causando ondas grandes.}
+{109}{}{O que isso quer dizer?}
+{110}{}{O que você quer dizer com isso?}
+{111}{}{Você tá chamando a atenção de muita gente. Precisa ter cuidado.}
+{112}{}{Continua.}
+{113}{}{Continua, eu tô escutando.}
+{114}{}{Já falei o suficiente por agora. Acho que você deveria ir cuidar dos seus assuntos.}
+{115}{}{Essa mesma resposta seca me deu Joshua. Eu precisar fazer pergunta.}
+{116}{}{Espera, eu precisar fazer pergunta.}
+{117}{}{Essa é a mesma resposta seca que recebi do Joshua. Posso te fazer algumas perguntas?}
+{118}{}{Espera, eu preciso te fazer algumas perguntas.}
+{119}{}{Joshua te permitiu uma pergunta; eu farei o mesmo. Qual vai ser?}
+{120}{}{Tá bem, você tem direito a uma pergunta. Qual vai ser?}
+{121}{}{Você sabe onde mim achar GECK?}
+{122}{}{Você sabe onde mim achar Vault 13?}
+{123}{}{Quem diabos são vocês?}
+{124}{}{Você sabe onde eu posso achar um GECK?}
+{125}{}{Você sabe onde eu posso achar a Vault 13?}
+{126}{}{Quem diabos são vocês?}
+{127}{}{Sim, acredito que a Vault 13 nunca usou o deles. Você deve conseguir achar um lá. Boa sorte,}
+{128}{}{Espera! Onde vault?}
+{129}{}{Agora espera um pouco! Cadê o vault?}
+{130}{}{Sim, a localização tá guardada nos sistemas de computador da vault 15, a leste daqui. Boa sorte,}
+{131}{}{.}
+{132}{}{Valeu.}
+{133}{}{Somos a Brotherhood of Steel. Não vou te contar mais nada por enquanto. Boa sorte,}
+{134}{}{Espera! Mim precisar saber mais agora!}
+{135}{}{Espera, você não pode simplesmente parar por aí!}
+{136}{}{Olá de novo. Não tenho mais nada a te dizer.}
+{137}{}{. Bem... Você com certeza percorreu um longo caminho desde tribal simplório. Devia visitar nosso escritório em San Francisco algum dia. Pode achar recompensador. Agora, se me dá licença, tenho que ir.}
+{138}{}{Olá de novo. Não tenho mais nada a te dizer.}
+{139}{}{Espera...}
+{140}{}{Isso é um escritório particular.}
+{141}{}{Não tem nada pra você aí dentro.}
+{142}{}{Isso é propriedade privada, então circula.}

@@ -1,0 +1,78 @@
+{100}{}{Você vê um guarda de aparência diligente. O guarda está equipado com armadura de metal e carrega uma espingarda poderosa.}
+{101}{}{Você vê um guarda da Cidade do Vault.}
+{102}{}{Sim? O que é?}
+{103}{}{Mim entra no BURACO grande no lado da colina}
+{104}{}{Eu gostaria de entrar no Vault.}
+{105}{}{Nada, desculpa incomodar.}
+{106}{}{Já passa das 18h. Você precisa ir embora.}
+{107}{}{Certo. Já vou.}
+{108}{}{Certo. Só preciso de mais um minuto.}
+{109}{}{Tenho coisas pra fazer. Vou quando eu quiser.}
+{110}{}{Umag Nak!?! Umag NAK!}
+{111}{}{Vou chamar alguns guardas pra escoltá-lo pra fora.}
+{112}{}{Certo. Vamos.}
+{113}{}{Brog Frup}
+{114}{}{Não precisa. Eu acho meu próprio caminho.}
+{115}{}{Peço desculpas, mas essas são minhas ordens.}
+{116}{}{Tá bom... mas não tô feliz com isso. Posso ser forçado a fazer uma reclamação formal--}
+{117}{}{Bem, eu vou ficar.}
+{118}{}{Não quero usar força, mas vou se for preciso. Não torne isso mais difícil do que precisa ser.}
+{119}{}{Tá bom, tá, tá... eu vou.}
+{120}{}{Encosta a mão em mim e cê vai usar sua própria bunda de chapéu.}
+{121}{}{Olá, Cidadão. Posso ajudar?}
+{122}{}{Eu gostaria de entrar no Vault.}
+{123}{}{entrá no BURACO dentro da colina}
+{124}{}{Nada no momento.}
+{125}{}{Sinto muito, só Cidadãos têm permissão pra entrar no Vault. Tenho certeza que entende.}
+{126}{}{Só Cidadãos podem entrar. Agora vá embora.}
+{127}{}{Certo.}
+{128}{}{Umgh}
+{129}{}{Claro. Por favor, pode passar.}
+{130}{}{Obrigadão!}
+{131}{}{Obrigado.}
+{132}{}{Sim? Posso ajudar?}
+{133}{}{Eu gostaria de entrar no Vault.}
+{134}{}{Nada, desculpe incomodar.}
+{135}{}{Peço desculpas, mas só Cidadãos podem entrar no Vault.}
+{136}{}{Eu *sou* um Cidadão.}
+{137}{}{Sinto muito... não reconheço você. Tenho ordens de só deixar entrar no Vault os Cidadãos que eu conheço. Talvez a Primeira Cidadã Lynette possa ajudar. Bom dia.}
+{138}{}{Olá, Capitão. Posso ajudar?}
+{139}{}{Ah, tá bom.}
+{140}{}{Ah, claro. Só tava olhando.}
+{141}{}{Umgh}
+{142}{}{É, seja lá o que for, Mungoth. Fala com a mão.}
+{143}{}{Ei, você aí! O que esse ghoul tá fazendo aqui na Cidade do Vault?!}
+{144}{}{Ei, você aí! O que esse mutante tá fazendo aqui na Cidade do Vault?!}
+{145}{}{Breep-oop foop foop}
+{146}{}{Um ghoul? Onde?}
+{147}{}{Um mutante? Onde?}
+{148}{}{Ele tá comigo.}
+{149}{}{Ele tá viajando comigo. Se algum de vocês racistas tem problema com isso, talvez a gente devesse resolver isso aqui e agora.}
+{150}{}{Se essa criatura tá com você, então vocês dois deveriam tá lá no Pátio, não nas ruas da Cidade do Vault.}
+{151}{}{Tá bom, a gente vai em paz.}
+{152}{}{Por que você não tenta nos escoltar pra fora daqui? Garanto que vai ser uma experiência educativa.}
+{153}{}{Como é que esses de Fora entram aqui, pra começar...?}
+{154}{}{Aquela criatura ali.}
+{155}{}{Vocês dois deveriam tá lá no Pátio, não nas ruas da Cidade do Vault.}
+{156}{}{EU NÃO SÔ ELE AMIGO! CÊ NÃO AMIGO!}
+{157}{}{Nóis vai nóis vai quieto}
+{158}{}{Tá bom, a gente vai em paz.}
+{159}{}{Ele tá viajando comigo. Se algum de vocês racistas tem problema com isso, talvez a gente devesse resolver isso aqui e agora.}
+{160}{}{Guardas! Invasores na Cidade!}
+{161}{}{Hrnghhhhhhhh!}
+{162}{}{Cê vai estar morto antes desses seus amigos aparecerem.}
+{163}{}{Ei! Cê é aquele que derrotou a Enclave!}
+{164}{}{Olha só, é aquele que derrotou a Enclave!}
+{165}{}{Bem-vindo à Cidade do Vault.}
+{166}{}{Sua batalha contra a Enclave impressionou até a Primeira Cidadã.}
+{167}{}{Ouvi dizer que cê viajou até tão ao sul quanto São Francisco. Isso é verdade?}
+{168}{}{É verdade que os EUA ainda tavam lutando na guerra?}
+{169}{}{Cê devia catalogar suas viagens no computador da Cidade do Vault.}
+{170}{}{Cê é bem-vindo pra ficar na Cidade do Vault o quanto quiser.}
+{171}{}{Cê devia catalogar seus feitos contra a Enclave e postar no Servidor de Listas.}
+{172}{}{Capitão.}
+{173}{}{A Cidade do Vault prevalece, Capitão.}
+{174}{}{Olá, Capitão.}
+{175}{}{A Cidade do Vault prevalece, Cidadão.}
+{176}{}{Cidadão.}
+{177}{}{Olá, Cidadão.}

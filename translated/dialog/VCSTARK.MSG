@@ -1,0 +1,291 @@
+{100}{}{Você vê o Sargento Cidadão Stark.}
+{101}{}{Você vê um homenzarrão negro em armadura pesada. Ele te observa com atenção.}
+{102}{}{Você vê o Sargento Cidadão Stark.}
+{103}{}{Você vê um homenzarrão negro em armadura pesada. Ele te observa com atenção.}
+{104}{}{Bom trabalho lá no sul. Vi os fogos daqui de cima.}
+{105}{}{Bom dia... senhor.}
+{106}{}{Cidade do Vault prevalece... senhor.}
+{107}{}{Bom dia, Cidadão.}
+{108}{}{Cidade do Vault prevalece, Cidadão.}
+{109}{}{Você vai desejar ter ficado longe da cidade... Guardas!}
+{110}{}{Um mutante! Guardas!}
+{111}{}{Um ghoul! Guardas!}
+{112}{}{Preciso compilar essas listas de munição...}
+{113}{}{Preciso checar os armários de armas lá no Vault amanhã...}
+{114}{}{Talvez ficar nessas celas te ensine a se comportar.}
+{115}{}{E você vai FICAR nessas celas até que o Primeiro Cidadão te perdoe.}
+{116}{}{Sinto muito, Cidadão, mas ninguém é permitido no Centro de Correções depois do anoitecer. Volte de manhã.}
+{117}{}{Já passou do toque de recolher. O que cê ainda tá fazendo na cidade?}
+{118}{}{Ei!}
+{119}{}{Uh, como Cidadão, eu tenho permissão pra ficar na cidade depois do anoitecer.}
+{120}{}{Eu só tinha uns assuntos pra resolver antes de ir embora.}
+{121}{}{Já tô indo embora.}
+{122}{}{É mesmo? Bom, eu conheço TODOS os Cidadãos da Cidade do Vault, e não te reconheço. Cadê seus documentos?}
+{123}{}{Quer eles? Vem pegar.}
+{124}{}{Não tô com eles aqui.}
+{125}{}{Aqui está.}
+{126}{}{Então para de perder meu tempo, "Cidadão." Vamos, se manda.}
+{127}{}{Seu expediente acabou por hoje. Vamos, se manda.}
+{128}{}{Eu não vou a lugar nenhum. Se cê tentar me mover, vai se arrepender.}
+{129}{}{Tá bom, já vou.}
+{130}{}{Capitão. Posso ajudar... senhor?}
+{131}{}{Posso ajudar, Cidadão?}
+{132}{}{O que você quer?}
+{133}{}{Ei!}
+{134}{}{Cambaleie pra longe}
+{135}{}{Quem é você?}
+{136}{}{Nada, desculpe incomodar.}
+{137}{}{Vem comigo, garoto. AGORA.}
+{138}{}{Vem comigo, moça. AGORA.}
+{139}{}{Eu ir embora? Eu ir embora!}
+{140}{}{MIM NÃO VAI. AGORA.}
+{141}{}{Você vai desejar ter ido embora.}
+{142}{}{MIM NÃO VAI EMBORA.}
+{143}{}{Sargento Stark... senhor. Precisava de alguma coisa?}
+{144}{}{Sou o Cidadão SARGENTO Stark, Cidadão. Havia algo em que eu pudesse ajudar?}
+{145}{}{Sou o Cidadão SARGENTO Stark, Forasteiro. O que você quer?}
+{146}{}{O que você faz aqui?}
+{147}{}{Pode me dizer onde fica o Vault?}
+{148}{}{Nada, desculpe incomodar.}
+{149}{}{Eu faço O SEU trabalho, senhor.}
+{150}{}{Eu comando o Centro de Correções. E obedeço suas ordens, senhor.}
+{151}{}{Eu comando o Centro de Correções. Mantenho os Forasteiros na linha. Garanto que os Servos se comportem. Organizo patrulhas. Tento proteger a cidade dos saqueadores.}
+{152}{}{Tem algum problema, Sargento?}
+{153}{}{Foi você que destruiu o bar do Cassidy?}
+{154}{}{Já ouviu falar de um servo chamado Joshua?}
+{155}{}{Patrulhas?}
+{156}{}{Saqueadores?}
+{157}{}{Sobre aqueles Raiders...}
+{158}{}{Posso te fazer umas perguntas?}
+{159}{}{Valeu. Até mais.}
+{160}{}{Permissão pra falar livremente, senhor.}
+{161}{}{Concedido.}
+{162}{}{Não. Eu tinha outras perguntas pra você, primeiro.}
+{163}{}{Não hoje, Sargento.}
+{164}{}{Você não MERECE seu cargo. Eu vivo na Cidade do Vault a vida toda. Os homens e mulheres sob MEU comando confiam em mim e me respeitam, não em você... senhor.}
+{165}{}{É por isso que eu preciso de você no seu posto, Sargento. Não há dúvida de que você é capaz e conhece a Cidade do Vault melhor do que eu. Mesmo assim, eu mostrei RESULTADOS onde você NÃO mostrou. Nunca esqueça disso.}
+{166}{}{Anotado, Sargento. Agora eu tenho umas perguntas pra você.}
+{167}{}{Anotado, Sargento. Sugiro que engula esse seu jeitinho e vá fazer seu trabalho. Bom dia.}
+{168}{}{Entendido, senhor.}
+{169}{}{Agora eu tenho umas perguntas pra você.}
+{170}{}{Continue então, Sargento.}
+{171}{}{Sim, senhor. Eu conduzi uma batida autorizada no estabelecimento do Sr. Cassidy.}
+{172}{}{Talvez seu amigo Cassidy aí não tenha te contado que ele tinha substâncias ilegais no local, e a licença dele pra distribuição de álcool tinha vencido. Esqueceu de contar isso pro seu amigo aqui, Cassidy?}
+{173}{}{Cassidy diz que tava com tudo pago e que vocês invadiram o lugar dele mesmo assim.}
+{174}{}{Deixa pra lá. Eu tinha mais umas perguntas...}
+{175}{}{Deixa pra lá então. Até mais.}
+{176}{}{Não, senhor. O Sr. Cassidy não tinha pago a taxa de licenciamento de álcool daquele mês, mas continuava vendendo no estabelecimento. A lista de pagamentos dele tá registrada no computador.}
+{177}{}{Cassidy era culpado de posse sem licença. Se ele não gosta, pode sair da Cidade do Vault. Simples assim.}
+{178}{}{Eu acredito em você, Sargento. Muito bem. Agora me escuta: eu quero que você perdoe o Sr. Cassidy, limpe o registro dele, e pague uma indenização pelos danos que você causou ao estabelecimento dele.}
+{179}{}{Sabe, acho que meu punho e sua cara tão prestes a ter uma conversinha.}
+{180}{}{Deixa pra lá. Eu tinha mais umas perguntas...}
+{181}{}{Então deixa. Adeus.}
+{182}{}{Obrigado por olhar por mim, amigo. O Stark é um filho da mãe cabeça-dura.}
+{183}{}{Pode tentar. Vou adorar colocar um lixo como você e o Cassidy no seu lugar.}
+{184}{}{Tá bom. Eu já tava ansioso pra dar uma surra em você mesmo.}
+{185}{}{Deixa pra lá. Eu tinha mais umas perguntas...}
+{186}{}{Então deixa. Adeus.}
+{187}{}{Sim... SENHOR.}
+{188}{}{AGORA, Sargento.}
+{189}{}{Vamos, Sargento. Rapidinho.}
+{190}{}{Aqui está, SENHOR.}
+{191}{}{Agora eu tenho umas perguntas pra você, Sargento.}
+{192}{}{Muito bem, Sargento. Continue.}
+{193}{}{Sim, ele era aquele Forasteiro bêbado que bateu num dos meus guardas naquela briga no Spittoon. Ele tá lá no Centro de Alocação de Servos sendo... domado. É bem ali na rua.}
+{194}{}{Eu tinha outra pergunta...}
+{195}{}{Hmmm. Vou pra lá agora.}
+{196}{}{O Vault tá bem ali fora da porta... senhor.}
+{197}{}{O Vault tá bem ali fora da porta. Só diz aos guardas que cê é um Cidadão, e eles vão deixar você passar.}
+{198}{}{O Vault tá bem ali fora da porta. Só Cidadãos podem entrar lá, então eu não quero pegar você incomodando os guardas.}
+{199}{}{Posso te perguntar outra coisa?}
+{200}{}{Mas eu sou uma Cidadã.}
+{201}{}{Como faço pra virar cidadão?}
+{202}{}{Valeu. Até mais.}
+{203}{}{É mesmo? Não reconheço você, e conheço todo Cidadão da Cidade do Vault.}
+{204}{}{Aqui estão meus documentos. Acho que vai ver que tá tudo em ordem.}
+{205}{}{Uh, deixa pra lá. Eu tinha outras perguntas...}
+{206}{}{É melhor eu ir indo.}
+{207}{}{Ora, ora, se não são aqueles documentos roubados mês passado. Parece que finalmente achei o culpado. Vem comigo, Forasteiro.}
+{208}{}{Me toca e vai se arrepender.}
+{209}{}{Já vou, já vou. Para de empurrar.}
+{210}{}{Eu NASCI Cidadã. Tá interessado em virar Cidadão? Procure um membro do conselho.}
+{211}{}{Posso te perguntar outra coisa?}
+{212}{}{Vou sim, valeu. Até mais.}
+{213}{}{É, o que tem eles?}
+{214}{}{Eu achei a base deles.}
+{215}{}{Eu acabei com eles.}
+{216}{}{Alguma ideia de onde esses saqueadores estão atacando?}
+{217}{}{Deixa pra lá. Eu tinha umas perguntas...}
+{218}{}{Esquece. Talvez a gente converse outra hora.}
+{219}{}{Achou mesmo? Onde é?}
+{220}{}{Sim, cê já disse isso antes. Devia contar pra Primeira Cidadã, se ainda não contou.}
+{221}{}{Lá no sul, numa série de cavernas nas montanhas. Aqui, deixa eu te mostrar...}
+{222}{}{Eu tinha umas perguntas pra você.}
+{223}{}{Certo. Vou contar pra ela.}
+{224}{}{Você exterminou eles?}
+{225}{}{Sim, cê já disse isso antes. Devia contar pra Primeira Cidadã, se ainda não contou.}
+{226}{}{É, a Cidade do Vault não vai precisar mais se preocupar com eles.}
+{227}{}{Eu tinha umas perguntas pra você.}
+{228}{}{Certo. Vou contar pra ela.}
+{229}{}{Vai contar pra Primeira Cidadã agora mesmo. Ela vai querer saber disso imediatamente.}
+{230}{}{Eu tinha umas perguntas primeiro.}
+{231}{}{Certo. Vou contar pra ela.}
+{232}{}{É, saqueadores. Eles têm atacado a gente bem pesado ultimamente. (Franze a testa.) Por que você quer saber sobre eles?}
+{233}{}{Eu gostaria de tentar achar a base deles, talvez parar os ataques se eu conseguir.}
+{234}{}{Eu só tava curioso.}
+{235}{}{Deixa pra lá. Eu tinha umas perguntas...}
+{236}{}{Esquece. Talvez a gente converse outra hora.}
+{237}{}{O quê, cê é algum tipo de bom samaritano? Não engulo essa.}
+{238}{}{Eu não sou samaritano. Na verdade sou natural de Arroyo - é uma vila lá pro oeste.}
+{239}{}{Eu gostaria de ajudar, se pudesse.}
+{240}{}{Olha, já vi coisa suficiente desse mundo pra saber que ajudar os outros sempre acaba voltando pra mim no final.}
+{241}{}{Deixa pra lá. Eu tinha umas perguntas...}
+{242}{}{Esquece. Talvez a gente converse outra hora.}
+{243}{}{O quê, cê veio aqui bancar o espertinho? É isso?}
+{244}{}{Ah, é? Pois é, encarar esse bando de saqueadores pode ser demais pra você.}
+{245}{}{Não, mas se precisar de ajuda, tô disposto a ajudar.}
+{246}{}{Ainda assim eu gostaria de tentar ajudar.}
+{247}{}{Deixa pra lá então. Eu tinha umas perguntas...}
+{248}{}{Esquece. Talvez a gente converse outra hora.}
+{249}{}{Hmmm. Bom, eu não vou recusar ajuda nenhuma nesse ponto. Se você achar a base deles, ou melhor ainda, acabar com eles, vá falar com o Primeiro Cidadão.}
+{250}{}{Na verdade, eu já achei a base deles.}
+{251}{}{Na verdade, eu já acabei com eles.}
+{252}{}{Alguma ideia de onde esses saqueadores estão atacando?}
+{253}{}{Certo. Eu tinha mais umas perguntas...}
+{254}{}{Vou fazer isso.}
+{255}{}{Curioso, né? Eu também. Agora, o que você sabe sobre os saqueadores?}
+{256}{}{Eu gostaria de tentar achar a base deles, talvez parar os ataques se eu conseguir.}
+{257}{}{Eu não sei de nada. Por isso tô perguntando pra você.}
+{258}{}{Deixa pra lá. Eu tinha umas perguntas...}
+{259}{}{Esquece. Talvez a gente converse outra hora.}
+{260}{}{Não sabe nada? Talvez eu te deixe aqui no Centro de Correção até você LEMBRAR de alguma coisa.}
+{261}{}{Eu gostaria de tentar achar a base deles, talvez parar os ataques se eu conseguir.}
+{262}{}{Me pegou. Eu obviamente tô do lado dos raiders. Me prenda.}
+{263}{}{Olha, eu vou saindo daqui agora mesmo. Se cê tentar me impedir, vai ter problema.}
+{264}{}{Você já tá em problema. Tá querendo piorar as coisas?}
+{265}{}{Não, eu gostaria de tentar achar a base deles, talvez parar os ataques se eu conseguir.}
+{266}{}{Me pegou. Eu obviamente tô do lado dos raiders. Me prenda.}
+{267}{}{Eu vou saindo. Quer me impedir? Vai lá.}
+{268}{}{Tudo bem então...}
+{269}{}{Opa! Opa! Eu não --}
+{270}{}{Vem com tudo, defunto.}
+{271}{}{Acho que não vamos deixar esse assunto tão fácil assim de lado. Agora... o que você sabe sobre os raiders?}
+{272}{}{Eu gostaria de tentar achar a base deles, talvez parar os ataques se eu conseguir.}
+{273}{}{Eu só tava curioso.}
+{274}{}{Olha, eu vou saindo daqui agora mesmo. Se cê tentar me impedir, vai ter problema.}
+{275}{}{Eu não sei. Esses raiders não fazem muito sentido. SE é que são raiders mesmo.}
+{276}{}{Como assim?}
+{277}{}{Eu tinha mais perguntas...}
+{278}{}{Preciso ir.}
+{279}{}{Eles têm poder de fogo pesado. Poder de fogo caro. Eles sabem tática militar. Eles ficam em formação. Nunca cruzam as linhas de tiro deles. E sempre param antes de romper nossas defesas.}
+{280}{}{Uh... eles param antes de romper as defesas?}
+{281}{}{Eu tinha mais perguntas...}
+{282}{}{Preciso ir.}
+{283}{}{Já vi eles fazendo isso. No último ataque, desativaram uma torreta a laser no perímetro oeste. Tinham um tiro livre pra dentro da cidade. Daí vi um dos "capitães" deles ORDENAR que recuassem. Não faz sentido nenhum.}
+{284}{}{Alguma ideia de onde eles estão vindo?}
+{285}{}{Hmmm. Eu tinha mais perguntas...}
+{286}{}{Interessante. Preciso ir.}
+{287}{}{Não. Essa é a parte mais frustrante. Eles ficam recuando pro sul. Não posso liberar homens pra ir explorar a área. Acho que os raiders têm algum guia nativo que leva eles pelos desfiladeiros do sul.}
+{288}{}{Qual é a história do sul?}
+{289}{}{Hmmm. Eu tinha mais perguntas...}
+{290}{}{Interessante. Preciso ir.}
+{291}{}{Tem lugares de sobra pra se esconder se você não souber onde procurar. O lugar tá cheio de cavernas.}
+{292}{}{Eu provavelmente conseguiria achar eles.}
+{293}{}{Eu tinha mais perguntas...}
+{294}{}{Hmmm. Vou levar isso em conta. Até mais.}
+{295}{}{Vai lá e tenta. Eu aposto que a única forma de acharmos eles é se derem um mapa pra gente.}
+{296}{}{Eu tinha mais perguntas...}
+{297}{}{Se é isso que precisa... obrigado pela informação.}
+{298}{}{Sim, temos um pequeno grupo de patrulhas. A gente quase não consegue liberar homens pra proteger a Cidade do Vault, muito menos fazer todo o reconhecimento necessário.}
+{299}{}{Recon-o-quê?}
+{300}{}{Eu viajo bastante. Posso ajudar com alguma coisa?}
+{301}{}{Que pena. Eu tinha mais umas perguntas...}
+{302}{}{Deixa então. Adeus.}
+{303}{}{Reconhecimento.}
+{304}{}{Como assim?}
+{305}{}{Eu podia fazer um reconhecimento pra você, se tiver faltando gente.}
+{306}{}{Deixa pra lá. Eu tinha mais umas perguntas...}
+{307}{}{Deixa então. Adeus.}
+{308}{}{Não, cê ia precisar de um Pip Boy pra fazer isso direito, e eu não tenho nenhum sobrando agora.}
+{309}{}{Eu já tenho um Pip Boy. Tá velho... e ranzinza... e parece que arrancaram uns fios e botões dele por tudo lado... mas funciona.}
+{310}{}{Certo, tá bom. Eu tinha mais umas perguntas...}
+{311}{}{Deixa então. Adeus.}
+{312}{}{É? Ele tem o mapa do mundo do Norte da Califórnia instalado?}
+{313}{}{Tem sim. Bom, pelo menos o que eu consigo ver por trás dessa maldita névoa de guerra.}
+{314}{}{Então tenho um serviço pra você. Preciso que alguém faça o reconhecimento do terreno perto de Gecko... aquele acampamento de ghouls a nordeste. Passa pelos oito setores do mapa em volta da cidade e depois volta pra me reportar.}
+{315}{}{Por quê?}
+{316}{}{Sem problema. Eu já explorei a área.}
+{317}{}{Certo. Eu volto quando tiver explorado a área.}
+{318}{}{Pensando bem, me tira dessa. Adeus.}
+{319}{}{Se eles continuarem envenenando nossa água subterrânea, talvez sejamos forçados a tomar uma ação militar.}
+{320}{}{Quero ver quanto dano o colapso da usina causou na área.}
+{321}{}{Podemos ser forçados a tomar ação militar contra eles no futuro, especialmente se voltarem a envenenar as águas subterrâneas.}
+{322}{}{Então, quer o serviço ou não?}
+{323}{}{Sim. Só que já explorei a área antes.}
+{324}{}{Aceito o trabalho. Volto quando terminar.}
+{325}{}{Aceito o serviço. Mas tinha umas perguntas antes...}
+{326}{}{Não, valeu. Talvez outra hora.}
+{327}{}{É mesmo? Heh. Bom... tudo bem então.}
+{328}{}{Bom trabalho. Baixa a informação no meu Pip Boy, que eu registro nos computadores de patrulha.}
+{329}{}{Tudo bem...}
+{330}{}{Essa informação tá boa. Muito bem. Aqui tá seu pagamento... trezentos dólares.}
+{331}{}{Certo então... tem mais algum serviço pra mim?}
+{332}{}{Ótimo. Eu tinha mais umas perguntas...}
+{333}{}{Valeu. Foi um prazer fazer negócio com você.}
+{334}{}{Na real... preciso que alguém viaje até a NCR. Ultimamente ando ouvindo relatos de que a República pode tá reforçando o poder militar. Verdade ou não, preciso que alguém trace uma rota até a NCR e me traga um relatório.}
+{335}{}{Sem problema. Já tá feito.}
+{336}{}{É só viajar até a NCR e voltar?}
+{337}{}{Deixa pra lá. Eu tinha mais umas perguntas...}
+{338}{}{Não, valeu. Até mais.}
+{339}{}{É só o que preciso. Tô mais interessado na rota do que na República em si, mas ainda vou precisar que você entre na cidade quando chegar lá.}
+{340}{}{Sem problema. Já tá feito.}
+{341}{}{Aceito o trabalho. Volto quando terminar.}
+{342}{}{Aceito o trabalho. Mas antes de ir, tenho umas perguntas...}
+{343}{}{Não, valeu. Mas tenho outras perguntas...}
+{344}{}{Acho que não quero esse trabalho. Talvez outra hora.}
+{345}{}{É mesmo? Heh.}
+{346}{}{Tá bem então. Baixa a informação no meu Pip Boy, que eu registro nos computadores de patrulha.}
+{347}{}{Certo.}
+{348}{}{Essa informação tá boa. Muito bem. Aqui tá o pagamento pelos seus serviços, quinhentos pratas... e além disso, talvez isso aqui te seja útil.}
+{349}{}{O que é isso?}
+{350}{}{É um Sensor de Movimento Vault-Tec. A gente ia desmontar pras peças, porque é velho demais pros nossos Pip Boys, mas parece que é compatível com o seu modelo.}
+{351}{}{Como é que funciona?}
+{352}{}{Segura na mão e ele identifica hostis na área ao seu redor quando você usa. Ou você pode chamar o automapa do Pip Boy normalmente e clicar no botão "scanner" que eles ficam brilhando feito luz de neon.}
+{353}{}{Valeu, isso pode ser útil. Aliás, posso te fazer mais umas perguntas?}
+{354}{}{Muito agradecido. Vou lá testar.}
+{355}{}{Olá... Capitão. Queria alguma coisa?}
+{356}{}{Olá de novo, Cidadão. Posso ajudar em algo?}
+{357}{}{Você voltou de novo? Se perdeu, ou precisa de alguma coisa?}
+{358}{}{Tipo o quê... senhor?}
+{359}{}{Sim, Cidadão. O que queria saber?}
+{360}{}{Como o quê?}
+{361}{}{Hep-Hep Schlep-Bep}
+{362}{}{Cambaleie pra longe}
+{363}{}{Tá com algum tipo de problema, Sargento?}
+{364}{}{Foi você que destruiu o bar do Cassidy?}
+{365}{}{Já ouviu falar de um Servo chamado Joshua?}
+{366}{}{O que você faz aqui?}
+{367}{}{Pode me dizer onde fica o Vault?}
+{368}{}{Eu vistoriei a área perto de Gecko pra você.}
+{369}{}{Tem mais algum trabalho de reconhecimento pra mim?}
+{370}{}{Eu tracei aquela rota pra NCR pra você.}
+{371}{}{Sobre aqueles Raiders...}
+{372}{}{Deixa. Até mais.}
+{373}{}{Bom dia... senhora.}
+{374}{}{A Cidade do Vault prevalece... senhora.}
+{375}{}{Capitã. Posso ajudar... senhora?}
+{376}{}{Sargento Stark... senhora. Precisava de algo?}
+{377}{}{Eu faço O SEU trabalho, senhora.}
+{378}{}{Eu comando o Centro de Correções. E obedeço suas ordens, senhora.}
+{379}{}{Permissão pra falar livremente, senhora.}
+{380}{}{Você não MERECE seu posto. Eu vivi na Cidade do Vault a vida toda. Os homens e mulheres sob MEU comando confiam e me respeitam, não em você... senhora.}
+{381}{}{Entendido, senhora.}
+{382}{}{Sim, senhora. Eu conduzi uma invasão autorizada no estabelecimento do Sr. Cassidy.}
+{383}{}{Não, senhora. O Sr. Cassidy não pagou a taxa de licença de álcool do mês, mas continuava vendendo no local. A lista de pagamentos tá registrada no computador.}
+{384}{}{Sim... SENHORA.}
+{385}{}{Aqui está, SENHORA.}
+{386}{}{Você usou sua patente pra ajudar seu amigo Cassidy contra o Stark.}
+{387}{}{O Vault é logo ali fora... senhora.}
+{388}{}{Você explorou Gecko pra Cidade do Vault.}
+{389}{}{Você explorou a NCR pra Cidade do Vault.}
+{390}{}{Como o quê... senhora?}

@@ -1,1 +1,0 @@
-{100}{}{Você entrou no Vault City's Vault.}

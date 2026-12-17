@@ -1,0 +1,16 @@
+{100}{}{Você vê uma pessoa bem viajada.}
+{101}{}{Você vê um mercador.}
+{102}{}{Uau, raramente vejo gente por aqui.}
+{103}{}{Ei! Espera! Eu tenho umas coisas que podem te ajudar!}
+{104}{}{Ei! Você tem alguma coisa pra trocar por isso?}
+{105}{}{Deve ser meu dia de sorte. Vem, vê o que eu tenho pra vender.}
+{200}{}{Saudações, viajante! Raramente vejo muita gente por essa rota, mas sempre fico feliz com clientes novos. Quer negociar?}
+{201}{}{Ei, você aí! Que ótimo que você parou. A maioria segue direto por essa rota. Ei, quer trocar umas coisas?}
+{202}{}{Cê teria interesse numa negociaçãozinha?}
+{250}{}{Isso seria bom.}
+{251}{}{Desculpa, tenho que continuar andando.}
+{252}{}{Sei. Eu ter coisa!}
+{253}{}{Eu ir.}
+{260}{}{Foi bom negociar com você. Boa sorte nas suas viagens.}
+{261}{}{Tchau.}
+{270}{}{Que bom te ver de volta. Posso te interessar com mais alguma coisa?}

@@ -1,0 +1,98 @@
+{100}{}{Você vê um humano com cara de poucos amigos.}
+{101}{}{Você vê Lumpy, o amigo e assistente de Skeeter.}
+{102}{}{Você vê um humano muito magro, de olhos caídos e cara triste.}
+{110}{}{Cê tá em situação pior que a minha. Coitado do idiota.}
+{111}{}{Não tenho tempo pra ficar conversando com idiota.}
+{112}{}{Cê não é muito mais esperto que os brahmin que eu cuido.}
+{113}{}{Cê não tá com a cabeça no lugar, né não?}
+{114}{}{Por Deus, cê é tão burro quanto parece.}
+{120}{}{Olá. Meu nome é Lumpy.}
+{121}{}{Esse é um nome meio estranho. Como cê ganhou ele?}
+{122}{}{O que cê faz aqui?}
+{123}{}{Que legal, Lumpy. É, eu já tenho que ir agora.}
+{130}{}{Bem, meu nome verdadeiro é John -- mas todo mundo aqui só me chama de Lumpy.}
+{131}{}{Por que Lumpy?}
+{132}{}{Bem, quem pode culpar eles. Adeus.}
+{140}{}{Olá. Já notou que cada brahmin tem sua própria personalidade? Bem, se cê ficar observando eles tanto quanto eu, com certeza nota.}
+{141}{}{Pois é. Simplesmente fascinante. É isso que eles são.}
+{142}{}{Muu muus.}
+{143}{}{O que cê faz aqui?}
+{144}{}{Isso é bem interessante. Quem é você?}
+{145}{}{Tô curioso sobre umas coisas.}
+{146}{}{Prazer em te conhecer, Lumpy. Adeus.}
+{150}{}{Olá. Você provavelmente tá aqui pra ver o Skeeter. Eu não cuido muito da parte técnica. Só tô aqui pra ajudar.}
+{151}{}{Keeter. Rá, rá, rá.}
+{152}{}{Quem é você?}
+{153}{}{O que cê faz aqui?}
+{154}{}{Tenho algumas perguntas pra você.}
+{155}{}{Ah, tá. Vou falar com o Skeeter então. Obrigado.}
+{160}{}{Olá. Já que você se convidou pra entrar -— o que eu posso fazer por você?}
+{161}{}{Mim tá com fome.}
+{162}{}{Uh, eu tava me perguntando onde é que o Skeeter tá?}
+{163}{}{Tenho algumas perguntas pra você.}
+{164}{}{Ah, desculpa. Não foi minha intenção invadir. Adeus.}
+{170}{}{Eu guardo os brahmin ou ajudo o Skeeter na oficina dele.}
+{171}{}{Quem é Skeeter?}
+{172}{}{Deixa eu te perguntar outra coisa.}
+{173}{}{Acho que é só isso que eu precisava saber por agora. Adeus, Lumpy.}
+{180}{}{Bem, é meio que uma piada. Sabe, eles geralmente chamam gente como você e eu de pele-lisa. Mas eu fui tratado tão mal pelos outros peles-lisas lá na Cidade do Vault que todo mundo aqui achou que eu devia ser mais cheio de calombos do que eles.}
+{181}{}{Por que você foi tratado mal na Cidade do Vault?}
+{182}{}{Isso explica muita coisa. Adeus.}
+{190}{}{Bem, o Skeeter é meio que um mecânico. Ele desmonta quase qualquer coisa que cê trouxer pra ele. Também consegue montar de volta, na maioria das vezes, mais tarde ou mais cedo. Às vezes as coisas acabam funcionando melhor do que antes.}
+{191}{}{Onde eu acho o Skeeter?}
+{192}{}{Interessante. Deixa eu te perguntar outra coisa.}
+{193}{}{Acho que é isso que eu precisava saber por enquanto. Até mais.}
+{200}{}{Bem, disseram que eu não era humano o bastante pra eles. Eu sou meio resistente à radiação -— perfeito pra aqui. Mas eles não gostaram disso. Me trataram como lixo.}
+{201}{}{Sério?}
+{210}{}{Um dia eu simplesmente não aguentei mais. Pensei que morrer lá no Ermo era melhor que viver com aqueles idiotas na Cidade do Vault.}
+{211}{}{E como cê acabou aqui, então?}
+{220}{}{Bem, uma caravana de Broken Hills me achou e me trouxe pra aqui. Tô aqui desde então. Uma coisa sobre os ghouls aqui é que eles se importam mais com o tipo de pessoa que cê é por dentro. É como uma grande família.}
+{221}{}{Broken Hills? Onde fica isso?}
+{222}{}{Interessante. Mas deixa eu te perguntar outra coisa.}
+{223}{}{É ótimo que cê seja feliz aqui. Até mais.}
+{224}{}{Uma família de aberrações. Acho que não quero ouvir mais nada de você. Até mais.}
+{230}{}{Broken Hills é de onde a gente tira todo o urânio que precisa pro reator atômico. Pelo que eu entendo, o urânio é minerado por mutantes lá. Mas eles fazem os humanos trocarem o material por eles.}
+{231}{}{Por que eles fazem os humanos trocarem o material por eles?}
+{240}{}{O que cê quer saber?}
+{241}{}{Cê é meio curioso, não é? Bem, tá bom. O que cê quer saber?}
+{242}{}{O que cê quer saber agora?}
+{243}{}{O que é toda essa tralha no quintal?}
+{244}{}{O que cê faz aqui?}
+{245}{}{Quem é Skeeter?}
+{246}{}{Tem alguma coisa estranha acontecendo por aqui?}
+{250}{}{Bom, porque eles também vendem urânio pra Cidade do Vault. Cidade do Vault trata qualquer um que não seja humano de raça pura feito leproso. Então, Broken Hills usa comerciantes humanos. Um cara chamado Chad, eu acho.}
+{251}{}{Chad, hein? Vou lembrar disso. Deixa eu te perguntar outra coisa.}
+{252}{}{Acho que é isso que eu precisava saber por enquanto. Até mais.}
+{260}{}{Bom, parte dessa tralha sobrou de quando construíram o reator -— antes da guerra. O resto dessas coisas? Sei lá. Skeeter coleciona todo tipo de coisa.}
+{261}{}{Quem é Skeeter?}
+{262}{}{Interessante. Tenho outra pergunta pra você.}
+{263}{}{Acho que é isso que eu precisava saber. Até mais.}
+{270}{}{Bom, ele tá bem aqui. Só abre os olhos e dá uma olhada. Francamente.}
+{271}{}{Bom, Skeeter geralmente tá na oficina dele. Bem ao sul do reator inacabado. Quase nunca dá pra arrancar ele de lá.}
+{272}{}{Ah, valeu. Até mais.}
+{273}{}{Não sei onde o Skeeter andou ultimamente.}
+{280}{}{Bom, eu geralmente cuido da minha vida, mas às vezes acho que escuto coisas de madrugada.}
+{281}{}{Escuta coisas? Tipo o quê?}
+{282}{}{Ah, qual é. Pode me contar o que você escutou. Não vou contar pra ninguém.}
+{283}{}{Eu também, mas acho que são só vozes na minha cabeça.}
+{290}{}{Bom, não tenho certeza, viu. Mas acho que já escutei gente, pelo menos achei que fosse gente. Entrando e saindo do poço do reator de madrugada.}
+{291}{}{Gente? Toda noite?}
+{292}{}{Interessante. Deixa eu te perguntar outra coisa.}
+{300}{}{Não posso te contar. As pessoas iam pensar que eu tô louco. Provavelmente é só o vento passando pela ferrugem, de qualquer forma.}
+{301}{}{Já disse que não escutei nada. Agora para de me encher com isso.}
+{302}{}{Tá bom. Então deixa eu te perguntar outra coisa.}
+{310}{}{(Olha bem no fundo dos seus olhos) Você escuta vozes dentro da sua cabeça? Elas dizem o quanto você é melhor que todo mundo? Dizem que um dia as pessoas vão se ajoelhar diante da sua grandeza? (sorri e assente)}
+{311}{}{Uh, não. Não mesmo.}
+{312}{}{Uh, é. Claro que escuto. Todo mundo não escuta?}
+{320}{}{Que bom. Eu já tava começando a ficar preocupado com você.}
+{321}{}{Bom, obrigado pela preocupação. Deixa eu te fazer umas perguntas.}
+{322}{}{Uh, é. Bom, acho que preciso ir andando. Adeus.}
+{330}{}{Eu meio que já tinha te catalogado como esse tipo quando te vi pela primeira vez, mas não tinha certeza. Sai daqui, seu maldito lunático!}
+{331}{}{Uh, é. Tanto faz. Adeus.}
+{332}{}{Bom, um de nós dois é o lunático -— só acho que você tá confuso sobre qual de nós é.}
+{340}{}{Bom, não sei se eram pessoas ou o quê, mas geralmente acontece só de duas em duas noites. Ruídos indo e vindo do poço do reator. Não sei o que tá acontecendo lá, e nem quero saber.}
+{341}{}{Acho que não posso te culpar. Sabe-se lá o que pode ter lá embaixo.}
+{342}{}{Obrigado pela informação. Adeus.}
+{343}{}{O poço do reator não é radioativo demais pra alguma coisa viver ali?}
+{350}{}{Não, essa parte do reator não tinha sido terminada quando a guerra começou.}
+{351}{}{Ah, entendi. Hmm, me diz outra coisa, então.}

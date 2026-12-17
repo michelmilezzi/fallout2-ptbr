@@ -1,0 +1,68 @@
+{100}{}{Você vê um homem idoso com rugas profundas no rosto.}
+{101}{}{Você vê John MacRae.}
+{102}{}{Ei, eu nunca te vi por aqui antes. Sou MacRae -- eu que cuido deste lugar. O que posso fazer por você?}
+{103}{}{Tô procurando o Vault.}
+{104}{}{Já tá querendo sair daqui?}
+{105}{}{O que você tem aqui?}
+{106}{}{Tá acontecendo algo por aqui?}
+{107}{}{Ug Nog}
+{108}{}{Nada hoje, obrigado.}
+{109}{}{Vault? O único Vault que eu conheço é aquele dentro da cidade. Um buraco gigante e maldito... cê não vai deixar de ver, confia em mim.}
+{110}{}{O que cê tem pra beber aqui?}
+{111}{}{Tá acontecendo algo por aqui?}
+{112}{}{Obrigado pelas direções. Adeus.}
+{113}{}{A porcaria padrão. Cerveja por $20, dose de whiskey por $30. Nada de especial. Quer alguma coisa?}
+{114}{}{Você sabe algo sobre o Vault?}
+{115}{}{Vou querer uma cerveja.}
+{116}{}{Vou querer uma dose.}
+{117}{}{O que tá acontecendo por aqui?}
+{118}{}{Nada hoje, obrigado. Tchau.}
+{119}{}{Por aqui? Sempre a mesma merda. Me entedia até as lágrimas na maioria das vezes. Por quê, tá procurando alguma coisa?}
+{120}{}{O que cê tem pra beber aqui?}
+{121}{}{Sabe alguma coisa sobre o Vault?}
+{122}{}{Não deve ser tão ruim assim.}
+{123}{}{Nada. Tchau.}
+{124}{}{Ah... levou uma pancada na cabeça de mais, eu vejo. Desculpa, eu não falo imbecilês.}
+{125}{}{Aqui tá. Bebe aí. É a única graça que cê vai ter nesse lugar sem-vergonha.}
+{126}{}{Não deve ser tão ruim assim.}
+{127}{}{Obrigado pela bebida. Acho que já vou.}
+{128}{}{Olha. Eu perguntei se cê queria uma bebida e depois disse quanto ia custar. A maioria entende esse processo. Se não tem dinheiro, não devia ter perguntado.}
+{129}{}{Desculpa. Pensei que tinha o dinheiro. Não poder ver a grana na tela de diálogo cria uns probleminhas, sabe?}
+{130}{}{Sei... tanto faz. Já tô saindo.}
+{131}{}{É pior que isso. Os Cidadãos não bebem muito, então fico aqui presa servindo bebida pra mercador. O próximo pão-duro que tentar pechinchar por um drinque vai conhecer minha bota no traseiro.}
+{132}{}{Cê parece bem cansada desse lugar.}
+{133}{}{Sinto muito por isso. O que cê sabe sobre o Vault?}
+{134}{}{Todo mundo erra... alguns mais que outros. Então, o que cê quer?}
+{135}{}{O que tá acontecendo por aqui?}
+{136}{}{Nada hoje, obrigado. Tchau.}
+{137}{}{Ah, queria poder sair dessa maldita porcaria.}
+{138}{}{Por que cê não vai embora?}
+{139}{}{Ir pro ermo sozinha? Eu tô entediada, mas não sou burra.}
+{140}{}{Vou de novo pra aquele lado. Por que você não vem junto?}
+{141}{}{Bem, boa sorte pra você.}
+{142}{}{Nah... parece que já tem gente demais te seguindo por aí.}
+{143}{}{Tudo bem. Boa sorte então.}
+{144}{}{Sabe, essa ideia não é nada má. Pode contar comigo.}
+{145}{}{Sim, o que foi?}
+{146}{}{Preciso que você saia da minha frente.}
+{147}{}{Como você tá?}
+{148}{}{Se cure.}
+{149}{}{Preciso que você espere aqui até eu voltar.}
+{150}{}{Você! Ooyag!}
+{151}{}{É isso por enquanto.}
+{152}{}{Pronto, tudo costurado. Vamos nessa.}
+{153}{}{Certo, quase tudo já foi tratado.}
+{154}{}{Isso praticamente resolveu, mas eu ainda usaria uns stims a mais.}
+{155}{}{Usei o que eu tinha, mas ainda tô bem detonado. Tem uns stims aí?}
+{156}{}{Use Primeiros Socorros em você mesmo.}
+{157}{}{Deixa quieto.}
+{158}{}{OK.}
+{159}{}{Tá, vou esperar aqui.}
+{160}{}{Deixa quieto.}
+{161}{}{OK.}
+{162}{}{Vamos indo.}
+{163}{}{OK.}
+{164}{}{Olha, cê já tem gente demais te seguindo por aí.}
+{165}{}{É, vai fazer isso então.}
+{166}{}{Não... acho que vou passar essa.}
+{167}{}{Acho que vou ficar rodeando por aqui mais um pouco.}

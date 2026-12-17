@@ -1,0 +1,45 @@
+{100}{}{Um terminal de computador}
+{101}{}{Tem um adesivo colado que diz I*tel inside.}
+{102}{}{[Você não consegue ler o que tá no monitor.]}
+{103}{}{Terminal de Controle do Projeto: Experimento de Síntese Orgânica e Robótica}
+{104}{}{}
+{105}{}{Verificação de Sistemas.}
+{106}{}{Ativar Robô}
+{107}{}{Sair}
+{108}{}{Erg?}
+{109}{}{[Você não consegue ler o que tá no monitor.]}
+{110}{}{Encerrar Programa}
+{111}{}{Sair}
+{112}{}{Ug}
+{113}{}{Aguarde... Corpo do Robô - OK Reservatórios de gel biomédico - Cheios Dispositivo de Armazenamento Orgânico - Respondendo Pronto para Ativar}
+{114}{}{Aguarde... Corpo do Robô - OK Reservatórios de gel biomédico - Reabastecer Dispositivo de Armazenamento Orgânico - Ausente Ativação não recomendada}
+{115}{}{Aguarde... Corpo do Robô - Substituir Motivador Reservatórios de gel biomédico - OK Dispositivo de Armazenamento Orgânico - Respondendo Ativação não recomendada}
+{116}{}{Aguarde... Corpo do Robô - OK Reservatórios de gel biomédico - Reabastecer Dispositivo de Armazenamento Orgânico - Ausente Ativação não recomendada}
+{117}{}{Aguarde... Corpo do Robô - OK Reservatórios de gel biomédico - Reabastecer Dispositivo de Armazenamento Orgânico - Respondendo Ativação não recomendada}
+{118}{}{Aguarde... Corpo do Robô - OK Reservatórios de gel biomédico - Reabastecer Dispositivo de Armazenamento Orgânico - Ausente Ativação não recomendada}
+{119}{}{Aguarde... Corpo do Robô - Substituir Motivador Reservatórios de gel biomédico - Reabastecer Dispositivo de Armazenamento Orgânico - Respondendo Ativação não recomendada}
+{120}{}{Aguarde... Corpo do Robô - Substituir Motivador Reservatórios de gel Biomed - Reabastecer Dispositivo de Armazenamento Orgânico - Ausente Ativação não recomendada}
+{121}{}{}
+{122}{}{}
+{124}{}{}
+{153}{}{Iniciar Sequência de Partida}
+{154}{}{Sair}
+{155}{}{Failsafe anulado Unidade agora em operação}
+{156}{}{}
+{157}{}{}
+{158}{}{}
+{159}{}{}
+{160}{}{}
+{161}{}{}
+{162}{}{}
+{163}{}{}
+{164}{}{Iniciando sequência de partida}
+{165}{}{Níveis de Energia - nominal}
+{166}{}{Taxa de Sincronia - 75%}
+{167}{}{Unidade está operacional}
+{170}{}{Taxa de Sincronia - 50%}
+{174}{}{Taxa de Sincronia - 10%}
+{176}{}{Sair}
+{200}{}{não consegue ler o que tá no monitor.}
+{300}{}{O computador parece ter algum tipo de mecanismo de defesa.}
+{500}{}{Iniciando sequência de inicialização Níveis de Energia - nominal Programa Interrompido Baixando... Programa Continua Taxa de Sincronia - 100% Unidade operacional}

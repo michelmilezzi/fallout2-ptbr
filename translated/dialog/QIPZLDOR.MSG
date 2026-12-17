@@ -1,0 +1,16 @@
+{100}{}{Você vê uma porta hermeticamente fechada.}
+{101}{}{Essa porta parece estar selada eletromagneticamente. Talvez cê consiga abri-la em outro lugar.}
+{105}{}{Você temporariamente contorna o campo elétrico.}
+{106}{}{contorna temporariamente o campo elétrico.}
+{110}{}{Você fracassa miseravelmente ao tentar desarmar o campo elétrico.}
+{111}{}{fracassa miseravelmente ao tentar desarmar o campo elétrico.}
+{115}{}{Você falha ao tentar desarmar o campo elétrico.}
+{116}{}{falha ao tentar desarmar o campo elétrico.}
+{120}{}{Você se depara com um campo elétrico.}
+{121}{}{se depara com um campo elétrico.}
+{125}{}{Você não consegue mover essa porta.}
+{126}{}{não consegue mover essa porta.}
+{130}{}{Você não conseguiu destrancar essa porta.}
+{131}{}{não conseguiu destrancar essa porta.}
+{135}{}{Você consegue abrir a porta.}
+{136}{}{consegue abrir a porta.}

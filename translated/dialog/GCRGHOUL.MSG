@@ -1,0 +1,51 @@
+{100}{}{Você vê alguém cuja pele foi muito gravemente queimada.}
+{101}{}{Você vê um cidadão ghoul de Gecko.}
+{102}{}{Você vê alguém cuja pele parece ter sido queimada por radiação. Essa quantidade de radiação parece que devia ter matado o cara, mas ele parece estar bem.}
+{110}{}{Olá. Precisa de suprimentos?}
+{111}{}{Se quiser suprimentos, vai precisar de um formulário de requisição.}
+{112}{}{Se precisa de algo aqui, é melhor falar com o Jeremy.}
+{113}{}{O Jeremy cuida de todos os pedidos de suprimentos.}
+{114}{}{É melhor falar com o Jeremy. Ele odeia quando pegam coisas nas costas dele.}
+{115}{}{Não posso te ajudar a menos que fale com o Jeremy primeiro.}
+{116}{}{Fala com o Jeremy. Você conhece as regras.}
+{120}{}{Acho que alguns desses medidores antigos tão quebrados.}
+{121}{}{Eu só bato no console pra fazer funcionar de novo.}
+{122}{}{Acho que essa máquina nunca funcionou direito.}
+{123}{}{Tenho orgulho de estar no turno do reator.}
+{124}{}{É melhor aqui quando os medidores tão todos no vermelho.}
+{125}{}{Espero que a gente receba outra remessa de urânio de Broken Hills em breve.}
+{126}{}{O urânio tá começando a acabar.}
+{127}{}{Tô aproveitando o poder do átomo. E cê, o que tá fazendo?}
+{128}{}{Tá ficando bem quentinho aqui agora.}
+{129}{}{Depois de um tempo, cê não precisa nem olhar pros medidores.}
+{130}{}{Que saco, tô entediado -- nenhum desses medidores funciona mesmo.}
+{131}{}{Vazamento? Que vazamento?}
+{140}{}{Esse é o melhor lugar pra se viver em toda Gecko.}
+{141}{}{Nada esquenta esses ossos velhos melhor que uma boa dose de roentgens.}
+{142}{}{Mmm, aqui é sempre tão quentinho. Eu adoro.}
+{143}{}{Surpreso em te ver por aqui, pele-lisa.}
+{144}{}{A maioria dos peles-lisas tem medo de um pouco de radiação.}
+{145}{}{Um dia sem vazamento é como um dia sem sol.}
+{146}{}{Ainda bem que consegui essa moradia de primeira.}
+{147}{}{Por mais humilde que seja...}
+{148}{}{Sem esse reator, todo mundo aqui morreria.}
+{149}{}{Espero que esse povo da Cidade do Vault não mate todos nós.}
+{150}{}{Obrigado, obrigado, obrigado.}
+{151}{}{Valeu por consertar nosso reator.}
+{152}{}{Nosso lar tá seguro agora, graças a você.}
+{153}{}{Nosso reator tá roncando que nem um gatinho agora. Valeu.}
+{154}{}{O reator tá funcionando bem melhor agora.}
+{160}{}{Não acredito que a Cidade do Vault nos ajudou.}
+{161}{}{Valeu por deixar nosso reator funcionando tão bem.}
+{162}{}{Fico feliz que o reator tá funcionando melhor.}
+{163}{}{Tá mais frio aqui ultimamente.}
+{164}{}{Não sente que tá mais frio aqui?}
+{170}{}{Que diabos cê tá fazendo se espremendo por aqui?}
+{171}{}{Uh, eu ainda consigo te ver, sabia?}
+{172}{}{Cê sempre anda desse jeito estranho?}
+{173}{}{Achei que tinha ouvido um elefante pisoteando por aqui. Ah, é só você.}
+{174}{}{Nós tamo de olho em você, pele-lisa.}
+{175}{}{É bom que cê não esteja tramando nada.}
+{176}{}{Se algo der errado, esse seu traseiro sorrateiro que vai levar a culpa.}
+{177}{}{Guardas! Tem um pele-lisa aqui tentando ser sorrateiro.}
+{178}{}{Cê só pode estar tramando alguma coisa.}

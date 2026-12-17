@@ -1,0 +1,119 @@
+{100}{}{Você vê um homem bem grande, cheio de poeira, com um sorrisinho e uma cara sem expressão.}
+{101}{}{Você vê Torr Buckner, o simplório da cidade.}
+{102}{}{Você vê um homem grandalhão e musculoso com roupas sujas, coberto de terra e poeira, com um sorriso beatífico no rosto.}
+{110}{}{Cê mau. Cê machucar Torr. Vai embora agora!}
+{111}{}{Vai, pessoa má! Não machucar Torr.}
+{112}{}{Aiii! Vai embora!}
+{113}{}{Para machucar Torr.}
+{114}{}{Torr bom. Não machucar Torr}
+{115}{}{Torr machucado. Homens maus! Homens maus ir embora!}
+{120}{}{Torr ajuda! (Por favor, me ajude. Tem uma criatura estranha me impedindo de escapar deste lugar.)}
+{121}{}{Torr ajuda!}
+{122}{}{Torr Ajuda. (Tô indo te ajudar, Torr. Só aguenta mais um pouco!)}
+{123}{}{Eu tô tentando te ajudar, Torr.}
+{130}{}{Squea Squea má! Ajuda Torr! (Cuidado com o Espírito que Anda! A gente conversa depois que cê me tirar daqui.)}
+{131}{}{Squea Squea! Ack! Espírito mau! Ajuda Torr! Torr ir agora!}
+{132}{}{Ook Torr. (Pensamento sensato, Torr. Vamos sair daqui.)}
+{133}{}{A gente conversa depois. Agora vamos só sair daqui.}
+{140}{}{Eu Torr (Eu sou Torr. Posso te ajudar em algo?)}
+{141}{}{Eu Torr}
+{142}{}{Cê Torr (Olá, Torr. Eu tenho umas perguntas pra te fazer.)}
+{143}{}{Prazer em conhecer você, Torr. Alguma coisa interessante andou acontecendo por aqui ultimamente?}
+{150}{}{Torr guarda moo-moos de bichomens. (Eu guardo o rebanho de brahmin da minha família de ataques noturnos ferozes de criaturas bípedes com carapaça que eu chamo de bichomens.)}
+{151}{}{Torr guarda moo-moos de bichomens.}
+{152}{}{Bichomem? (Bichomens? Bom, parece um nome apropriado pra sua descrição. Me conta mais sobre isso.)}
+{153}{}{Bichomens?}
+{160}{}{Bichomens pegam moo-moos de noite. Torr com medo! Ajuda Torr? (Bem, como eu disse, eles são noturnos nos hábitos alimentares. Eu bem que precisava de ajuda pra guardar o brahmin. Cê mata qualquer bichomem que ver perto do brahmin?)}
+{161}{}{Bichomens pegam moo-moos de noite. Torr com medo! Ajuda Torr?}
+{162}{}{Ajuda Torr, ajuda moo-moo. (Sim, claro que vou te ajudar a afastar a predação do brahmin da sua família por esses bichomens nefastos.)}
+{163}{}{Bichomens ruins. Não ajuda Torr. (Hmm, acho que não posso te ajudar com os bichomens agora, Torr. Mas te desejo muita sorte com eles. Até mais.)}
+{164}{}{Uh... claro, Torr. Posso te ajudar a guardar o brahmin.}
+{165}{}{Não posso (balançando a cabeça pra Torr) te ajudar com isso. Até mais.}
+{166}{}{Traygu Oo? (Antes de entrarmos nisso, Torr, cê conhece algum mercador que more aqui na cidade?)}
+{170}{}{Cê ajuda Torr. Moo-moos no campo (aponta pro leste daqui) escuro sim? (sorri) (Valeu pela ajuda. Vou precisar mesmo de você hoje à noite.)}
+{171}{}{Cê ajuda Torr. Moo-moos no campo. (aponta pro leste daqui) escuro sim? (sorri)}
+{172}{}{Ajuda Torr. (Te encontro no pasto a leste do centro ao entardecer.)}
+{173}{}{Torr? (Vou te ajudar a guardar o brahmin, mas tenho outras perguntas pra você também.)}
+{174}{}{Vou te ajudar a guardar o brahmin hoje à noite, Torr. Te vejo no pasto a leste da cidade, bem no entardecer. Até mais.}
+{175}{}{Não posso te ajudar a guardar o brahmin hoje à noite, Torr. Até mais.}
+{180}{}{Torr conta? (O que você gostaria de saber, meu amigo?)}
+{181}{}{aqui! (Me conta o que anda acontecendo por aqui.)}
+{182}{}{Zzzzzzz. Ook? (Preciso de um lugar pra ficar, por favor.)}
+{183}{}{Quer! (você aponta pras coisas)(Onde posso trocar mercadorias?)}
+{184}{}{Bar-ba Eden? (Já ouviu falar de um Garden of Eden Creation Kit?)}
+{185}{}{Vai Torr. (É tudo que preciso saber por agora. Adeus, Torr.)}
+{190}{}{Ook! Ugmen, Ulik tribal, Smiley mook. (Bom, tem meu problema com os homens-inseto. Depois tem o Sulik, o tribal, que minha mãe tá fazendo pagar uma dívida com trabalho -- acho que a mana tá amando por ele. O namorado da mamãe, um sujeito chamado Smiley, tá desaparecido lá pro oeste. Tá bem agitado por aqui, ultimamente.)}
+{191}{}{Torr? (Tem muita coisa acontecendo aqui. Deixa eu te perguntar outra coisa.)}
+{192}{}{Ook! (Já chega de informação por agora. Adeus.)}
+{200}{}{Zzzzz? Torr Zzzzz. (Bom, cê pode dormir no meu quarto -- sem cobrar nada.)}
+{201}{}{Torr Zzzzzz? (Vai deixar eu ficar com você? Que generoso da sua parte; vou aceitar agora mesmo. Tô exausto. Obrigado.)}
+{202}{}{Zzzzz? (Acho que não preciso dormir agora. Talvez em outra hora. Mas tenho mais umas perguntas pra você.)}
+{203}{}{Zzzzz No Torr. (Não quero dormir agora, não. Mas obrigado pela oferta generosa. Adeus por ora, meu amigo.)}
+{210}{}{Uckner! Zoogy (Acho que cê vai conseguir os melhores preços aqui mesmo, na casa da minha família. No Golden Gecko só vão rir de você.)}
+{211}{}{Uckner Zoogy? (Obrigado. Vou fazer minhas compras aqui. Deixa eu te perguntar outra coisa.)}
+{212}{}{Zoogy no. (Bom conselho. Mas acho que não preciso de mais nada agora. Adeus.)}
+{220}{}{Jeannie? Gick Vic (Então cê quer um GECK, hein? Esses não eram distribuídos pros vaults originalmente? Não sei onde cê ia achar um, mas se alguém sabe, é o Vic, o comerciante. Ele é especialista em coisas de antes da guerra. Mora na parte nordeste de Klamath.)}
+{221}{}{Bellows, Gick Vic? (Obrigado pela dica. Vou tentar falar com o Vic. Deixa eu te perguntar outra coisa.)}
+{222}{}{Roger? Gick Vic, Haji! (Obrigado; acho que vou procurar por ele agora. Adeus.)}
+{229}{}{Torr gosta}
+{230}{}{. Torr agradece. Homens-inseto maus, não deixa homens-inseto comer moo-moos! (Muito obrigado por me ajudar. Esses homens-inseto me dão um medo dos diabos. Espero que a gente consiga evitar perder mais brahmin.)}
+{231}{}{. Torr agradece. Homens-inseto maus, não deixa homens-inseto comer moo-moos!}
+{232}{}{Torr. (Tenho certeza que eles não vão levar seu brahmin se nós dois estivermos aqui.)}
+{233}{}{Espero que a gente consiga impedir essas coisas de atacar suas muu-muus. Ah, quer dizer, brahmins. Acho que nada vai atacar com nós dois aqui.}
+{234}{}{Na verdade, vim te avisar. Vi uns Bugmen do outro lado daquela pedra. Como amigo, eu cuido das muu-muus pra você enquanto corre atrás de ajuda.}
+{240}{}{Ook? Ajuda muu-muus ajuda Torr? Sem bugmen! Bugmen ruim! (Cê veio me ajudar a guardar os brahmins do ataque dos Bugmen?)}
+{241}{}{Ook? Ajuda muu-muus ajuda Torr? Sem bugmen! Bugmen ruim!}
+{242}{}{ajuda muu-muus ajuda Torr (Sim, vim te ajudar a guardar os brahmins contra os bugmen. Eles não vão pegar nenhum deles com nós dois no serviço.)}
+{243}{}{Sem ajuda. (Desculpa, só tô andando por aí. Não vim mesmo pra te ajudar. Tchau.)}
+{244}{}{Ah, sim; vim aqui pra te ajudar a guardar os brahmins -- quer dizer, as muu-muus -- dos bugmen.}
+{245}{}{Na verdade, vim te avisar. Vi uns bugmen do outro lado daquela pedra. Como amigo, eu cuido das muu-muus pra você enquanto corre atrás de ajuda.}
+{246}{}{Desculpa, Torr. Tô ocupado demais pra ficar parado com um bando de brahmin, seja de duas ou quatro pernas.}
+{249}{}{Torr adora}
+{250}{}{. Torr adora mãe. Torr adora pai. (Fico tão feliz que me achou. Achei mesmo que ia bater as botas dessa vez.)}
+{251}{}{. Torr adora mãe. Torr adora pai.}
+{252}{}{Torr bom. (Não foi nada, sério. Tenho certeza que você faria o mesmo por mim. Deixa eu te perguntar uma coisa, porém.)}
+{253}{}{Torr heh, heh, heh. (Bom, cê ficou bem engraçado ali, encurralado por aquele autômato. Só toma mais cuidado da próxima vez. Tchau.)}
+{254}{}{Torr, se cuida agora, tá bom? Tá bom, então. Tchau, Torr.}
+{255}{}{Cê não tem ideia do que eu tô falando, né? Seu idiota. Quase me matou. Tchau, e até nunca mais.}
+{260}{}{Bugmen ruim. Torr com medo.}
+{261}{}{Torr viu bugmen machucar muu-muu.}
+{262}{}{Muu-muus machucadas!}
+{263}{}{Homens-inseto vêm do canyon.}
+{264}{}{Torr vê homens-inseto morto.}
+{265}{}{Heh heh heh.}
+{266}{}{Leonard?}
+{267}{}{Dunton mau.}
+{268}{}{Carne seca bom.}
+{269}{}{Torr forte.}
+{270}{}{Ook?}
+{271}{}{Zugzug.}
+{272}{}{Sorbew?}
+{273}{}{Aroo?}
+{274}{}{Eu preciso fazer xixi.}
+{275}{}{Olá.}
+{276}{}{Oi.}
+{277}{}{Torr!}
+{279}{}{Torr vê}
+{280}{}{! (Olá de novo, amigo. Posso ajudar em algo?)}
+{281}{}{vê Torr! (Bom, na verdade eu tinha umas perguntas pra você.)}
+{282}{}{Torr, tchau. (Bom te ver de novo, Torr. Só tô passeando por aí. Tchau por agora.)}
+{300}{}{Torr vai buscar ajuda! (Torr sai correndo pra noite, deixando você sozinho com os mu-mu, digo, brahmin.)}
+{301}{}{Bichos morreram. Muu-muus a salvo. Torr agradece.}
+{400}{}{Cê ajuda Torr. Campo dos muu-muus (aponta pro leste daqui) agora sim? (sorri) (Valeu pela ajuda. Vou precisar mesmo de você.)}
+{401}{}{Cê ajuda Torr. Campo dos muu-muus. (aponta pro leste daqui) agora sim? (sorri)}
+{402}{}{Ajuda Torr. (Eu vou com você até o pasto a leste do centro.)}
+{404}{}{Vou te ajudar a guardar os brahmin agora, Torr.}
+{405}{}{Não posso te ajudar a guardar os brahmin agora, Torr.}
+{500}{}{Para de machucar muu-muus.}
+{501}{}{Torr ajuda muu-muus.}
+{502}{}{Mulher má, má! Não machuca muu-muus!}
+{503}{}{Vai embora, homem mau.}
+{504}{}{Mulher má, má! Vai embora!}
+{505}{}{Homens maus, maus! Não machuca muu-muus!}
+{506}{}{Não machuca muu-muus do Torr!}
+{507}{}{Torr vem salvar muu-muus!}
+{600}{}{Torr, obrigado. Torr bem agora. Cê pode ir.}
+{700}{}{Tragu? Oo Kramat? Ick boo Den. (Um comerciante aqui em Klamath? Ah sim, o Vic negocia antiguidades, na maior parte. Ele não tá na cidade agora. Acho que deve tá vendendo coisas no Den. Fica ao sul daqui.)}
+{701}{}{Groo! (Muito obrigado, Torr. Agora, o que cê tava dizendo sobre os seus predadores?)}
+{702}{}{Grok! Torr! (Muito obrigado, Torr. Cê é um príncipe entre os homens. Preciso ir andando, mas te desejo toda sorte na produção de gado. Adeus, amigo Torr.)}
+{800}{}{Você resgatou o Torr com sucesso.}

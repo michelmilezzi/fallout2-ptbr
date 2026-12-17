@@ -1,0 +1,294 @@
+{100}{}{Você vê um homem de meia-idade num jaleco branco. Ele parece preocupado.}
+{101}{}{Você vê o Dr. Troy.}
+{102}{}{Você vê um homem de meia-idade num jaleco branco. Ele parece preocupado.}
+{103}{}{Vamos ver... temos três vacinas agendadas pra amanhã de manhã.}
+{104}{}{Juro que o Gregory é hipocondríaco...}
+{105}{}{Ainda preciso fazer o check-up daqueles novos Servos.}
+{106}{}{Phyllis, pode me trazer o exame de sangue do Procônsul, por favor?}
+{107}{}{Estranho... esses resultados não combinam com níveis baixos de plaquetas.}
+{108}{}{Talvez a gente consiga clonar aquele baço com as células colhidas hoje de tarde.}
+{109}{}{Preciso adicionar mais vitaminas nos suplementos alimentares...}
+{110}{}{Hmmmmm.}
+{111}{}{Phyllis, pode me trazer uma cópia impressa do arquivo da Helen, por favor?}
+{112}{}{Pensar que eu podia ter aceitado aquele emprego na LoveLine...}
+{113}{}{Já cansei de fazer essas listas pro Primeiro Cidadão...}
+{114}{}{Outro pedido de lista de suprimentos médicos? Acabei de mandar um ontem!}
+{115}{}{Um mutante! Guardas!}
+{116}{}{Um ghoul! Guardas!}
+{117}{}{Olá, eu sou o Dr. Troy. Como posso ajudar?}
+{118}{}{Eu tô com dodói}
+{119}{}{Aju-aju-da?}
+{120}{}{Sai cambaleando}
+{121}{}{Tô procurando o computador principal. Pode me dizer onde ele fica?}
+{122}{}{O que cê faz aqui?}
+{123}{}{Só de passagem, obrigado.}
+{124}{}{É mesmo? É um prazer conhecê-lo. Se tiver tempo, talvez a gente possa trocar umas ideias? Não é sempre que tenho a chance de falar com outro médico.}
+{125}{}{Com certeza. Adoraria aprender algumas das técnicas médicas que vocês, Cidadãos, usam.}
+{126}{}{Agora não. Eu tinha outras perguntas...}
+{127}{}{Talvez depois. Eu preciso ir.}
+{128}{}{Excelente! Bem, primeiro, deixe-me te levar numa visita. Aqui, temos os sistemas de monitoramento...}
+{129}{}{}
+{130}{}{... e é assim que conseguimos clonar células pra fazer membros substitutos. Temos que ter cuidado pra que as culturas de tecido não sejam contaminadas, mas... enfim, acho que já falei demais... espero que tenha sido informativo.}
+{131}{}{Certamente foi. Eu tinha outras perguntas que queria fazer...}
+{132}{}{Obrigado pela visita, Doutor Troy. Foi bem educativo.}
+{133}{}{O computador principal? Fica lá no terceiro nível. Só pegar o elevador pra baixo, andar reto até chegar num cruzamento em T, depois virar na primeira à esquerda. Isso vai te levar direto à sala de controle.}
+{134}{}{O que cê faz aqui?}
+{135}{}{Obrigado.}
+{136}{}{Eu sou o médico principal da Cidade do Vault. Cuido de todos os Cidadãos dentro da Cidade do Vault e faço o meu melhor pra manter todo mundo saudável.}
+{137}{}{Tô procurando o computador principal. Pode me dizer onde ele fica?}
+{138}{}{Entendo. Talvez a gente converse depois, então.}
+{139}{}{Espera um momento... não me lembro de tê-lo visto por aqui antes. Cê é um Cidadão?}
+{140}{}{Sim. Consegui meus documentos de Cidadania há pouco tempo.}
+{141}{}{Na verdade, eu sou}
+{142}{}{. Sou o Capitão da Guarda.}
+{143}{}{Uh... claro. Claro que sou.}
+{144}{}{Não, não sou.}
+{145}{}{Um prazer te conhecer,}
+{146}{}{. Se um dia precisar dos meus serviços, pode me encontrar aqui.}
+{147}{}{Obrigado. Tchau.}
+{148}{}{Cê não é nativo da Cidade do Vault, né? Tenho certeza que lembraria de alguém como você. De onde cê é?}
+{149}{}{Espera um pouco... cê é um Forasteiro, certo? De onde cê é?}
+{150}{}{De uma vila pequena a oeste, Arroyo.}
+{151}{}{Por que quer saber?}
+{152}{}{Não é da sua conta, "doutor". Posso ir agora, ou tem mais perguntas pra mim?}
+{153}{}{Não gosto de falar sobre meu passado.}
+{154}{}{Arroyo? Acho que nunca ouvi falar. Desculpa a intromissão. Eu só tava procurando alguém que tivesse viajado além dos muros da Cidade do Vault... a maioria dos Cidadãos aqui nunca saiu da Cidade.}
+{155}{}{Procurando alguém? Por quê?}
+{156}{}{Isso é *fascinante*. E o que isso tem a ver comigo?}
+{157}{}{Desculpa a intromissão. Eu só tava procurando alguém que tivesse viajado além dos muros da Cidade do Vault... a maioria dos Cidadãos aqui nunca saiu da Cidade.}
+{158}{}{Procurando alguém? Por quê?}
+{159}{}{Isso é *fascinante*. E o que isso tem a ver comigo?}
+{160}{}{Você deve ter se perdido nas ruas da cidade... volte pro corredor por onde você entrou, depois vire à direita. Isso vai te levar de volta pra superfície, tá bom?}
+{161}{}{Obrigado pelas instruções... às vezes eu me perco, sabe como é? Vou voltar pra superfície agora mesmo.}
+{162}{}{Acho que ainda não tô pronto pra ir agora, "doutor". Primeiro, quero ver o que você tem em estoque.}
+{163}{}{Tenho procurado alguém que possa fazer um serviço especial pra mim.}
+{164}{}{O que é?}
+{165}{}{Não tô interessado, obrigado.}
+{166}{}{Excelente! Fico feliz que tenha reconsiderado.}
+{167}{}{Chegou ao meu conhecimento que há um novo chem circulando no ermo. Acho que se chama "Jet". Tô dispesto a pagar mil pratas por uma amostra desse chem.}
+{168}{}{Jet? Tenho uma amostra bem aqui.}
+{169}{}{Por acaso tenho um pouco de Jet comigo. É seu por mil e duzentos.}
+{170}{}{Tenho um pouco de Jet comigo... vou me desfazer dele por mil e quinhentos.}
+{171}{}{Então... você quer que eu contrabandeie Jet pra dentro da Cidade do Vault pra você?}
+{172}{}{O que você quer que eu faça?}
+{173}{}{Não tô interessado, obrigado.}
+{174}{}{Sinto muito ouvir isso. Volte se mudar de ideia... vou te reembolsar com prazer pelo incômodo.}
+{175}{}{Eu tinha outras perguntas pra você...}
+{176}{}{Reembolsar? Uhhhh... prefiro dinheiro vivo, obrigado. Adeus.}
+{177}{}{Tudo bem. Adeus.}
+{178}{}{Hmmmmm. Considerando o fato de você já tê-lo com você, isso é mais que um preço justo. Muito bem. Aqui está seu dinheiro... e obrigado.}
+{179}{}{Eu tinha mais uma coisa que queria te perguntar...}
+{180}{}{Sabe, eu acho que você não quer mesmo inalar essa... porcaria. Confia em mim.}
+{181}{}{Precisa de ajuda em como usar isso? Quer dizer, eu descobri que pra ter o melhor rush, cê precisa fechar as narinas, forçar todo o ar pra fora dos pulmões, daí respirar bem fundo, inalar, e segurar por mais ou menos um minuto...}
+{182}{}{Foi um prazer fazer negócio com você, doutor. Tenha cuidado com essa coisa.}
+{183}{}{*Obrigado*. Pode ir agora.}
+{184}{}{Eu tinha outra coisa que eu queria te perguntar antes...}
+{185}{}{Sabe, eu acho que você não quer mesmo inalar essa... porcaria. Confia em mim.}
+{186}{}{Desculpa, só tentando ajudar. Até mais, Doutor.}
+{187}{}{Do que você tá falando?}
+{188}{}{Deixa isso. Eu tinha outra coisa que queria te perguntar...}
+{189}{}{Bem, eles fazem essa coisa com merda de brahmin.}
+{190}{}{Isso são vapores de merda de brahmin nesse frasco de Jet. Nojento, né?}
+{191}{}{Isso são vapores de merda de brahmin nesse frasco de Jet. Nojento, né? Ei, por falar nisso... eu tenho procurado bloqueadores de endorfina. Você tem algum?}
+{192}{}{Bom, segundo o gênio aqui, eles fazem essa coisa com merda de brahmin.}
+{193}{}{Bom, segundo o gênio aqui, isso são vapores de merda de brahmin nesse frasco de Jet. Nojento, né?}
+{194}{}{Bom, segundo o gênio aqui, isso são vapores de merda de brahmin nesse frasco de Jet. Nojento, né? Ei, por falar nisso... a gente tem procurado bloqueadores de endorfina. Você tem algum?}
+{195}{}{Uh... esquece. Talvez seja melhor você não saber.}
+{196}{}{Eu acho que você deve estar... enganado.}
+{197}{}{Bem, é bem difícil de engolir essa história. Eu tinha outras perguntas...}
+{198}{}{Não, sério. Eles cultivam Jet em merda de brahmin... usam como fertilizante.}
+{199}{}{Não, sério. No começo eles cultivavam alucinógenos em merda de brahmin, mas depois descobriram que os *vapores* é que deixavam os trabalhadores chapados. Olha, acontece que tem esse extrato de proteína pré-guerra contaminado no sistema dos brahmins...}
+{200}{}{Provavelmente. Nem eu mesmo acredito muito nisso. Até mais, Doutor.}
+{201}{}{Sério? Hmmmmm. Suponho que excremento de brahmin... daria um bom fertilizante. Nunca tinha pensado nisso. Obrigado, amigo. Eu tava curioso sobre o processo de fabricação.}
+{202}{}{É, só que eles usam merda de brahmin pra fazer o Jet, não excremento. Até mais, Doc.}
+{203}{}{Sem problema. Cuidado com essa coisa, tá?}
+{204}{}{Ah, e quem não é? Até mais, Doutor.}
+{205}{}{Isso é... fascinante. Hmmmmm. Talvez eu possa colher amostras de sangue dos brahmin no pátio, então... obrigado, meu amigo. Muito obrigado, mesmo. Eu tava curioso sobre o processo de fabricação.}
+{206}{}{Sem problema. Cuidado com essa coisa, tá?}
+{207}{}{Ah, e quem não é? Até mais, Doutor.}
+{208}{}{Bloqueadores de endorfina? Pra que isso?}
+{209}{}{Acho que bloqueadores de endorfina podem ser usados pra neutralizar o Jet uma vez que ele já tá no sistema de alguém. Mas não posso testar isso sem bloqueadores de endorfina.}
+{210}{}{Deixa pra lá. Tinha outra coisa que eu queria te perguntar...}
+{211}{}{Nada. Preciso ir.}
+{212}{}{Não temos bloqueadores de endorfina aqui, mas eu poderia programar o Autodoc pra fabricar alguns. Você se importaria de me explicar sua teoria?}
+{213}{}{Bom, veja, a dependência química do Jet é provavelmente a coisa mais difícil de se livrar, então eu tava pensando que se introduzíssemos bloqueadores de endorfina no corpo, poderíamos...}
+{215}{}{Eu... fiquei sem palavras. Essa é simplesmente a solução mais brilhante que já ouvi. Tenho experimentado métodos pra curar a dependência de Jet há meses, e não cheguei a nada.}
+{216}{}{Você também tem trabalhado num antídoto?}
+{217}{}{Sim, foi pra isso que eu precisava de uma amostra de Jet.}
+{218}{}{Sim... e sem sucesso.}
+{219}{}{Esse domínio que a droga exerce precisa ser detido antes que se espalhe. Ora... com as informações que você me deu, poderíamos fabricar o antídoto hoje mesmo! Espere um pouco.}
+{220}{}{Ótimo! Obrigado, Doutor.}
+{221}{}{Esse rapazinho aqui? Foi ele que fez o Jet?}
+{222}{}{Eu não diria "rapaz", mas sim, foi ele que criou o Jet. Ou é o que ele diz.}
+{223}{}{É, ninguém diria só de olhar pra ele.}
+{224}{}{Myron, Dr. Troy... Dr. Troy, Myron.}
+{225}{}{Então eu tenho umas perguntas pra esse rapazinho...}
+{226}{}{Ah, claro. Mas talvez seja bom tomar uma aspirina antes de começar. Eu espero aqui.}
+{227}{}{Fique à vontade.}
+{228}{}{Vai lá. Me chama se precisar de algo... tipo um taco de baseball.}
+{229}{}{Vapores de brahmin? Não é um processo de fabricação convencional, mas... hmmmmm. Talvez eu possa coletar amostras de sangue dos brahmin no pátio, então... obrigado, meu amigo.}
+{230}{}{Sem problema.}
+{231}{}{Claro.}
+{232}{}{Você também pode dizer ao seu amiguinho vandalozinho que ele tá desperdiçando seu considerável intelecto fabricando drogas. As maneiras e o vocabulário dele também deixam MUITO a desejar.}
+{233}{}{Me diz uma coisa que eu não sei.}
+{234}{}{Talvez cê devesse relaxar um pouco, Doutor. Um pouco de droga nunca fez mal a ninguém. Bem, exceto aqueles super stimpacks... e Buffout... e Psycho. Na verdade, deixa quieto. Eu já vou indo.}
+{235}{}{Vou passar o recado.}
+{236}{}{Sim, tô disposto a pagar mil pila pela amostra... e pelo seu silêncio.}
+{237}{}{Tenho uma amostra de Jet bem aqui.}
+{238}{}{Pra que cê quer o Jet?}
+{239}{}{Parece bom. Tô dentro.}
+{240}{}{Não tenho interesse.}
+{241}{}{Seria... útil pra mim e pro meu trabalho se você pudesse me trazer uma amostra dessa droga. Vou te pagar mil pratas pela entrega. Mas é de extrema importância que essa transação fique confidencial.}
+{242}{}{Uh... confidencial?}
+{243}{}{Ah é? E quanto você vai me pagar pra eu ficar quieto? Eu podia te entregar agora mesmo.}
+{244}{}{Tenho uma amostra de Jet bem aqui.}
+{245}{}{Pra que cê quer o Jet?}
+{246}{}{Sem problema. Pode contar comigo.}
+{247}{}{Não tenho interesse.}
+{248}{}{Uh, sim... confidencial. Ou seja, isso fica entre você e eu. Não conta pra ninguém.}
+{249}{}{Tenho uma amostra de Jet bem aqui.}
+{250}{}{Pra que cê quer o Jet?}
+{251}{}{O que me impede de te entregar agora mesmo?}
+{252}{}{Sem problema. Vou manter isso "confidencial" e tal, uh, sem falar nada.}
+{253}{}{Não tenho interesse.}
+{254}{}{Isso não é da sua conta. Consiga uma amostra de Jet, me traga, e eu te pago mil pratas... e esse preço já inclui o seu silêncio.}
+{255}{}{Bom, tenho uma amostra de Jet bem aqui.}
+{256}{}{O que me impede de te entregar agora mesmo?}
+{257}{}{Sem problema. Pode contar comigo.}
+{258}{}{Não tenho interesse.}
+{259}{}{O quê --? Você não teria coragem! Como você *ousa* me ameaçar!}
+{260}{}{Ei! Se acalma, eu só tava perguntando. Não precisa surtar.}
+{261}{}{Eu faria, e vou fazer. Quanto vale a sua Cidadania pra você? A vida lá fora no Ermo pode ser bem dura pra qualquer um...}
+{262}{}{Fui um idiota por confiar em você! Muito bem... o que é que você quer?}
+{263}{}{Quinhentos todo dia primeiro do mês, e a gente mantém seu contrabando de químicos só entre nós dois.}
+{264}{}{Mil todo dia primeiro do mês, e você fica com sua Cidadania.}
+{265}{}{Dois mil todo dia primeiro do mês, e eu fico calado.}
+{266}{}{Você tá louco?! Não tem como eu pagar isso!}
+{267}{}{Tá bem, tá bem. Faz quinhentos, e a gente nem precisa envolver a Primeira Cidadã nisso.}
+{268}{}{É melhor você DAR um jeito de pagar, ou vai ficar implorando por restos no Pátio feito o resto dos Forasteiros.}
+{269}{}{Muito bem. Aqui está seu primeiro pagamento. Espero que engasgue com ele.}
+{270}{}{Foi um prazer, Doutor. Vai me ver de novo bem em breve.}
+{271}{}{É melhor cê vigiar essa boca, ou vai ser o próximo paciente naquele Autodoc. Entendeu?}
+{272}{}{Isso NÃO é motivo pra brincadeira; é um assunto muito sério. Eu pago mil dólares pelo Jet, seu silêncio... e nada de mais perguntas. Quer o serviço?}
+{273}{}{Ora, ora, veja só. Tenho uma amostra de Jet bem aqui.}
+{274}{}{O que me impede de te entregar agora mesmo?}
+{275}{}{Claro, eu faço.}
+{276}{}{Não tenho interesse.}
+{277}{}{Sério?}
+{278}{}{Excelente! Obrigado, meu amigo... você não faz ideia de quão importante isso é pro meu trabalho. Aqui está seu pagamento, como prometido.}
+{279}{}{Ótimo. Antes de eu ir, eu tinha mais umas perguntas...}
+{280}{}{Sabe, eu acho que você não quer mesmo inalar essa... porcaria. Confia em mim.}
+{281}{}{Sem problema. Obrigado, Doutor.}
+{282}{}{Olá, Capitão. Como posso ajudar?}
+{283}{}{Olá, Cidadão. Como posso ajudar?}
+{284}{}{Como posso ajudar?}
+{285}{}{Sim?}
+{286}{}{Eu tô com dodói}
+{287}{}{Aju-aju-da?}
+{288}{}{Sai cambaleando}
+{289}{}{Preciso da sua experiência médica.}
+{290}{}{Cê mencionou antes que era médico... eu também sou meio que um médico.}
+{291}{}{Você tem bloqueadores de endorfina?}
+{292}{}{Consegui o Jet que você queria.}
+{293}{}{Tô interessado naquele emprego, se ainda tiver disponível.}
+{294}{}{Sobre aquele Jet que você queria... acho que os outros Cidadãos também iam gostar de saber a respeito.}
+{295}{}{Nada por hoje. Bom dia, Doutor.}
+{296}{}{Certamente. Desculpe... já faz um tempo desde que precisei administrar isso de fato. A maioria dos Cidadãos recebeu a deles há muitos, muitos anos. Deixa eu preparar o Autodoc pro procedimento...}
+{297}{}{Tudo bem.}
+{298}{}{Terminei. Uma palavra de cautela: essa vacina não te torna imune a veneno e radiação, mas fortalece sua resistência natural.}
+{299}{}{Muito agradecido. Aliás, eu tinha outras perguntas pra fazer...}
+{300}{}{Ótimo. Obrigado, Doutor.}
+{301}{}{Ah, é você. O que você quer?}
+{302}{}{Preciso de cura.}
+{303}{}{Fui envenenado.}
+{304}{}{Fui irradiado.}
+{305}{}{Vim buscar meu dinheiro. Você tem?}
+{306}{}{Vim lembrar que o primeiro dia do mês tá chegando, e é bom você ter minha grana.}
+{307}{}{Nada... hoje.}
+{308}{}{Não esqueci. Aqui está seu dinheiro. Agora vaza.}
+{309}{}{Espera... eu também quero uma cura.}
+{310}{}{Espera... fui envenenado. Precisa me curar.}
+{311}{}{Espera... fui irradiado. Precisa me curar.}
+{312}{}{Foi um prazer fazer negócio com você. Até mais, Doutor.}
+{313}{}{Não esqueci. Você vai receber seu dinheiro. Agora vaza.}
+{314}{}{Espera... eu também quero uma cura.}
+{315}{}{Espera... fui envenenado. Precisa me curar.}
+{316}{}{Espera... fui irradiado. Precisa me curar.}
+{317}{}{É só isso que eu quero ouvir. Até mais, Doutor.}
+{318}{}{Entendo. Primeiro, preciso checar seus sinais vitais... recoste-se e vou te ligar ao Autodoc aqui...}
+{320}{}{Hmmmm. Parece que, durante o procedimento de inicialização, uma sobrecarga de prioridade do operador fez o Autodoc te injetar acidentalmente com Tri-Etaleno de Sódio.}
+{321}{}{Quê? O que isso quer dizer?}
+{322}{}{Isso significa que cê tem menos de dez segundos de vida. Sua estupidez é realmente impressionante. Chantagear alguém e depois colocar sua vida nas mãos dessa pessoa? Simplesmente incrível. Adeus... e boa viagem.}
+{323}{}{Agora eu tenho que recarregar! Isso é uma merda! Vou pegar você no meu próximo save.}
+{324}{}{E o Juramento de Hipócrates?! Ei! Eu...}
+{325}{}{Vou te assombrar do túmulo. Eu juro.}
+{326}{}{Como cê conseguiu chegar até aqui embaixo? Temo que vai ter que ir. Espere um momento enquanto eu chamo alguns guardas pra te escoltar pra fora.}
+{327}{}{MIM NÃO IR!}
+{328}{}{Ficar parado um momento}
+{329}{}{Tenho boas notícias. Consegui fazer um antídoto a partir daquela amostra de Jet que cê me deu.}
+{330}{}{Boas notícias... Consegui usar a informação que cê me deu pra fazer um antídoto.}
+{331}{}{Uma vez tomado, ele anula os sintomas de abstinência do Jet e também... remove a euforia associada à droga.}
+{332}{}{Ótimo. Posso ficar com um pouco?}
+{333}{}{Posso pegar uma amostra dele? Acho que pode ajudar as pessoas em Redding.}
+{334}{}{Claro. Aqui está. Leve pra um dos meus colegas, o Dr. Johnson, em Redding. Ele deve conseguir fazer com que chegue a quem precisa.}
+{335}{}{Claro - aqui está. Pelo que entendi, o problema do Jet é especialmente grave em Redding. Se cê levar o antídoto até o médico de lá, o Dr. Johnson, ele deve conseguir fazer com que chegue a quem precisa.}
+{336}{}{Ótimo! Vou cuidar bem disso. Eu tinha algumas perguntas pra você...}
+{337}{}{Obrigado pelo antídoto.}
+{338}{}{Excelente! Volte aqui quando tiver a amostra de Jet, e vou ter seu pagamento pronto.}
+{339}{}{Fechado. Eu tinha mais algumas perguntas...}
+{340}{}{Vou voltar com o Jet.}
+{341}{}{Sim, conheço bem. É um procedimento invasivo, onde placas de impacto e membranas de dissipação térmica são enxertadas no esqueleto pra ajudar a proteger contra trauma físico e calor. Por que a pergunta?}
+{342}{}{Sim, você já mencionou os implantes antes. Não vou fazer a operação, sinto muito. O procedimento é irreversível, e os implantes causam mais mal do que bem.}
+{343}{}{Achei isso no banco de dados médico da Cidade do Vault. Você poderia fazer a operação em mim?}
+{344}{}{Você poderia fazer a operação? Eu não consigo fazer sozinho.}
+{345}{}{Certo. Eu tinha mais umas perguntas...}
+{346}{}{Beleza. Só checando.}
+{347}{}{Tá certo. Talvez eu ache outra pessoa pra fazer o procedimento.}
+{348}{}{Não, sinto muito... como eu disse, os implantes são um procedimento invasivo e o período de recuperação é longo e árduo. Pacientes que passaram por essa operação no passado costumavam desenvolver deformidades no esqueleto.}
+{349}{}{Tô disposto a arriscar. Você pode fazer mesmo assim?}
+{350}{}{Eu só consideraria fazer a operação em caso de emergência, não por conveniência. O risco é grande demais, e os implantes não são uma melhoria substancial em relação a uma armadura de combate padrão.}
+{351}{}{Hmmm. Certo, eu tinha mais umas perguntas...}
+{352}{}{Bom, obrigado mesmo assim.}
+{353}{}{Bom, obrigado mesmo assim. Talvez eu ache outra pessoa pra fazer a operação.}
+{354}{}{Sinto muito. As instalações são só pra Cidadãos, e a lista de todos os pacientes fica no banco de dados... [Abaixa a voz.] Mas, os stimpacks nos armários de suprimento do nível inferior não fariam falta se você desse um bom uso a eles.}
+{355}{}{Hmmm. Certo, eu tinha mais umas perguntas...}
+{356}{}{Valeu. Vou procurar por eles.}
+{357}{}{Claro, Capitão. Deixe-me ver o que posso fazer por você e seus amigos.}
+{358}{}{Claro, Capitão. Deixe-me ver o que posso fazer por você e seu amigo.}
+{359}{}{Só preciso checar seus sinais vitais primeiro... deite-se e vamos te conectar ao Autodoc aqui...}
+{361}{}{Nossa, seu amigo mutante tinha um monte de balas e estilhaços alojados no corpo. É um milagre ele não ter tido envenenamento por chumbo. Finalmente consegui tirar tudo. Aqui está.}
+{362}{}{Isso deve resolver o problema. Me avise se precisar de mais alguma cura.}
+{363}{}{Também preciso de cura.}
+{364}{}{Eu podia usar uma ajuda... Fui irradiado.}
+{365}{}{Fui envenenado. Pode me ajudar?}
+{366}{}{Obrigado, Doutor. Diga, o senhor sabe algo sobre implantes dérmicos?}
+{367}{}{Muito obrigado, Doutor. Diga, eu tinha outras perguntas pra fazer...}
+{368}{}{Provavelmente eu volto. Obrigado, Doutor.}
+{369}{}{Claro, Cidadão. Qual é o problema?}
+{370}{}{Claro, Capitão. Qual é o problema?}
+{371}{}{Claro. Qual é o problema?}
+{372}{}{Preciso de cura.}
+{373}{}{Fui irradiado.}
+{374}{}{Fui envenenado.}
+{375}{}{Pode curar meu amigo?}
+{376}{}{Pode curar meus amigos?}
+{377}{}{Sabe alguma coisa sobre implantes dérmicos?}
+{378}{}{Deixa. Eu tinha outras perguntas...}
+{379}{}{Nada. Obrigado, Doutor.}
+{380}{}{Muito bem. Só deixa eu checar seus sinais vitais... deita aí que vamos te ligar no Autodoc...}
+{382}{}{Isso deve resolver direitinho. Como cê tá se sentindo?}
+{383}{}{Ótimo. E aí, cê pode curar meu amigo também?}
+{384}{}{Ótimo. E aí, cê pode curar meus amigos também?}
+{385}{}{Sabe alguma coisa sobre implantes dérmicos?}
+{386}{}{Bem melhor, valeu. Eu tinha mais umas perguntas...}
+{387}{}{Ótimo. Obrigado, Doutor.}
+{388}{}{Muito bem. Só deixa eu checar seus sinais vitais... deita aí que vamos te ligar no Autodoc...}
+{390}{}{Isso deve resolver direitinho. Como cê tá se sentindo?}
+{391}{}{Bem melhor, valeu. Olha, antes que eu me envenene ou me contamine de novo, naquele tour que cê me deu, cê falou de uma vacina que dá resistência a veneno e radiação. Será que eu podia pegar uma?}
+{392}{}{Ótimo. E aí, cê pode curar meu amigo também?}
+{393}{}{Ótimo. E aí, cê pode curar meus amigos também?}
+{394}{}{Sabe alguma coisa sobre implantes dérmicos?}
+{395}{}{Bem melhor. Eu tinha umas perguntas pra você...}
+{396}{}{Ótimo. Obrigado, Doutor.}
+{397}{}{Guardas!}
+{398}{}{Zzzzzzz.}

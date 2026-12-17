@@ -1,0 +1,66 @@
+# 0. QUICK LOOK )
+{100}{}{Você vê o velho Algernon, de boca aberta.}
+{101}{}{Você vê Algernon.}
+{150}{}{Você vê um homem sujo, de boca aberta. Ele balança nos pés e assobia baixinho pra si mesmo.}
+{151}{}{Você vê Algernon. Ele parece estar jogando Missile Command na cabeça.}
+{200}{}{Piu Piu}
+{201}{}{Tumm!}
+{202}{}{Zark! Zark!}
+{203}{}{Ssssshhhhhuuuu... *BUM!*}
+{204}{}{Zap!}
+{205}{}{Bruuum! Buda-buda-bum!}
+{206}{}{Buda-buda-buda}
+{207}{}{Buda-buda-buda}
+{208}{}{Blamo! Blam blam blam!}
+{209}{}{Blam!}
+{210}{}{Ptáu! Ptáu!}
+{211}{}{Fuum!}
+{212}{}{Cabum!}
+{213}{}{Rata-tata-tata}
+{214}{}{Ca-buum}
+{220}{}{(Algernon olha pra você e dá um sorriso banguela.) Bum!}
+{221}{}{(O jovem de queixo caído olha pra você com um sorriso banguela. Costurado na camisa dele tem uma etiqueta pequena que diz "Algernon" em letra cursiva.) Bum!}
+{222}{}{(Quando ele vê suas armas, começa a apontar pra elas todo animado.) Bum!}
+{223}{}{Bum!}
+{224}{}{Ir embora.}
+{225}{}{Uh... cê quer ver uma dessas armas?}
+{226}{}{É, "bum" pra você também. Algernon, cê consegue melhorar alguma dessas coisas que eu tenho aqui?}
+{227}{}{Uh, sem "bum" agora não, valeu. Tchau.}
+{230}{}{Hã! Ré-ré! (Algernon dá uma risada gorgolejante, depois aponta o dedo pra você como se fosse uma arma.) Bam Bam!}
+{231}{}{Erra de mim, erra de mim! Toma isso! (Apontar o dedo pra ele como uma pistola.) PÁ! PÁ!}
+{232}{}{Ah. Eu morri. Eu vou pra um lugar melhor agora}
+{235}{}{(Algernon fica com uma expressão de choque no rosto, depois olha lentamente pro lugar onde você 'atirou' nele. De repente ele cambaleia, os olhos rolam pra dentro da cabeça e ele cai no chão, morto.)}
+{236}{}{Uh, Al? Cê tá bem?}
+{237}{}{Uh-oh.}
+{240}{}{(Ele não se move.)}
+{241}{}{(Começar a aplaudir.)}
+{245}{}{(Ele não levanta. E também não tá respirando.)}
+{250}{}{(O que cê quer dar pra ele?)}
+{251}{}{Dar uma de suas pistolas.}
+{252}{}{Dar um de seus rifles.}
+{253}{}{Dar seu combustível de lança-chamas.}
+{254}{}{Dê a ele uma das suas armas corpo a corpo.}
+{255}{}{Desculpa, acho que não tenho nada pra te dar, Al. Quem sabe da próxima vez.}
+{256}{}{Na verdade, acho que dar qualquer tipo de arma pra um retardado na cara é uma péssima ideia. Divertido, talvez, inteligente, não. Até mais.}
+{260}{}{(Al pega o item, e seus olhos brilham. Ele fica cutucando por alguns minutos, depois mais alguns, depois mais um pouco… uma hora depois, Al te devolve com um aceno de cabeça e um sorriso maligno.) *Booooooom.*}
+{261}{}{Diga... você pode melhorar ISSO?}
+{262}{}{Valeu, Al.}
+{265}{}{[Qual delas?]}
+{266}{}{Sua .44 Magnum?}
+{267}{}{Sua Desert Eagle.}
+{268}{}{Sua pistola laser Wattz 1000.}
+{269}{}{Sua pistola de plasma Glock 86.}
+{270}{}{Procure na sua mochila e dê a ele outra coisa...}
+{271}{}{Deixa quieto, Al. Até mais.}
+{272}{}{Deixa quieto, garoto... sem brinquedos pra você hoje. Tchau.}
+{276}{}{Seu rifle de caça Colt.}
+{277}{}{Seu rifle de assalto AK-112.}
+{278}{}{Seu FN FAL.}
+{279}{}{Seu rifle laser Wattz 2000.}
+{280}{}{Seu lança-chamas Flambe 450.}
+{281}{}{Seu rifle de plasma.}
+{291}{}{Quer dar um trago desse combustível de lança-chamas?}
+{292}{}{Aqui tem um pouco de combustível de lança-chamas. Cê consegue fazer algo com isso?}
+{301}{}{Dê a ele seu cassetete elétrico. Uh... depois de garantir que ele pegue pelo cabo primeiro.}
+{302}{}{Sua Manopla de Força Beat Co. "Bigger Frigger".}
+{400}{}{Eu matei o Al. Eu melhor sair daqui}

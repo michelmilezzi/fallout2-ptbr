@@ -1,0 +1,163 @@
+{100}{}{Você vê um rato-toupeira anormalmente grande.}
+{101}{}{Você vê O Cérebro.}
+{102}{}{Você vê um rato-toupeira albino enorme. Parece ter um crânio inchado e uma aparência particularmente inteligente.}
+{110}{}{Cê é ainda mais tolo que a maioria da sua espécie por me desafiar. Agora vai ter que morrer.}
+{120}{}{Não sei como cê entrou aqui -- mas deve conseguir achar o caminho de saída do mesmo jeito.}
+{121}{}{Não tenho tempo pra suas implicâncias. Tô planejando um jeito de dominar o mundo. Sai daqui.}
+{122}{}{Não me incomoda. Não vou avisar de novo.}
+{123}{}{É isso. Zomak! Mata ele pra mim!}
+{130}{}{A renovação tá próxima. Mas não vai chegar mais perto até cê terminar de reparar nosso Reator Atômico. (para si mesmo) Humanos... são tão decepcionantes.}
+{131}{}{Reparar o Reator Atômico?}
+{132}{}{Ah, é. Bom, então vou indo. Até mais.}
+{140}{}{Sinto o cheiro de um dos meus Talismãs em você, mas não lembro de ter dado nenhum pra você.}
+{141}{}{Eu achei.}
+{142}{}{Uh, cê deve ter esquecido.}
+{143}{}{É só minha loção pós-barba. Old Mice —- cê gosta?}
+{144}{}{Matei um dos seus drones e tirei do corpo dele ainda quentinho.}
+{150}{}{Tá pronto pra se tornar um de nós?}
+{151}{}{Nasci pronto. Onde eu assino?}
+{152}{}{Cê quer dizer virar um rato gigante?}
+{153}{}{Não quero nada do que você é.}
+{154}{}{Só quem é 'nós', ah, quer dizer, você?}
+{160}{}{Pra sobreviver, tanto Gecko quanto a Cidade do Vault vão precisar cooperar. A Cidade do Vault precisa da energia do nosso Reator Atômico pra expandir, e nós precisamos da tecnologia médica da Cidade do Vault. Se não cooperarmos, as duas cidades vão estagnar. A Cidade do Vault precisa nos ajudar a reparar nossa Usina.}
+{161}{}{Como você vai fazer eles fazerem isso?}
+{170}{}{Sou conhecido simplesmente como O Cérebro. Uma homenagem ao meu gênio. Poucas coisas dentro de Gecko, e só um pouco mais fora dela, escapam da minha atenção.}
+{171}{}{Mas você é só um rato gigante.}
+{172}{}{Você falou alguma coisa sobre eu me juntar a você?}
+{180}{}{Não me importa onde cê pegou isso. A questão real é se você pretende se juntar a nós e usá-lo de verdade.}
+{181}{}{Me juntar a vocês? Como assim?}
+{182}{}{Eu preferia limpar sua jaula do que me juntar a vocês.}
+{190}{}{Bem, como parte do meu plano pra dominar o mundo, pretendo recompensar meus seguidores ghouls encontrando um jeito de restaurar a humanidade deles.}
+{191}{}{Como você vai fazer isso?}
+{200}{}{Quando eu unir Gecko e a Cidade do Vault sob meu governo, vou dedicar os laboratórios médicos da Cidade do Vault pra achar um jeito de reverter os efeitos da radiação que transformou as pessoas em ghouls. Eles serão renovados, renascidos como humanos de novo.}
+{201}{}{Isso não parece tão mau assim.}
+{210}{}{O Ankh é um símbolo de vida. Depois que eu te der esse talismã, você vai ser um de nós. E seus camaradas vão ficar mais dispostos a te ajudar no caminho da Renovação. Mas cuidado a quem cê mostra isso.}
+{211}{}{Você tá pronto pra aceitar a Renovação e usar meu Talismã Ankh?}
+{212}{}{Tá bom, eu aceito seu Talismã Ankh.}
+{213}{}{Eu não quero me Renovar. Eu gosto de mim do jeito que sou. Não quero seu talismã.}
+{214}{}{Renovação? Como assim?}
+{220}{}{Aqueles idiotas na Cidade do Vault só assinaram a própria sentença de morte ao destruir nosso reator.}
+{221}{}{Agora eu tenho que pensar em outro jeito de dominar o mundo. Só sai daqui.}
+{222}{}{Já tive o suficiente da sua intromissão torpe. Zomak! Mata esse idiota pra mim.}
+{230}{}{Reparar o reator foi um excelente primeiro passo. Mais um passo é necessário pra garantir a sobrevivência tanto de Gecko quanto da Cidade do Vault.}
+{231}{}{Mais uma etapa?}
+{232}{}{Que cidadão preocupado você se tornou de repente.}
+{233}{}{Acho que já fiz mais que o suficiente. Até mais.}
+{234}{}{Por que um rato gigante falante tá tão preocupado com tudo isso?}
+{240}{}{Você se saiu bem. Tanto a Cidade do Vault quanto Gecko têm motivo pra celebrar. Com nosso reator funcionando na eficiência máxima, meu plano de dominar o mundo pode estar perto de se concretizar. Agora pode ir. Tenho trabalho a fazer.}
+{241}{}{Bem, com certeza não fiz isso por você. Até mais.}
+{242}{}{Grandes planos pra um rato mimado. Até mais.}
+{250}{}{Bom, o reator tá funcionando -- mas não muito eficientemente. Precisamos usar o computador central da Cidade do Vault pra analisar o relatório de produção do nosso reator.}
+{251}{}{O computador central da Cidade do Vault. Tenho certeza que gente de mente tão aberta assim ficaria feliz em ajudar um rato mutante gigante e uma cidade cheia de ghouls.}
+{252}{}{Como você propõe fazer isso acontecer?}
+{260}{}{Cidadão preocupado? De certa forma. Pra dominar o mundo, tenho que garantir que sobre algo que valha a pena dominar. Preciso construir uma base de poder forte usando Gecko e a Cidade do Vault.}
+{261}{}{Um rato tramando pra dominar o mundo?}
+{270}{}{Bom, apesar do que você pensa sobre um roedor governar o mundo, as ações que proponho beneficiariam milhares de cidadãos da Cidade do Vault e de Gecko. Você pode não se importar comigo ou com meus motivos, mas os resultados ainda valem a pena.}
+{271}{}{Por que não me conta sobre esse último passo, e eu penso em ajudar.}
+{272}{}{Só de pensar que já te ajudei de alguma forma, minha pele se arrepia. Vou embora. Até mais.}
+{280}{}{Bem, eles vão deixar você se puder mostrar o quanto isso os beneficia. Temos um relatório econômico que prova que otimizar a usina atômica de Gecko beneficia diretamente a Cidade do Vault. Vou avisar nossos camaradas aqui em Gecko sobre sua missão.}
+{281}{}{Eles vão te dar o Regulador de Magnetosfera Hidroelétrica se você provar que isso beneficia a Cidade do Vault. Preparei um relatório econômico que detalha exatamente o quanto reparar nossa usina beneficia a Cidade do Vault. Vou avisar nossos camaradas aqui em Gecko sobre sua missão.}
+{282}{}{Isso é ótimo, mas quem na Cidade do Vault sequer pensaria em ler uma coisa dessas?}
+{283}{}{Por que cê não fala com aquele saco velho de ar quente, aquele fedorento do Festus, lá na Usina de Energia, e vê se ele consegue tirar alguma informação útil daquele crânio podre? Ele deve saber de um jeito de otimizar a Usina. Vou avisar nossos camaradas aqui em Gecko sobre sua missão.}
+{284}{}{Parece uma boa ideia. Adeus.}
+{290}{}{Acho que o McClure é o único membro do Conselho da Cidade do Vault com juízo suficiente pra enxergar além dos preconceitos dele. Ele vai garantir que você consiga o que precisa.}
+{291}{}{Nem morto, de jeito nenhum, vou ser seu mensageiro.}
+{292}{}{Bom, acho que vale a tentativa. Onde eu acho o disco?}
+{300}{}{Cê precisa subir, até o ferro-velho. Procure um ghoul chamado Gordon. Ele tem o Disco de Dados Econômicos que cê precisa. Vai levar meu talismã, assim ele vai saber que deve te dar o disco.}
+{301}{}{Que talismã?}
+{310}{}{Cê tem certeza que quer condenar todos os cidadãos das duas cidades a uma morte lenta?}
+{311}{}{Bom, acho que não. Tá, me diz onde acho o disco.}
+{312}{}{Melhor uma morte lenta do que ser governado por um rato. Adeus.}
+{320}{}{(Fungada, fungada) Hmmm, sinto o aroma inconfundível de Cheezy Poofs em você. Cê não tem uns de sobra, tem? Eu simplesmente amo Cheezy Poofs.}
+{321}{}{Hmm, não. Nenhum Cheezy Poof aqui.}
+{322}{}{Acho que posso ceder uns Cheezy Poofs.}
+{330}{}{Agora cê é um de nós. Em breve, vou dominar o mundo e todos vocês serão Renovados.}
+{331}{}{Uh, é. Seja lá o que cê disser.}
+{332}{}{Chega. Já deu. Isso acaba aqui e agora. Alguém tem que te esmagar até você deixar de existir -— e esse alguém sou eu.}
+{340}{}{Bom, então, suponho que não temos mais nada a dizer um ao outro. Mas cê sabe que não posso permitir que saia daqui vivo, a menos que seja um de nós.}
+{341}{}{Prefiro morrer a me juntar a vocês.}
+{342}{}{Hmm, talvez eu tenha sido precipitado no meu julgamento.}
+{343}{}{Pode vir, Willard.}
+{350}{}{Seu idiota. Zomak! Mata esse intruso pra mim.}
+{360}{}{Vocês humanos têm tolerâncias tão limitadas. Eu teria continuado um rato normal se vocês humanos não tivessem feito o possível pra destruir o mundo. Se não fosse pela radiação, eu não seria o que sou hoje.}
+{361}{}{E o que é isso, exatamente?}
+{370}{}{Agora que tudo já foi explicado pra você, tá pronto pra se juntar a nós?}
+{371}{}{Bom, acho que sim.}
+{372}{}{Tô convencido, sim. Convencido de que preciso sair desse hospício.}
+{380}{}{Eu era só mais um rato normal num laboratório de pesquisa avançada. Aí, um dia, aconteceram explosões. Nossas gaiolas se abriram, e fomos encharcados com algum tipo de fluido de um tanque enorme.}
+{381}{}{E depois?}
+{390}{}{Eu me arrastei pra fora. Enquanto começava a curar, percebi que tinha mudado. Tentei me comunicar com as pessoas, mas todas só tentavam me matar. Humanos são violentos demais pra sobreviver sob a própria liderança -- mas essa é outra história. O primeiro passo é consertar o reator.}
+{391}{}{Consertar o reator?}
+{400}{}{Sim. Você precisa conseguir um Regulador de Magnetosfera Hidroelétrico da Cidade do Vault pra consertar o reator de Gecko. Se não conseguir, a Cidade do Vault vai sem dúvida atacar Gecko. Claro, ao destruir o reator, eles vão condenar a si mesmos também, no fim das contas.}
+{401}{}{Condenar a si mesmos? Como assim?}
+{402}{}{Por que a Cidade do Vault me daria uma peça pra Usina Atômica de Gecko?}
+{410}{}{Você tem que mostrar pra eles que é do próprio interesse deles fazer isso. As pessoas se deixam manipular facilmente pelo próprio interesse.}
+{411}{}{Não acho que o pessoal da Cidade do Vault vai me dar uma peça pra sua usina atômica.}
+{420}{}{Mas agora, você não tem algo pra fazer?}
+{421}{}{Uh, acho melhor eu ir resolver esse lance da usina atômica. Tchau.}
+{422}{}{Tenho sim. Preciso sair logo daqui.}
+{430}{}{Meu nariz é bem apurado. Tenho certeza que você tem Cheezy Poofs. Me dá um pouco agora mesmo. Por favor.}
+{431}{}{Só vai conseguir meus Cheezy Poofs arrancando dos meus dedos frios e sem vida.}
+{432}{}{Ah, ei. O que é isso no meu bolso? Acho que eu tinha uns Cheezy Poofs guardados. Quem diria?}
+{440}{}{(crec, nhom, crec) Mmmm, eu amo Cheezy Poofs, eles são tão, bem, uh, Cheesy. Por isso, você agora é membro do meu culto especial, e vai me ajudar a conquistar o mundo.}
+{441}{}{(crec, nhom, crec) Mmmm, eu amo Cheezy Poofs, eles são tão, bem, uh, Cheesy. Fui sábio ao deixar você entrar no meu culto. Não tem alguma coisa que você devia estar fazendo agora?}
+{442}{}{(crec, nhom, crec) Mmmm, eu amo Cheezy Poofs, eles são tão, bem, uh, Cheesy.}
+{443}{}{(crec, nhom, crec) Mmmm, eu amo Cheezy Poofs, eles são tão, bem, uh, Cheesy.}
+{444}{}{Certo.}
+{450}{}{Que seja. Zomak! Mata esse idiota pra mim. Mas cuidado com os Cheezy Poofs!}
+{460}{}{Você precisa usar o disco de Dados do Reator no Computador Central da Cidade do Vault. Pode entrar escondido e usá-lo ou, se tiver o disco de Dados Econômicos, pode ir até o McClure.}
+{461}{}{Disco de Dados Econômicos?}
+{462}{}{Ah, tá.}
+{463}{}{Só leva o disco de Dados do Reator Analisado pro Festus e ele vai inserir os dados pra fazer o reator funcionar direito.}
+{464}{}{Bem, quando você conseguir um Regulador de Magnetosfera Hidroelétrica da Cidade do Vault, traga de volta pro reator. Depois você pode tentar convencer aquela lesma pomposa do Festus a instalar a peça, ou usar o robô de reparo pra instalar, ou até instalar você mesmo, claro - desde que alguém faça isso, tudo vai ficar bem.}
+{465}{}{Como eu consigo a peça na Cidade do Vault?}
+{466}{}{Ah, entendi. Bem, obrigado pela informação. Até mais.}
+{467}{}{O Festus é o velho ranzinza que cuida da usina de energia atômica. Ele é velho, resmungão e implicante, mas realmente sabe das coisas sobre como rodar a usina. O escritório dele fica lá no extremo sudeste da usina. Leva o disco de dados pra ele e ele vai saber como usar.}
+{468}{}{Ah, entendi. Certo. Obrigado. Até mais.}
+{500}{}{(pensando sozinho) Tantas coisas se vão. Os tempos não são mais os mesmos. (suspiro) Sinto que meu único parente que restava morreu. Louco, ele era, mas eu queria que não fosse assim. Eu tinha esperança de que ele encontrasse alguma felicidade mesmo na velhice caduca. (pra você) Bem, já chega de minhas lamentações tristes.}
+{501}{}{Uh, tá bom.}
+{504}{}{Um Regulador de Magnetosfera Hidroelétrica. Essa é a peça que você precisa buscar na Cidade do Vault. Depois precisa trazer de volta pra cá e instalar no reator.}
+{505}{}{Instalar no reator? Como eu faço isso?}
+{506}{}{Ah, tá. Valeu.}
+{510}{}{Os dados de otimização do reator foram gravados no disco que você tem pelo Computador Central da Cidade do Vault. Agora só falta você levar o disco pro Festus, aquele saco de vento pomposo. Ou, imagino, cê pode simplesmente usar o disco no terminal de controle do robô do reator, se não aguentar falar com o Festus.}
+{511}{}{Festus? Quem é esse?}
+{512}{}{Ah, tá. Valeu. Até mais.}
+{600}{}{A Renovação tá próxima. Mas ela não vai chegar mais perto se você não for logo consertar o nosso reator atômico. (para si mesmo) Humanos... tão decepcionantes.}
+{601}{}{A Renovação já tá quase aqui, mas ela não vai chegar mais perto se você não usar o disco de Dados do Reator no Computador Central da Cidade do Vault. Argh! Até um humano devia conseguir entender isso.}
+{602}{}{Você tá tão perto de trazer os meios pra Renovação a todos nós. Bastava você dar o disco de Dados do Reator, que já foi analisado, pro Festus.}
+{603}{}{Você sabe que precisa pegar o Regulador de Magnetosfera Hidroelétrica na Cidade do Vault pra instalar no nosso reator atômico. Às vezes acho que a Renovação nunca vai chegar enquanto eu tiver que depender de humanos.}
+{604}{}{Consertar o reator? Como assim?}
+{605}{}{Usar o disco de Dados do Reator? Como é que eu faço isso?}
+{606}{}{Eu tenho que dar isso pro Festus?}
+{607}{}{Um Hidro-sei-lá-o-quê? Hã?}
+{608}{}{O que é essa história do reator?}
+{609}{}{Entregar pra quem?}
+{610}{}{Ah, é. Bom, então eu já vou indo. Até mais.}
+{620}{}{Sou conhecido simplesmente como O Cérebro. Uma homenagem ao meu gênio. Poucas coisas dentro de Gecko, e só um pouco mais fora dela, escapam da minha atenção.}
+{621}{}{Mas você é só um rato gigante.}
+{622}{}{Você falou alguma coisa sobre eu me juntar a você?}
+{630}{}{As ações que eu proponho beneficiariam milhares de cidadãos da Cidade do Vault e de Gecko. Você pode não gostar de mim, nem dos meus motivos, mas os resultados ainda valem muito a pena.}
+{631}{}{Você recebeu o disco de Dados do Reator, agora só falta usar.}
+{632}{}{Cê já mandou analisar o disco de Dados do Reator, agora precisa fazer alguma coisa com ele.}
+{633}{}{Nosso reator atômico precisa de uma peça se a gente quiser ter chance de fazê-lo funcionar direito.}
+{634}{}{Cê conseguiu os dados que a gente precisa pra otimizar o reator atômico. Agora só falta entregar pro Festus.}
+{635}{}{Por que cê não me conta o que é isso que tá propondo?}
+{636}{}{Usar o disco de Dados do Reator? Como eu vou fazer isso?}
+{637}{}{Bom, eu já tinha sacado, mas o quê?}
+{638}{}{Uma peça? Que tipo de peça?}
+{639}{}{Por que cê não me conta sobre essa última etapa e eu penso em ajudar.}
+{640}{}{Entregar pra quem?}
+{641}{}{Mais uma etapa?}
+{650}{}{Bom, apesar do que cê pensa sobre um roedor governar o mundo, as ações que eu proponho iam beneficiar milhares de cidadãos da Cidade do Vault e de Gecko. Cê pode não gostar de mim ou dos meus motivos, mas os resultados ainda valem a pena.}
+{651}{}{Cê recebeu o disco de Dados do Reator, agora precisa fazer alguma coisa com ele.}
+{652}{}{Cê já mandou analisar o disco de Dados do Reator, agora precisa usá-lo.}
+{653}{}{Nosso reator atômico precisa de uma peça se a gente quiser ter chance de fazê-lo funcionar direito.}
+{654}{}{Por que cê não me conta sobre essas ações que tá propondo?}
+{655}{}{Usar o disco de Dados do Reator? Como eu vou fazer isso?}
+{656}{}{Bom, eu já tinha sacado, mas o quê?}
+{657}{}{Tipo o quê?}
+{658}{}{Uma peça? Que tipo de peça?}
+{659}{}{Por que cê não me conta sobre essa última etapa e eu penso em ajudar?}
+{670}{}{O reator, sempre o reator (suspiro). Volte quando tiver feito algum progresso nele.}
+{671}{}{Volte mais tarde. Tô me comunicando com um poder superior, ou coisa assim (ah, francamente).}
+{700}{}{Não tenho mais nada a dizer pra você.}

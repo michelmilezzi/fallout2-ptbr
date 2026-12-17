@@ -1,0 +1,473 @@
+{100}{}{Você vê um homem alto com tatuagens no rosto e um grande osso atravessado no nariz.}
+{101}{}{Você vê Sulik.}
+{102}{}{Você vê um Tribal alto e musculoso. Ele tem um osso atravessado no nariz, tatuagens no rosto e um jeito confiante e tranquilo.}
+{103}{}{.}
+{104}{slk1}{Ei, amigo. Nosso nome é Sulik. O que cê tá precisando.}
+{105}{}{Uh?}
+{107}{slk2a}{Ah, não. Não fala com a gente. Um de vocês levou nossa irmã. Karma ruim... pra você.}
+{108}{slk2b}{Ah, não. Nós e eu não fala com dono de escravo nenhum.}
+{109}{slk3}{A maioria das pessoas tem espíritos maus. Você? Você tem espíritos idiotas. Vai ver o xamã, pede um buraco na cabeça... Buraco grande... Bem grande... Enorme.}
+{110}{}{Nuh?}
+{111}{}{Ahã!}
+{112}{}{Gug! (você parece preocupado)}
+{113}{slk4}{Não quer um buraco? Vai ver o Torr, ele é seu irmão de espírito. Ele trabalha pra Maida-sem-sorriso. Igual nós e eu.}
+{114}{}{Uh-huh.}
+{115}{}{Huh?}
+{116}{slk5a}{Ah, merda, amigo. Escravagistas levaram nossa irmã. Fomos beber, depois fomos quebrar tudo. Agora tô pagando a Maida. Quando isso acabar, a gente vai procurar nossa irmã.}
+{117}{slk5b}{Agora a gente tá se preparando pra partir. Vamos procurar nossa irmã. Ela foi pega por escravagistas.}
+{118}{}{Uh?}
+{119}{}{Hmm, quanto cê tem que pagar antes de poder ficar livre?}
+{120}{}{Uh-huh.}
+{121}{}{Tô procurando uma coisa. Talvez cê pudesse vir comigo.}
+{122}{slk6}{A gente deve $350 pra Maida. Cê vai pro sul? A gente anda com você e procura a mana. Cê tem os $350?}
+{123}{}{Não-não.}
+{124}{}{Ahã!}
+{125}{}{Aqui estão os $350.}
+{126}{}{Quem é 'a gente'?}
+{127}{}{Pode ser, Sulik. Deixa eu te perguntar uma coisa, porém.}
+{128}{}{$350 é muita grana. Cê vai ficar aqui por um bom tempo. Adeus.}
+{129}{}{Um mestre provavelmente te mantém longe de encrenca. Acho que cê não vai pro sul tão cedo. Adeus.}
+{140}{slk6a}{Os espíritos tão comigo, parceiro! Eles tão em todo lugar. Às vezes falam.}
+{141}{}{Tipo uns morcegos extras no telhado, né?}
+{142}{}{Que espíritos?}
+{143}{}{Tá... Posso te perguntar outra coisa?}
+{150}{slk6b}{Isso é engraçado, parceiro. Pelo menos o Vovô Osso acha. Ele diz que cê tem sagacidade. Diz que vai precisar dela.}
+{151}{}{Por quê?}
+{152}{}{Quem é Vovô Osso?}
+{153}{}{Posso te perguntar outra coisa?}
+{160}{slk6c}{Ele teve um pressentimento sobre você. Vovô Osso é um espírito muito esperto.}
+{162}{}{Que pressentimento?}
+{170}{slk6d}{Espíritos tão em todo lugar. Viaja com a gente. Vovô Osso faz a maior parte da conversa.}
+{171}{}{Eu queria perguntar mais uma coisa.}
+{180}{slk6e}{É tudo que ele diz agora. Espíritos veem e falam diferente. Não são como gente normal.}
+{181}{}{E você teria alguma ideia do que é normal?}
+{182}{}{Me fala sobre o Vovô Osso.}
+{190}{slk6f}{Ele espírito forte. Muita honra carregar ele.}
+{191}{}{Espera. Cê tá falando desse osso no seu nariz?}
+{200}{slk6g}{Fico com ele perto. Mais fácil tocar espírito dele. Por isso ele fala mais.}
+{201}{}{Ei, eu só consigo ouvir você falando até agora.}
+{210}{slk6h}{Nós vamos se dar bem.}
+{211}{}{Talvez a gente converse mais depois. Tchau.}
+{220}{slk7}{Vic o traidor, isso sim. Vem na aldeia, diz que sabe dos escravagistas, manda a gente ir vê-lo. A gente vai, ele não tá lá.}
+{221}{}{Sua irmã foi levada por escravagistas?}
+{222}{}{Deixa eu te perguntar outra coisa.}
+{223}{}{Acho que é tudo que preciso saber por agora. Adeus.}
+{230}{slk8}{Nós e eu te agradecemos. Nome é Sulik. Como podemos pagar?}
+{231}{}{Uh.}
+{232}{}{Tchau tchau.}
+{233}{}{Quem é "nós"?}
+{234}{}{Foi um prazer ajudar, Sulik. Me fala sobre você.}
+{235}{}{Que tal me contar o que tá acontecendo na cidade?}
+{236}{}{Eu só não queria mais te ver preso aqui. Adeus.}
+{237}{}{Me conta sobre você.}
+{240}{slk9a}{Nós e eu faremos isso.}
+{241}{slk9b}{Nós e eu somos o espírito da ira, mano.}
+{243}{slk10a}{Entendido, mano.}
+{244}{slk10b}{Nós e eu estamos prontos pra lutar.}
+{246}{slk11a}{Nós somos como uma tartaruga, mano.}
+{247}{slk11b}{Nós e eu faremos.}
+{250}{slk12a}{Essa viagem tá ruim, mano.}
+{251}{slk12b}{Já nos sentimos melhor.}
+{253}{slk13a}{Tá tão ruim que dói tudo em nós.}
+{254}{slk13b}{Os espíritos acham que nós e eu vamos nos juntar a eles em breve.}
+{257}{slk14a}{Espírito do veneno fazendo casa em mim.}
+{258}{slk14b}{Espírito venenoso entrando, espíritos bons saindo rápido.}
+{260}{slk15a}{Um espírito maligno tá nos possuindo, mano. Tufos de cabelo tão caindo!}
+{261}{slk15b}{Nós e eu brilhando! Espírito muito mau aqui.}
+{263}{slk16a}{Esse é um lugar bom. Talvez ninguém tente nos matar, pra variar.}
+{264}{slk16b}{Vovô Osso diz que esse é um lugar bom.}
+{267}{slk17a}{Espíritos maus espreitam aqui. Precisamos seguir andando.}
+{268}{slk17b}{Vovô Osso diz que devíamos sair daqui.}
+{270}{slk18a}{A gente já esteve em lugar ruim antes. Isso aqui é pior.}
+{271}{slk18b}{Vovô Osso diz que esse lugar é ruim. Se ele fala, você e a gente precisa escutar.}
+{280}{slk21}{Sis foi comerciar em outra vila e nunca voltou. A gente vai procurar ela.}
+{281}{}{O que você encontrou?}
+{290}{slk22}{A gente sabe que tem traficante de escravo em Den. Quando a gente for livre, a gente cai fora daqui.}
+{291}{}{Me fala sobre outra coisa.}
+{292}{}{Acho que é isso que eu precisava saber por agora. Adeus.}
+{300}{slk23a}{A gente só diz não.}
+{301}{}{Entendi. É só isso que eu precisava saber por agora. Até mais.}
+{302}{slk23b}{A gente só usa a erva suprema.}
+{310}{slk25a}{Ela que manda. A gente paga e vai procurar a sis.}
+{311}{slk25b}{Maida costumava mandar na nossa vida. Ela acha que é dona da gente - não tá feliz que a gente é livre.}
+{312}{}{Hmm, me fala sobre outra coisa.}
+{320}{slk26a}{Eles não querem falar agora.}
+{321}{slk26b}{Os espíritos às vezes são difíceis de entender. Eles veem coisas que você e a gente não vê.}
+{322}{slk26c}{Os espíritos tão dispostos a falar. O que você quer?}
+{323}{}{Uh?}
+{324}{}{Nuh.}
+{325}{}{Não-não.}
+{326}{}{O que eles te dizem sobre esse lugar?}
+{327}{}{O que eles te dizem sobre nossas chances?}
+{328}{}{Prefiro falar de outra coisa.}
+{329}{}{Acho que não quero saber o que os espíritos pensam.}
+{350}{slk27aa}{Todos eles dizem que nuvens escuras estão se juntando.}
+{351}{slk27ab}{Vovô Osso diz que todos se foram.}
+{352}{slk27ac}{Espíritos veem mais se juntando a eles. Muitos mais.}
+{360}{slk27ba}{Vovô Osso diz que todos estão parados sobre a Grande Água... Também não faz sentido pra nós.}
+{361}{slk27bb}{Espíritos não entendem a razão de terem ido. Veem, mas não entendem.}
+{362}{slk27bc}{Dizem que havia um espírito forte aqui. De algum jeito, foi por isso que todos foram levados.}
+{370}{slk27ca}{Espíritos maus não estão matando o gado.}
+{371}{slk27cb}{Espírito mau sob algo... estala. Não sei bem o que isso quer dizer.}
+{380}{slk27da}{Vovô Osso diz que esse lugar tá cheio de gente má.}
+{381}{slk27db}{Dizem que as pessoas se perdem aqui com muita facilidade. De várias formas.}
+{382}{slk27dc}{Ei! Dizem que tem outro espírito de osso aqui. Precisando de ajuda.}
+{390}{}{Todos eles tão bem tristes. Dizem que vem um tempo em que só vai haver espíritos de osso aqui.}
+{391}{}{Esse lugar não tem futuro. Nós e cê precisam fazer alguma coisa.}
+{400}{slk27fa}{Vovô Osso rindo, mesmo não sendo graça. A luta é por algo perdido, não roubado.}
+{401}{slk27fb}{Espíritos não tão felizes. Outros fingem ser espíritos, tentam assustá-los como se fossem crianças.}
+{402}{slk27fc}{Aquele que tá com os espíritos, não tá... Foi isso que disseram.}
+{403}{slk27fd}{Nem todo mundo enterrado tá morto.}
+{410}{slk27ga}{Vovô Osso diz que as coisas podem melhorar, mas a ajuda precisa vir de fora.}
+{411}{slk27gb}{Um lugar ajuda o outro, ajuda a si mesmo. É triste que não vejam isso com os olhos abertos.}
+{420}{slk27ha}{A gente precisa ir aonde os espíritos vão, só não pode ser o que eles são.}
+{421}{slk27hb}{Esse aqui não é o tal, mas ajuda a ser o tal... talvez os espíritos saibam mais, talvez não. Eu e nós achamos que eles gostam de falar assim.}
+{430}{slk27ia}{Os espíritos dizem que esses foram tocados pela sombra da cidade das luzes.}
+{431}{slk27ib}{A cabeça não tá com o corpo.}
+{440}{slk27ja}{Os espíritos veem dois caminhos, unindo outros. O caminho ruim leva às sombras ruins numa área brilhante. O caminho bom leva a um lugar brilhante que nasceu das sombras.}
+{441}{slk27jb}{Não mande eles pras luzes.}
+{442}{slk27jc}{Convença eles a fazer parte de algo maior.}
+{450}{slk27ka}{Nenhum espírito guia essas mãos.}
+{451}{slk27kb}{Um junco se dobra, um carvalho é arrancado pela raiz.}
+{452}{slk27kc}{Você pode fazer um amigo aqui.}
+{460}{slk27la}{Quem envenenou a juventude?}
+{461}{slk27lb}{O certo é certo.}
+{462}{slk27lc}{Esse lugar tá cheio de veneno.}
+{470}{slk27ma}{Os que ficam na frente atacam pelas costas.}
+{471}{slk27mb}{O chão brilha com uma luz que não vem dos espíritos.}
+{480}{slk27na}{Você precisa ser uma ponte entre os lados.}
+{482}{slk27nb}{Cale o que está sob a água, ou a salvação da sua tribo vai junto pro fundo.}
+{483}{slk27nc}{Aquilo que empurra a grande árvore de aço pro céu deve ir embalar a tribo.}
+{484}{slk27nd}{Seu povo vale mais que o ouro negro. Carregue-os com o mesmo cuidado.}
+{490}{}{Os que parecem espíritos, mas não são, guardam muitos segredos.}
+{491}{}{Como uma cebola, há muitas camadas, quase todas escondidas.}
+{492}{}{A máquina de elevação pode te levar a lugares inesperados.}
+{500}{slk27pa}{Os espíritos veem a sombra que lançou sua sombra aqui antes.}
+{501}{slk27pb}{Há coisas perigosas aqui.}
+{502}{slk27pc}{Há outras sombras vindas daquela que lançou sua sombra aqui.}
+{510}{slk27qa}{Levado. Tudo levado.}
+{511}{slk27qb}{Os espíritos veem a mesma nuvem devoradora indo pra sua casa.}
+{512}{slk27qc}{Tudo levado pra Grande Água Salgada.}
+{520}{slk27ra}{O que cê busca não tá aqui. O caminho pra isso, sim.}
+{521}{slk27rb}{Ande pelo caminho silencioso e aprenda muito.}
+{522}{slk27rc}{Uma semente forte foi plantada aqui. Uma boa semente.}
+{530}{slk27sa}{Uma casca vazia repousa abaixo dos que repousam.}
+{531}{slk27sb}{Garras da morte estão perto.}
+{532}{slk27sc}{Uma pequena morte vai te seguir.}
+{540}{slk27ta}{A voz é mais alta que o som de qualquer arma.}
+{541}{slk27tb}{O mal salta por aqui.}
+{542}{slk27tc}{O caminho do mal tá bem claro aqui.}
+{550}{}{Há um grande conhecimento aqui.}
+{551}{}{Um caminho mais forte pro futuro começa em lugares tão pequenos assim.}
+{560}{slk28a}{Nóis precisa de um tempinho pra ficar sozinho.}
+{561}{slk28b}{Tá precisando de um tempo. Uma fumadinha, um pensadinha.}
+{600}{}{Ok. Obrigado.}
+{704}{slk28a}{Nóis precisa de um tempinho pra ficar sozinho.}
+{705}{slk28b}{Tá precisando de um tempo. Uma fumadinha, um pensadinha.}
+{706}{slk29a}{Deixa nóis te mostrar como se faz na nossa tribo.}
+{707}{slk29b}{Nóis conhece bem a terra e os ventos. Nóis cuida dessa aí.}
+{708}{slk29c}{Espíritos-ósseos vão nos ajudar nessa.}
+{709}{slk30a}{Nóis tá tipo feio de... você.}
+{710}{slk30b}{É, cê tá precisando que a gente fique perto. Pra te manter fora de problema.}
+{711}{slk30c}{Nóis e eu ficamos perto se cê prometer comprar sabão na próxima cidade.}
+{712}{slk31a}{Pode deixar.}
+{713}{slk31b}{Nóis tá aqui se precisar.}
+{714}{slk31c}{Provavelmente é bom manter uma distância. Gente tentando te matar toda hora.}
+{715}{slk32a}{Sem problema.}
+{716}{slk32b}{Boa ideia. Cê provavelmente vai levar tiro de qualquer jeito.}
+{717}{slk32c}{Nóis e o meu nariz agradece.}
+{718}{slk33a}{Hora de uma ervinha-superba de qualquer jeito. Mais pra nóis.}
+{719}{slk33b}{Parece um plano. Coisa ruim te seguindo pra todo lado do mesmo jeito.}
+{720}{slk33c}{Boa sorte pra você, amigo. A gente tá achando que cê vai precisar dela.}
+{721}{slk34a}{A gente tá aqui.}
+{722}{slk34b}{Vamo tirar uma soneca, fala com o Vovô Osso. Não vamo pra lugar nenhum.}
+{723}{slk34c}{Esse lugar parece bom pra descansar um pouco.}
+{724}{slk35a}{Ei, amigo, só nos manda sair da sua frente.}
+{725}{slk35b}{Desculpa, amigo.}
+{726}{slk35c}{A gente sai da sua frente, sem problema.}
+{727}{slk36a}{Pode deixar.}
+{728}{slk36b}{Vovô Osso tá falando a mesma coisa.}
+{729}{slk36c}{Muita briga. Precisa de arma melhor.}
+{730}{slk37a}{Espíritos ajudam também. Isso e armadura já é quase o suficiente perto de você.}
+{731}{slk37b}{Boa ideia. Cê atrai gente brava que nem mosca em bosta de pasto.}
+{732}{slk37c}{Com você por perto, a gente precisa de tudo que puder conseguir.}
+{733}{slk37d}{Tá pesado demais, amigo. A gente gosta de dançar longe das coisas ruins.}
+{734}{slk38a}{Se cê precisa, cê tem.}
+{735}{slk38b}{Vamo fazer isso.}
+{736}{slk38c}{Trocar não é problema, amigo. Mas só tem um Vovô Osso. Desculpa.}
+{737}{slk39a}{Isso é uma coisa boa, amigo.}
+{738}{slk39b}{Pode deixar.}
+{739}{slk39c}{A gente não queria parecer uma menininha por causa disso, mas...}
+{740}{slk39d}{Sem problema, mano. A gente é forte.}
+{741}{slk39e}{Espíritos cuidaram da gente. Tá tudo bem.}
+{742}{slk40a}{Eu e a gente vamo dar uma olhada.}
+{743}{slk40b}{Vovô Ossada tá falando que a gente devia ter cuidado.}
+{744}{slk40c}{Sem problema. Garante que tá seguro pro nosso mano.}
+{745}{slk41a}{De agora em diante cê dá dois por um nas trocas... Brincadeira. Vovô Ossada diz que cê fez uma cara engraçada - que nem essa.}
+{746}{slk41b}{Beleza.}
+{747}{slk41c}{O que é nosso é seu, mano.}
+{750}{slk42}{Eu e a gente te agradece. Cê tá tentando fazer o bem, só que não tem a grana. Será que cê consegue arrumar um pouco?}
+{751}{}{Uh.}
+{752}{}{Foi mal, deve ter contado errado. Até mais.}
+{753}{}{Achei que tinha o suficiente. Desculpa. Deixa eu te perguntar uma coisa.}
+{754}{slk43a}{É. A gente vai dar isso pra Maida. Aí a gente fica livre. Quer que a gente vá indo?}
+{755}{slk43b}{É. Cê pode ser feio por fora, mas por dentro é bem maneiro. Agora a gente tá livre pra achar a mana.}
+{756}{slk43c}{Ah, é. Muito maneiro. A gente iria com cê, mas cê já é uma multidão.}
+{757}{}{Não-não.}
+{758}{}{Uh-huh.}
+{759}{}{Agora não, valeu.}
+{760}{}{Isso seria ótimo.}
+{761}{slk44a}{Eu e a gente sabe muita coisa. Viaja desde a Grande Água Salgada até a terra dos lagartos mordedores.}
+{762}{slk44b}{Nós e eu ficaremos felizes em responder.}
+{763}{}{Me fale sobre a Grande Água Salgada.}
+{764}{}{Lagartos Mordedores?}
+{766}{}{Por que cê viajou tanto?}
+{767}{}{O que cê tá fazendo aqui?}
+{768}{}{Eu tô interessado em umas informações locais.}
+{769}{}{Cê gostaria de vir comigo? A gente talvez ache sua irmã durante minhas viagens.}
+{770}{}{Acho que não preciso saber de mais nada agora.}
+{771}{slk45}{O lar da tribo é perto da Grande Água Salgada. Duas luas daqui, fren.}
+{772}{}{Deixa eu te perguntar outra coisa.}
+{773}{}{Duas luas? Isso é longe. Como cê viajou tanto assim em segurança?}
+{774}{}{É só isso que eu precisava por agora. Adeus.}
+{775}{slk46}{Geckos. Os pequenos não mordem forte. São os Dourados. Eles atravessam sua perna como um cano velho.}
+{776}{slk47}{Um mercador chamado Vic deveria estar aqui. Ele dizia saber sobre escravagistas. A gente chegou, não deu pra achar ele, ficou bem quente.}
+{777}{}{Vic tá aqui, mas acho que ele não sabe muito sobre escravos. Além de ter sido mantido como um no Antro, isso sim. Me fale outra coisa.}
+{778}{}{Tchau.}
+{779}{slk48a}{Escravagistas pegaram nossa irmã. Achamos que Vic tivesse informação. Não deu pra achar ele, ficamos p. da vida, bebemos como um peixe. Espíritos da Ira e do Caos apareceram e agora temos que pagar uma grana pra consertar.}
+{780}{slk48b}{A gente tá tentando saber pra que lado ir pra achar os escravagistas que levaram a irmã. Talvez ao sul.}
+{781}{slk48c}{Indo procurar a irmã. Achamos que vamos pro sul, mas ainda não temos certeza. Cê quer companhia?}
+{782}{}{Cê tava procurando o mercador Vic?}
+{783}{}{Cê tem que pagar pelos danos?}
+{784}{}{Uh! Uh, uh!}
+{785}{}{Vou seguir pro Sul. Cê é bem-vindo pra viajar comigo.}
+{786}{}{Tá procurando sua irmã?}
+{787}{slk50}{Fren, com todos os espíritos andando comigo, não tenho medo de viajar pra lugar nenhum.}
+{790}{slk52a}{Cê é má notícia andando. Vovô Osso diz que a gente vai acumulando carma ruim só de ficar perto de você.}
+{791}{slk52b}{Chegamos. Vovô Osso diz que a gente pode achar a mana com você.}
+{792}{}{Uh.}
+{793}{}{Espero que sim. De qualquer jeito, vai ser bom viajar com você, e, uh, com o osso do seu avô.}
+{794}{slk53}{Não é só o Vovô Osso, são todos os espíritos da tribo. Vovô Osso só é mais sábio e forte que os outros. Vamo nessa.}
+{795}{}{Uh, é. Tá bom, Sulik.}
+{796}{slk54}{No que eu e nós podemos te ajudar?}
+{797}{}{Tenho umas perguntas pra você.}
+{798}{}{Onde eu acho comércio, um curandeiro ou um quarto?}
+{799}{}{Já ouviu falar de um Garden of Eden Creation Kit?}
+{800}{}{O que tá rolando na cidade?}
+{801}{}{O que cê tá fazendo aqui?}
+{802}{}{Já que cê tá livre agora, por que não viaja comigo?}
+{803}{}{Acho que não preciso de nada agora. Até mais.}
+{804}{slk55}{Quantas perguntas. A Maida cuida do comércio aqui e a mãe dela, Ardin, cuida dos quartos. Não tem Xamã na cidade, mas talvez cê consiga trocar por remédios.}
+{805}{}{Ah, valeu. Deixa eu te perguntar outra coisa então.}
+{806}{}{Acho que é só isso que eu precisava saber. Até mais.}
+{807}{slk56}{Nunca ouvi falar. Mas a Maida tem nos mantido ocupados.}
+{808}{}{Quem é Maida?}
+{809}{}{Ah, bom, deixa eu te perguntar outra coisa.}
+{810}{}{Bom, acho que vou deixar cê voltar ao trabalho então. Até mais.}
+{811}{slk57a}{Lugar agitado. Homens-inseto roubando gado, espíritos andando por aí, Smiley sumido.}
+{812}{slk57b}{Lugar agitado. Homens-inseto roubando gado, espíritos andando por aí, Smiley sumido. Agora Torr também sumiu.}
+{813}{slk57c}{Tem mais perguntas pro Sulik?}
+{814}{}{Me fala sobre os Homens-inseto.}
+{815}{}{Espíritos andando por aí? Me fala sobre isso.}
+{816}{}{Smiley? Quem é Smiley?}
+{817}{}{Torr sumiu? Pra onde cê acha que ele pode ter ido?}
+{818}{}{Deixa eu te perguntar sobre outra coisa.}
+{819}{}{Acho que não preciso saber de mais nada agora. Até mais.}
+{820}{slk58alt}{Nós somos bons com punhos, lança, martelão ou submetralhadora. Somos um bocado de trabalho.}
+{821}{slk59}{Torr tava nos contando sobre Bugs que andam em duas patas e roubam Brahmin. Deixou ele abalado.}
+{822}{}{Interessante. Deixa eu te perguntar outra coisa.}
+{823}{}{Acho que é só isso que eu precisava saber. Até mais.}
+{824}{slk60}{O desfiladeiro a leste da área do rebanho parece ter um Espírito andante e uivante. Tá deixando os locais assustados. O Vovô Osso, porém, não diz uma palavra.}
+{825}{slk61}{Smiley é um bom caçador. Disse que ia procurar o ninho da Lagartixa Dourada. Não voltou.}
+{830}{slk62a}{Onde a rocha trêmula habita, siga o caminho que você não consegue ver.}
+{831}{slk62b}{O vento se move a lugares secretos.}
+{832}{slk62c}{Procure a visão que não pertence.}
+{833}{slk62d}{Quanto mais alto o lugar, mais longa a cara.}
+{834}{slk62e}{Águas paradas não correm de jeito nenhum.}
+{835}{slk62f}{Uma flor abre suas pétalas pro sol. Busque aquilo que é como a flor.}
+{836}{slk62g}{O que é porta nem sempre leva a algum lugar. O que não é porta, leva.}
+{837}{slk62h}{Busque um reflexo de si mesmo. O caminho vai se abrir diante de você.}
+{838}{slk62i}{A grama é mais verde do outro lado da cerca, mas primeiro cê precisa achar essa cerca.}
+{839}{slk62j}{Levantar pedras vai revelar mais que lesmas.}
+{840}{slk63a}{Uma porta é só um dos caminhos pro outro lado.}
+{841}{slk63b}{Há momentos de falar e momentos de escutar.}
+{842}{slk63c}{A melhor resposta nem sempre é a mais alta.}
+{843}{slk63d}{Até a menor mente guarda algum conhecimento.}
+{844}{slk63e}{Depois que você mata algo, ele não vai mais falar com você.}
+{845}{slk63f}{Se tá quebrado, é porque um dia funcionou.}
+{846}{slk63g}{Ferramentas vêm em formas estranhas.}
+{847}{slk63h}{Você não manda um ferreiro assar pão.}
+{848}{slk63i}{Ninguém questiona aqueles que vê todo dia.}
+{849}{slk63j}{Se você esperar tempo suficiente, a maioria dos vícios se cura sozinha.}
+{850}{slk63k}{Matar gente boa mancha sua alma - algumas pessoas conseguem sentir isso.}
+{851}{slk63l}{Matar gente má é bom pro seu Karma - algumas pessoas conseguem sentir isso.}
+{852}{slk63m}{Um ato de bondade raramente é esquecido.}
+{860}{slk64a}{Verde vai te dar sorte.}
+{861}{slk64b}{Um pouco mais suave agora.}
+{862}{slk64c}{Olhe antes de cair.}
+{863}{slk64d}{Um porco-espinho não é travesseiro.}
+{864}{slk64e}{Pra onde vai a sombra no escuro?}
+{865}{slk64f}{Um pouco mais alto agora.}
+{866}{slk64g}{Cogumelos são péssimos anfitriões de jantar.}
+{867}{slk64h}{É fácil se tornar um espírito.}
+{868}{slk64i}{Grite.}
+{869}{slk64j}{Bigodes crescem, água corre, mas pedras só ficam paradas.}
+{870}{slk64k}{Quando a luz do dia acaba, o que começa?}
+{880}{slk65}{O que cê tá precisando?}
+{881}{}{Preciso que você saia do meu caminho.}
+{882}{}{Quero mudar as táticas de combate.}
+{883}{}{Preciso que você espere aqui.}
+{884}{}{Você devia se curar.}
+{885}{}{Me diz como cê tá.}
+{886}{}{É isso por agora, Sulik.}
+{887}{}{Me fala sobre esse lugar.}
+{890}{slk66}{Qual vai ser a estratégia de luta?}
+{891}{}{Quero que cê mude sua distância.}
+{892}{}{Quero que cê use sua melhor arma.}
+{893}{}{Quero que cê use sua melhor armadura.}
+{894}{}{Quero que cê mude sua agressividade.}
+{895}{}{Deixa quieto.}
+{900}{slk67}{A que distância cê precisa que a gente fique?}
+{901}{}{Quero que cê fique só a uma distância Curta.}
+{902}{}{Quero que cê fique a uma distância Média.}
+{903}{}{Quero que cê fique a uma distância Longa.}
+{904}{}{Preciso que cê vá Explorar Adiante.}
+{905}{slk68}{Como cê quer que a gente lute?}
+{906}{}{Quero que cê Lute na Defensiva por agora.}
+{907}{}{Preciso que cê Lute Normalmente.}
+{908}{}{Preciso que cê Lute Agressivamente.}
+{910}{slk69}{Um sobrevivente. O cara tava em péssimo estado. Disse que guerreiros malignos vieram com antorchas mágicas. O fogo lambia os guerreiros da tribo e eles iam pro espírito.}
+{911}{}{E sua irmã, o que aconteceu?}
+{912}{slk69a}{Os guerreiros malditos amarraram o resto e caíram fora. A Sis foi com eles. Amigo, a gente vai achar ela ou vai morrer tentando.}
+{913}{}{Parece coisa de escravagista pra mim. Cê já descobriu algo sobre eles?}
+{914}{}{Sinto muito por isso. Espero que cê a encontre. Deixa eu te perguntar outra coisa.}
+{915}{}{Acho que é isso que eu precisava saber por agora. Adeus.}
+{916}{slk70a}{Aqui tá que nem meio de formigueiro. Muito cheio pra nós.}
+{917}{slk70b}{Nossa tribo parece menor que essa. Muita gente pra essa viagem.}
+{918}{slk70c}{Cê tem seu exército. Não precisa mais de nós e eu pra ajudar agora.}
+{919}{slk71}{Nós e eu ficamos triste de ver cê aceitar a marca. Achamos que sua alma tá escurecendo. Temos que ir. Até mais.}
+{920}{slk72}{Cê acha que possuir gente é normal? Belo amigo. A gente já foi.}
+{921}{slk73a}{Cê tem muitos problemas com gente. A gente vai embora até cê resolver isso.}
+{922}{slk73b}{Cê é que nem um pesadelo. A gente tem que ir.}
+{923}{slk74}{De jeito nenhum a gente vai ser amigo de Matador de Criança.}
+{924}{slk75}{A gente acha que cê tá cometendo um grande erro, mas tá bom.}
+{925}{slk76}{A gente soube que cê tá ajudando o Torr. Ele perder mais Brahmin é um grande problema.}
+{926}{}{Uh?}
+{927}{}{Uh. Tchau.}
+{928}{}{Bom, ele com certeza parecia precisar de ajuda. Tenho umas perguntas pra você.}
+{929}{}{Ele precisava mesmo de ajuda. Preciso de umas informações locais.}
+{930}{}{O Torr precisa de ajuda. Melhor eu ir cuidar disso. Adeus.}
+{931}{slk77}{A gente soube que cê não conseguiu ajudar o Torr. Que pena, o cara precisa de algo sério.}
+{932}{}{Bem, essas coisas acontecem. Eu precisava de umas informações locais, no entanto.}
+{933}{}{Eu realmente tentei ajudar ele. Desculpa não ter conseguido. Adeus.}
+{934}{}{Bem, ele era um idiota, então quem se importa com o que acontece com ele. Adeus.}
+{935}{slk78}{Espero que cê ache o Torr. Ele precisa de ajuda.}
+{936}{}{Pra onde o Torr foi?}
+{937}{}{Sinto muito que o Torr tá desaparecido. Mas eu tenho umas perguntas pra cê.}
+{938}{}{Eu queria ajudar o Torr, mas não tenho tempo agora. Adeus.}
+{939}{}{Torr não é nada além de um defeituoso. Nenhum de nós pode ajudar o Torr com isso. Adeus.}
+{940}{slk79}{A gente ouviu ele falando de matar o Espírito que Anda. Tentando ser valente.}
+{941}{}{Espírito que Anda?}
+{942}{}{Uau. Espíritos? Parece assustador. Adeus.}
+{943}{slk80}{Pro leste tem um cânion onde os Brahmin pastam. A gente ouviu que umas luas atrás teve raio e trovão... sem nuvem nenhuma. Espíritos malignos vieram pra essa terra viva.}
+{944}{}{Sério?}
+{945}{slk80a}{Os locais começaram a ouvir ruídos estranhos. Espíritos em tormento, diz a gente. Alguns até viram uma coisa lá. Uma criatura-espírito que não usa a forma de um homem.}
+{946}{}{Hã.}
+{947}{}{Parece perigoso. O que o Torr tem a ver com isso?}
+{948}{slk80b}{Torr é o alvo de muitas piadas. Então ele pensou que achar e matar esse espírito ruim ia fazer ele um herói. A gente acha que ele tá em apuros. Cê vai ajudar o Torr?}
+{949}{}{Uh-uh!}
+{950}{}{Uh-huh.}
+{951}{}{Eu vou procurar por ele agora mesmo.}
+{952}{}{Claro, vou ajudar ele. Mas antes preciso de umas informações.}
+{953}{}{Acho melhor dar mais um tempo pra ele. Não dá pra ser herói se a gente se mete. Eu queria umas informações locais.}
+{954}{}{Uh, história interessante, mas acho que não posso ajudar o Torr. Tô meio ocupado. Até mais.}
+{955}{slk81a}{Irmã achada. Nós manda ela pra casa. Ela forte, ela vai ficar bem. Nós quer ir com você. Vovô Osso diz que você tem grande caminho pra viajar.}
+{956}{slk81b}{Cê vai deixar nós ir com você agora?}
+{957}{}{Não-não.}
+{958}{}{Uh-huh.}
+{959}{}{Você deveria voltar pra sua vila com ela, pra garantir que ela fique segura. Vou sentir sua falta, Sulik.}
+{960}{}{Vamos, Sulik.}
+{961}{slk82a}{Quando cê acabar, não vai sobrar gente ruim no mundo.}
+{962}{slk82b}{Amigo, cê já pensou se tem mais gente ruim do que bala?}
+{963}{slk83a}{Cê só gosta de ver miolo de corpo aberto, né?}
+{964}{slk83b}{Vovô Osso diz que eu devia me preocupar se não tiver mais ninguém por perto pra você matar.}
+{965}{slk84a}{Nós acha que sua cabecinha tá fazendo todo o pensamento.}
+{966}{slk84b}{Cê passa tempo demais deitado no trabalho.}
+{1016}{}{Aqui tá que nem meio de formigueiro. Muito cheio pra nós.}
+{1017}{}{Nossa tribo parece menor que essa. Muita gente pra essa viagem.}
+{1018}{}{Cê tem seu exército. Não precisa mais de nós e eu pra ajudar agora.}
+{1020}{}{Cê acha que possuir gente é normal? Belo amigo. A gente já foi.}
+{1021}{}{Cê tem muitos problemas com gente. A gente vai embora até cê resolver isso.}
+{1023}{}{De jeito nenhum a gente vai ser amigo de Matador de Criança.}
+{1025}{}{Cê tá causando problema em Klamath. Vamo embora.}
+{2300}{}{Os espírito tá nos movendo}
+{2301}{}{Nós e eu tamo se movendo}
+{2302}{}{Ok, relaxa.}
+{2303}{}{Não se preocupe, Nós e eu tamo se movendo}
+{2304}{}{Nós tá pensando que cê precisa de tempo pra sentir o cheiro das flores. Vovô-Osso diz que cê é muito insistente sempre. Cê tem que levar a vida mais devagar.}
+{2305}{}{Nós tá se movendo e curtindo}
+{2306}{}{Nós e eu vamo pra lá agora.}
+{2307}{}{Relaxa, fica feliz, nós vamo agora.}
+{3000}{}{Ao Norte.}
+{3001}{}{Ao Noroeste.}
+{3002}{}{Pro sol se pondo.}
+{3003}{}{Ao Sudoeste.}
+{3004}{}{Ao Sul.}
+{3005}{}{Ao Sudeste.}
+{3006}{}{Pro sol nascendo.}
+{3007}{}{Ao Nordeste.}
+{3008}{}{Nós não sabe nada sobre isso.}
+{3009}{}{Sim.}
+{3010}{}{Não.}
+{3011}{}{O que cê espera de nós?}
+{3012}{}{Isso não é legal.}
+{3013}{}{Obrigado.}
+{3014}{}{Isso é bom.}
+{3015}{}{Isso não é bom.}
+{3016}{}{A gente tá com um bom pressentimento sobre isso.}
+{3017}{}{A gente tá com um mau pressentimento sobre isso.}
+{3018}{}{Essa gente é louca.}
+{3020}{}{Deve haver outro jeito.}
+{3021}{}{Sigam-nos.}
+{3022}{}{Tenta isso.}
+{3023}{}{Agora a gente vai pra aqui.}
+{3024}{}{Foi por aqui.}
+{3025}{}{Eles foram por aqui.}
+{3026}{}{Esse é o caminho.}
+{3027}{}{Achamos a trilha.}
+{3028}{}{Boa caça aqui.}
+{3029}{}{Caça ruim aqui.}
+{3030}{}{Seguro pra acampar aqui.}
+{3031}{}{Não é seguro acampar aqui.}
+{3032}{}{Podemos descansar aqui.}
+{3033}{}{Tivemo sorte.}
+{3034}{}{Cê precisa consertar isso.}
+{3035}{}{Cê precisa ligar isso.}
+{3036}{}{Cê precisa destrancar isso.}
+{3037}{}{Cê precisa abrir isso.}
+{3038}{}{Talvez a gente deva voltar aqui.}
+{3039}{}{Nós não intende.}
+{3040}{}{Nós não sabe.}
+{3050}{slk86}{Tá bom voltar pra casa, mas o lugar tá parecendo pequeno agora. Sentimo falta da estrada e da companhia de um amigo tão bom quanto cê. Quer que nós ande com cê de novo, mais pra frente?}
+{3051}{}{Isso seria ótimo.}
+{3052}{}{Desculpa, agora não.}
+{3053}{slk87}{Vamo se despedir e te alcançamo na estrada de saída.}
+{3054}{}{Tá bom.}
+{3055}{slk88}{Isso é bem ruim. Sabe de uma coisa, cê tá precisando dessas coisa mais do que eu. Boa caminhada.}
+{3056}{}{Pensando bem, talvez cê deva vim comigo. Desculpa, eu só não queria te separar da sua casa tão cedo.}
+{3057}{slk89}{É bom vê a casa, mas não enquanto a mana ainda tá sumida. Quero ficar na sua companhia, tá bom?}
+{3058}{}{Sim.}
+{3059}{}{Não, acho que é hora de cê procurar ela sozinho.}
+{3060}{slk90}{Talvez seja. Mas nós e eu sentimos sua falta. Que os bons espíritos te acompanhem, migo.}
+{3061}{}{Obrigado, Sulik. Adeus.}
+{3062}{}{Bom, talvez cê devesse continuar comigo. Suponho que ainda possamos achar sua irmã.}
+{3063}{slk91a}{Cê tá querendo uma boa companhia, no fim das contas?}
+{3064}{slk91b}{É bom tá de volta em casa de novo.}
+{3065}{slk91c}{Nós precisamos conversar com a herva-suprema. Deixa o mundo flutuar por aí.}
+{3066}{slk91d}{Tantas jovens donzelas pra contar nossas viagens - e tão pouco tempo.}
+{3067}{slk91e}{Coisa engraçada. Nós tamos feliz de tá em casa, mas já ficamos meio inquietos pra estrada.}
+{3068}{}{Sim, eu tenho.}
+{3069}{}{Não, eu não tenho.}
+{3070}{}{Sulik, pode consultar os espíritos pra mim?}
+{3071}{}{Sulik, por favor guarda sua arma.}
+{3080}{}{Cê não é migo meu. Vovô Osso disse pra não falar com cê.}

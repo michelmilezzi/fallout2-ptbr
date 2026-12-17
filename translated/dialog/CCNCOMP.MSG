@@ -1,0 +1,47 @@
+{100}{}{Um computador.}
+{101}{}{Um computador.}
+{102}{}{O computador central de Navarro.}
+{103}{}{Por favor, digite sua senha.}
+{104}{}{Digitar 'Snookie'}
+{105}{}{Esquece essa porcaria.}
+{106}{}{Deixa isso pra lá.}
+{107}{}{Tentar hackear o sistema.}
+{108}{}{Bem-vindo à Enclave. Você tem privilégios limitados no sistema neste momento. Para facilitar o uso, este sistema foi equipado com um parser de inglês comum. Por favor, digite todos os pedidos como frases em inglês.}
+{109}{}{Como posso ajudá-lo?}
+{110}{}{Onde plano de vertibird?}
+{111}{}{Onde base principal Enclave?}
+{112}{}{Onde arsenal?}
+{113}{}{Onde comandante base?}
+{114}{}{Mim acha que é isso.}
+{115}{}{Onde estão localizados os planos do vertibird?}
+{116}{}{Onde está localizada a base principal da Enclave?}
+{117}{}{Onde está localizado o arsenal?}
+{118}{}{Onde está localizado o escritório do comandante da base?}
+{119}{}{Acho que é isso.}
+{120}{}{Buscando... Acessando registros de estoque atuais... Dados obtidos. Registros atuais indicam que há 1 conjunto de esquemas de vertibird em estoque. Quatro cópias dos esquemas de vertibird foram encomendadas neste trimestre. Quatro cópias dos esquemas de vertibird foram entregues neste trimestre. Três cópias dos esquemas de vertibird foram reportadas como perdidas neste trimestre. Os esquemas de vertibird estão guardados na manutenção.}
+{121}{}{Certo. Onde manutenção?}
+{122}{}{Tá bom. Então onde fica a manutenção?}
+{123}{}{Buscando... Acessando arquivos arquitetônicos da base... Dados obtidos. A manutenção fica acima do solo, no quadrante nordeste da base.}
+{124}{}{Valeu.}
+{125}{}{Buscando... Acessando mapas geográficos... Dados obtidos. O quartel-general da Enclave fica a 175 milhas da costa da Califórnia, no Oceano Pacífico. As coordenadas são 37 graus 18 minutos de latitude norte por 120 graus 7 minutos de longitude oeste.}
+{126}{}{Que diabo isso quer dizer?}
+{127}{}{Que diabo essa porcaria toda quer dizer?}
+{128}{}{Buscando... Acessando dicionário de gírias em inglês... Dados obtidos. Tradução a seguir: 1) É bem longe, no meio do oceano. 2) Fica na costa da Califórnia. 3) Fica a oeste da cidade de San Francisco. 4) Se cê não entende o sistema de coordenadas geográficas, não vai achar o lugar.}
+{129}{}{Como chegar lá?}
+{130}{}{Como eu posso chegar lá?}
+{131}{}{Buscando... Acessando diretório de transporte... Dados obtidos. Os arquivos de transporte indicam que 1.257 métodos podem ser usados pra chegar ao quartel-general da Enclave. Porém, os registros também indicam que só 2 desses métodos estão disponíveis atualmente. Transporte de vertibird pode ser conseguido no posto avançado de Navarro. Transporte marítimo pode ser conseguido no porto de San Francisco. Notem que o transporte marítimo foi marcado como inacessível devido ao ato de segurança 9837-334-27A. O navio foi desativado e uma senha é necessária pra reativação. O comandante da base do posto avançado de Navarro atualmente detém a senha.}
+{132}{}{Certo.}
+{133}{}{Entendi.}
+{134}{}{Buscando... Acessando arquivos arquitetônicos da base... Dados obtidos. O arsenal fica abaixo do solo, no quadrante noroeste da base.}
+{135}{}{Eu entendi.}
+{136}{}{É, entendi.}
+{137}{}{Buscando... Acessando arquivos arquitetônicos da base... Dados obtidos. O escritório do comandante da base fica abaixo do solo, no quadrante nordeste da base.}
+{138}{}{Tá bom.}
+{139}{}{Beleza.}
+{140}{}{Obrigado por acessar a EnclaveNet. Desconectando...}
+{141}{}{Concluído.}
+{142}{}{Comando?}
+{143}{}{Atividade não autorizada detectada no complexo principal de computadores. Alerta de segurança. Alerta de segurança.}
+{144}{}{Iniciar programa de boas-vindas.}
+{145}{}{Merda!}
+{146}{}{Bloqueio do sistema de segurança em andamento.}

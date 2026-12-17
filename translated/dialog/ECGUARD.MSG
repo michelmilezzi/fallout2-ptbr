@@ -1,0 +1,11 @@
+{100}{}{Você vê um viajante cheio de cicatrizes.}
+{101}{}{Você vê o guarda do mercador.}
+{200}{}{Nada de armas sacadas perto do chefe.}
+{201}{}{Ninguém chega armado perto do chefe.}
+{202}{}{Guarda essa arma antes que a gente te atire.}
+{203}{}{Guarda ou se manda.}
+{250}{}{Cê foi avisado -- agora vai pagar.}
+{300}{}{Fala com o chefe, ele vai te ajeitar direitinho.}
+{301}{}{Levo meu trabalho a sério. Se mexer com o chefe, morre.}
+{302}{}{O chefe é gente boa, na maior parte do tempo.}
+{303}{}{Nem pensa em roubar o chefe.}

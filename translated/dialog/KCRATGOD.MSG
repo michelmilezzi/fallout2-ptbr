@@ -1,0 +1,4 @@
+{100}{}{Você vê um grande rato-toupeira branco.}
+{101}{}{Você vê o Keeng Ra'at.}
+{102}{}{Você vê um grande rato-toupeira albino com a caixa craniana aumentada. Ele está espumando pela boca.}
+{103}{}{Você matou o Keeng Ra'at!}

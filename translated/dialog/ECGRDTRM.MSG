@@ -1,0 +1,7 @@
+{100}{}{Você vê um terminal com um chip de água funcionando.}
+{101}{}{Você vê um terminal com um chip de água com defeito.}
+{102}{}{Você quebrou o chip de água... pode levar de 100 a 150 dias até esse Vault ficar sem água. Por algum motivo, esse pensamento te acalma.}
+{103}{}{Ops.}
+{104}{}{*Bip*}
+{105}{}{*Bi-Óp*}
+{106}{}{*Bip* *Bi-Óp*}

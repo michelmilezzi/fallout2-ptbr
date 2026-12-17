@@ -1,0 +1,4 @@
+{100}{}{Não há nenhum mecanismo de tranca aparente na porta.}
+{101}{}{Não parece que explosivos convencionais vão abrir essas portas.}
+{102}{}{Você vê portas blindadas resistentes. Elas parecem se fundir com o chão e o teto.}
+{103}{}{Você não vê nenhuma forma de abrir a porta.}

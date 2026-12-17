@@ -1,0 +1,126 @@
+#
+#   Messages from skill.c
+#
+#
+#   SKILL NAMES
+#
+{100}{}{Armas Pequenas}
+{101}{}{Armas Pesadas}
+{102}{}{Armas de Energia}
+{103}{}{Desarmado}
+{104}{}{Armas Corpo a Corpo}
+{105}{}{Lançamento}
+{106}{}{Primeiros Socorros}
+{107}{}{Médico}
+{108}{}{Furtividade}
+{109}{}{Arrombamento}
+{110}{}{Roubo}
+{111}{}{Armadilhas}
+{112}{}{Ciência}
+{113}{}{Reparo}
+{114}{}{Oratória}
+{115}{}{Barganha}
+{116}{}{Jogos de Azar}
+{117}{}{Sobrevivência}
+#
+#   SKILL DESCRIPTIONS
+#
+{200}{}{O uso, manuseio e conhecimento geral de armas de fogo pequenas - pistolas, submetralhadoras e rifles.}
+{201}{}{A operação e manutenção de armas realmente grandes - miniguns, lança-foguetes, lança-chamas e afins.}
+{202}{}{O cuidado e manejo de armas baseadas em energia. Como armar e operar armas que usam tecnologia laser ou plasma.}
+{203}{}{Uma combinação de artes marciais, boxe e outras lutas corpo a corpo. Combate usando as mãos e os pés.}
+{204}{}{Uso de armas sem alcance em combate corpo a corpo, ou combate cerrado - facas, marretas, lanças, tacos e por aí vai.}
+{205}{}{A habilidade com armas de longo alcance impulsionadas por força muscular, como facas de lançar, lanças e granadas.}
+{206}{}{Habilidade geral de cura. Usada pra curar cortes pequenos, arranhões e outros males leves. Em termos de jogo, o uso de primeiros socorros pode curar mais pontos de vida ao longo do tempo do que só descansar.}
+{207}{}{A cura de feridas graves e membros aleijados. Sem essa habilidade, vai levar muito mais tempo pra restaurar o uso de membros aleijados.}
+{208}{}{Movimento silencioso e a capacidade de passar desapercebido. Se der certo, cê vai ficar bem mais difícil de localizar. Você não pode correr e se esgueirar ao mesmo tempo.}
+{209}{}{A habilidade de abrir fechaduras sem a chave certa. O uso de gazuas ou gazuas eletrônicas vai melhorar bastante essa habilidade.}
+{210}{}{A capacidade de tornar as coisas dos outros suas. Pode ser usada pra roubar de pessoas ou lugares.}
+{211}{}{A localização e remoção de armadilhas. Também a instalação de explosivos pra fins de demolição.}
+{212}{}{Abrange uma variedade de habilidades de alta tecnologia, como computadores, biologia, física e geologia.}
+{213}{}{A aplicação prática da habilidade de Ciência pra arrumar equipamentos, máquinas e eletrônicos quebrados.}
+{214}{}{A capacidade de se comunicar de forma prática e eficiente. A habilidade de convencer os outros de que sua posição tá certa. A capacidade de mentir sem ser pego.}
+{215}{}{Comércio e tarefas relacionadas a negociação. A capacidade de conseguir preços melhores pelos itens que você vende, e preços mais baixos pelos que você compra.}
+{216}{}{O conhecimento e as habilidades práticas relacionadas a apostas. A habilidade em cartas, dados e outros jogos.}
+{217}{}{Conhecimento prático sobre o ambiente selvagem, e a capacidade de sobreviver da terra. O conhecimento de plantas e animais.}
+#
+#   SKILL ATTRIBUTES
+#
+#   Updated: 6/5/97 KSW
+#   Updated to New Skill System: 9/16/98 rwh2
+#
+{300}{}{+ (4 x AG)}
+{301}{}{+ (2 x AG)}
+{302}{}{+ (2 xAG)}
+{303}{}{+ (2 x (AG + ST))}
+{304}{}{+ (2 x (AG + ST))}
+{305}{}{+ (4 x AG)}
+{306}{}{+ (2 x (PE + IN))}
+{307}{}{+ (PE + IN)}
+{308}{}{+ (3 x AG)}
+{309}{}{+ (PE + AG)}
+{310}{}{+ (3 x AG)}
+{311}{}{+ (PE + AG)}
+{312}{}{+ (4 x IN)}
+{313}{}{+ (3 x IN)}
+{314}{}{+ (5 x CH)}
+{315}{}{+ (4 x CH)}
+{316}{}{+ (5 x LK)}
+{317}{}{+ (2 x (EN + IN))}
+#
+#   Skill Use Text
+#
+{500}{}{Você recupera %d pontos de vida.}
+{501}{}{Você já parece saudável.}
+{502}{}{%s já parece saudável.}
+{503}{}{Você não conseguiu curar nada.}
+{505}{}{Você ganha %d XP por afiar suas habilidades.}
+{510}{}{\nskill_use: habilidade inválida usada.}
+{512}{}{Você não pode curar os mortos.}
+{513}{}{Deixe os mortos descansarem em paz.}
+{514}{}{Já morreu, esquece isso.}
+{520}{}{Você cura seu %s.}
+{521}{}{Você cura o %s.}
+{525}{}{Você falha ao tentar curar seu %s.}
+{526}{}{Você falha ao tentar curar o %s.}
+{530}{}{olho danificado}    # Lines 530-534 are the endings to lines 525 & 526.
+{531}{}{braço esquerdo aleijado}
+{532}{}{braço direito aleijado}
+{533}{}{perna direita aleijada}
+{534}{}{perna esquerda aleijada}
+{550}{}{Você falha ao tentar arrombar a fechadura.}
+{551}{}{Você não encontra nenhuma armadilha.}
+{552}{}{Você não consegue aprender nada.}
+{553}{}{Você não pode reparar isso.}
+{570}{}{Você é pego roubando %s.}
+{571}{}{Você rouba %s.}
+{572}{}{Você é pego plantando %s.}
+{573}{}{Você planta %s.}
+{590}{}{Você sobrecarregou essa habilidade. Espere um pouco.}
+{591}{}{Você tá muito cansado.}
+{592}{}{O esforço pode te matar.}
+
+# Fallout 2!
+{600}{}{Você não tem habilidade suficiente pra curar lesões graves.}
+{601}{}{A unidade robótica não tem mais conserto.}
+
+
+
+#
+# Fallout 2: Party Member skill use generic responses
+#
+
+#   I'll try
+{1000}{}{Deixa eu ajudar.}
+{1001}{}{Eu posso fazer isso.}
+{1002}{}{Deixa comigo.}
+{1003}{}{Feliz em ajudar.}
+{1004}{}{Certo.}
+{1005}{}{Vou tentar.}
+
+#   Player wants to do it
+{1100}{}{Se tiver problema, me avisa.}
+{1101}{}{Conseguiu?}
+{1102}{}{Se é isso que você quer.}
+{1103}{}{Vai lá e tenta.}
+{1104}{}{Vai você.}

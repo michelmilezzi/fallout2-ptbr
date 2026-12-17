@@ -1,0 +1,90 @@
+#############################################################
+#  Message File: KCjenny.msg                                #
+#                                                           #
+#       Body Type:                                          #
+#       Combat AI:                                          #
+#       Weapons: None                                       #
+#       HP:                                                 #
+#       Skills to note:                                     #
+#       Inventory:                                          #
+#  Log:                                                     #
+#                                                           #
+#  Created: January 15, 1998                                #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{Você vê uma mulher jovem e atraente, mas cansada.}
+{101}{}{Você vê Jenny, a atendente do banho.}
+{200}{}{Nossa, mocinho, isso foi bem rápido. Cê deve ser novato nisso. Relaxa um pouco que cê curte mais.}
+{201}{}{Valeu, Jenny; acho que preciso praticar mais nisso.}
+{210}{}{Isso foi ótimo. Parece que cê manja mais de mulher do que a maioria dos caras da sua idade.}
+{211}{}{Fico feliz que cê tenha curtido tanto quanto eu.}
+{220}{}{Cê realmente tem fôlego. Essa é a parte boa dos mais jovens. Bem que podia ter mais gente assim na cidade.}
+{221}{}{Eu curti muito esse banho, Jenny. Eu topava mais um pouco se não tivesse outras coisas pra fazer.}
+{230}{}{Bom, isso foi diferente. Espero que cê volte; acho que da próxima vez quero testar umas ideias minhas.}
+{231}{}{É bom ficar com alguém que entende o que eu preciso, pra variar.}
+{240}{}{Isso foi bem divertido. Cê ia arrasar se tirasse essas roupas tribais. Não me importaria de ter cê por aqui um tempo, irmã. Já pensou em mudar de carreira?}
+{241}{}{Eu também curti. Tenho muita coisa pra resolver antes de pensar em me estabelecer. Mas, valeu de qualquer jeito.}
+{250}{}{Cê é diferente do pessoal que costuma vir aqui.}
+{251}{}{Me conta o que rola por aqui.}
+{252}{}{Acho que não quero saber o que rola por aqui.}
+{260}{}{Bom, foi bom bater um papo com cê. Mas preciso me preparar pro próximo cliente. Até mais.}
+{270}{}{Cê parece meio confuso. Meu nome é Jenny; posso ajudar?}
+{271}{}{Enny? Goo heh heh heh. (sorri)}
+{272}{}{(acena) Hep}
+{273}{}{linda Enny}
+{274}{}{Mamãe?}
+{280}{}{Hmm, acho melhor cê sumir daqui antes que a Big Nose Sally te encontre. Ela não tem paciência com idiotas no lugar dela.}
+{290}{}{O que cê gostaria de saber?}
+{291}{}{Me fala sobre os trapeiros.}
+{292}{}{Tô procurando um comerciante. Conhece algum que negocie com itens antigos, tipo de antes da guerra?}
+{293}{}{Cê sabe como chegar ao Den daqui?}
+{294}{}{Tchau.}
+{295}{}{Jenny, cê já ouviu falar de algo chamado GECK?}
+{300}{}{Bem, não tem muito o que contar sobre os trapeiros, na verdade. Eles pegam algumas peles de geco... ou dão sorte com uns gecos dourados... e depois vêm aqui pra descarregar a tensão. Rápido e nada exigente -- do jeito que eu gosto.}
+{301}{}{Acho que é isso que eu precisava saber por agora.}
+{302}{}{Interessante; deixa eu te perguntar outra coisa.}
+{310}{}{Interessado em comerciantes, hein? Bem, eu trabalhei mesmo foi pra um só. Vic era o nome dele. Sempre tinha dinheiro extra pra gastar, pelo menos quando trabalhava. Ele era especializado em coisas bem antigas. Sabe, trecos técnicos.}
+{311}{}{Bem, obrigado pela informação. Acho que já vou.}
+{312}{}{Me conta mais sobre o Vic.}
+{313}{}{Deixa eu te perguntar outra coisa.}
+{320}{}{Vic era um doce de pessoa. Ele desaparecia por semanas e depois voltava com todo tipo de coisa de antes da guerra. Mas geralmente tinha que viajar até o Den pra vender. Não tem muita procura por esse tipo de coisa por aqui.}
+{321}{}{Onde tá o Vic agora?}
+{322}{}{Onde fica o Den?}
+{323}{}{O Vic já teve alguma coisa marcada como 'Vault-Tek'?}
+{324}{}{Me pergunta outra coisa.}
+{325}{}{Acho que é só isso que eu precisava saber.}
+{330}{}{The Den é um antro de escória e vilania a sudeste daqui. Acho que faz uma semana, mais ou menos? Não lembro muito bem. De todo jeito, é um lugar animado. Perigoso, mas animado. Sinto até uma pontinha de saudade de lá.}
+{331}{}{Deixa eu te perguntar outra coisa.}
+{332}{}{Acho que já vou, obrigado.}
+{340}{}{Eu não sei bem onde o Vic tá. Sei que ele tem uma casa logo na rua, pro lado leste. Pode ser que ele esteja negociando com tribais ou até em The Den, sei lá. Espero que ele esteja bem. Ele estava virando mais que um cliente frequente pra mim.}
+{341}{}{Espero que ele esteja bem, pelo seu bem. Deixa eu te fazer outra pergunta.}
+{342}{}{Espero que ele volte pra você. Acho que já vou. Adeus.}
+{350}{}{Olá, senhor. Meu nome é Jenny. Procurando uma boa esfregada?}
+{351}{}{Uh, não, obrigado; eu só tava olhando por aqui.}
+{352}{}{Na verdade, eu não recusaria uma massagenzinha (cutuca, cutuca, pisca, pisca).}
+{353}{}{Bem, na verdade, eu só tinha umas perguntas que queria te fazer, se não for incômodo.}
+{354}{}{Tô procurando informação sobre um comerciante de coisas de antes da guerra.}
+{360}{}{Olá, senhorita. Meu nome é Jenny. Posso te ajudar?}
+{361}{}{Uh, não; só queria ver o que tinha aqui. Mas acho que já vou.}
+{362}{}{Na verdade, eu não recusaria umas dicas de beleza de uma gata como você.}
+{363}{}{Eu só tinha umas perguntas que queria te fazer.}
+{364}{}{Tô procurando informação sobre um certo comerciante de coisas de antes da guerra.}
+{370}{}{Bem, então é melhor você falar com a Big Nose Sally. Ela cuida de todos os acordos de negócio pra nós e não gosta nada de trabalho freelance.}
+{380}{}{Olá, gracinha. Meu nome é Jenny. Tá procurando trabalho aqui? Se você se mexe tão bem quanto aparenta, pode ganhar uma boa grana aqui.}
+{381}{}{Não tô interessado em trabalho aqui, não.}
+{382}{}{Mmm, eu adoraria te mostrar, pessoalmente, o quanto eu sei me mexer.}
+{383}{}{Valeu, mas acho que só preciso te fazer umas perguntas.}
+{384}{}{Tô procurando informação sobre um comerciante. Ele negocia coisas de antes da guerra.}
+{390}{}{Vault-tek? Ele pode ter tido algo assim. Não tenho certeza. Sei que ele tinha um monte de tralha bem velha.}
+{391}{}{Valeu, Jenny. Deixa eu te perguntar outra coisa.}
+{392}{}{Bom, acho que é só isso que eu preciso por enquanto.}
+{400}{}{Um Geck? Que isso? Algum tipo de lagartixa pequena, eu acho. Foi mal, não sei o que mais poderia ser.}
+{401}{}{Valeu, Jenny. Deixa eu te perguntar outra coisa.}
+{402}{}{Bom, acho que é só isso que eu preciso por enquanto.}
+{500}{}{[Jenny te dá um tapa] Para de me apalpar assim!}

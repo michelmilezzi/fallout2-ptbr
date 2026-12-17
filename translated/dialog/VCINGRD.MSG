@@ -1,0 +1,67 @@
+{100}{}{Estou de olho em você, Forasteiro.}
+{101}{}{Acho que já tá na hora de você ir.}
+{102}{}{Não gosto da sua cara.}
+{103}{}{Mantenha a boca fechada, ou eu tomo esse Passe de volta.}
+{104}{}{Já passou das 18h. Hora de voltar pro pátio.}
+{105}{}{Certo. Vou embora agora mesmo.}
+{106}{}{Certo. Já vou em um minuto.}
+{107}{}{Tenho coisas pra fazer. Vou quando eu tiver pronto.}
+{108}{}{Umag Nak!?! Umag NAK!}
+{109}{}{Bem, vou garantir que você chegue ao pátio são e salvo. Vamos, ande.}
+{110}{}{Certo. Vamos.}
+{111}{}{Brog Frup}
+{112}{}{Sei achar meu próprio caminho.}
+{113}{}{Desculpe, mas são ordens. Preciso escoltá-lo até o outro lado do portão.}
+{114}{}{Certo... mas não tô feliz com isso. Posso registrar uma reclamação formal --}
+{115}{}{Desculpe, mas *eu* também tenho ordens. Vou ficar.}
+{116}{}{(Se inclina.) Olha, foi um dia *longo*, amigo. Venha comigo, não cause problema, e esse dia não vai piorar pra nenhum de nós dois. Entendeu?}
+{117}{}{Tá bom, tá bom. Eu vou.}
+{118}{}{Só por cima do meu cadáver!}
+{119}{}{A Cidade do Vault prevalece, Cidadão.}
+{120}{}{Bom te ver, Cidadão.}
+{121}{}{Dia corrido, Cidadão?}
+{122}{}{Depois de você, Cidadão.}
+{123}{}{Olá, viajante.}
+{124}{}{Cuide da sua vida, Forasteiro.}
+{125}{}{Lembre-se, você tem até as 18h.}
+{126}{}{Você tem que sair daqui depois das 18h.}
+{127}{}{Olha, eu sou Cidadão.}
+{128}{}{Nada a relatar, Capitão.}
+{129}{}{Só de olho nas coisas por aqui, Capitão.}
+{130}{}{Vault City prevalece, Capitão.}
+{131}{}{Bom dia, Capitão.}
+{132}{}{Ei, você! Alto lá! O que esse ghoul tá fazendo aqui na Cidade do Vault?!}
+{133}{}{Ei, você! Alto lá! O que esse mutante tá fazendo aqui na Cidade do Vault?!}
+{134}{}{Breep-oop foop foop}
+{135}{}{Um ghoul? Onde?}
+{136}{}{Um mutante? Onde?}
+{137}{}{Ele tá comigo.}
+{138}{}{Ele tá viajando comigo. Se algum de vocês, racistas, tiver problema com isso, talvez a gente devesse resolver isso aqui e agora.}
+{139}{}{Ele tá com você? Então você vem com a gente. Vamos voltar pro Pátio, onde você... e aquela coisa... pertencem.}
+{140}{}{Tá certo, vamos com vocês sem confusão.}
+{141}{}{Por que cê não tenta nos escoltar pra fora daqui? Garanto que vai ser uma experiência educativa.}
+{142}{}{Ótimo, parece que pegamos um par de idiotas. Certo, apaguem eles.}
+{143}{}{Muito engraçado.}
+{144}{}{Cê vem com a gente. Vamos voltar pro Pátio, onde você... e aquela coisa... pertencem.}
+{145}{}{EU NÃO VÔ ELE AMI! VOCÊ NÃO AMI!}
+{146}{}{A gente vai vai quieti-inho}
+{147}{}{Tá certo, vamos com vocês sem confusão.}
+{148}{}{Ele tá viajando comigo. Se algum de vocês, babacas, tiver problema com isso, podemos partir pra derramar sangue agora mesmo.}
+{149}{}{Quer fazer do jeito difícil? Beleza. Guardas! Intrusos!}
+{150}{}{Hrnghhhhhhhhhh!}
+{151}{}{Cê vai tá morto antes que esses seus amigos apareçam.}
+{152}{}{Ei! É aquele que derrotou a Enclave!}
+{153}{}{Ei, parabéns por derrotar a Enclave!}
+{154}{}{Bem-vindo à Cidade do Vault, herói!}
+{155}{}{Sua batalha contra a Enclave impressionou até a Primeira Cidadã.}
+{156}{}{Ouvi dizer que cê viajou até tão ao sul quanto San Francisco. Isso é verdade?}
+{157}{}{É verdade que os EUA ainda estavam lutando a guerra?}
+{158}{}{Cê devia catalogar suas viagens no computador da Cidade do Vault.}
+{159}{}{Cê é bem-vindo pra ficar na Cidade do Vault o tempo que quiser.}
+{160}{}{Você deveria catalogar suas proezas contra o Enclave e postar no List Server.}
+{161}{}{Não te reconheço. Cadê seus documentos?}
+{162}{}{Aqui estão, "oficial". Acho que vai achar tudo em ordem.}
+{163}{}{Não tô com eles no momento, mas --}
+{164}{}{Hmmmm. Tá bem, tudo parece em ordem. Desculpe incomodar, Cidadão. A Cidade do Vault prevalece.}
+{165}{}{Sim. A Cidade do Vault prevalece.}
+{166}{}{Sorte sua que eu não vou te denunciar. Cai fora daqui.}

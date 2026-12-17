@@ -1,0 +1,37 @@
+{100}{}{Um tipo de quadro de avisos.}
+{101}{}{Você vê o quadro de avisos de Klamath.}
+{102}{}{Anúncios e avisos de emprego estão pregados neste quadro. Alguns deles estão aqui há um tempão.}
+{110}{}{Tem várias coisas aqui. Uns anúncios, avisos de emprego e até um desenho. Parece que alguns estão aqui há bastante tempo.}
+{120}{}{Acho que vou dar uma olhada mais de perto nesse desenho.}
+{130}{}{Esse aqui parece bom -- alguma coisa sobre bebida.}
+{140}{}{Tem algo aqui sobre um banho.}
+{150}{}{Alguém quer comprar peles de lagarto.}
+{160}{}{Aqui tem algo sobre ratos.}
+{170}{}{Algo sobre trecos velhos aqui.}
+{180}{}{Parece que alguém desapareceu.}
+{210}{}{Um desenho tosco do que parece ser um brahmin com um X grande em cima e a palavra "Torr" rabiscada abaixo.}
+{220}{}{Acho que vou dar uma olhada em outro aviso.}
+{230}{}{Isso é tudo que eu preciso saber por enquanto.}
+{240}{}{Bebida -- te peguei, né? Perna fodida impede o trabalho. Preciso de ajuda pra reabastecer o alambique. Precisa ser rápido e confiável. Procure o Whiskey Bob lá na casa da Ma Buckner.}
+{250}{}{Acho que vou dar uma olhada em outro aviso.}
+{260}{}{Isso é tudo que eu preciso saber por enquanto.}
+{270}{}{Pessoa Desaparecida. Alguém viu o Smiley, o caçador? O Smiley tem uns dois metros de altura, limpo e domesticado (na maioria das vezes). Desapareceu lá pro norte e eu tô com uma certa saudade dele. -Ardin Buckner}
+{280}{}{Acho que vou dar uma olhada em outro aviso.}
+{290}{}{Isso é tudo que eu preciso saber por enquanto.}
+{310}{}{Pago bem por peles boas. Tem peles de gecko? Eu tenho $$$. Peles de gecko dourado são muito bem-vindas. Fale comigo primeiro! -Sajag, dono e gerente, Taverna Golden Gecko.}
+{320}{}{Acho que vou dar uma olhada em outro aviso.}
+{330}{}{Isso é tudo que eu preciso saber por enquanto.}
+{340}{}{Rato demais na porcaria da Trapper Town. Vem pegar, é a vontade.—Slim.}
+{350}{}{Acho que vou dar uma olhada em outro aviso.}
+{360}{}{Isso é tudo que eu preciso saber por enquanto.}
+{370}{}{Sentindo-se encardido? Nada deixa um sujeito melhor que um bom banho. Três tipos divertidos pra escolher! Com a bela e talentosa Jenny (antes do Den) -— Fale com o Sal Narigudo na Casa de Banhos pra saber mais detalhes emocionantes.}
+{380}{}{Acho que vou dar uma olhada em outro aviso.}
+{390}{}{Isso é tudo que eu preciso saber por enquanto.}
+{400}{}{Antiguidades autênticas. Não fazem mais como antigamente. Na real, quase não fazem mais nada. Se quer coisa boa e antiga, procure o Vic, o Comerciante -— Lado leste do Centro.}
+{410}{}{Acho que vou dar uma olhada em outro aviso.}
+{420}{}{Isso é tudo que eu preciso saber por enquanto.}
+{430}{}{Você vê um pedaço de madeira com retalhos de papel pregados nele. Todos os papéis, menos um, têm aquelas marquinhas chatas parecidas com insetos. Nossa! Cara, cê tá cansado. Talvez seja melhor achar algo menos cansativo pra fazer.}
+{440}{}{Gorr. (Olhe o único aviso que faz algum sentido.)}
+{450}{}{Ook}
+{460}{}{Um desenho tosco do que parece ser um brahmin com um grande 'X' em cima e a palavra 'Torr' rabiscada embaixo. (Não é bem Lascaux, mas o sentido é claro o suficiente.)}
+{470}{}{Eruu. (Bom, claramente alguma pobre alma chamada Torr precisa de ajuda com o brahmin dele de algum jeito.)}

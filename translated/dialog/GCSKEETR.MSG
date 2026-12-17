@@ -1,0 +1,174 @@
+{100}{}{Você vê um ghoul vestindo roupas velhas e encardidas de graxa.}
+{101}{}{Você vê Skeeter, o Ghoul Bricoleiro.}
+{102}{}{Você vê um ghoul encardido mas de aparência inteligente, vestindo macacão engraxado com um micrômetro saindo do bolso.}
+{110}{}{Só não toca em nada -— cê pode se machucar.}
+{111}{}{Eu pensava que tribais eram só uns rústicos.}
+{112}{}{Cê pode olhar. Talvez aprenda alguma coisa, mas eu duvido.}
+{113}{}{Bom, cê não é qualquer coisa, né?}
+{114}{}{Cê tá fingindo ser burro, ou é burro mesmo?}
+{120}{}{Engraçado cê perguntar isso. Vê bem, carro usa célula de combustível substituível, ou bateria, como combustível. O que geralmente quebrava era o Controlador de Célula de Combustível. A maioria dos mecânicos amadores só assume que é a bateria em si. Mas cê sabe o que assumir as coisas faz, né?}
+{121}{}{Não, não sei. Como assim?}
+{122}{}{Então isso quer dizer que cê tem um Controlador de Célula de Combustível?}
+{130}{}{Bom, assumir as coisas faz de você e de mim um bocado de bestas. Entendeu? Essa ainda é boa, né? Rá rá! Não usava essa há anos.}
+{131}{}{Ah, obrigado pela lição. Agora, cê tem um Controlador de Célula de Combustível?}
+{140}{}{Tenho sim. Certeza que tenho. Tá bem aqui. Só esperando um carro pra ser posto dentro. Cê tem um carro?}
+{141}{}{Eu sei onde tem um. Quanto vai me custar esse Controlador de Célula de Combustível?}
+{142}{}{Talvez eu tenha um. Talvez eu só goste de chipsets velhos. Quanto pelo Controlador de Célula de Combustível?}
+{143}{}{Eu queria ter. Se eu achar um, vou saber onde vir buscar um Controlador de Célula de Combustível novo. Adeus.}
+{144}{}{Na verdade, tenho outra pergunta pra você.}
+{150}{}{Bem, dinheiro é bom, mas eu preciso de outra coisa agora. Uma coisa que eu não consigo conseguir sozinho.}
+{151}{}{O que cê precisa?}
+{160}{}{Ótimo. Cê trouxe meu Regulador de Plasma. Valeu. Agora te devo um trampo de graça. O que cê queria que eu fizesse? Vou te dizer quanto teria custado, mas esse já tá pago.}
+{161}{}{Deixa eu ver no que cê pode trampar.}
+{162}{}{Acho que vou deixar pra próxima. Até mais.}
+{170}{}{Valeu por consertar nosso reator atômico. Já tava precisando de uma mão. Eu até mostraria como faz, mas não confiam mais em mim lá dentro. Botaram aquele idiota fala-mansa do Festus pra fazer o serviço agora.}
+{171}{}{Bom, fiquei feliz em ajudar. Mas agora eu preciso de uma coisa.}
+{172}{}{Teria sido bem mais fácil se deixassem cê consertar. Mas tudo bem, já tá feito. Até mais.}
+{180}{}{Já conseguiu meu Transformador de Plasma de 3 Estágios?}
+{181}{}{Ainda não, mas tô trabalhando nisso. Deixa eu te perguntar outra coisa.}
+{182}{}{Ainda não. Mas vou conseguir. Até mais.}
+{190}{}{Oi, eu sou o Skeeter. Eu meio que monto as coisas por aqui.}
+{191}{}{Olá. Cê tá procurando o quê?}
+{192}{}{O que cê precisa?}
+{200}{}{Cê já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{201}{}{Cê tem uma bateria que eu possa usar pra consertar um carro?}
+{202}{}{Tenho umas coisas que eu queria que cê desse uma olhada.}
+{203}{}{O que cê faz aqui?}
+{204}{}{Ah, tava só dando uma olhada. Até mais.}
+{210}{}{O que cê quer que eu olhe?}
+{211}{}{Pronto pra eu dar uma olhada em outra coisa? O que cê quer que eu veja agora?}
+{212}{}{Tenho esse negócio de telescópio aqui.}
+{213}{}{Tenho um ‘X’}
+{214}{}{Tenho um ‘X’}
+{215}{}{Tenho um ‘X’}
+{216}{}{Tenho um ‘X’}
+{217}{}{Posso trocar as peças de lugar depois?}
+{218}{}{Não preciso de mais nada. Adeus.}
+{220}{}{Hmm, posso encaixar essa mira que cê tem nesse seu rifle.}
+{221}{}{Bem, posso encaixar essa mira em um dos seus rifles. Em qual deles cê quer que eu encaixe?}
+{222}{}{Quanto vai custar pra encaixar essa mira no meu Rifle de Caça?}
+{223}{}{Quanto vai custar pra encaixar essa mira no meu Rifle de Assalto?}
+{224}{}{Quanto vai custar pra encaixar essa mira no meu Rifle Sniper?}
+{225}{}{Deixa eu perguntar sobre outro item.}
+{226}{}{Acho que é isso que eu precisava saber. Adeus.}
+{230}{}{Hmm, foi o que eu pensei. Bem, é o seguinte, eu não posso fazer nada com o seu [Selected partname]. Cê precisa ter outra coisa pra eu fazer alguma coisa com isso.}
+{231}{}{Hmm, e que tal um item diferente, então?}
+{232}{}{Que peça eu preciso?}
+{233}{}{Acho melhor eu voltar quando eu tiver outra coisa. Adeus.}
+{240}{}{Pronto. Acho que isso vai funcionar bem pra cê. Mais alguma coisa?}
+{241}{}{Sim, pode dar uma olhada em outro item pra mim?}
+{242}{}{É só isso que eu precisava por agora. Obrigado. Adeus.}
+{250}{}{Hmm, cê num tem dinheiro suficiente pra cobrir o custo disso aí. Tem mais alguma coisa que cê queira que eu dê uma olhada?}
+{251}{}{Quanto custaria pra combinar outra coisa?}
+{252}{}{Acho que não. Valeu de qualquer jeito. Até mais.}
+{260}{}{Eu, no mais, só fico mexendo nas coisa. Desmonto e tento montar tudo de novo... quase sempre. Faço funcionar melhor... às vez. Assim eu me mantenho longe de encrenca. Sabe como é?}
+{261}{}{Acho que sim. Deixa eu te perguntar outra coisa.}
+{262}{}{Bom, acho que eu também devia ir fazer alguma coisa. Até mais.}
+{270}{}{Cê tá procurando um GECK, né? Bom, eu num sei direito onde cê acharia uma dessas coisas. Sei que a Cidade do Vault provavelmente tinha um lá.}
+{271}{}{A Cidade do Vault tinha um?}
+{272}{}{Hmm. Bom, deixa eu te perguntar outra coisa então.}
+{273}{}{Ah bom, é melhor eu continuar procurando. Até mais.}
+{280}{}{Com certeza tinham. É por isso que eles são tão bem de vida. Não é porque eles sabem o que tão fazendo, não. É porque o GECK deu um jeito nas plantação deles, e botou a cidade pra funcionar quando eles saíram do Vault.}
+{281}{}{Quem teria um GECK sem uso?}
+{290}{}{Bom, deixa eu pensar aqui. Se eu me lembro direito, a maioria dos Vaults deviam ter um GECK. Cê podia tentar procurar em outro vault por aí.}
+{291}{}{Valeu pelo conselho. Deixa eu te perguntar outra coisa.}
+{292}{}{Bom, é melhor eu ir procurar então. Até mais.}
+{300}{}{Pra ser bem sincero contigo, eu simplesmente num sei. Se eu junto todas as peça, eu só pego um tipo de sensação de como elas se encaixam. Sabe como é?}
+{301}{}{Uh, quer dizer que cê tá fazendo isso no chute?}
+{302}{}{Que tal perguntar outra coisa, então?}
+{303}{}{Bom, acho que faz sentido. É melhor eu ir procurar outra peça, então. Até mais.}
+{310}{}{Bom, isso mesmo. Mas óia, é um chute bem edu-ca-do. É isso que é. Sabe como é?}
+{311}{}{Não sei bem o que cê quer dizer, mas acho que vou procurar outra peça. Até mais.}
+{312}{}{Que tal perguntar outra coisa, então?}
+{313}{}{Bom, acho que faz sentido. É melhor eu ir procurar outra peça, então. Até mais.}
+{320}{}{Ultimamente, boa ferramenta é mais difícil de achar que peça. Eu preciso de um Kit de Ferramentas Super novinho. Marca Snap-alguma-coisa é a melhor.}
+{321}{}{Um kit de ferramentas novo? Onde eu acho isso?}
+{330}{}{Eu acho que o melhor lugar pra ir buscar isso seria lá na Cidade do Vault. Eles têm todo tipo de ferramenta, mas com certeza não iam dar pra um ghoul, de jeito nenhum.}
+{331}{}{Então, cê quer que eu te traga um Kit de Ferramentas Super, e aí cê me dá a peça do carro?}
+{340}{}{Exatamente. É esse o trato. Um Kit de Ferramentas Super por um Controlador de Célula de Combustível.}
+{341}{}{Parece um trato justo, eu acho. Deixa eu te perguntar outra coisa.}
+{342}{}{E se eu fizer isso do jeito fácil? Eu te mato e pego a peça que eu preciso.}
+{343}{}{Acho que vou dar uma volta e pensar sobre isso. Até mais.}
+{360}{}{Bom, agora. Cê podia fazer isso, talvez. Mas aí cê ia levar uma bela surpresa. Posso ser mais durão do que cê pensa. Ou então, talvez cê tivesse só cortando a própria garganta. Eu sou bem útil pra montar as coisas. É sempre bom saber que alguém sabe fazer isso, né?}
+{361}{}{Bom, talvez cê tenha razão. Vou deixar cê viver, por enquanto. Mas me diz outra coisa.}
+{362}{}{Cê tem muita resposta pra tudo, hein? Espero que cê tenha resposta pro que tem depois da morte, porque eu vou te mandar pra lá -— agora mesmo.}
+{363}{}{Vou ter que pensar sobre isso. Até mais, por enquanto.}
+{370}{}{Vejo que cê tem um belo kit de ferramentas aí. Snap-off, não é? Eu troco esse Controlador de Célula de Combustível por ele.}
+{371}{}{Ei, aí! Cê voltou com meu kit de reparo. Mmm, Snap-off -— são os melhores. Pronto pra trocar?}
+{372}{}{Fechado.}
+{373}{}{Não, agora não. Vou ficar com isso um pouco. Até mais.}
+{380}{}{Essa é uma bela troca. Cê deve conseguir só encaixar essa coisa e fazer seu carro funcionar.}
+{381}{}{Essa é uma troca e tanto. Cê deve conseguir só plugar esse desgraçado e fazer seu carro funcionar. Sabe, eu podia te fazer outro favor arrumando umas coisas suas de graça também.}
+{382}{}{Sério? De graça, é? O que eu preciso fazer por você?}
+{383}{}{Deixa eu te perguntar outra coisa.}
+{384}{}{Vou tentar isso agora mesmo. Adeus.}
+{390}{}{Bom, veja bem, eu preciso de um maldito Transformador de Plasma de 3 Estágios. E o único lugar que eu consigo pensar pra pegar um é na sala de suprimentos.}
+{391}{}{Por que cê não vai lá pegar então?}
+{400}{}{Eu meio que gastei minha boa vontade lá. E foi só um fogo pequenininho, também. Podia ter acontecido com qualquer um. De qualquer jeito, agora eles não me deixam entrar em lugar nenhum do prédio do reator. Preciso de outra pessoa pra pegar minha peça pra mim.}
+{401}{}{Como eu consigo o Transformador de Plasma pra você?}
+{410}{}{Cê tem que conseguir um Formulário de Requisição de Suprimentos. Depois que cê tiver isso, só dá pro Jeremy na Sala de Suprimentos e ele te dá qualquer coisa maldita que cê quiser. Cê pode pegar Requisições com o Harold ou o Festus.}
+{411}{}{Onde estão o Harold e o Festus, e eles vão simplesmente me dar o formulário que eu preciso?}
+{420}{}{O Harold tá no Assentamento, e o Festus tá na sala de controle do reator. Mas cê pode ter que pegar os formulários meio que na surdina, se cê entende o que eu quero dizer.}
+{421}{}{Cê quer dizer que eu tenho que roubar o Formulário de Requisição, não é?}
+{430}{}{Bom, é, acho que sim. Cê pode até perguntar pra eles, mas eu não apostaria muito nas suas chances aí.}
+{431}{}{Bom, vou ver o que eu consigo descobrir.}
+{432}{}{Acho que não quero me meter nessa. Adeus.}
+{440}{}{Cê veio aqui aceitar aquele trabalho que eu te devo?}
+{441}{}{Vim sim. Deixa eu ver no que cê pode trabalhar pra mim.}
+{442}{}{Ainda não. Só vim ver se cê ainda tá aqui. Bom, adeus por agora.}
+{450}{}{Desculpa. Cê não tem nada que eu possa usar com isso. Mais alguma coisa?}
+{451}{}{Dá uma olhada em outra coisa que eu tenho.}
+{452}{}{Acho que é só isso por enquanto. Adeus.}
+{460}{}{Deixa eu ver. Vai custar $[Cost of combining item a with item b]. Cê quer fazer isso?}
+{461}{}{Sim, quero. Valeu.}
+{462}{}{Acho que não quero mais fazer isso, afinal. E que tal outra coisa?}
+{463}{}{Acho que não quero mais que cê trabalhe em nada agora, afinal. Adeus.}
+{470}{}{Uma vez que eu junto as coisa, elas ficam junta. Cê não pode separar depois e grudar em outra coisa. Melhor escolher certo da primeira vez, eu acho.}
+{471}{}{Tá, entendi. Então dá uma olhada numa coisa pra mim.}
+{472}{}{Acho que não quero mais que cê trabalhe em nada agora, afinal. Adeus.}
+{500}{}{Tava me perguntando onde diabos tá meu Kit de Reparo. Cê disse que ia buscar, não disse? Não posso fazer muita coisa pra cê sem isso. Desculpa. Deve ter bastante disso na Cidade do Vault.}
+{501}{}{Vou ter que voltar quando eu tiver isso. Adeus.}
+{502}{}{De qualquer jeito, acho que não preciso da sua ajuda com nada agora. Adeus.}
+{600}{}{O que cê quer que eu olhe?}
+{601}{}{Tenho uma pistola aqui e tava pensando...}
+{602}{}{Parece que dá pra parafusar um acessório nesse rifle aí.}
+{603}{}{Às vezes eu gosto de chegar bem pertinho. Tem algo que cê possa fazer pra melhorar minha arma corpo a corpo elétrica?}
+{604}{}{Uh, talvez depois. Deixa eu perguntar outra coisa.}
+{605}{}{Não preciso de mais nada. Adeus.}
+{610}{}{[Repara no seu revólver magnum.] Posso montar um carregador rápido nesse magnum aí por $}
+{611}{}{Hmm, essa Desert Eagle ia ficar um doce com um carregador estendido. Posso fazer isso por $}
+{612}{}{Coloca o carregador rápido no magnum.}
+{613}{}{Ampliar o carregador da minha Desert Eagle aqui.}
+{614}{}{Na verdade, eu tava pensando em outra arma....}
+{615}{}{Hmm, deixa eu te perguntar outra coisa.}
+{616}{}{Talvez eu volte mais tarde.}
+{617}{}{Caro demais pro meu bolso. Volto quando tiver mais grana.}
+{620}{}{[Skeeter estuda sua arma longa e balança a cabeça devagar.]}
+{621}{}{Posso colocar uma boa mira all-weather nesse rifle de caça por $}
+{622}{}{Nada como ter um rifle de assalto com carregador ampliado. Posso ajeitar o seu com um por $}
+{623}{}{Essa FN FAL é uma arma boa. Ei, eu tenho uma mira noturna pra ela. É sua por $}
+{624}{}{Certo então... coloca uma mira no rifle de caça Colt.}
+{625}{}{Amplia o carregador do rifle de assalto AK-112.}
+{626}{}{Coloca essa mira noturna na FN FAL.}
+{627}{}{Caro demais pro meu bolso. Volto quando tiver mais grana.}
+{630}{}{Cê quer aquela arma corpo a corpo turbinada? Posso *supercarregar* ela por $}
+{631}{}{Claro.}
+{640}{}{[Skeeter pega o item e o examina com um brilho estranho no olhar] Bom, isso é meio desafiador, mas acho que consigo deixar isso bem bacana pra você. Só espera um pouco. [Skeeter leva a arma até a bancada de trabalho e a prende numa morsa bem grande.]}
+{641}{}{Certo.}
+{650}{}{[Enquanto você espera, dá pra ver as costas do Skeeter trabalhando na sua arma. Você não sabe exatamente o que ele tá fazendo, mas aquela risadinha estranha e todo aquele barulho de martelada tão te deixando nervoso.]}
+{651}{}{Espera...}
+{660}{}{[Mais marteladas e risadinhas enquanto você espera mais um pouco....]}
+{661}{}{[Você assobia sem melodia e faz sombras com as mãos na parede dos fundos da oficina do Skeeter....]}
+{670}{}{Aí sim. [Você desperta de repente enquanto Skeeter tira sua arma da bancada de trabalho - você vê várias peças de metal pequenas e brilhantes espalhadas na bancada enquanto Skeeter devolve sua arma.] Isso *deve* resolver, eu acho. Dá um teste aí.}
+{671}{}{Obrigado. Cê pode dar um upgrade em alguma outra arma minha?}
+{672}{}{Obrigado, Skeeter. Uh, deixa eu te perguntar outra coisa.}
+{673}{}{Obrigado, Skeeter. Vou testar.}
+{680}{}{[Percebe seu revólver magnum.] Posso montar um carregador rápido nesse magnum de graça.}
+{681}{}{Hmm, esse Desert Eagle ia ficar do caralho com um pente estendido. Posso fazer isso de graça.}
+{682}{}{Posso colocar uma mira boa pra qualquer clima nesse rifle de caça de graça.}
+{683}{}{Nada como um rifle de assalto com pente estendido. Posso arrumar o seu com um de graça.}
+{684}{}{Esse FN FAL é uma arma boa. Ei, tenho uma mira de baixa luminosidade pra ele. É sua de graça.}
+{685}{}{Quer turbinar essa arma corpo a corpo? Posso *superturbinar* ela de graça.}
+{700}{}{Você entregou a peça pro Skeeter.}
+{710}{}{Você entregou o kit de reparo pro Skeeter.}
+{5500}{}{.}

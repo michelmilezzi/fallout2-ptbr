@@ -1,0 +1,3 @@
+1:Cê tá morto.
+2:Talvez seja melhor recomeçar o jogo com um personagem diferente.
+3:Sua distribuição de pontos é uma droga.

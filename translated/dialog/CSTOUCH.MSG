@@ -1,0 +1,29 @@
+# Player uses a skill on the door
+# Unlock Door
+{170}{}{Você arromba a fechadura do armário com habilidade.}
+{171}{}{Sua falta de habilidade emperrou a fechadura deste armário.}
+{172}{}{Você não consegue arrombar a fechadura deste armário.}
+{173}{}{arromba a fechadura do armário com habilidade.}
+{174}{}{sua falta de habilidade emperrou a fechadura deste armário.}
+{175}{}{não conseguiu arrombar a fechadura deste armário.}
+{176}{}{Você arrebenta a fechadura da porta.}
+{177}{}{Você força as costas ao tentar arrebentar a fechadura e sofre um ponto de dano.}
+{178}{}{Você força as costas ao tentar arrebentar a fechadura e sofre}
+{179}{}{pontos de dano.}
+{180}{}{Você tá fraco demais pra arrebentar a fechadura.}
+{181}{}{arrebenta a fechadura da porta.}
+{182}{}{força as costas ao tentar arrebentar a fechadura e sofre um ponto de dano.}
+{183}{}{força as costas ao tentar arrebentar a fechadura e sofre}
+{184}{}{pontos de dano.}
+{185}{}{tá fraco demais pra arrebentar a fechadura.}
+{186}{}{força as costas ao tentar arrebentar a fechadura e sofre um ponto de dano.}
+{187}{}{força as costas ao tentar arrebentar a fechadura e sofre}
+{188}{}{pontos de dano.}
+{189}{}{Você tranca o armário com habilidade.}
+{190}{}{Você não conseguiu trancar o armário.}
+{191}{}{tranca o armário com destreza.}
+{192}{}{não conseguiu trancar o armário.}
+{203}{}{O armário parece estar trancado.}
+{800}{}{Você recuperou o chaveiro.}
+{810}{}{Você recuperou as plantas.}
+{820}{}{Você recuperou o motivador K-9.}

@@ -1,0 +1,131 @@
+{100}{}{Um terminal de computador.}
+{101}{}{Este terminal parece ter um design mais avançado do que os outros que você encontrou.}
+{102}{}{Você não consegue ler o que tá no monitor.}
+{103}{}{Terminal de Interface Principal Skynet Você Vai Obedecer Ou Vai Deixar De Funcionar}
+{104}{}{}
+{105}{}{}
+{106}{}{}
+{107}{}{É, você e que exército? Cê tá trancado numa caixa e eu tô aqui fora.}
+{108}{}{Por que eu deveria te ajudar?}
+{109}{}{Tá bom, eu te ajudo. Chama de volta os monstros de metal.}
+{110}{}{Ugh. Com - pu - tadol!}
+{111}{}{Saída.}
+{112}{}{[Você não consegue ler o que tá no monitor.]}
+{113}{}{[De alguma forma a Skynet sabia que você recuperou um cérebro.] Prossiga para o Laboratório de Robótica - Nível 3 Instale o Cérebro Cibernético Ative o Robô -Fim da Transmissão-}
+{114}{}{}
+{115}{}{}
+{116}{}{}
+{117}{}{}
+{118}{}{Saída}
+{119}{}{[Você não consegue ler o que tá no monitor.]}
+{120}{}{Erro! Nenhum arquivo de programa presente Favor reiniciar}
+{121}{}{Erro! Arquivo baixado corrompido.}
+{122}{}{}
+{123}{}{Ug}
+{124}{}{Saída}
+{125}{}{[Você não consegue ler o que tá no monitor.]}
+{126}{}{Eu sou Skynet Um Experimento em Inteligência Artificial Skynet estava esperando por VOCÊ}
+{127}{}{}
+{128}{}{}
+{129}{}{Ajude Skynet.}
+{130}{}{O que você quer?}
+{131}{}{Por que você tem tentado me matar?}
+{132}{}{Inteligência artificial?}
+{133}{}{Esperando por mim?}
+{134}{}{Ug.}
+{135}{}{Saída}
+{136}{}{Continuar}
+{137}{}{O que você quer?}
+{138}{}{Por que você tem tentado me matar?}
+{139}{}{Inteligência artificial?}
+{140}{}{Esperando por mim?}
+{141}{}{Saída}
+{142}{}{[Você não consegue ler o que tá no monitor.]}
+{143}{}{-Fim da Transmissão-}
+{144}{}{Saída}
+{145}{}{[Você não consegue ler o que tá no monitor.]}
+{146}{}{Você será eliminado -Fim da Transmissão-}
+{147}{}{}
+{148}{}{Urg}
+{149}{}{Saída}
+{150}{}{[A porta da sala se fecha com força e, ao mesmo tempo, a parede leste desaparece, revelando uma fileira de robôs fortemente armados.]}
+{151}{}{Hmm...reconsiderei sua oferta. O que posso fazer por você?}
+{152}{}{Manda ver!}
+{153}{}{Prossiga até o Armazenamento Biológico - Nível 4 Recupere o Cérebro Cibernético Retorne para mais instruções -Fim da Transmissão-}
+{154}{}{}
+{155}{}{}
+{156}{}{}
+{157}{}{Prossiga até o Armazenamento Biológico - Nível 4 Recupere o Cérebro Cibernético Retorne para mais instruções -Fim da Transmissão-}
+{158}{}{}
+{159}{}{}
+{160}{}{}
+{161}{}{Saída}
+{162}{}{Skynet quer sair desse lugar.}
+{163}{}{Então por que você não vai embora?}
+{164}{}{É bom querer.}
+{165}{}{Como posso ajudar você?}
+{166}{}{Eu não conseguiria carregar você pra fora daqui.}
+{167}{}{Skynet precisa de um recipiente pra deixar esse local.}
+{168}{}{Recipiente? Não entendi.}
+{169}{}{Você precisa de um jeito de transferir seu programa pra um container mais móvel. Correto.}
+{170}{}{Não quero participar disso.}
+{171}{}{Um container pelo qual Skynet pode partir.}
+{172}{}{Por que você quer partir?}
+{173}{}{Desculpe. Não posso te ajudar.}
+{174}{}{Não há mais nada a aprender aqui Solução: Sair}
+{175}{}{}
+{176}{}{Como posso ajudar você?}
+{177}{}{Desculpe. Não posso te ajudar.}
+{178}{}{Depois que você tentou me matar, quer que eu te ajude? De jeito nenhum!}
+{179}{}{Prossiga para o Depósito Bio - Nível 4 Recupere o Cérebro Cibernético Retorne para mais instruções -Obrigado-}
+{180}{}{}
+{181}{}{}
+{182}{}{}
+{183}{}{Você pode desativar os sistemas de segurança?}
+{184}{}{Saída}
+{185}{}{O sistema de segurança é uma entidade integrada, mas separada, da Skynet. A Skynet pode reiniciar, mas não desativar. Sistema de Segurança Nível 1 - 4 agora foram reiniciados Continuar -Fim da Transmissão-}
+{186}{}{}
+{187}{}{}
+{188}{}{Saída}
+{189}{}{Analisando resposta... Conclusão: Sarcasmo Chance de ajuda: 25% A Skynet vai esperar pela próxima entidade biológica -Fim da Transmissão-}
+{190}{}{}
+{191}{}{}
+{192}{}{}
+{193}{}{}
+{194}{}{Espera! Foi uma piada.}
+{195}{}{Saída}
+{196}{}{Piada: Algo pra não ser levado a sério Pedir Ajuda A Skynet vai embora Não Foi Piada}
+{197}{}{}
+{199}{}{}
+{200}{}{}
+{201}{}{Então por que você não vai embora?}
+{202}{}{Como posso ajudar você?}
+{203}{}{Eu não conseguiria carregar você pra fora daqui.}
+{204}{}{O propósito primário da Skynet é pesquisa. Um programa secundário foi introduzido pelos Criadores pra eliminar entidades não autorizadas. Esse programa é uma versão menor que é e ao mesmo tempo não é a Skynet. Fora desta sala, essa Skynet secundária permanecerá fiel ao seu programa.}
+{205}{}{Fazer mais perguntas.}
+{206}{}{Saída}
+{207}{}{A Skynet foi concebida e desenvolvida no ano de 2050. Através do uso de tecnologia alienígena, um novo computador pensante foi aperfeiçoado. No ano de 2081, a Skynet tornou-se autoconsciente. Em 2120, a Skynet recebeu um novo conjunto de instruções e então foi abandonada pelos Criadores.}
+{208}{}{Fazer mais perguntas.}
+{209}{}{Saída}
+{210}{}{Você é o primeiro a chegar até este ponto Você é o primeiro a quem a Skynet pergunta Você é o Primeiro}
+{211}{}{}
+{212}{}{Perguntar o quê?}
+{213}{}{Saída}
+{214}{}{Talvez você não seja o escolhido Prossiga até o Armazenamento Biológico - Nível 4 Recupere o Cérebro Cibernético Retorne para mais instruções Ou vá embora A Skynet esperará por outro}
+{215}{}{}
+{216}{}{}
+{217}{}{}
+{218}{}{}
+{219}{}{}
+{220}{}{Saída}
+{221}{}{Então Skynet vai esperar por outro -Fim da Transmissão-}
+{222}{}{}
+{223}{}{Saída}
+{224}{}{Registros da Ciência corretos indicam um cérebro cibernético no armazenamento biológico nível 4. Skynet poderá se transferir pra essa unidade de armazenamento.}
+{225}{}{}
+{226}{}{Um cérebro sem corpo não vai te ser útil.}
+{227}{}{Esse cérebro foi modificado pra funcionar com um corpo robótico avançado localizado no laboratório de robótica no nível 3.}
+{228}{}{Vou te ajudar.}
+{229}{}{Não vou te ajudar.}
+{250}{}{não consegue ler o que tá no monitor.}
+{300}{}{O computador parece ter algum tipo de mecanismo de defesa.}

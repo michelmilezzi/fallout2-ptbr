@@ -1,0 +1,10 @@
+{100}{}{Este gerador parece muito danificado.}
+{101}{}{Você acha que talvez consiga consertar isso.}
+{102}{}{É um gerador que mal funciona.}
+{103}{}{Tá funcionando, mas só um pouco.}
+{104}{}{Pois é, tá quebrado. Chutar não parece resolver.}
+{105}{}{Quase consegui.}
+{106}{}{Só mais um pouquinho.}
+{107}{}{Isso parece impossível de consertar.}
+{108}{}{As luzes piscam fracamente enquanto o gerador volta a funcionar.}
+{200}{}{Você consertou o gerador de energia com sucesso.}

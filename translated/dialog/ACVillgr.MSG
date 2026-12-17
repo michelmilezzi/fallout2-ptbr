@@ -1,0 +1,85 @@
+#############################################################
+#  Message File: ACVillgr.msg                               #
+#                                                           #
+#       Body Type:  NAROBE                                  #
+#       Combat AI: Flee                                     #
+#       Weapons: None                                       #
+#       HP: 20                                              #
+#       Skills to note: None                                #
+#                                                           #
+#  Log:                                                     #
+#                                                           #
+#  Created: December 01, 1997                               #
+#                                                           #
+#  Updated:                                                 #
+#############################################################
+
+#############################################################
+#  The following lines are for describing the NPC when      #
+#  glanced and and examined.                                #
+#############################################################
+{100}{}{Você vê um aldeão.}
+{101}{}{Você vê uma aldeã.}
+{150}{}{Um gentil membro da sua vila.}
+{151}{}{[FALAR]}
+{152}{}{Olá! Ouvi dizer que você é o Escolhido. Agora, talvez, nossa vila possa ser salva.}
+{153}{}{Pode me dizer onde encontro mais pó curativo?}
+{154}{}{O que você pode me dizer sobre os mercadores que negociam com a gente?}
+{155}{}{É bom te ver, mas preciso ir andando.}
+{156}{}{Que os deuses te protejam na sua jornada.}
+{157}{}{Tenho uma pergunta pra você.}
+{158}{}{Adeus, meu amigo.}
+{159}{}{Vá ver o Hakunin no canto norte da vila. Ele pode te ajudar.}
+{160}{}{Obrigado. Adeus.}
+{161}{}{Ah, não é comigo que os mercadores lidam. Fale com o Mynoc, o guardião da grande ponte. Ele vê todos eles.}
+{162}{}{Obrigado. Adeus.}
+{163}{}{Pode me dizer onde fica a grande ponte?}
+{164}{}{Mais uma pergunta, se me permite.}
+{165}{}{Boa piada, Escolhido! Você sabe onde fica. É por ali -- ao sul.}
+{166}{}{Obrigado. Adeus.}
+{167}{}{Mais uma pergunta, se me permite.}
+{168}{}{Claro, o que é?}
+{169}{}{Você poderia me dizer onde posso encontrar ervas curativas?}
+{170}{}{O que você pode me dizer sobre os mercadores que negociam com a gente?}
+{171}{}{Deixa pra lá.}
+{172}{}{Ah, deuses -- que o espírito do Fundador te guie. Se você é o Escolhido, vamos precisar disso.}
+{173}{}{Uun Ga.}
+{174}{}{Tenha uma jornada segura.}
+{175}{}{????}
+{176}{}{Estamos condenados! Você fracassou na sua missão.}
+{177}{}{Você não pode continuar assim.}
+{180}{}{Você é um traidor do seu próprio povo.}
+{181}{}{Por que você faz isso?}
+{182}{}{Você é mau. O Escolhido é mau!}
+{183}{}{Eles vêm pra nossa aldeia do leste, mas as mercadorias deles são ruins.}
+{184}{}{Você poderia me dizer onde posso encontrar ervas curativas?}
+{185}{}{Obrigado. Até logo.}
+{186}{}{Mais uma pergunta, se me permite.}
+{300}{}{Olá, Escolhido. Bom te ver de novo. Rezo pra que sua missão sagrada esteja indo bem. Tem algo em que eu possa te ajudar?}
+{301}{}{Escolhido, nosso povo está morrendo. Você precisa apressar sua busca pelo sagrado GECK. O que posso fazer pra te ajudar nessa que é a mais sagrada das missões?}
+{302}{}{Estamos ficando sem tempo, Escolhido. Por favor, termine sua missão sagrada em breve. Não podemos esperar muito mais. Se houver algo que eu possa fazer pra te ajudar a nos salvar, me avise.}
+{303}{}{Escolhido, nossa vila tá quase morta... você é nossa única esperança. Tem algo que eu possa te contar que ajude na nossa salvação?}
+{1000}{}{Anciã}
+{1001}{}{Fundador}
+{1002}{}{Morador do Vault}
+{1003}{}{Arroyo}
+{1004}{}{Klamath}
+{1005}{}{Vault}
+{1006}{}{Escolhido}
+{1007}{}{Xamã}
+{1008}{}{Hakunin}
+{1009}{}{Pó de Cura}
+{1010}{}{Ponte}
+{1011}{}{Mynoc}
+{1100}{}{A Anciã é sua mãe e nossa líder.}
+{1101}{}{Nosso grande ancestral que nos deu conhecimento.}
+{1102}{}{O primeiro a lutar e vencer o caos.}
+{1103}{}{Essa seria nossa bela vila.}
+{1104}{}{Isso é um posto de troca a alguns dias a leste daqui.}
+{1105}{}{O Vault é o paraíso.}
+{1106}{}{Você é o Escolhido.}
+{1107}{}{Ele nos cura com ervas e magia. Ele fica na parte norte da nossa vila.}
+{1108}{}{Ele nos cura com ervas e magia. Ele fica na parte norte da nossa vila.}
+{1109}{}{É um pó mágico que vai te curar, mas vai te deixar com sono.}
+{1110}{}{A Grande Ponte sai da nossa vila pelo sul.}
+{1111}{}{Ele guarda a ponte que leva à nossa vila.}

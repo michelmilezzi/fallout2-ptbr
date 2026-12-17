@@ -1,0 +1,4 @@
+{100}{}{Você não consegue abrir essas portas. Parece que elas são abertas de outro lugar.}
+{101}{}{Não parece haver nenhum mecanismo de trava convencional nessa porta.}
+{102}{}{Você vê as portas de um elevador.}
+{103}{}{Essas portas de elevador parecem ser abertas por outra fonte.}

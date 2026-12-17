@@ -1,0 +1,21 @@
+{100}{}{Você vê um bandido.}
+{101}{}{Você vê um saqueador.}
+{102}{}{Você vê um ladrão.}
+{103}{}{Você vê um assaltante de estrada.}
+{104}{}{Você vê um vigarista.}
+{200}{}{Rende-se!}
+{201}{}{Sua grana ou sua vida.}
+{202}{}{Isso é um assalto.}
+{203}{}{Me dá tudo que tem de valor.}
+{205}{}{Levanta as mão.}
+{206}{}{Mãos ao alto.}
+{207}{}{Sem pânico; já já isso acaba.}
+{208}{}{Deixa eu ver essas mãos aí.}
+{209}{}{Me cobre, rapaziada.}
+{210}{}{Não torna isso difícil pra você mesmo.}
+{211}{}{Entrega a grana toda.}
+{212}{}{Pega eles, rapazes.}
+{213}{}{Matem todos eles.}
+{214}{}{Prometo que sua morte vai ser rápida.}
+{215}{}{Levanta as mãos pro alto.}
+{216}{}{Não se mova.}

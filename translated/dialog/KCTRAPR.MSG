@@ -1,0 +1,73 @@
+{100}{}{Você vê uma pessoa maltrapilha.}
+{101}{}{Você vê um cidadão de Klamath.}
+{102}{}{Você vê um posseiro.}
+{103}{}{Você vê um caipira.}
+{104}{}{Você vê um caçador de peles.}
+{105}{}{Você vê um caçador.}
+{110}{}{Heh, heh - cê acha que já é um de nós agora?}
+{111}{}{Não temos mais nada pra roubar aqui.}
+{112}{}{Trapper Town tem ratos maiores todo dia. Alguns até ficam de pé.}
+{113}{}{Não tem espaço pra você aqui.}
+{114}{}{Não tem mais barraco aqui.}
+{115}{}{Tá olhando o quê?}
+{116}{}{Malditos tribais, sempre causando problema.}
+{117}{}{Cê deveria ir pro sul.}
+{118}{}{Tem um cheiro pior que pele de gecko no ar.}
+{119}{}{Ratos em todo canto!}
+{120}{}{Pelo Grande Espírito Rato, e agora o quê?}
+{121}{}{Eu faria uma prece pro Grande Espírito Rato se você for ficar na cidade por muito tempo.}
+{122}{}{Cuidado, ou você vai acabar igual ao Phil.}
+{123}{}{Você é igualzinho aos Dunton.}
+{124}{}{Acho que num queremo cê nessa parte da cidade.}
+{125}{}{Qual é o seu problema?}
+{126}{}{(Murmúrio, murmúrio)...só existe um tipo de tribal bom, e esse é um...(murmúrio)}
+{130}{}{Essa parte da cidade é só pra nós, profissionais.}
+{131}{}{Hmm... Cê não parece que conseguiria achar um gecko nem se ele te mordesse.}
+{132}{}{Tô surpreso que cê conseguiu chegar até aqui vindo da sua tribo.}
+{133}{}{Cuidado com os ratos aqui.}
+{134}{}{Geckos dourados podem crescer até cinco vezes o tamanho de um homem.}
+{135}{}{Esses geckos dourados têm um veneno mortal nas presas.}
+{136}{}{Alguém viu o Phil? Acho que perdemo mais um caçador pros ratos ontem à noite.}
+{137}{}{Cê viu o Phil?}
+{138}{}{Esses ratos andam muito famintos ultimamente.}
+{139}{}{Diz que tem uns túneis de mina antigos aqui debaixo.}
+{140}{}{Queria saber como chegar naquele Corvega.}
+{141}{}{Cuidado com os escravagistas. Eles adoram pegar tribais.}
+{142}{}{Eu bem que queria ter dinheiro pra um banho.}
+{143}{}{Quero ir visitar minha Jenny.}
+{144}{}{Mais umas peles e vou poder pagar um banho pra mim.}
+{145}{}{Mmm, eu adoro essa Carne Seca do Dunton.}
+{146}{}{Se os home-inseto aparecerem aqui, os ratos vão comer eles. Rá, rá.}
+{147}{}{Issim, tem uns túneis velhos debaixo de Klamath. Pode crer nisso.}
+{148}{}{Um monte de coisa rastejando por dentro desses prédios.}
+{150}{}{Cê parece que conhece bem o caminho pelo bosque.}
+{151}{}{Pegar gecko na armadilha é perigoso -- mas paga bem.}
+{152}{}{Eu odeio esses ratos daqui. Eles são espertos demais pra cair nas armadilhas!}
+{153}{}{Cuidado com os geckos dourados; são duas vezes mais resistentes que os normais.}
+{154}{}{Cê é da tribo de Arroyo, não é? Dá pra notar pela sua cara.}
+{155}{}{Às vezes acho que já vi um rato bem grandão aqui atrás desses prédios.}
+{156}{}{É baratinho morar aqui, mas cê tem que aturar os ratos.}
+{157}{}{(Mastigando ruidosamente) Rato tem gosto melhor do que a maioria pensa. Tá com fome?}
+{158}{}{Sabia que gecko tem um gosto bem parecido com outra coisa se cê cozinhar direito? Só não lembro bem com o quê.}
+{159}{}{Alguns bichos gostam tanto de carne seca que saem correndo atrás dela em vez de cê.}
+{160}{}{Lembra, se cê vender muitas peles de gecko de uma vez, o preço delas despenca.}
+{161}{}{Um dia eu quero uma arma que alcance de longe.}
+{162}{}{Juro que já vi homens-inseto lá perto da área de pasto dos brahmin, a leste da cidade.}
+{170}{}{Eu odiava os ratos daqui. Que bom que já se foram.}
+{171}{}{Pegar gecko na armadilha é perigoso, mas paga bem.}
+{172}{}{Cuidado com os geckos dourados, eles são duas vezes mais resistentes que os normais.}
+{173}{}{Cê é da tribo de Arroyo, não é? Dá pra notar pela sua cara.}
+{174}{}{Antes tinha muito mais rato. Não posso dizer que sinto falta deles.}
+{175}{}{Aqueles ratos tão abandonando esse lugar como se ele tivesse afundando.}
+{176}{}{(Mastigando ruidosamente) Rato tem gosto melhor do que a maioria pensa. Tá com fome?}
+{177}{}{Sabia que gecko tem gosto parecido com outra coisa se cê cozinhar direito. Não lembro direito com o quê, porém.}
+{178}{}{Alguns bichos gostam tanto de carne seca que preferem correr atrás dela do que de você.}
+{179}{}{Faz tempo que não escuto aquela voz estranha vindo das cavernas de ratos. Será que sumiu?}
+{180}{}{Sabe, não ri de mim não, mas acho que o Deus-Rato tá morto.}
+{181}{}{Ouvi dizer que o Deus-Rato morreu. Não que eu acredite nessas coisas.}
+{200}{}{Você vê uma pessoa de aparência rústica usando botas de couro.}
+{201}{}{Você vê uma pessoa que deve passar bastante tempo ao ar livre.}
+{202}{}{Você vê uma pessoa com roupas remendadas e feitas de forma tosca.}
+{203}{}{Você vê um trapper de aparência rústica com botas de pele de gecko.}
+{204}{}{Você vê alguém que passa bastante tempo na natureza. Tá usando uma camisa de pele de gecko.}
+{205}{}{Você vê um trapper que mora na Trapper Town.}

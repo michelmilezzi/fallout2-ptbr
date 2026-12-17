@@ -1,0 +1,23 @@
+# 0. QUICK LOOK (WTG)
+{100}{}{Você vê o Bill.}
+{150}{}{Você vê um homem murcho com sobrancelhas brancas e espessas. Ele parece precisar de um drinque.}
+{200}{}{::Tosse::}
+{201}{}{::Olha fixamente pro barman::}
+{202}{}{::Faz sinal pedindo outro drinque::}
+{203}{}{::Encara com raiva::}
+{210}{}{Se manda, idiota.}
+{220}{}{(O homem nem levanta os olhos quando você se aproxima. Ele fica encarando a parede detrás do bar.)}
+{221}{}{Uh, e aí, ouviu algum rumor bom?}
+{222}{}{E aí, o que cê acha desses óculos novos que eu tô usando?}
+{223}{}{E aí, cê já matou alguém?}
+{224}{}{(Deixe ele em paz.)}
+{230}{}{Que tipo de pergunta imbecil é essa?}
+{231}{}{Ei. Calma aí. Só curiosidade.}
+{232}{}{Ok, então esquece.}
+{240}{}{Calma aí você mesmo.}
+{241}{}{Não antes de eu encher sua cara de pancada.}
+{250}{}{(O homem vira o olhar irritado pra você.) Cê parece um idiota.}
+{251}{}{Ei. Calma aí. Eu só tava pedindo sua opinião.}
+{252}{}{Uh… valeu pela sinceridade, então.}
+{260}{}{(Faz um gesto pra você calar a boca e deixar ele beber.)}
+{261}{}{(Deixe ele em paz.)}

@@ -1,0 +1,18 @@
+{100}{}{Cuidado! É um radscorpion!}
+{101}{}{Olhando mais de perto, esse escorpião parece estar usando óculos de armação fina. Na verdade, parece bem inteligente e nada ameaçador.}
+{102}{}{::clique:: ::clique claque::}
+{103}{}{Posso ajudar em algo? Cê tá atrapalhando meus experimentos!}
+{104}{}{::arrasta:: ::clique clique clique::}
+{105}{}{O quê? O que cê quer com ele?}
+{106}{}{Ssss!}
+{107}{}{Bom garoto! Se defenda!}
+{108}{}{[ele te encara com cautela]}
+{109}{}{[ele faz gestos com as garras]}
+{110}{}{[ele quase parece amigável]}
+{111}{}{Por favor, não incomoda o escorpião. Ele teve um dia difícil.}
+{112}{}{Ele tá meio mal agora.}
+{113}{}{::arrasta::}
+{114}{}{::clique::}
+{115}{}{::clique-claque::}
+{116}{}{::afiando::}
+{117}{}{Olhando mais de perto, esse escorpião parece bem inteligente e nada ameaçador.}

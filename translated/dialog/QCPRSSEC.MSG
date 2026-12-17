@@ -1,0 +1,18 @@
+{100}{}{Você vê uma secretária loira, meio rechonchuda, com um vestido justo.}
+{101}{}{Você vê a secretária particular *pessoal* do Presidente.}
+{102}{}{Você vê uma estagiária rechonchuda, mas não sem graça, ééé, secretária. O cabelo dela tá meio desalinhado.}
+{103}{}{É? Que cê quer, querido?}
+{104}{}{De novo não, acabei de limpar meu vestido.}
+{105}{}{Então, no que o Sr. Importante andou se metendo?}
+{106}{}{Não chamam ele de *Dick* Richardson por nada}
+{107}{}{Eu sim sei digitar, sabia?}
+{108}{}{Cê devia bater antes de invadir assim.}
+{109}{}{Preciso de um enxaguante bucal.}
+{110}{}{Cadê aquela toalhinha?}
+{111}{}{Acho que já tá na hora de um aumento.}
+{112}{}{Esses agentes do Serviço Secreto sempre têm que ficar rodeando assim?}
+{113}{}{Volta depois. Eu vou tá ocupada daqui a pouco.}
+{114}{}{Acho que não vou lavar esse vestido - pode ser útil ainda.}
+{115}{}{O Presidente diz que eu beijo melhor que ninguém.}
+{116}{}{Cê não tá me gravando, tá?}
+{117}{}{Cadê minhas joelheiras? Rá, rá, brincadeira.}

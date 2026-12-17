@@ -1,0 +1,133 @@
+{100}{}{Você vê uma jovem de aparência simples e corpo robusto, com uma cara de poucos amigos.}
+{101}{}{Você vê Maida Buckner, filha da Sra. Buckner}
+{102}{}{Você vê uma jovem de aparência simples e corpo robusto. Ela te olha de volta com uma cara de poucos amigos.}
+{200}{}{Você me deixou mesmo furiosa. Não quero mais nada com você. Agora rua. Tribais, humpf! (murmura, murmura) ...vagabundos, inúteis, folgados...}
+{201}{}{Você é mais irritante ainda que o Sulik! Não tenho tempo pra falar com você. Vá embora.}
+{202}{}{Eu também não quero nada com você. Adeus.}
+{203}{}{Sinto muito por ter te deixado chateada. Eu só sou ignorante quanto aos costumes de vocês aqui. Eu tava tentando te mostrar respeito do jeito da minha tribo.}
+{204}{}{Cacete, eu sinto muito mesmo. No fim das contas, eu sou só um tribal ignorante. Será que cê pode me perdoar?}
+{205}{}{Eu simplesmente não sabia o que dizer pra alguém tão atraente quanto você. Eu sempre fico nervoso perto de uma mulher bonita. Por favor, aceite minhas desculpas.}
+{206}{}{É que você parece tão civilizada e tão bonita. Eu fiquei com ciúmes de você. Por favor, me perdoe. Tenho muito o que aprender com mulheres como você.}
+{210}{}{Olá, meu nome é Maida Buckner. Eu ajudo minha mãe a administrar a Casa Buckner. Posso te ajudar?}
+{211}{}{Hã?}
+{212}{}{Eu}
+{213}{}{Tio Rouse?}
+{220}{}{Hmm - parece que seu elevador não sobe até o último andar. Por que você não fala com meu irmão, o Torr? Ele é mais da sua velocidade. Adeus.}
+{230}{}{Meu nome é Maida Buckner; eu cuido do comércio e das bebidas aqui. Eu não tolero tribal nenhum bagunçando o lugar da nossa família. Então é bom você se cuidar por aqui, ou vai acabar como o Sulik. O que você quer?}
+{231}{}{Meu nome é Maida Buckner; eu cuido do comércio e das bebidas aqui. O que vai ser, amigo?}
+{232}{}{Olá, meu bom amigo.}
+{233}{}{Com o que posso te ajudar?}
+{234}{}{Bem, é melhor você ser mais civilizado a partir de agora. O que você quer, afinal? Com o que posso te ajudar aqui?}
+{235}{}{Eu tenho algumas perguntas pra você.}
+{236}{}{Eu tava procurando algum lugar pra ficar.}
+{237}{}{Eu preciso comprar umas coisas.}
+{238}{}{Eu queria uma bebida.}
+{239}{}{Acho que não preciso de nada agora. Tchau.}
+{240}{}{Perguntas, hein? Bom, desembucha logo. Ficar de papo com você não adianta em nada pro meu trabalho.}
+{241}{}{Mais perguntas? Vai, então, e seja rápido.}
+{242}{}{Você já ouviu falar de uma coisa chamada Garden of Eden Creation Kit?}
+{243}{}{Me conta sobre o Sulik.}
+{244}{}{Me conta o que tá rolando aqui em Klamath.}
+{245}{}{Que outras cidades tem por perto?}
+{246}{}{Acho que é isso que eu precisava saber por enquanto. Tchau}
+{250}{}{Minha mãe cuida dos quartos. Você devia falar com ela sobre isso.}
+{251}{}{Ok, valeu. Mas ainda tem outra coisa que eu queria saber.}
+{252}{}{Vou falar com ela sobre isso, então. Tchau.}
+{260}{}{Quer trocar mercadorias? Eu tô sempre atrás de peles de geco de boa qualidade, e pago um preço justo por elas também.}
+{261}{}{Quer comprar alguma coisa? Espero que você tenha outra coisa além de peles de geco pra pagar; a gente tá cheio de peles agora.}
+{262}{}{Sim, eu gostaria de negociar com você.}
+{263}{}{No momento eu tô mais interessado em outra coisa.}
+{264}{}{Acho que não preciso negociar agora. Tchau.}
+{270}{}{O único jeito que eu conheço de criar um Jardim do Éden é com o bom e velho trabalho duro. Isso é algo que vocês, tribais, parecem não entender. Mas acho que essa é a diferença entre nós, gente civilizada, e vocês.}
+{271}{}{Uh, acho que sim. Me conta outra coisa então.}
+{272}{}{Nossa, acho que tenho muito a aprender com vocês. Eu também queria ser civilizado, um dia.}
+{273}{}{Civilizado? Você acha que é civilizado só porque vive nas ruínas queimadas de uma cidade de antes da guerra? Me conta outra coisa.}
+{274}{}{Acho que já ouvi o suficiente. Adeus.}
+{280}{}{Bom, mais alguma coisa que eu possa fazer por você?}
+{281}{}{Já tenho peles de geco suficientes pra durar um bom tempo. Mais alguma coisa que eu possa fazer por você?}
+{282}{}{Na verdade, tinha mais uma coisa que eu queria trocar.}
+{283}{}{Eu esperava preços melhores. Cê não é nada barato. Me conta sobre outra coisa.}
+{284}{}{Cê negocia duro, mas é justo. Me conta sobre outra coisa.}
+{285}{}{É só isso que eu precisava por enquanto. Até mais.}
+{290}{}{Só tem mais algumas cidades por perto. Tem Redding, bem longe ao sudoeste, e o Den, uns dias ao sul. Mas eu não iria pro Den.}
+{291}{}{Por que você não iria pro Den?}
+{292}{}{E as tribos da região?}
+{293}{}{Valeu pelo conselho. Mas me conta outra coisa.}
+{294}{}{É só isso que eu preciso saber por enquanto. Adeus.}
+{300}{}{Bom, eu não contei as tribos quando você perguntou sobre cidades civilizadas. Mas acho que tem um grupo de selvagens em algum lugar ao noroeste -- e depois a tribo do Sulik, bem longe ao sudoeste.}
+{301}{}{Engraçado, minha tribo não conta cidades de antes da guerra quando fala de lugares civilizados. Me conta outra coisa.}
+{302}{}{Ah, você é bem civilizado mesmo... e acho que não quero fazer parte disso. Me conta outra coisa.}
+{303}{}{Me conta sobre o Sulik.}
+{304}{}{E o Den?}
+{305}{}{Interessante. Deixa eu te perguntar outra coisa, então.}
+{310}{}{O Den é um lugar ruim de ir. Lá eles até escravizam tribais ignorantes que nem você. Fica a mais ou menos uma semana daqui pro sul, mas a maioria que vai lá não volta.}
+{311}{}{Me fala sobre as tribos daqui.}
+{312}{}{O Sulik não é seu escravo? Ou cê só trata ele que nem um?}
+{313}{}{Interessante. Deixa eu te perguntar outra coisa, então.}
+{320}{}{Sulik é um tribal que trabalha aqui pra pagar uma dívida que ele mesmo arrumou feito um bobo. Ele não é escravo. Aqui em Klamath a gente não tem escravos.}
+{321}{}{Pagando uma dívida? Como assim?}
+{330}{}{Bem, veja bem, o Sulik ficou bem chateado numa noite e bebeu demais. Aí, quando já tava bem bêbado, destruiu o lugar todo. Fez uns $500 de estrago. Só agora que tamo terminando de consertar.}
+{331}{}{Por que ele ficou tão chateado assim?}
+{340}{}{Ele disse que descobriu que a irmã dele tinha sido sequestrada por escravagistas. Mas é melhor você perguntar mais sobre isso pra ele. Ele fica aqui até pagar o resto do estrago que fez bêbado.}
+{341}{}{Quanto ele ainda tem que trabalhar pra pagar?}
+{350}{}{Ele ainda deve $350. Se ele não fosse tão preguiçoso e vagabundo, ia mais rápido pra ele. Ele não sai daqui até quitar a dívida inteira.}
+{351}{}{Isso é bastante dinheiro. Acho que ele vai ficar aqui por um bom tempo.}
+{360}{}{Bem, ele pode ser lerdo, mas com o tempo a gente acaba se afeiçoando a ele. (olha pra longe, saudosa)... (constrangida) Agora chega de tagarelice; precisa de mais alguma coisa?}
+{361}{}{Eu tava curioso sobre outra coisa.}
+{362}{}{E se alguém pagasse os estragos do Sulik?}
+{363}{}{É só isso que eu precisava por enquanto. Até mais.}
+{370}{}{Não sei por que alguém ia querer pagar a dívida dele, mas pode. A conta dele fica em $350. Mas cê não ia querer fazer isso -- ele só ia arrumar confusão de novo.}
+{371}{}{Eu não gosto de ele ter que ficar aqui com uma intolerante que nem você. Eu quero pagar os estragos dele.}
+{372}{}{Bom, tenho certeza que ele deve ser feliz trabalhando pra vocês, mas ainda quero pagar pelos danos dele. Acho que ninguém deveria ficar preso do jeito que ele tá.}
+{373}{}{Acho que cê tem razão. Não tenho tanto dinheiro sobrando assim mesmo. Até mais.}
+{380}{}{Bom, então tá. Se cê realmente quer pagar pelos danos que ele causou... acho que vocês tribais realmente se ajudam uns aos outros.}
+{381}{}{Sim, tenho. Tenho o suficiente pra pagar pelos danos que ele causou.}
+{382}{}{Talvez isso seja dinheiro demais. Acho que não quero pagar pelos danos dele, afinal. Até mais.}
+{390}{}{Cê deve tá louco. Vou ficar feliz de tirar esse maldito (soluço) tribal (soluço) daqui (soluço, soluço). (soluço)}
+{391}{}{(soluço) Acho que essa é uma troca justa, um irmão idiota por um selvagem (soluço) idiota. Não vou sentir falta dele nem um pouco.}
+{392}{}{Bom, de alguma forma, acho que o Sulik pode até sentir falta de tá aqui. Mas vamos voltar pra visitar algum dia, com certeza. Agora, porém, eu preciso de uma coisa.}
+{393}{}{Acho que o Sulik vai ficar bem melhor longe de você.}
+{394}{}{Valeu; acho que já devo ir indo agora.}
+{400}{}{Cê voltou, hein? Espero que esteja cuidando bem do Sulik. Com certeza ele tá perdido sem mim pra dizer o que fazer.}
+{401}{}{Voltei porque preciso de uma coisa.}
+{402}{}{Bom, tenho certeza que não vou fazer um trabalho tão bom quanto o seu cuidando dele, mas vou tentar.}
+{420}{}{Bom, é melhor cê perguntar pra mamãe sobre o que tá acontecendo aqui na cidade.}
+{421}{}{É melhor cê perguntar pra mamãe sobre as coisas aqui na cidade. Cê viu o Torr por aí? Parece que ele fugiu, e a gente tá bem preocupado.}
+{422}{}{OK, vou falar com a Sra. Buckner sobre isso então. Deixa eu te perguntar outra coisa, porém.}
+{423}{}{Não, não vi o Torr em lugar nenhum. Vou te avisar se eu vir. Deixa eu te perguntar outra coisa, porém.}
+{430}{}{Valeu por encontrar meu irmão, o Torr. Eu e a mamãe tava tão preocupados. O que posso fazer por você?}
+{431}{}{Valeu de novo por encontrar o Torr. O que posso fazer por você?}
+{432}{}{Fiquei feliz de ajudar o Torr.}
+{433}{}{Feliz por ter encontrado o Torr, mas acho que não preciso de nada agora. Adeus.}
+{434}{}{Feliz em ajudar. Talvez cê possa me fazer um favor e libertar o Sulik em troca de eu ter achado seu irmão?}
+{440}{}{Você viu meu irmão Torr por aí? Ele perdeu mais uns brahmin e minha mãe gritou com ele. Deve ter fugido depois disso.}
+{441}{}{Ah não, aonde você acha que ele pode ter ido?}
+{442}{}{Sinto muito por isso, mas preciso de informação sobre outra coisa.}
+{450}{}{Não sei com certeza pra onde ele foi, mas acho que pode ter fugido pra aquele desfiladeiro que ele sempre falava.}
+{451}{}{Um desfiladeiro? Que desfiladeiro?}
+{460}{}{Bom, tem um desfiladeiro logo a leste de onde a gente pasta os brahmin. O Torr sempre inventava histórias loucas sobre homens-inseto que vinham de lá. Ele dizia que eram os homens-inseto que mutilavam nosso brahmin. Se assustava sozinho com essas histórias bestas.}
+{461}{}{Parece que assustaria praticamente qualquer um.}
+{470}{}{Acho que ele pode ter ido pro desfiladeiro pra provar a coragem dele ou algo assim. Espero que alguém consiga achá-lo antes que ele se machuque.}
+{471}{}{Talvez eu devesse tentar encontrá-lo.}
+{472}{}{Sinto muito que cê não consiga achá-lo. Tenho certeza que ele tá bem. Preciso de umas informações.}
+{473}{}{Quem sabe pra onde seu irmão idiota foi -- e quem se importa? Preciso de umas informações.}
+{480}{}{Eu ia ficar muito agradecida se cê pudesse achar meu irmão pra mim e pra minha mãe.}
+{481}{}{Vou ficar feliz em procurar por ele.}
+{482}{}{Desculpa, mas acho que não tenho tempo pra isso agora. Adeus.}
+{500}{}{Muito obrigada. Retiro tudo que falei sobre os tribais. Por favor, encontre meu irmão pra mim.}
+{501}{}{Vou encontrar; pode contar comigo.}
+{510}{}{Já achou meu irmão? Espero muito que ele esteja bem.}
+{520}{}{Quer uma bebida? Vai custar $5 por um copo da Melhor Cerveja do Buckner.}
+{521}{}{Adoraria uma cerveja bem gelada. Encha o copo.}
+{522}{}{Quero pagar uma rodada de bebida pra todo mundo aqui, só pra me apresentar. Sou}
+{523}{}{de Arroyo.}
+{524}{}{Acho que não preciso de cerveja, afinal. Talvez só uma informação já resolva.}
+{530}{}{Uma rodada pra todo mundo. Ora, ora - que generoso da sua parte! Isso vai custar $30.}
+{531}{}{Bebam por minha conta, gente. E aí, que tal umas informações também?}
+{532}{}{Acho que prefiro só uma bebida pra mim mesmo, afinal.}
+{533}{}{Acho que vou me contentar só com informações por agora.}
+{540}{}{Parece que cê não tem dinheiro suficiente pra isso.}
+{541}{}{É, bom, acho que vou me contentar só com informação então.}
+{542}{}{Ah, talvez eu volte quando tiver mais grana. Até mais.}
+{550}{}{Vou ficar bem feliz de ver aquele maldito (soluço) tribal (soluço) sair (soluço, soluço) daqui. (soluço)}
+{600}{}{[MAIS]}

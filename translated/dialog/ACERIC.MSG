@@ -1,0 +1,8 @@
+{100}{}{Você vê seu sobrinho, Feargus, chorando por algum motivo, como sempre.}
+{101}{}{Uaaa!!! Por favor, conserta o poço.}
+{102}{}{Uaaa!!! Tô morrendo de sede mas o poço tá quebrado!}
+{103}{}{Uaaa!!! O poço precisa mesmo de conserto.}
+{104}{}{Ei, valeu por consertar o poço!}
+{105}{}{Se cuida.}
+{106}{}{O poço tá consertado. Cê é o cara!}
+{200}{}{Você vê seu sobrinho, Feargus.}

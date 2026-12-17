@@ -1,0 +1,34 @@
+{100}{}{Você vê Lucas.}
+{101}{}{Lucas é o guerreiro-chefe da sua tribo.}
+{102}{}{Então é você, o Escolhido. Hmmmph! Como andam suas buscas?}
+{103}{}{Bem, digamos.}
+{104}{}{Não muito bem.}
+{105}{}{Ugh?!}
+{106}{}{Preciso voltar a isso.}
+{107}{}{Talvez cê precise da ajuda de um guerreiro.}
+{108}{}{Claro. Com o que pode me ajudar?}
+{109}{}{Não. Tô indo bem.}
+{110}{}{Boa resposta, seu tapado. Agora fica quieto enquanto eu treino.}
+{111}{}{Certo.}
+{112}{}{Eu sei lutar com punhos e pés. Acha que consegue aprender isso?}
+{113}{}{O que pode me ensinar?}
+{114}{}{Que o vento sopre nas suas costas, Escolhido.}
+{115}{}{Adeus.}
+{116}{}{Hmmm -- passe um dia comigo e eu te ensino a golpear mais forte.}
+{117}{}{Certo. Vamos nessa.}
+{118}{}{Desculpa, não tenho tempo agora.}
+{119}{}{Você já sabe tudo que posso te ensinar, Escolhido. Boa sorte na sua jornada.}
+{120}{}{Ah, tá.}
+{121}{}{Ha! Escolhido, cê não tem jeito o bastante pra eu te ensinar nada.}
+{122}{}{Ah, tá.}
+{123}{}{Cê não é rápido o suficiente em combate pra meu treino ajudar, Escolhido.}
+{124}{}{Ah, tá.}
+{125}{}{Cê precisa aprender mais sobre combate antes de eu poder te ajudar, irmãozinho.}
+{126}{}{Ah, tá.}
+{127}{}{Posso te ensinar um chute mais poderoso. Vai levar o dia todo.}
+{128}{}{Tá bom.}
+{129}{}{Posso te ensinar o bastante pra lutar melhor. Vai levar o dia todo.}
+{130}{}{Tá bom.}
+{131}{}{Cê aprendeu bem, Escolhido. Que o vento esteja nas suas costas.}
+{132}{}{Obrigado pela ajuda.}
+{133}{}{Eu já te ensinei tudo que podia, Escolhido. Boa sorte na sua jornada.}

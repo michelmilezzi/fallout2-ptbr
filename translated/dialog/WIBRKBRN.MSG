@@ -1,0 +1,4 @@
+{100}{}{Isso é um receptáculo cibernético. Parece que pode ser consertado com as peças certas.}
+{101}{}{Você substitui o motivador quebrado.}
+{102}{}{Você conecta o cérebro à interface neural do receptáculo.}
+{103}{}{Os reservatórios de Gel Biomédico agora estão cheios.}

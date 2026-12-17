@@ -1,0 +1,14 @@
+{100}{}{Essa cidade parece um lugar e tanto. Um bom lugar pra se ter uma arma.}
+{200}{}{Você ajudou a gangue da Lara a vencer a batalha.}
+{300}{}{Você emboscou com sucesso a gangue da Lara.}
+{400}{}{Você achou o alambique da Becky pro Frankie.}
+{500}{}{Você destruiu o alambique da Becky.}
+{600}{}{Você convenceu o Frankie a comprar da Becky.}
+{700}{}{Você terminou sua primeira jornada de escravos.}
+{800}{}{Você pagou a dívida do Fred com a Rebecca.}
+{900}{}{Você devolveu o livro da Rebecca.}
+{1000}{}{Você devolveu o relicário da Anna.}
+{1100}{}{Você conseguiu entrar na igreja com sua lábia.}
+{1200}{}{Você entregou a refeição do Smitty.}
+{1300}{}{Você encontrou uma fraqueza na gangue do Tyler.}
+{1400}{}{Você conseguiu permissão pra gangue da Lara atacar.}

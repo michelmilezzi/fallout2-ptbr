@@ -7,5 +7,5 @@
 {106}{}{Já chega.}
 {107}{}{Pegue o que quiser.}
 {108}{}{Por favor, não me mate.}
-{109}{}{De qualquer jeito, eu odiava plantar.}
+{109}{}{Eu odiava plantar mesmo.}
 {110}{}{Por favor, não incendeiem a casa.}

@@ -6,14 +6,19 @@ Esta iniciativa foi idealizada em conjunto com o artista [Jean Milezzi](http://w
 A versão inicial foi gerada automaticamente pela API do Google Translate, revisões são bem-vindas.
 Utilizado o [batch-translator](https://github.com/michelmilezzi/batch-translator) para realizar o parse dos arquivos, extrair as frases e em seguida envia-las para a API de tradução.
 
-Para aplicar a tradução basta editar o arquivo fallout2.cfg (contido na raíz da instalação do Fallout), alterando o valor da entrada language para pt_br:
-```sh
-language=pt_br
-```
-Em seguida, [baixe a tradução](https://github.com/michelmilezzi/fallout2-ptbr/releases) e a descompacte em "/caminho/para/a/instalacao/do/Fallout2/data/text" de modo que o diretório "pt_br" esteja na raíz de "text". Se o diretório "text" não existir você pode criá-lo manualmente. Ex.:
+Para instalar:
+
+1. [Baixe a versão mais recente](https://github.com/michelmilezzi/fallout2-ptbr/releases/latest/download/fallout2-ptbr.zip) e descompacte o zip na pasta de instalação do Fallout 2 (a que contém o arquivo fallout2.cfg). A tradução ficará em "data/text/pt_br". Ex.:
 ```sh
 C:\Program Files (x86)\Steam\steamapps\common\Fallout 2\data\text\pt_br
 ```
+2. Edite o arquivo fallout2.cfg (contido na raíz da instalação do Fallout), alterando o valor da entrada language para pt_br:
+```sh
+language=pt_br
+```
+
+Cada alteração em `translated/` publica automaticamente uma nova versão em [Releases](https://github.com/michelmilezzi/fallout2-ptbr/releases), com o arquivo de checksum `fallout2-ptbr.zip.sha256`.
+
 Testado na versão 1.02. 
 
 # Fallout 2

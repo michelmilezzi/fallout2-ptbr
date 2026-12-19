@@ -1,0 +1,21 @@
+Tradução do Fallout 2 para português do Brasil
+Versão: {{VERSION}}
+https://github.com/michelmilezzi/fallout2-ptbr
+
+COMO INSTALAR
+
+1. Descompacte este zip na pasta do jogo (a que contém o arquivo fallout2.cfg).
+   A tradução ficará em data\text\pt_br. Exemplo no Steam:
+   C:\Program Files (x86)\Steam\steamapps\common\Fallout 2\data\text\pt_br
+
+2. Abra o arquivo fallout2.cfg (na pasta do jogo) e, na seção [system], altere:
+   language=pt_br
+
+COMO DESINSTALAR
+
+Volte a linha do fallout2.cfg para language=english e apague a pasta data\text\pt_br.
+
+Steam Deck e Linux (Proton): use a mesma pasta do jogo em steamapps/common/Fallout 2.
+Funciona também com o fallout2-ce, que lê o mesmo fallout2.cfg.
+
+Testado na versão 1.02. Créditos em CREDITS.TXT.

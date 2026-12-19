@@ -1,0 +1,49 @@
+name: Release translation
+
+# Every merge to master that changes translated/ publishes a new release.
+# Merges that only touch README, original/ etc. publish nothing.
+on:
+  push:
+    branches: [master]
+    paths: ['translated/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Two quick merges must not race for the same version number.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # tags, for the version and the changelog
+
+      - name: Check encoding (cp1252, not UTF-8)
+        run: python3 .github/scripts/check_encoding.py translated
+
+      - name: Next version
+        id: ver
+        run: |
+          last=$(git tag --list 'v0.*' --sort=-v:refname | head -1)
+          n=${last#v0.}; n=${n%%.*}
+          echo "tag=v0.$((n + 1))" >> "$GITHUB_OUTPUT"
+
+      - name: Build zip
+        run: .github/scripts/build_zip.sh "${{ steps.ver.outputs.tag }}"
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.ver.outputs.tag }}
+        run: |
+          gh release create "$TAG" \
+            dist/fallout2-ptbr.zip dist/fallout2-ptbr.zip.sha256 \
+            --target "$GITHUB_SHA" \
+            --title "Tradução $TAG" \
+            --generate-notes --latest

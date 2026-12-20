@@ -5,6 +5,9 @@ Michel Luiz Milezzi
 Jean Milezzi
 Artur Barichello
 
+@Revisão (pt-br)
+Jean Milezzi
+
 @Lead Programmer
 Jesse Reynolds
 

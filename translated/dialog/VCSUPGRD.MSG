@@ -10,7 +10,7 @@
 {109}{}{2 Segundos}
 {110}{}{"Taaaal-veeez..."}
 {111}{}{2 Segundos}
-{112}{}{"Vooocê vai pensar em miiim...quando estiver toooodo soziiinho..."}
+{112}{}{"Voocê vai pensar em miiim...quando estiver toodo soziiinho..."}
 {113}{}{2 Segundos}
 {114}{}{"Taaaal-veeez...aquele quee...está esperaaaando por vooocê..."}
 {115}{}{2 Segundos}
@@ -68,7 +68,7 @@
 {167}{}{Ah, oi de novo. Cê pruh-precisa de alguma coisa?}
 {168}{}{(Oi, de novo. Você precisa de alguma coisa?)}
 {169}{}{Geeechk}
-{170}{}{Pode parar com esse maldito canto?! Tá me deixando loco.}
+{170}{}{Pode parar com esse maldito canto?! Tá me deixando maluco.}
 {171}{}{Você tem uma voz ótima pra cantar. Devia continuar praticando.}
 {172}{}{O que era mesmo que cê faz aqui?}
 {173}{}{Deixa quieto. Desculpa te incomodar.}
